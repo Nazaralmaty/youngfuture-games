@@ -6,13 +6,13 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
-  "id": "kf-lamper_kz",
+  "id": "ms-lamper_film",
   "date": "2026-11-28",
   "lang": "ru",
   "name": "Lamper · Астана, Алматы",
   "sub": "магазин и шоурумы освещения: люстры, споты, трековые системы; Астана, Мангилик Ел 21 · Алматы, Шевченко 204; Instagram 61,6 тыс.",
   "avatar": "",
-  "poster": "img/kf-lamper_kz.jpg",
+  "poster": "img/ms-lamper_film.jpg",
   "reel": "https://www.instagram.com/reel/DgSiui2Bec1/",
   "clip": "«Минус четыре квадрата» — комедия оценки: оценщик списывает с зала 4 м² за люстру «поскромнее», стены зала сдвигаются · 44,8 с · фильм про бренд (kino-motion, 3D-комната)",
   "episode": "https://lamper.kz",
