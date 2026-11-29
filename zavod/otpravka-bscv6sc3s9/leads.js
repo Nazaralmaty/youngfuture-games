@@ -6,6 +6,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "gs-primkulov",
+  "date": "2026-11-29",
+  "lang": "ru",
+  "name": "Акмаль Примкулов",
+  "sub": "гость YARD Business Podcast (Ташкент, 25.11.2026) · CEO Wildberries Uzbekistan; личный Instagram @primkulov.akmal 2 324 подписчика",
+  "avatar": "",
+  "poster": "img/gs-primkulov.jpg",
+  "reel": "https://www.instagram.com/reel/DgU9wXwh1KN/",
+  "clip": "сервиз за 98 000 сум пришёл фотографией, мелкий шрифт внизу карточки и публичная оферта · с 44:38 · 46 с",
+  "episode": "https://www.youtube.com/watch?v=po86jPXxrrs",
+  "wa": "",
+  "email": "",
+  "ig": "primkulov.akmal",
+  "src": "Instagram primkulov.akmal — описание выпуска https://www.youtube.com/watch?v=po86jPXxrrs: «💼 Акмаль Примкулов - CEO Wildberries Uzbekistan, Instagram: https://www.instagram.com/primkulov.akmal/»; публичная страница https://www.instagram.com/primkulov.akmal/ (curl 29.11): «Primkulov Akmal», 2 324 подписчика, 4 публикации, био «CEO at Wildberries Uzbekistan» (Graph business_discovery молчит — личный аккаунт). Должность — в выпуске 07:55 («в двадцать пятом году стал генеральным директором всего Wildberries в Узбекистане»), spot.uz https://www.spot.uz/ru/2026/10/29/yard-wildberries/ и dunyo.info (TIIF 2026, «Wildberries Uzbekistan CEO Akmal Primkulov»). Канал Yard Business Podcast - Бизнес в Узбекистане (UCSL9_DhukCX6ts4T1_Hb19A), 464 подписчика, 206 Shorts (flat-playlist 29.11), выпуск 25.11.2026, 67:07, глава 44:28 «Почему возникают проблемы с заказами?». WhatsApp и почты нет (описание выпуска, Instagram без ссылок).",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-11-29_zavod/П1/). Филлеры и вдохи машиной НЕ ПРОВЕРЕНЫ (Scribe закрыт). Концовку «Поэтому такая низкая цена» взять нельзя: ведущий говорит поверх неё, ролик кончается на «товар является фотографией». Спорное слово «привезли» (YouTube «привозят»), послушать 10.8 с. Клип склеен из трёх мест одной главы (тизер 44:49 впереди, затем 44:38 и 45:05–45:43). Писать только в директ Instagram, личный аккаунт на 4 поста, CEO корпорации: ответ маловероятен. Ведущему YARD Арсену демо уже уходило 16.11 — это новое касание гостю. Гейт frame красный по инструменту (движок speaker-canvas не пишет layers.jsonl), картинка по резкости чистая. Звук ухом не проверен.",
+  "subject": "Клип с вами из выпуска YARD Business Podcast",
+  "text": "Акмаль, здравствуйте. Посмотрел ваш выпуск в YARD Business Podcast и собрал клип с вами: сервиз за 98 000 сум, который пришёл фотографией, и мелкий шрифт внизу карточки. 46 секунд, слова ваши, я ничего не дописывал.\n\nКлип: {reel}\n\nВ выпуске нашёл ещё 5 таких мест. Сделать из них клипы? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-meleshko",
   "date": "2026-11-29",
   "lang": "ru",
