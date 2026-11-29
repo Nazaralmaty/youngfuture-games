@@ -6,6 +6,25 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ordogen",
+  "date": "2026-11-29",
+  "lang": "ru",
+  "name": "Аида Азаматкызы · ORDOGEN",
+  "sub": "основательница и CEO ORDO Holding; сеть детских садов ORDOGEN в 13 городах, пробный день 08:00–13:00; Instagram компании 11,4 тыс., личный 359 тыс.",
+  "avatar": "",
+  "poster": "img/ms-ordogen.jpg",
+  "reel": "https://www.instagram.com/reel/DgT-vY3O1y-/",
+  "clip": "«Переговоры» — триллер о заложнике в раздевалке детского сада: воспитатель через дверь уговаривает маму уйти, доказательство — его рисунок «МАМА» в окошке · 51 с · фильм про бренд (kino-motion, 3D-раздевалка)",
+  "episode": "https://ordo.education",
+  "wa": "77768808071",
+  "email": "",
+  "ig": "aidabintazamat",
+  "src": "Instagram @ordo.gen (Graph business_discovery 29.11.2026, _src/ig.json): «Ребёнок успокоился через 5 минут. Мама — через 5 часов» — https://www.instagram.com/reel/DgHlpWAgepW/ ; «пробный день 08:00–13:00 с диагностикой методистов» — https://www.instagram.com/reel/Df__xvZPDjh/ , https://www.instagram.com/reel/DgAWr-zzc3Y/ ; WhatsApp 8 776 880 8071 — био @ordo.gen (wa.me/77768808071) и https://www.instagram.com/reel/DgKBg2FxJ42/ ; группа «Бүлдіршін» — https://ordo.education/l/ordogen-kultegin ; запасные варежки в шкафчике — https://www.instagram.com/p/DgKYP54jmhQ/ ; логотип и ягнёнок — карусели 25.11 и ordo.education. Контакт: https://the-tech.kz/kak-predprinimatelnicza-iz-kazahstana-sozdala-edtech-startap-v-karakalpakstane-istoriya-ordo-holding/ (CEO ORDO HOLDING, ссылка на @aidabintazamat), https://digitalbusiness.kz/2026-02-12/million-dollarov-v-mesyats-kazahstanka-posle-razvoda-postroila-mezhdunarodniy-detskiy-sad/ ; ig_check @aidabintazamat 359 433, последний пост 27.11.2026, био «Franchise @ordo.gen».",
+  "check": "Контакт — Аида Азаматкызы как основательница и CEO ORDO Holding; её личный IG сейчас в основном про курс, франшиза ORDOGEN в био. WhatsApp 77768808071 — линия компании для записи на пробный день, не личный. Сюжет придуман (воспитатель, мама, сын, его рисунок), это не отзыв; цены нет; ребёнка в кадре нет, только следы (курточка, сапожки, варежка, рисунок). Голоса Zephyr (воспитатель за дверью) и Kore (мама), по одному дублю. Музыка viral_good_man_broken_heart (09_viral); микс на слух никто не слушал, только гейты (sfx, громкость). После ревью: объявление опущено ниже окошка, субтитры его больше не закрывают; стены кремовые, контраст выше; часы после «пять часов» до конца показывают 13:00. Длина 51 с — дольше цели 30–40 с, но меньше минуты. Слабые места: шарф на скамейке похож на серую пластину; на общем плане сверху много пустой стены; объявление висит низко, на уровне ручки. Не опубликован, никому не отправлен.",
+  "subject": "Короткий фильм про ORDOGEN",
+  "text": "Аида, добрый день! Снял короткий фильм про ORDOGEN: воспитатель через дверь уговаривает маму уйти из раздевалки. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Улики в телефоне», «17:55», «Соляная шахта». Какой снять следующим? Бесплатно."
+},
+{
   "id": "ms-severnoe_sko",
   "date": "2026-11-29",
   "lang": "ru",
