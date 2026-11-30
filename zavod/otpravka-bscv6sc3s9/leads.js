@@ -6,6 +6,25 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-focustelo",
+  "date": "2026-11-30",
+  "lang": "ru",
+  "name": "Молдир Шмидт · Focustelo",
+  "sub": "основатель Focustelo (Астана, Алматы): женская спортивная одежда своего бренда с 2021 года, два магазина; Instagram 79 тыс.",
+  "avatar": "",
+  "poster": "img/ms-focustelo.jpg",
+  "reel": "https://www.instagram.com/reel/DgWiAGyNnw3/",
+  "clip": "«Чёрные, обычные» · 40 с · фильм про бренд",
+  "episode": "https://www.instagram.com/focustelo/",
+  "wa": "77756009558",
+  "email": "",
+  "ig": "molyashmidt",
+  "src": "Instagram @focustelo (Graph business_discovery 30.11.2026, _src/media.json): заказ по скриншоту в WhatsApp, видеообзор от консультанта, быстрая отправка — https://www.instagram.com/p/DgPcsIPEQoE/ и https://www.instagram.com/p/Df6swM8EWOq/ ; PUSH-UP BASIC 14.990 S M L, HIGH леггинсы — https://www.instagram.com/p/DgRumXcCGjr/ ; FULL клеш-леггинсы, ROUGE трико на высокой посадке — https://www.instagram.com/p/Df7IDxYCPYd/ ; адрес и часы — https://www.instagram.com/p/DgMSjFeRNYP/ ; WhatsApp +7 775 600 95 58 и «Быстрая доставка» — био @focustelo. Основатель и два магазина (Алматы, Астана) — https://weproject.media/articles/detail/5-urokov-predprinimatelya-opyt-moldir-shmidt-osnovatelya-focustelo/ ; её пост https://www.instagram.com/p/DgDJXNQiC9X/ . Логотип F и надпись FOCUSTELO вырезаны из их постов 26.11 и 20.11.",
+  "check": "Сюжет придуман: муж, жена, её сообщения, три пары на кассе, размер консультанта L, курьер в девять; это не их клиент и не отзыв. Голоса Kore (консультант) и Achird (муж), по одному дублю; микс никто не слушал. В L9 whisper услышал «я и утром» вместо «я ей утром» (0.85), в L8 «Фокус тела» вместо Focustelo — проверить на слух. Магазин, леггинсы, телефон и кольцевая лампа собраны в 3D, их фото не используются; скриншот в переписке нарисован кодом по их подписи PUSH-UP BASIC 14.990. Слабые места: магазин белый и простой, читается как 3D-рендер; в L9 кольцевая лампа почти не светится, событие «включилась» слабое; 40 с, чуть длиннее цели 30–40. Музыка personal_pop05 (Mixkit). WhatsApp — общая линия магазина, личного номера Молдир нет. Не опубликован, никому не отправлен.",
+  "subject": "Короткий фильм про Focustelo",
+  "text": "Молдир, добрый день! Снял короткий фильм про Focustelo: муж приходит в магазин за «чёрными, обычными», а жена уже скинула вам скрин в WhatsApp. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Минус двадцать», «Пять цветов», «Подбор». Какой снять следующим? Бесплатно."
+},
+{
   "id": "zs-gs-sokolova",
   "date": "2026-11-30",
   "lang": "ru",
