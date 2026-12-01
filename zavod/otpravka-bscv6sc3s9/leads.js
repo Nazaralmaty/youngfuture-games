@@ -6,6 +6,25 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-la_creme_astana",
+  "date": "2026-12-01",
+  "lang": "ru",
+  "name": "Дана Канапина · La Crème",
+  "sub": "основательница и шеф-кондитер La Crème (LC Family Group: La Crème, Delish, Pâte, Cult), 5 точек в Астане; Instagram @la_creme_astana 56,6 тыс.",
+  "avatar": "",
+  "poster": "img/ms-la_creme_astana.jpg",
+  "reel": "https://www.instagram.com/reel/DgZSMd8hDrB/",
+  "clip": "«На анализ» · 39 с · фильм про бренд",
+  "episode": "https://www.instagram.com/la_creme_astana/",
+  "wa": "77085559700",
+  "email": "",
+  "ig": "danakanapina",
+  "src": "Контакт: био @danakanapina «Founder / Pastry chef / @la_creme_astana / @delish.astana / @pate.pirogi / @cult_academy / Wife @askar_kanapin»; WE Project «Семейное дело Аскара и Даны Канапиных — кондитерский бутик La Crème» https://weproject.media/articles/detail/semeynoe-delo-askara-i-dany-kanapinykh-konditerskiy-butik-la-cr-me1/ ; lcfamily.kz «Основана в 2016 году супругами Аскаром и Даной Канапиными». WhatsApp: линия компании с taplink.cc/lacreme. Факты: https://www.instagram.com/reel/DdQWG_jMB_U/ (14.09) чизкейк Сан-Себастьян с убэ, «никакого маргарина и прочих добавок, только высококачественное сливочное масло»; https://www.instagram.com/p/DcXsVy2jMi0/ (23.08) «убэ, фиолетовый ямс родом с Филиппин… цвет абсолютно натуральный, без красителей»; адрес и часы «Мангилик ел, 53 (8:00-00:00)» — био @la_creme_astana и https://www.instagram.com/p/Db3YN3MDK_c/ . Логотип — их аватар; торт собран в 3D по кадрам их ролика DdQWG_jMB_U (чёрная глянцевая корка, золотые бока, лиловый срез).",
+  "check": "Микс не слушан ухом (гейты зелёные: −14.2 LUFS, эффекты на 15.9 дБ ниже голоса, 19/мин). Озвучка: whisper услышал «убэ» как «УБ» / «Убея» (L8–L10) и «Мангилик Ел» как «mangelic.el» (L14) — проверить на слух. Длина 38.6 с, у верхней границы 30–40. Меню с убэ — посты августа и сентября: продаётся ли чизкейк с убэ сейчас, не проверено (CTA зовёт по адресу, не за блюдом). Слабые места: бока торта крупным планом похожи на кору; титр «НА АНАЛИЗ» на 3–4 с ложится на надпись на стекле; общий план на 13–16 с почти статичный; нож двигается сам, без руки. WhatsApp — линия заказов компании, не личный. Музыка viral_thank_you: лицензия «commercial, not cleared».",
+  "subject": "Короткий фильм про La Crème",
+  "text": "Дана, добрый день! Снял короткий фильм про La Crème: мама сдаёт чизкейк с убэ в лабораторию на краситель, а фиолетовый оказывается корнем. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «911 на витрине», «Набор в офис», «Томирис». Какой снять следующим? Бесплатно."
+},
+{
   "id": "ms-mds_doors",
   "date": "2026-12-01",
   "lang": "ru",
