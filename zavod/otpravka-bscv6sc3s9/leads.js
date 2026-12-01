@@ -6,6 +6,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-znakharenko",
+  "date": "2026-11-30",
+  "lang": "ru",
+  "name": "Андрей Знахаренко",
+  "sub": "гость подкаста ALPHA GROUP · основатель шоурума Rimadesio в Москве (ArtPlay), гендиректор Landoor — партнёра, который ведёт монобрендовый салон фабрики",
+  "avatar": "",
+  "poster": "img/zs-gs-znakharenko.jpg",
+  "reel": "https://www.instagram.com/reel/Dgai3PzvbtS/",
+  "clip": "почему пластиковое колёсико раздвижной перегородки через пару лет стучит, а керамическое Rimadesio нет · с 22:26 · 48 с",
+  "episode": "https://www.youtube.com/watch?v=dYjK2W2qhuo",
+  "wa": "79154705313",
+  "email": "artplay@rimadesio-moscow.ru",
+  "ig": "rimadesio_moscow",
+  "src": "Эпизод https://www.youtube.com/watch?v=dYjK2W2qhuo (26.11.2026, 73:35, канал ALPHA GROUP, 2 550 подписчиков): в описании (первая строка) «Андрей Знахаренко, основатель шоурума Rimadesio в Москве… один из крупнейших дистрибьюторов Rimadesio в России». https://www.rimadesio.it/en/journal/showroom-mosca/ — салон в Москве ведёт партнёр Landoor, подпись к фото «Andrey Znakharenko, CEO of Landoor». WhatsApp 79154705313 и почта artplay@rimadesio-moscow.ru — https://rimadesio-moscow.ru/ и https://rimadesio-moscow.ru/contacts/ (wa.me/79154705313, mailto; линии салона, не личные). Instagram rimadesio_moscow — ссылка на тех же страницах; Graph API business_discovery 01.12.2026: «Rimadesio | Официальный монобрендовый салон в Москве», 8 941 подписчик, 799 публикаций. Landoor: https://landoor.ru/ (IG ld_landoor, wa.me/79162915875 — не использованы). Shorts на канале ALPHA GROUP: 222 (yt-dlp --flat-playlist …/shorts, 01.12).",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-11-30_zavod/П1/). Пишем гостю, не ведущему (канал ALPHA GROUP продаёт технику, 2 550 подписчиков): WhatsApp, почта и Instagram — линии салона Rimadesio на ArtPlay, личных контактов Знахаренко не нашёл. Клип начинается тизером «Тук-тук-тук-тук-тук. Потому что колёсико уже не идеально круглое» (23:59), дальше рассказ с 22:26; вырезаны фраза ведущего поверх «они все висят в воздухе», второе «Больше» и «Не сильно, но всё равно». «ведёшь дверное полотно» — по YouTube и смыслу, whisper четырежды слышит «идёшь в»: послушать около 40 с. Звук выпуска сведён по длине сегмента (сдвиг 9.98 с); синхрон проверен по губам на двух «п» среднего плана — в пределах одного кадра. Филлеры машиной не проверены (Scribe закрыт). Микс никто не слушал.",
+  "subject": "Клип с вами из подкаста ALPHA GROUP",
+  "text": "Андрей, здравствуйте. Посмотрел ваш выпуск у ALPHA GROUP и собрал клип про керамические ролики Rimadesio: почему пластиковое колёсико через пару лет начинает стучать. 48 секунд, слова ваши, я ничего не дописывал.\n\nКлип: {reel}\n\nВ выпуске нашёл ещё 4 таких места. Сделать из них пару клипов? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-khrustaleva",
   "date": "2026-11-30",
   "lang": "ru",
