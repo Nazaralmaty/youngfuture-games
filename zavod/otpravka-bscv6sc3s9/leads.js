@@ -7,6 +7,27 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-gafarov",
+  "date": "2026-11-30",
+  "lang": "ru",
+  "name": "Руслан Гафаров",
+  "sub": "ведущий YouTube-канала San Francisco Innovation Hub (с Алиной Гафаровой) · основатель SFI Hub и Silicon Valley Camp 1440",
+  "avatar": "",
+  "poster": "img/zs-gs-gafarov.jpg",
+  "reel": "https://www.instagram.com/reel/Dgc_5erNrVu/",
+  "clip": "«Самый дорогой урок»: Алексей Ли (Arbuz.kz, Aviata) о том, как продали свою часть «Арбуза», чтобы дофинансировать Pinemelon, и порядка 5 млн сожгли · с 17:48 · 48 с",
+  "episode": "https://www.youtube.com/watch?v=QNrhbFidcjk",
+  "wa": "19292532759",
+  "email": "a@murs.ai",
+  "ig": "malikone",
+  "src": "Эпизод https://www.youtube.com/watch?v=QNrhbFidcjk (12.11.2026, 77:07, канал San Francisco Innovation Hub, 54 900 подписчиков, 31 388 просмотров на 02.12 — yt-dlp). Instagram malikone — ссылка «Руслан Гафаров в Instagram: https://go.sfihub.com/jGG3dm» в описании эпизода → https://www.instagram.com/malikone/ (203 тыс., био «Founder @sfi_hub @siliconvalleycamp» — Graph 02.12, строка pool.jsonl). WhatsApp +1 929 253 27 59, почта a@murs.ai и Telegram @alina868 — подвал https://svc1440.com/: «Сооснователь San Francisco Innovation Hub, Алина Гафарова». Платит: кемп Silicon Valley Camp 1440 на 150 мест (https://svc1440.com/, регистрация до конца марта 2027).",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-11-30_zavod/П1/). В клипе рассказывает гость Алексей Ли, Руслан спрашивает — письмо ведущему. WhatsApp, почта и Telegram — линии Алины Гафаровой (жена и сооснователь), личный канал Руслана — только Instagram malikone. Валюту Алексей в этом фрагменте не называет: «$» на табличке «порядка 5 млн $» и в письме — из названия выпуска «Сожгли $5 000 000…». Под «6 млн» знака валюты нет. Заикание «общая, общую» оставлено. Синхрон губ не замерен. Последние секунды под выходными данными — Руслан слушает (живой дубль той же сцены, без звука). Филлеры Scribe не проверены (закрыт). Микс никто не слушал.",
+  "subject": "Клип из вашего выпуска с основателями Arbuz",
+  "text": "Руслан, Алина, здравствуйте. Посмотрел ваш выпуск с основателями Arbuz и собрал клип про самый дорогой урок Алексея Ли: продали свою часть «Арбуза», чтобы дофинансировать Pinemelon, и сожгли порядка 5 млн $. Слова из выпуска, ничего не дописывал.\n\nКлип: {reel}\n\nВ выпуске нашёл ещё 5 таких мест. Сделать из них пару клипов? Бесплатно.",
+  "market": "cis",
+  "tg": "t.me/alina868"
+},
+{
   "id": "ny-msq_official",
   "date": "2026-12-01",
   "lang": "ru",
