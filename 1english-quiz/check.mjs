@@ -136,8 +136,9 @@ await browser.close();
 // 4. apps-script.gs on a fake sheet
 {
   const rows = [];
-  const sh = { getLastRow: () => rows.length, appendRow: r => rows.push(r), setFrozenRows() {},
-    getRange: (r, c, n) => ({ getValues: () => rows.slice(r - 1, r - 1 + n).map(x => [String(x[c - 1]).replace(/^'/, '')]) }) };
+  const clean = x => String(x).replace(/^'/, '');
+  const sh = { getLastRow: () => rows.length, getLastColumn: () => rows[0].length, appendRow: r => rows.push(r),
+    getRange: (r, c, n, m) => ({ getValues: () => rows.slice(r - 1, r - 1 + n).map(x => x.slice(c - 1, c - 1 + m).map(clean)) }) };
   let locked = 0;
   const gas = new Function('SpreadsheetApp', 'LockService', 'ContentService', fs.readFileSync(new URL('apps-script.gs', dir), 'utf8') + '; return doPost;')(
     { getActiveSpreadsheet: () => ({ getSheetByName: () => sh }) },
@@ -148,5 +149,11 @@ await browser.close();
   assert(lead('77011234567').error === 'duplicate' && rows.length === 2, 'sheet: same phone again refused, no second row');
   assert(lead('77019998877').ok === true && rows.length === 3, 'sheet: another phone written');
   assert(lead('77010000000', '18 жасқа дейін').error === 'not_lead' && rows.length === 3, 'sheet: under 18 refused even when posted directly');
+  const cell = (r, h) => rows[r][rows[0].indexOf(h)];
+  assert(cell(1, 'Статус') === 'Новая' && cell(1, 'WhatsApp') === 'https://wa.me/77011234567', 'sheet: status and WhatsApp link filled');
+  gas({ parameter: { name: '=HYPERLINK(1)', phone: '77070000001', age: '18–25 жас', ttclid: 'x' } });
+  assert(cell(3, 'Откуда') === 'TikTok' && cell(3, 'Имя').startsWith("'="), 'sheet: TikTok source, formula in a name is plain text');
+  rows[0] = [...rows[0]].reverse(); gas({ parameter: { name: 'Тест', phone: '77070000002', age: '18–25 жас' } });
+  assert(cell(4, 'Имя') === 'Тест' && gas({ parameter: { name: 'Тест', phone: '77070000002', age: '18–25 жас' } }).error === 'duplicate', 'sheet: columns may be moved');
   assert(locked === 0, 'sheet: lock always released');
 }
