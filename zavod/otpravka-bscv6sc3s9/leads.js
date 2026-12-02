@@ -6,6 +6,25 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-msq_official",
+  "date": "2026-12-02",
+  "lang": "ru",
+  "name": "Мейіржан Самалбек · MSQ",
+  "sub": "основатель MSQ (мужская одежда, свой бренд, магазины в 7 городах Казахстана, Kaspi Red), Forbes Kazakhstan «30 до 30»; Instagram бренда 135 тыс., личный @meirzhan_samalbek",
+  "avatar": "",
+  "poster": "img/ms-msq_official.jpg",
+  "reel": "https://www.instagram.com/reel/DgbPICps00F/",
+  "clip": "«Объезд» — навигатор не строит маршрут на той, пока водитель в пуховике девятой зимы, и ведёт его через магазин MSQ · 43 с · фильм про бренд",
+  "episode": "https://msq.taplink.kz",
+  "wa": "77767777606",
+  "email": "",
+  "ig": "meirzhan_samalbek",
+  "src": "Контакт: Мейіржан Самалбек, основатель MSQ — https://www.weproject.media/articles/detail/my-nachali-kak-kopiya-a-zatem-stali-originalom-osnovatel-brenda-msq-o-razvitii-tselyakh-i-zhiznennykh/ («основатель бренда»), https://forbes.kz/articles/v_svoey_shkure_1661223288 («30 до 30»); его био @meirzhan_samalbek «founder @msq.official / forbes 30 under 30» (Graph 01.12, pool.jsonl). WhatsApp 77767777606 — линия компании: подписи постов «📲 +7 776 777 76 06 / Direct» (https://www.instagram.com/reel/DgZ06OMINYU/) и кнопка WhatsApp на https://msq.taplink.kz. Факты фильма: «Мы в 7 городах Казахстана… Kaspi Red • Kaspi Рассрочка» и адреса (MOSKVA Metropolitan, Жолдасбекова 9а, Аль-Фараби в Шымкенте и др.) — https://www.instagram.com/reel/DgZnAZAIB3e/ ; «адреса магазинов по ссылке в шапке профиля» — https://www.instagram.com/reel/DgIHvRJIX-T/ ; куртка на точке маршрута — их кадр https://www.instagram.com/reel/DgZnAZAIB3e/ (без лица); крафтовая коробка MSQ — https://www.instagram.com/reel/DgZ06OMINYU/ ; все факты с источниками — msq_official/CLAUDE.md.",
+  "check": "Микс никто не слушал. Мастер 3 зелёный по всем гейтам, но 1-fps скан сделал билдер, не воркер: воркер встал после рендера. На 0,8 с кадр в смазе переезда, тема держится на карточке MSQ в кадре 0 и субтитре. Длина 43 с, выше цели 30–40. Пуховик и машина собраны кодом, фото куртки их настоящее. WhatsApp 77767777606 из подписей постов бренда, линия компании, не личный.",
+  "subject": "Короткий фильм про MSQ",
+  "text": "Мейіржан, добрый день! Снял короткий фильм про MSQ: навигатор не везёт мужчину на той в старом пуховике и строит маршрут через ваш магазин. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Пара», «Посылка», «Слои». Какой снять следующим? Бесплатно."
+},
+{
   "id": "ms-byova_anara",
   "date": "2026-12-02",
   "lang": "ru",
