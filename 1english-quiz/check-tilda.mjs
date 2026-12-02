@@ -8,12 +8,13 @@ const puppeteer = require('puppeteer');
 const here = new URL('.', import.meta.url);
 const block = fs.readFileSync(new URL('tilda-quiz.html', here), 'utf8');
 const EXEC = 'https://script.google.com/macros/s/TEST/exec';
+const withUrl = u => block.replace(/var Q1E_SHEET_URL = '[^']*'/, () => `var Q1E_SHEET_URL = '${u}'`);
 const page_ = (b) => `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="https://static.tildacdn.com/css/tilda-grid-3.0.min.css"><style>#allrecords a{color:#ff8562;text-decoration:none}</style>
 <script src="https://static.tildacdn.com/js/tilda-scripts-3.0.min.js" defer></script></head><body class="t-body" style="margin:0">
 <div id="allrecords" class="t-records"><div id="rec1" class="r t-rec" data-record-type="131"><div class="t123"><div class="t-container_100"><div class="t-width t-width_100">${b}</div></div></div></div></div></body></html>`;
-const bodies = { '/live': page_(block.replace("var Q1E_SHEET_URL = ''", `var Q1E_SHEET_URL = '${EXEC}'`)), '/test': page_(block),
-  '/narrow': page_(`<div style="max-width:560px;margin:0 auto;padding:0 20px">${block}</div>`) };
+const bodies = { '/live': page_(withUrl(EXEC)), '/test': page_(withUrl('')),
+  '/narrow': page_(`<div style="max-width:560px;margin:0 auto;padding:0 20px">${withUrl(EXEC)}</div>`) };
 const srv = http.createServer((q, r) => { r.setHeader('content-type', 'text/html; charset=utf-8'); r.end(bodies[q.url.split('?')[0]] || ''); }).listen(0);
 const base = `http://localhost:${srv.address().port}`;
 const assert = (c, m) => { if (!c) { console.error('FAIL', m); process.exitCode = 1; } else console.log('ok  ', m); };
