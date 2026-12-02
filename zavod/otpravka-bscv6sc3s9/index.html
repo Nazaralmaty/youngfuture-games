@@ -138,6 +138,8 @@ a{color:inherit;text-decoration:none}
 .sys{align-self:center;max-width:34em;margin:0 0 8px;color:var(--label2);font-size:13px;line-height:18px;text-align:center;text-wrap:pretty}
 .sys a{color:var(--blue)}
 .sys.check{margin-bottom:16px}
+.flag{display:inline-block;margin-top:4px;padding:1px 8px;border-radius:9px;background:#ff9500;color:#1c1c1e;font-size:13px;line-height:18px;font-weight:600}
+.sys.flagline{margin:0 0 12px;color:var(--label)}
 .sys.check b{color:var(--label);font-weight:600}
 
 .card{align-self:flex-end;position:relative;width:min(220px,58vw);margin:0 4px 4px 0;border-radius:18px;overflow:hidden;background:var(--fill);transition:transform .25s var(--ease)}
@@ -337,6 +339,7 @@ function renderList(current) {
         ${avatarImg(l)}
         <span class="row-body">
           <span class="row-top"><b class="nm">${esc(l.name)}</b><time datetime="${esc(l.date)}">${day(l.date)}</time>${ICON.chev}</span>
+          ${l.flag ? '<span class="flag">Стоит проверить</span>' : ''}
           <span class="pv">${esc(l.reel || l.video ? body(l) : l.text.replace('{reel}', '…'))}</span>
         </span>
       </a>
@@ -356,6 +359,7 @@ function renderThread(l) {
     <div class="th-body">
       <p class="stamp"><b>${esc(day(l.date, true))}</b></p>
       <p class="sys">${esc(l.clip)}${l.episode ? ` · <a href="${esc(l.episode)}" target="_blank" rel="noopener">выпуск на YouTube</a>` : ''}</p>
+      ${l.flag ? `<p class="sys flagline"><span class="flag">Стоит проверить</span><br>${esc(l.flag)}</p>` : ''}
       ${l.check ? `<p class="sys check"><b>Проверить до отправки.</b> ${esc(l.check)}</p>` : ''}
       <a class="card${l.reel || l.video ? '' : ' pending'}" ${l.reel || l.video ? `href="${esc(l.reel || l.video)}" target="_blank" rel="noopener"` : 'aria-disabled="true"'}>
         <img src="${esc(l.poster || '')}" alt="Кадр клипа">
