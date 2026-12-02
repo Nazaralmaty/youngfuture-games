@@ -6,6 +6,25 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bibotta_studio",
+  "date": "2026-12-02",
+  "lang": "ru",
+  "name": "Акбота Бакытжан · Bibotta Studio",
+  "sub": "основатель и дизайнер Bibotta Studio: бренд женской одежды с 2016 года, своё производство и индивидуальный пошив, Алматы и онлайн, примерка на дому по Алматы; Instagram бренда 68,7 тыс., личный 20 тыс.",
+  "avatar": "",
+  "poster": "img/ms-bibotta_studio.jpg",
+  "reel": "https://www.instagram.com/reel/DgcFF-WMwRp/",
+  "clip": "«Минус 18» · 36 с · фильм про бренд",
+  "episode": "https://www.instagram.com/bibotta.studio/",
+  "wa": "",
+  "email": "",
+  "ig": "bibottq",
+  "src": "Контакт: @bibottq — основатель и дизайнер (bio «Akbota Bakytzhan / Kazakh Fashion Designer / Artist stylist / Founder @bibotta.studio», Graph 02.12.2026; пост бренда 01.12 отмечает @bibottq — https://www.instagram.com/p/DgaS1tJDkwi/). WhatsApp: в bio, на сайте и в подписях номера нет («Direct / WhatsApp» без номера) → пусто. Факты: «Куртка зимняя с шарфом», бордовый, 119 900 ₸, XS · S/M · L/XL, утеплитель Alpolux, водоотталкивающая ткань, длина 88 см — https://mercermews.com/bibotta/p/kurtka-zimnyaya-s-sharfom; «Сезон: зима -10..-20. Для заказа пишите в Direct/ Whatsapp» — https://www.instagram.com/p/DfrnND5jkj0/; цена 119900 KZT / 265 $ — https://www.instagram.com/reel/DfUX09CusSl/; «По г.Алматы есть услуга примерки на дому! Доставка+примерка» — https://www.instagram.com/reel/DfuaDGougut/; зимняя линейка с парком и пальто-шапаном — https://www.instagram.com/reel/DfnKK4RO7rg/; шарф через плечи и на пояс — их фото товара на mercermews.com; знак BIBOTTA STUDIO — по их тканой бирке (фото жилета ARNA, аватар магазина https://mercermews.com/bibotta). Все факты с адресами — bibotta_studio/CLAUDE.md.",
+  "check": "Микс не слушан человеком. Все гейты мастера зелёные (noir, redact, fresh, hold, ending, joints, sfx, frame, static). Доделан 02.12 после остановки сессии: убран проход куртки сквозь створку двери и мигание кадра, выровнен стык на 9 с, куртка на балконе показана целиком. Слабые места: чистая 3D-графика, куртка стоит без человека; шарф в комнате виден мало. Придумано: примерка на балконе (шутка фильма, не их правило), курьер, термометры +23 и −18, табличка термометра с их знаком и CTA — реквизит с их фактами; куртка и шарф сделаны в 3D по шести их фото, знак нарисован по тканой бирке. WhatsApp-номера в открытых материалах нет, писать в Instagram.",
+  "subject": "Короткий фильм про Bibotta Studio",
+  "text": "Акбота, добрый день! Снял короткий фильм про Bibotta Studio: курьер меряет с клиенткой куртку с шарфом на балконе, в минус восемнадцать. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Шапан на той», «Прогноз на завтра», «Десять минут до сцены». Какой снять следующим? Бесплатно."
+},
+{
   "id": "ms-sladkaya_zhizn_semey",
   "date": "2026-12-02",
   "lang": "ru",
