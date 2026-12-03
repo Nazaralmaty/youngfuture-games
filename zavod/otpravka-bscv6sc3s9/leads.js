@@ -7,6 +7,30 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ny-msq_official",
+  "date": "2026-12-01",
+  "lang": "ru",
+  "name": "Мейіржан Самалбек · MSQ",
+  "sub": "основатель MSQ, @msq.official 135K, личный @meirzhan_samalbek",
+  "avatar": "",
+  "poster": "img/ny-msq_official.jpg",
+  "reel": "https://www.instagram.com/reel/Dgf7jpeTnuE/",
+  "clip": "Новогодний ролик · 17 с · общая основа + логотип бренда",
+  "episode": "https://msq.taplink.kz",
+  "wa": "77767777606",
+  "email": "",
+  "ig": "meirzhan_samalbek",
+  "src": [
+    "роль и связь: person bio (Graph 01.12) «founder @msq.official / partner @thegreatsteppe.qr / forbes 30 under 30»; company bio names nobody (cities only) + weproject and Forbes.kz name him founder; https://www.weproject.media/articles/detail/my-nachali-kak-kopiya-a-zatem-stali-originalom-osnovatel-brenda-msq-o-razvitii-tselyakh-i-zhiznennykh/ «основатель бренда MSQ»; https://forbes.kz/articles/v_svoey_shkure_1661223288",
+    "WhatsApp 77767777606: company captions «📲 +7 776 777 76 06 / Direct», company line",
+    "логотип: аватар @msq.official (публичная страница 01.12.2026)"
+  ],
+  "check": "скаут lead-scout s214 01.12 (Graph); 135k brand, stores in 7 cities, Forbes 30u30 founder, growth 15–30 %/yr; weak: tie one way (company bio names no one), no price in captions (mid-market, Kaspi)",
+  "subject": "Новогодний ролик для MSQ",
+  "text": "Мейіржан, добрый день! Сделал новогодний ролик с логотипом MSQ: снег на шерсти, красный шёлк над ночной улицей, салют. Никто не заказывал, попробовал на вашем бренде.\nПосмотрите: {reel}\nЕсли зайдёт, напишите: соберу такой же с вашей коллекцией в кадре.",
+  "flag": "Новогоднее демо с логотипом MSQ. Мейіржану уже есть строка с фильмом про бренд: отправлять одно из двух."
+},
+{
   "id": "zs-gs-gafarov",
   "date": "2026-11-30",
   "lang": "ru",
