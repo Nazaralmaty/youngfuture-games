@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ursa_studio_temirlan",
+  "date": "2026-12-03",
+  "lang": "ru",
+  "name": "Темирлан Нурбатыров · Ursa Studio",
+  "sub": "сооснователь Ursa Studio (дизайн интерьера и реализация под ключ, Алматы, Астана, Москва) и бренда мебели Sena Living; @ursastudio 123,9 тыс., личный @nurbvtyrov",
+  "avatar": "",
+  "poster": "img/ms-ursa_studio_temirlan.jpg",
+  "reel": "https://www.instagram.com/reel/DgeU6hCzloi/",
+  "clip": "«Не похожа» · 45 с · фильм про бренд (kino-motion, 3D): окно паспортного контроля, квартиру пускают, только если она похожа на фото в своём паспорте; у хозяйки 11, 12, 13 отличий, соседнюю Hayat Park 90 пустили сразу; на паре рендер / фото отличие одно: на рендере книга, в квартире миска, там уже завтракают; паспорт самого офицера лежит лицом вниз",
+  "episode": "https://www.instagram.com/ursastudio/",
+  "wa": "77002101030",
+  "email": "",
+  "ig": "nurbvtyrov",
+  "src": [
+    "роль: bio @nurbvtyrov «Co-Founder @ursastudio & @sena_living» — https://www.instagram.com/nurbvtyrov/ (03.12); совместные посты https://www.instagram.com/p/DgXWKAsjWEA/, https://www.instagram.com/p/DgKZDBgtxG7/; второй сооснователь @gabdullin_kamil",
+    "телефон +7 700 210 1030: bio https://www.instagram.com/ursastudio/, линия студии",
+    "пара рендер / фото, Hayat Park 90, 90 м²: https://www.instagram.com/p/DeCDlOBjY_s/",
+    "проект, закупка, стройка и «Напишите нам, и мы рассчитаем стоимость вашего проекта»: https://www.instagram.com/reel/DgKZDBgtxG7/",
+    "сюжеты: https://www.instagram.com/reel/DgcfbgxtBwO/, https://www.instagram.com/reel/DfCFgX1N29I/, https://www.instagram.com/reel/DeMGcU9tMes/",
+    "музыка «Lo-Fi 01», Lily J, Mixkit Stock Music Free License"
+  ],
+  "check": "Микс ушами не слушан, только замерен. Музыка из Mixkit, треки 09_viral без лицензии и заняты в партии. Номер WhatsApp взят как линия студии, в bio он указан телефоном. На паре рендер / фото убраны надписи RENDER и REAL: в половине «рендер» под надписью мягкое пятно на полу. Субтитр про паспорт офицера (39–40 с) и люстру (7–8 с) лежит на светлом, читается слабее остальных. Хозяйка, офицер и её квартира придуманы. 42 с фильма + 2,5 с карточки.",
+  "subject": "Короткий фильм про Ursa Studio",
+  "text": "Темирлан, добрый день! Снял короткий фильм про Ursa Studio: паспортный контроль для квартир, где вашу пускают сразу, а у соседней 13 отличий от фото. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Жильцы», «Стена», «Сто». Какой снять следующим? Бесплатно.",
+  "flag": "На паре рендер/фото убраны надписи RENDER и REAL, под одной мягкое пятно. WhatsApp — телефон из bio студии. Микс не слушан."
+},
+{
   "id": "zs-gs-bezrukov",
   "date": "2026-11-30",
   "lang": "ru",
