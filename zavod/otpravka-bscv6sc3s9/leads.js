@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-stolichnyi_hleb",
+  "date": "2026-12-02",
+  "lang": "ru",
+  "name": "Еркежан Ахай · Столичный хлеб",
+  "sub": "совладелица и CEO MIRAAS Bakery Production («Столичный хлеб», Астана: 3 завода, 4 фирменных магазина, кофейня Premium); @stolichnyi.hleb 4 267 подписчиков, у неё 755",
+  "avatar": "",
+  "poster": "img/ms-stolichnyi_hleb.jpg",
+  "reel": "https://www.instagram.com/reel/DggEOPJPSzp/",
+  "clip": "Двадцать часов · 34 с · фильм про бренд",
+  "episode": "https://www.instagram.com/stolichnyi.hleb/",
+  "wa": "77019514069",
+  "email": "",
+  "ig": "yerkezhan_akhay",
+  "src": [
+    "роль: https://digitalbusiness.kz/2026-10-12/nachinali-so-150-tisyach-tenge-kak-semeynaya-hlebopekarnya-v-astane-virosla-v-gruppu-kompaniy-s-oborotom-6-mlrd-tenge/ «совладелица предприятий… Еркежан Ахай»; bio @yerkezhan_akhay «Co-owner & CEO | MIRAAS Bakery Production … Family Business @stolichnyi.hleb»",
+    "тартин без дрожжей и сахара, 20 часов ферментации: https://www.instagram.com/p/DdIhCQijFT7/",
+    "фирменные магазины (адреса на экране): https://www.instagram.com/p/Dd-vPgEjbbu/",
+    "логотип: вывеска магазина https://www.instagram.com/p/Dd-vPgEjbbu/, этикетка https://www.instagram.com/p/DedwvlYDUzT/",
+    "3 завода: bio https://www.instagram.com/stolichnyi.hleb/",
+    "WhatsApp: taplink https://stolichniyhleb.taplink.kz"
+  ],
+  "check": "Микс не слушан. Голоса: духовка — Charon через «динамик духовки» (полоса как у телефона), мужчина — Achird; whisper услышал все слова, «Столичного хлеба» читается верно, L4 «двести пятьдесят» распознан цифрами. Слабые места: тартин в 3D читается как круглый хлеб с крестом, но корка ровнее, чем на их фото; срез мякиша сероватый. Кадр 16–18 с (пустой пакетик дрожжей у миски) самый слабый: пакетик мелкий. Общий план кухни на 2–3 с — нижняя половина кадра тёмные фасады. Что тартин продаётся именно в фирменных магазинах, в их постах прямо не сказано: голосом магазин не назван, на дисплее — адреса из их поста «Ждём вас в фирменных магазинах». Пакет — простой крафт с их логотипом с вывески, их настоящий пакет неизвестен. Музыка story_lonely (Mixkit), ни один 09_viral не свободен в партии. Гейты зелёные на мастере 2, 34,1 с.",
+  "subject": "Фильм про «Столичный хлеб»",
+  "text": "Еркежан, добрый день! Снял короткий фильм про «Столичный хлеб»: духовка не печёт тартин быстрее двадцати часов, а ваш уже лежит на доске. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Ровно в полдень», «Последняя буханка», «Под прикрытием». Какой снять следующим? Бесплатно."
+},
+{
   "id": "ms-usmanova_brand",
   "date": "2026-12-02",
   "lang": "ru",
