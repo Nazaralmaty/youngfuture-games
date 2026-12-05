@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Пішін шебері — 1math</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: Montserrat; src: url(../../assets/Montserrat.ttf) format("truetype"); font-weight: 100 900; font-display: swap; }
+:root { --ink: #0b1437; --blue: #2f5bff; --orange: #ff5c2f; --green: #4fb81a; --red: #e3263b; --paper: #f6f3ec; --gold: #ffce4a; --shadow: 0 12px 30px rgba(11, 20, 55, .14); }
+[hidden] { display: none !important; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--paper); color: var(--ink); font-family: Montserrat, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; user-select: none; }
+button { font: inherit; color: inherit; border: 0; cursor: pointer; min-height: 44px; min-width: 44px; border-radius: 16px; }
+#game { position: fixed; inset: 0; display: grid; grid-template-rows: auto auto 1fr auto; background: radial-gradient(120% 70% at 50% 45%, #fffaf0, #e7e0d2); }
+header { display: flex; align-items: center; gap: 10px; padding: max(10px, env(safe-area-inset-top)) 12px 4px; }
+header button { background: #fff; box-shadow: var(--shadow); font-weight: 800; font-size: 14px; padding: 0 10px; }
+#back { font-size: 22px; }
+#goal { flex: 1; min-width: 0; }
+#lvl { display: block; font-size: 12px; font-weight: 700; opacity: .55; }
+#task { display: block; font-size: clamp(16px, 4.6vw, 22px); font-weight: 900; line-height: 1.15; }
+#chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 6px 12px 0; }
+.chip { display: inline-flex; flex-direction: column; align-items: center; padding: 6px 12px; border-radius: 14px; background: #fff; box-shadow: 0 4px 12px rgba(11, 20, 55, .1); border: 2px solid transparent; line-height: 1.1; }
+.chip b { font-size: 16px; font-weight: 900; }
+.chip.p b { color: var(--c); }
+.chip i { font-style: normal; font-size: 11px; font-weight: 700; opacity: .6; }
+.chip.ok { border-color: var(--green); background: #effae7; }
+.chip.ok i { color: var(--green); opacity: 1; }
+main { position: relative; min-height: 0; }
+#gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#banner { position: absolute; left: 12px; right: 12px; bottom: 10px; margin: 0 auto; max-width: 520px; padding: 10px 14px; border-radius: 16px; background: var(--ink); color: #fff; font-weight: 700; font-size: 15px; line-height: 1.4; text-align: center; pointer-events: none; box-shadow: var(--shadow); }
+#banner.ok { background: var(--green); } #banner.no { background: var(--red); }
+#banner b { font-weight: 900; }
+footer { display: grid; grid-template-columns: auto auto 1fr; gap: 10px; padding: 8px 12px max(12px, env(safe-area-inset-bottom)); width: min(560px, 100%); margin: 0 auto; }
+.btn { min-height: 56px; padding: 0 18px; font-weight: 800; font-size: 17px; color: #fff; background: linear-gradient(180deg, #4d74ff, var(--blue)); box-shadow: 0 5px 0 #1b2a8f, 0 12px 24px rgba(47, 91, 255, .3); transition: transform .08s; }
+.btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #1b2a8f; }
+.btn.w { color: var(--ink); background: #fff; box-shadow: 0 5px 0 #d6cfc0, 0 12px 24px rgba(11, 20, 55, .1); }
+.btn.g { background: linear-gradient(180deg, #67cf2f, var(--green)); box-shadow: 0 5px 0 #2f7a0c, 0 12px 24px rgba(79, 184, 26, .3); }
+#reset { font-size: 24px; }
+.screen { position: fixed; inset: 0; overflow: auto; background: rgba(246, 243, 236, .97); z-index: 5; }
+.wrap { width: min(560px, 100%); margin: 0 auto; padding: max(16px, env(safe-area-inset-top)) 16px 32px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.logo { font-weight: 900; font-size: 22px; text-decoration: none; color: inherit; min-height: 44px; display: inline-flex; align-items: center; }
+.logo b { color: var(--blue); }
+#map h1 { font-size: clamp(30px, 9vw, 44px); font-weight: 900; line-height: 1; margin: 18px 0 8px; }
+#map p { font-size: 15px; line-height: 1.45; opacity: .75; }
+#map h2 { font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; margin: 22px 0 10px; opacity: .6; }
+.lang { background: #fff; box-shadow: var(--shadow); font-weight: 800; font-size: 14px; padding: 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.tile { aspect-ratio: 1; display: grid; place-items: center; align-content: center; gap: 4px; background: #fff; box-shadow: 0 5px 0 #d6cfc0, var(--shadow); border-radius: 20px; }
+.tile b { font-size: 26px; font-weight: 900; color: var(--blue); }
+.tile span { font-size: 13px; color: var(--gold); letter-spacing: 1px; }
+.tile em { font-style: normal; color: #e1dbcd; }
+.tile:disabled { opacity: .4; cursor: default; box-shadow: none; }
+#win { display: grid; place-items: center; background: rgba(11, 20, 55, .45); padding: 20px; }
+.card { width: min(400px, 100%); background: #fff; border-radius: 24px; padding: 26px 20px 22px; text-align: center; display: grid; gap: 14px; box-shadow: var(--shadow); }
+.card h2 { font-size: 30px; font-weight: 900; }
+#stars { font-size: 52px; line-height: 1; color: #e1dbcd; }
+#stars .on { color: var(--gold); text-shadow: 0 4px 14px rgba(255, 206, 74, .6); }
+#winMoves { font-weight: 700; opacity: .6; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+#next { grid-column: 1 / -1; }
+#fx { position: fixed; inset: 0; pointer-events: none; z-index: 9; }
+@media (min-width: 900px) { header, #chips { padding-left: 24px; padding-right: 24px; } .grid { grid-template-columns: repeat(6, 1fr); } }
+</style>
+</head>
+<body>
+<div id="game">
+  <header><button id="back" aria-label="Деңгейлер">←</button><div id="goal"><small id="lvl"></small><b id="task"></b></div><button class="lang"></button></header>
+  <div id="chips"></div>
+  <main><canvas id="gl"></canvas><div id="banner" hidden></div></main>
+  <footer><button class="btn w" id="hint"></button><button class="btn w" id="reset" aria-label="↺">↺</button><button class="btn g" id="check"></button></footer>
+</div>
+<section class="screen" id="map" hidden><div class="wrap">
+  <div class="top"><a class="logo" href="../../"><b>1</b>math</a><button class="lang"></button></div>
+  <h1 id="mapTitle"></h1><p id="mapSub"></p>
+  <div id="levels"></div>
+</div></section>
+<section class="screen" id="win" hidden><div class="card">
+  <h2 id="winTitle"></h2><div id="stars"></div><p id="winMoves"></p>
+  <div class="row"><button class="btn" id="next"></button><button class="btn w" id="again"></button><button class="btn w" id="tomap"></button></div>
+</div></section>
+<canvas id="fx"></canvas>
+<script type="module" src="game.js"></script>
+</body>
+</html>
