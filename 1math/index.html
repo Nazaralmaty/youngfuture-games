@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>1math — ҰБТ математикасы 3D-мультпен</title>
+<meta name="description" content="ҰБТ математикасын 3D-видеосабақ, есептер және ойын арқылы үйрен. Бірінші сабақ тегін.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<style>
+section { padding: 56px 0; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+.hero { text-align: center; padding-top: 28px; }
+.t1 { font-weight: 900; font-size: clamp(44px, 12vw, 110px); line-height: .92; letter-spacing: -.04em; color: var(--ink); }
+.t2 { font-weight: 900; font-size: clamp(28px, 7.5vw, 64px); line-height: 1; letter-spacing: -.03em; color: var(--orange); margin-top: 6px; }
+.lead { font-size: clamp(17px, 4.4vw, 21px); line-height: 1.45; max-width: 620px; margin: 20px auto 0; }
+.lead b { font-weight: 800; }
+form { display: grid; gap: 12px; width: min(440px, 100%); margin: 28px auto 0; text-align: left; }
+label { font-size: 14px; font-weight: 700; }
+input { width: 100%; min-height: 56px; border: 2px solid #c9d3ff; border-radius: 16px; padding: 0 16px; font: 600 17px Montserrat, sans-serif; background: #fff; color: var(--ink); }
+input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(47, 91, 255, .15); }
+form .btn { margin-top: 6px; }
+.ok { display: none; text-align: center; font-weight: 700; }
+.run { background: var(--orange); color: #fff; overflow: hidden; white-space: nowrap; padding: 16px 0; font-weight: 800; font-size: 16px; }
+.run div { display: inline-block; animation: run 28s linear infinite; }
+@keyframes run { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .run div { animation: none; } }
+h2 { font-weight: 900; font-size: clamp(28px, 7vw, 52px); line-height: 1; letter-spacing: -.03em; text-align: center; }
+h2 em { font-style: normal; color: var(--blue); }
+.sub { text-align: center; opacity: .6; font-weight: 600; margin: 12px auto 0; max-width: 560px; line-height: 1.45; }
+.cards { display: grid; gap: 16px; margin-top: 30px; }
+@media (min-width: 820px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+.card { border-radius: var(--r); padding: 24px; color: #fff; min-height: 220px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; box-shadow: var(--shadow); text-decoration: none; position: relative; overflow: hidden; }
+.card h3 { font-size: 26px; font-weight: 900; line-height: 1.05; }
+.card p { font-size: 15px; line-height: 1.4; opacity: .9; }
+.card .go { font-weight: 800; }
+.c1 { background: linear-gradient(150deg, #4d74ff, var(--blue2)); } .c2 { background: linear-gradient(150deg, #ff7a52, #c8401c); } .c3 { background: linear-gradient(150deg, #67cf2f, #2f7a0c); }
+.card img { position: absolute; right: -20px; bottom: -40px; width: 46%; border-radius: 16px; transform: rotate(-6deg); box-shadow: 0 10px 30px rgba(0, 0, 0, .3); }
+.prog { display: grid; gap: 10px; margin-top: 30px; }
+@media (min-width: 820px) { .prog { grid-template-columns: 1fr 1fr; } }
+.prog a, .prog div { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 12px 16px; background: #fff; border-radius: 16px; font-weight: 700; text-decoration: none; box-shadow: 0 6px 16px rgba(11, 20, 55, .06); }
+.prog span { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--paper); font-weight: 900; }
+.prog a span { background: var(--blue); color: #fff; }
+.prog small { margin-left: auto; font-size: 12px; opacity: .5; white-space: nowrap; }
+.prog a small { color: var(--green); opacity: 1; font-weight: 800; }
+.cta { text-align: center; }
+.cta .tag { display: inline-block; background: var(--gold); padding: 6px 16px; border-radius: 10px 10px 0 0; font-weight: 800; font-size: 14px; transform: rotate(-2deg); }
+.cta .btn { min-height: 72px; font-size: 22px; padding: 0 48px; }
+.bonus { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 28px auto 0; max-width: 640px; }
+.bonus div { aspect-ratio: 3 / 4; border-radius: var(--r); background: linear-gradient(160deg, var(--ink), #24306b); display: grid; place-items: center; color: #fff; font-size: clamp(40px, 12vw, 80px); font-weight: 900; box-shadow: var(--shadow); position: relative; }
+.bonus div::after { content: "🔒"; position: absolute; bottom: 12px; font-size: 22px; }
+footer { padding: 36px 0 48px; text-align: center; font-size: 14px; opacity: .6; line-height: 1.6; }
+</style>
+</head>
+<body>
+<header class="wrap"><a class="logo" href="./"><b>1</b>math</a><a class="btn" href="lesson/" style="min-height:44px;padding:0 16px;font-size:15px">Тегін сабақ</a></header>
+<section class="hero wrap">
+  <div class="t1">МАТЕМАТИКА</div>
+  <div class="t2">3D-мультпен</div>
+  <p class="lead">ҰБТ математикасын <b>көзбен көріп</b> үйрен: әр тақырып — 3D-видео, 5 есеп және ойын.</p>
+  <form id="f1"><div><label for="n1">Атыңыз</label><input id="n1" name="name" autocomplete="name" required></div><div><label for="p1">Телефон нөміріңіз</label><input id="p1" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div><button class="btn">Тегін сабақты ашу</button><p class="ok">Сабақ ашылып жатыр…</p></form>
+</section>
+<div class="run" aria-hidden="true"><div>Бірінші сабақ тегін • 3D-видеосабақ • ҰБТ форматындағы есептер • Телефоннан да, ноутбуктен де • Бірінші сабақ тегін • 3D-видеосабақ • ҰБТ форматындағы есептер • Телефоннан да, ноутбуктен де • </div></div>
+<section class="wrap">
+  <h2>Бір тақырып — <em>үш қадам</em></h2>
+  <p class="sub">Формуланы жаттамайсың: оның қайдан шыққанын 3D-де көресің, сосын өзің шешесің.</p>
+  <div class="cards">
+    <a class="card c1" href="lesson/"><div><h3>3D-видеосабақ</h3><p>2 минутта тақырып толық: қорап ашылады, кубиктер толады, диагональ сызылады.</p></div><span class="go">Көру →</span><img src="lesson/poster.jpg" alt="" loading="lazy"></a>
+    <a class="card c2" href="lesson/#gl"><div><h3>5 есеп</h3><p>ҰБТ форматы: 5 жауаптың біреуі дұрыс. Жауап берген соң шешімі 3D-де көрсетіледі.</p></div><span class="go">Шешу →</span></a>
+    <a class="card c3" href="game/"><div><h3>Ойын</h3><p>«Таяқ сыя ма?» — 60 секундта диагональды есепте. Рекордыңды жаңарт.</p></div><span class="go">Ойнау →</span></a>
+  </div>
+</section>
+<section class="wrap">
+  <h2>Стереометрия: <em>10 сабақ</em></h2>
+  <p class="sub">ҰБТ-ның ең көп құлайтын бөлімі. Біріншісі ашық.</p>
+  <div class="prog" id="prog"></div>
+</section>
+<section class="wrap cta">
+  <h2>Бүгін бірінші сабақтан баста</h2>
+  <p class="sub">Кейінге қалдырсаң, ҰБТ-ға дейінгі тағы бір апта кетеді.</p>
+  <div style="margin-top:28px"><div class="tag">бүгіннен баста</div><br><a class="btn" href="lesson/">БАСТАЙМЫН!</a></div>
+</section>
+<section class="wrap">
+  <h2>Форманы толтыр — <em>тегін</em> сыйлықты ал</h2>
+  <p class="sub">Сыйлық: «Таяқ сыя ма?» ойыны және бірінші сабақтың 5 есебі.</p>
+  <form id="f2"><div><label for="n2">Атыңыз</label><input id="n2" name="name" autocomplete="name" required></div><div><label for="p2">Телефон нөміріңіз</label><input id="p2" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></div><button class="btn o">ЖІБЕРУ</button><p class="ok">Ойын ашылып жатыр…</p></form>
+</section>
+<section class="wrap">
+  <h2>Қосымша <em>бонус</em></h2>
+  <p class="sub">Үш сыйлық бар. Не екенін сатып алғаннан кейін білесің.</p>
+  <div class="bonus"><div>?</div><div>?</div><div>?</div></div>
+</section>
+<footer class="wrap">© 1math, 2026</footer>
+<script>
+const LESSONS = ["Тікбұрышты параллелепипед", "Призма", "Пирамида", "Қиық пирамида", "Цилиндр", "Конус", "Шар және сфера", "Көпжақтардың қималары", "Айналу денелері", "ҰБТ сынағы: аралас есептер"];
+document.getElementById("prog").innerHTML = LESSONS.map((t, i) => i ? `<div><span>${i + 1}</span>${t}<small>жақында</small></div>` : `<a href="lesson/"><span>1</span>${t}<small>ашық</small></a>`).join("");
+const mask = (v) => { const d = v.replace(/\D/g, "").replace(/^[78]/, "").slice(0, 10); return d ? "+7 (" + d.slice(0, 3) + (d.length > 3 ? ") " + d.slice(3, 6) : "") + (d.length > 6 ? "-" + d.slice(6, 8) : "") + (d.length > 8 ? "-" + d.slice(8, 10) : "") : ""; };
+document.querySelectorAll("input[type=tel]").forEach((el) => el.addEventListener("input", () => (el.value = mask(el.value))));
+for (const [id, to] of [["f1", "lesson/"], ["f2", "game/"]]) document.getElementById(id).addEventListener("submit", (e) => {
+  e.preventDefault(); const f = e.target, phone = f.phone.value.replace(/\D/g, "");
+  if (phone.length !== 11) { f.phone.setCustomValidity("Нөмірді толық жазыңыз"); f.phone.reportValidity(); f.phone.setCustomValidity(""); return; }
+  const leads = JSON.parse(localStorage.getItem("1math_leads") || "[]"); leads.push({ name: f.name.value.trim(), phone, at: new Date().toISOString(), form: id }); localStorage.setItem("1math_leads", JSON.stringify(leads));
+  f.querySelector(".ok").style.display = "block"; setTimeout(() => (location.href = to), 500);
+});
+</script>
+</body>
+</html>

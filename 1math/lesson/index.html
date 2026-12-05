@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сабақ 1. Тікбұрышты параллелепипед — 1math</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../style.css">
+<style>
+header { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; }
+h1 { font-size: clamp(26px, 6vw, 40px); font-weight: 900; line-height: 1.05; letter-spacing: -.02em; margin: 8px 0 6px; }
+.sub { opacity: .65; font-weight: 600; margin-bottom: 18px; }
+.grid { display: grid; gap: 22px; }
+@media (min-width: 900px) { .grid { grid-template-columns: 400px 1fr; align-items: start; } .vid { position: sticky; top: 16px; } }
+video { width: 100%; aspect-ratio: 9 / 16; background: #111; border-radius: var(--r); box-shadow: var(--shadow); display: block; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.facts .chip { font-size: 15px; }
+.task { background: #fff; border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; }
+.task canvas { width: 100%; height: clamp(260px, 52vh, 420px); display: block; background: radial-gradient(120% 90% at 50% 30%, #fffaf0, #ece6da); touch-action: none; cursor: grab; }
+.body { padding: 18px; display: grid; gap: 14px; }
+.n { font-weight: 800; font-size: 14px; color: var(--blue); }
+.qt { font-weight: 800; font-size: 20px; line-height: 1.3; }
+.opts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+@media (max-width: 420px) { .opts { grid-template-columns: repeat(3, 1fr); } }
+.opts button { min-height: 56px; border: 2px solid var(--line); background: var(--paper); border-radius: 14px; font: 800 17px Montserrat, sans-serif; color: var(--ink); cursor: pointer; }
+.opts button b { display: block; font-size: 11px; opacity: .5; }
+.opts button.ok { background: var(--green); border-color: var(--green); color: #fff; }
+.opts button.no { background: var(--red); border-color: var(--red); color: #fff; }
+.sol { display: none; padding: 14px; border-radius: 14px; background: #eef2ff; font-weight: 700; line-height: 1.45; }
+.sol.on { display: block; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.dots { display: flex; gap: 6px; }
+.dots i { width: 28px; height: 8px; border-radius: 9px; background: var(--line); }
+.dots i.ok { background: var(--green); } .dots i.no { background: var(--red); } .dots i.cur { background: var(--blue); }
+.done { text-align: center; padding: 28px 18px; display: none; gap: 14px; }
+.done.on { display: grid; }
+.done .big { font-size: 64px; font-weight: 900; color: var(--blue); }
+footer { padding: 40px 0; opacity: .5; font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="logo" href="../"><b>1</b>math</a><a class="btn o" href="../game/" style="min-height:44px;padding:0 16px;font-size:15px">Ойын</a></header>
+  <div class="n">ҰБТ · Стереометрия · Сабақ 1</div>
+  <h1>Тікбұрышты параллелепипед</h1>
+  <p class="sub">Көлем, толық бет ауданы, диагональ. 2 минут видео + 5 есеп.</p>
+  <div class="grid">
+    <div class="vid">
+      <video src="lesson01.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+      <div class="facts"><span class="chip">V = abc</span><span class="chip">S = 2(ab + bc + ac)</span><span class="chip">d² = a² + b² + c²</span><span class="chip">Текше: d = a√3</span></div>
+    </div>
+    <div>
+      <div class="task">
+        <canvas id="gl"></canvas>
+        <div class="body" id="tb">
+          <div class="row" style="justify-content:space-between;align-items:center"><span class="n" id="num"></span><span class="dots" id="dots"></span></div>
+          <div class="qt" id="qt"></div>
+          <div class="opts" id="opts"></div>
+          <div class="sol" id="sol"></div>
+          <button class="btn" id="next" hidden>Келесі есеп</button>
+        </div>
+        <div class="done" id="done">
+          <div class="big" id="res"></div><p id="resTxt" style="font-weight:700"></p>
+          <a class="btn g" href="../game/">Ойында бекіт</a><button class="btn o" id="again">Қайта шешу</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>1math · есептер ҰБТ форматында, мәтіндер мен сандар 1math-тікі</footer>
+</div>
+<script type="module">
+import { stage, boxModel } from "../box3d.js";
+const $ = (s) => document.querySelector(s);
+const S = stage($("#gl")), M = boxModel(S.root);
+const TASKS = [
+  { q: "Тікбұрышты параллелепипедтің өлшемдері 3 см, 4 см және 5 см. Көлемін табыңыз.", d: [3, 4, 5], o: ["12", "47", "60", "94", "120"], a: 2, kind: "fill", s: "V = a · b · c = 3 · 4 · 5 = 60 см³. Ішіне 60 бірлік текше сияды." },
+  { q: "Өлшемдері 3 см, 4 см және 5 см параллелепипедтің толық бет ауданын табыңыз.", d: [3, 4, 5], o: ["47", "60", "94", "120", "188"], a: 2, kind: "tint", s: "Үш жұп бірдей жақ: ab = 12, bc = 20, ac = 15. S = 2(12 + 20 + 15) = 94 см²." },
+  { q: "Параллелепипедтің өлшемдері 1, 4 және 8 дм. Диагоналін табыңыз.", d: [1, 4, 8], o: ["7", "8", "9", "√65", "13"], a: 2, kind: "diag", s: "d² = 1² + 4² + 8² = 1 + 16 + 64 = 81, d = 9 дм." },
+  { q: "Текшенің қыры 5 см. Оның диагоналін табыңыз.", d: [5, 5, 5], o: ["5", "5√2", "5√3", "10", "15"], a: 2, kind: "diag", s: "Текшеде d² = 3a², сондықтан d = a√3 = 5√3 см." },
+  { q: "Текшенің диагоналі 6√3 см. Текшенің көлемін табыңыз.", d: [6, 6, 6], o: ["36", "108", "216", "324", "648"], a: 2, kind: "fill", s: "a√3 = 6√3, демек a = 6 см. V = a³ = 6³ = 216 см³." },
+];
+let i = 0, res = [], anim = null;
+function show() {
+  const t = TASKS[i], [a, b, c] = t.d;
+  M.set(a, b, c); M.tags.a.set(`a = ${a}`); M.tags.b.set(`b = ${b}`); M.tags.c.set(`c = ${c}`); M.tags.d.set(i >= 3 ? "d = a√3" : `d = ${Math.round(Math.hypot(a, b, c))}`);
+  if (i === 4) { M.tags.a.set("a = ?"); M.tags.b.visible = M.tags.c.visible = false; } else M.tags.b.visible = M.tags.c.visible = true;
+  S.view.target.set(0, M.size.y / 2, 0); anim = null;
+  $("#num").textContent = `Есеп ${i + 1} / ${TASKS.length}`; $("#qt").textContent = t.q;
+  $("#opts").innerHTML = t.o.map((x, k) => `<button data-k="${k}"><b>${"ABCDE"[k]}</b>${x}</button>`).join("");
+  $("#sol").className = "sol"; $("#next").hidden = true;
+  $("#dots").innerHTML = TASKS.map((_, k) => `<i class="${res[k] === undefined ? (k === i ? "cur" : "") : res[k] ? "ok" : "no"}"></i>`).join("");
+}
+function solve(k) {
+  const t = TASKS[i]; if (res[i] !== undefined) return;
+  res[i] = k === t.a;
+  [...$("#opts").children].forEach((b, j) => { if (j === t.a) b.className = "ok"; else if (j === k) b.className = "no"; });
+  $("#sol").innerHTML = (res[i] ? "Дұрыс! " : "Қате. ") + t.s; $("#sol").className = "sol on"; $("#next").hidden = false;
+  $("#next").textContent = i + 1 < TASKS.length ? "Келесі есеп" : "Нәтиже";
+  const [a, b, c] = t.d; anim = { t: 0, f: (x) => t.kind === "fill" ? M.fill(Math.min(1, x / 2.2), a, b, c) : t.kind === "tint" ? M.tint(Math.min(1, x / 0.8)) : (M.d1K = Math.min(1, x / 0.6), M.diagK = Math.min(1, Math.max(0, (x - 0.6) / 0.7)), M.update()) };
+  if (i === 4) { M.tags.a.set("a = 6"); }
+  $("#dots").children[i].className = res[i] ? "ok" : "no";
+}
+$("#opts").onclick = (e) => { const b = e.target.closest("button"); if (b) solve(+b.dataset.k); };
+$("#next").onclick = () => { if (++i < TASKS.length) { show(); $("#gl").scrollIntoView({ behavior: "smooth", block: "start" }); } else finish(); };
+function finish() {
+  const n = res.filter(Boolean).length; $("#tb").style.display = "none"; $("#done").className = "done on";
+  $("#res").textContent = `${n} / 5`; $("#resTxt").textContent = n === 5 ? "Тамаша! Тақырып меңгерілді." : n >= 3 ? "Жақсы. Қатені видеодан қайта қарап шық." : "Видеоны тағы бір рет қарап, қайта шешіп көр.";
+  localStorage.setItem("1math_l1", n);
+}
+$("#again").onclick = () => { i = 0; res = []; $("#tb").style.display = ""; $("#done").className = "done"; show(); };
+S.onFrame((dt) => { if (!S.isDragging()) S.view.yaw += dt * 0.15; if (anim) { anim.t += dt; anim.f(anim.t); } });
+show();
+</script>
+</body>
+</html>
