@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-real8_toizhanna",
+  "date": "2026-12-06",
+  "lang": "ru",
+  "name": "Тойжанна Серіккызы · REAL8",
+  "sub": "хозяйка бренда REAL8: бутики женской одежды в Уральске (Asia Mall, City Center) и Астане; @real8boutique 130 тыс., @real8boutique_astana 45 тыс., @real8boutique.kz 37 тыс.",
+  "avatar": "",
+  "poster": "img/ms-real8_toizhanna.jpg",
+  "reel": "https://www.instagram.com/reel/DgndspnteGK/",
+  "clip": "«Второй тур» · 45 с · фильм про бренд",
+  "episode": "https://real8boutique.taplink.ws",
+  "wa": "77073129127",
+  "email": "",
+  "ig": "toizhanna_real8",
+  "src": [
+    "роль и связь: bio @toizhanna_real8 «Предприниматель | REAL8 / Бизнес, стиль и жизнь моими глазами / @real8boutique @real8boutique_astana» (Graph 03.12, строка пула); совместный пост https://www.instagram.com/p/DgebK5njc2q/ на @real8boutique, @real8boutique.kz, @real8boutique_astana и её аккаунте",
+    "лонгслив: «Тот самый кашемировый лонг из PINTEREST… Сидит как вторая кожа… 9.990 тенге», три цвета в ролике https://www.instagram.com/reel/DgUK4gqNyTX/ (29.11)",
+    "адреса: bio @real8boutique «ТРЦ Asia Mall 2 қабат 10:00-21:00 · ТРЦ CITY Center 3 қабат 10:00-22:00» (Graph 06.12); город Уральск по taplink https://real8boutique.taplink.ws",
+    "логотип: аватар taplink https://s.taplink.ru/a/9/3/f/9/6e4b76.png",
+    "музыка: «December Treats», Michael Ramir C., Mixkit Free License (коммерческое использование, без указания автора) https://assets.mixkit.co/music/867/867.mp3"
+  ],
+  "check": "Сведение на слух не проверено. Гейт sfx красный на полдецибела: эффекты на 16,5 дБ тише голоса при норме 10–16, остальные гейты зелёные. Лонгслив в фильме собран в 3D по их ролику, их фото в кадре нет; издалека он выглядит плоско. На бирке около 35 с над кругом монограммы тёмная полоса (дефект прозрачности логотипа, в концовке исправлен). Длина 45 с, дольше цели 30–40. City Center отнесён к Уральску по taplink. Цена 9 990 из поста от 29.11. Слова «основатель» в её bio нет.",
+  "subject": "фильм про REAL8: «Второй тур»",
+  "text": "Тойжанна, добрый день! Снял короткий фильм про REAL8: семья голосует, что надеть в мороз, а мамин бюллетень ведёт к кашемировому лонгу. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Корпоратив в семь», «Те самые джинсы», «Пиджак с перьями». Какой снять следующим? Бесплатно."
+},
+{
   "id": "ms-brhome_rustam",
   "date": "2026-12-06",
   "lang": "ru",
