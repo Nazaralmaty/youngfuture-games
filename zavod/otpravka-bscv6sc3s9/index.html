@@ -218,7 +218,7 @@ const VID = {};  // файл качается при открытии строк
 const loadVid = l => { if (l.video && !VID[l.id]) VID[l.id] = fetch(l.video).then(r => r.blob()).then(b => { VID[l.id] = new File([b], l.id + '.mp4', { type: 'video/mp4' }); }); };
 const SIGN = '\n\nЕлжан';
 const STORE = 'zavod-otpravka-opened';
-const TABS = { pod: 'Казахстан подкасты', ru: 'Россия и СНГ', gs: 'Гости', mk: 'Маркетологи', uc: 'Учителя', ps: 'Студии', ml: 'Мультики', ms: 'Моушн', kf: 'Фильм про бренд', ns: 'Поверх субтитров', kl: 'Клиники', md: 'Демо маркетологам', vm: 'Вакансии монтажёра', ny: 'Новый год' };  // префикс id → вкладка; без префикса — демо /zavod-sales
+const TABS = { pod: 'Казахстан подкасты', ru: 'Россия и СНГ', gs: 'Гости', mk: 'Маркетологи', uc: 'Учителя', ps: 'Студии', ml: 'Мультики', ms: 'Моушн', kf: 'Фильм про бренд', ff: 'Фильм из кадров', ns: 'Поверх субтитров', kl: 'Клиники', md: 'Демо маркетологам', vm: 'Вакансии монтажёра', ny: 'Новый год' };  // префикс id → вкладка; без префикса — демо /zavod-sales
 const tabOf = l => { const p = l.id.split('-')[0]; if (p === 'ms' && /фильм про бренд/.test(l.clip || '')) return 'kf'; return p !== l.id && TABS[p] ? p : l.market === 'cis' ? 'ru' : 'pod'; };  // /zavod-sales: market cis — русскоязычные подкасты России и СНГ, отдельно от казахстанских; ms-строка с «фильм про бренд» в clip (так велит motion-sales/WORKER.md) — вкладка «Фильм про бренд», id не меняется, отметки отправки целы
 
 const app = document.getElementById('app');
