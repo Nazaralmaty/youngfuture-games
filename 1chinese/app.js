@@ -47,6 +47,7 @@ var LANG = {
     nLessons:function (n) { return n + ' сабақ'; },
     lessonsOf:function (a, b) { return a + ' / ' + b + ' сабақ'; },
     theory:'Түсіндіру', practice:'Жаттығу',
+    videoLesson:'Бейнесабақ', videoCap:'Бао сабақ береді, 2 минут',
     story:'Бао түсіндіреді', storyCap:function (n) { return n + ' слайд, дыбысымен'; },
     words:'Сөздер', nWords:function (n) { return n + ' карточка'; },
     dialog:'Диалог', dialogCap:'Бао мен Лили сөйлеседі',
@@ -80,6 +81,7 @@ var LANG = {
     nLessons:function (n) { return n + ' уроков'; },
     lessonsOf:function (a, b) { return a + ' из ' + b + ' уроков'; },
     theory:'Объяснение', practice:'Практика',
+    videoLesson:'Видеоурок', videoCap:'Бао ведёт урок, 2 минуты',
     story:'Бао объясняет', storyCap:function (n) { return n + ' слайдов со звуком'; },
     words:'Слова', nWords:function (n) { return n + ' карточек'; },
     dialog:'Диалог', dialogCap:'Бао и Лили разговаривают',
@@ -136,6 +138,7 @@ function lesson(id) {
 }
 function stepsOf(s) {
   var out = [];
+  if (s.video) out.push('video');
   if (s.story) out.push('read');
   if (s.cards) out.push('words');
   if (s.dialog) out.push('text');
@@ -249,6 +252,7 @@ var IC = {
   cards: '<rect x="6.4" y="3.4" width="14" height="14" rx="3.4"/><path d="M16.4 20.6H7.2a3.8 3.8 0 0 1-3.8-3.8V7.6"/>',
   chat:  '<path d="M4 5.6h11.4a2 2 0 0 1 2 2v6.2a2 2 0 0 1-2 2H9.2L5.4 19v-3.2H4a2 2 0 0 1-2-2V7.6a2 2 0 0 1 2-2z"/><path d="M17.4 9H20a2 2 0 0 1 2 2v5.4a2 2 0 0 1-2 2h-.8v2.4l-3-2.4h-3.4"/>',
   panda: '<circle cx="12" cy="13" r="7.6"/><circle cx="6" cy="6.4" r="2.4"/><circle cx="18" cy="6.4" r="2.4"/><ellipse cx="9.2" cy="12.4" rx="1.5" ry="2" fill="currentColor"/><ellipse cx="14.8" cy="12.4" rx="1.5" ry="2" fill="currentColor"/><path d="M10.6 16.4h2.8"/>',
+  play:  '<path d="M8 5.6v12.8L19 12z"/>',
   sound: '<path d="M4 9.4h3.4L12 5.4v13.2l-4.6-4H4z"/><path d="M15.6 8.6a5 5 0 0 1 0 6.8M18.4 6a8.8 8.8 0 0 1 0 12"/>',
   close: '<path d="M6 6l12 12M18 6 6 18"/>',
   lock:  '<rect x="5" y="10.6" width="14" height="10" rx="2.6"/><path d="M8.4 10.6V7.8a3.6 3.6 0 0 1 7.2 0v2.8"/>',
@@ -474,11 +478,21 @@ function steps(s) {
       '<span class="chev">' + icon('right', 18) + '</span></button>';
   }
   return sect(t('theory')) +
+    (s.video ? row('video', 'play', t('videoLesson'), t('videoCap'), !!p.video) : '') +
     row('read', 'panda', t('story'), t('storyCap')(s.story.length), !!p.read) +
     sect(t('practice')) +
     row('words', 'cards', t('words'), t('nWords')(s.cards.length), !!p.words) +
     row('text', 'chat', t('dialog'), t('dialogCap'), !!p.text) +
     row('task', 'star', t('tasks'), p.task ? t('resultOf')(p.task.right, p.task.total) : t('nTasks')(s.tasks.length), !!p.task);
+}
+
+function scrVideo(id) {
+  var s = lesson(id); if (!s || !s.video) return go('#/lessons');
+  paint(
+    head(t('videoLesson'), '#/lessons') +
+    '<div class="frame tall"><video src="' + trn(s.video) + '" poster="' + trn(s.poster) + '" controls playsinline preload="metadata"></video></div>' +
+    '<div class="dock"><button class="btn" id="ok">' + t('got') + '</button></div>', true);
+  $('#ok').onclick = function () { prog(id).video = true; save(); syncStep(id, 'video'); confetti(); back('#/lessons'); };
 }
 
 function hanziBlock(hz, py, au, mean) {
@@ -959,6 +973,7 @@ function route() {
     var id = parts[1], step = parts[2];
     openId = id;
     drawTabs(null);
+    if (step === 'video') return scrVideo(id);
     if (step === 'read')  return scrStory(id);
     if (step === 'words') return scrWords(id);
     if (step === 'text')  return scrDialog(id);

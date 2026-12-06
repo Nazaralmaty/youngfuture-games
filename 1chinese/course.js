@@ -14,6 +14,8 @@ window.MODULES = [
         id: 'h1', n: 1,
         title: { kk: 'Сәлем! 你好', ru: 'Привет! 你好' },
         sub: { kk: 'Пиньинь, төрт тон, амандасу', ru: 'Пиньинь, четыре тона, приветствия' },
+        video: { kk: 'lesson/lesson01_kk.mp4', ru: 'lesson/lesson01_ru.mp4' },
+        poster: { kk: 'lesson/poster_kk.jpg', ru: 'lesson/poster_ru.jpg' },
         story: [
           { pose: 'hero',
             say: { kk: 'Сәлем! Мен — Бао, кішкентай панда. Бүгін бірге қытайша амандасуды үйренеміз.',

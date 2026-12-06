@@ -1,4 +1,5 @@
 @font-face{font-family:Rubik;src:url(assets/Rubik.ttf) format("truetype");font-weight:300 900;font-display:swap}
+@font-face{font-family:Onest;src:url(assets/Onest.ttf) format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:Nunito;src:url(assets/Nunito.ttf) format("truetype");font-weight:200 1000;font-display:swap}
 
 /* One style: rice paper, Chinese red, gold, jade, ink. Kid mode (html[data-kid]) swaps tokens, never markup. */
@@ -29,7 +30,8 @@
   --ease:cubic-bezier(.32,.72,0,1);
   --pad:20px;
   --tab-h:66px;
-  --font:Rubik,'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font:Rubik,Onest,'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --pyfont:Onest,sans-serif;  /* the only bundled sans with every pinyin tone mark (Rubik/Nunito miss ǎ ǐ ǒ ǔ) */
   --hzfont:'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif;
   --hero:radial-gradient(60% 90% at 88% 18%,#F7C35A 0,rgba(247,195,90,0) 60%),linear-gradient(160deg,#EF4A33,#B8241B);
   --paper:radial-gradient(rgba(30,27,46,.035) 1px,transparent 1.2px) 0 0/14px 14px;
@@ -60,7 +62,7 @@
   --tab-bg:rgba(255,255,255,.97);--r-card:26px;--r-chip:20px;
   --sh-1:0 4px 0 #D3E2F2;--sh-2:0 6px 0 #C7D8EC, 0 18px 30px rgba(35,38,74,.10);
   --btn-sh:0 5px 0 var(--navy-deep);
-  --font:Nunito,'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --font:Nunito,Onest,'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
   --hero:radial-gradient(40% 50% at 18% 30%,#fff 0,rgba(255,255,255,0) 70%),radial-gradient(35% 40% at 82% 62%,#ffffffcc 0,rgba(255,255,255,0) 70%),linear-gradient(180deg,#59C2FF,#9FDcff);
   --paper:radial-gradient(circle at 12% 18%,#fff 0 22px,transparent 23px) 0 0/220px 180px,radial-gradient(circle at 60% 70%,#ffffffb0 0 30px,transparent 31px) 0 0/260px 220px;
   color-scheme:light;
@@ -193,6 +195,9 @@ h2{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.015em}
 @keyframes rise{from{transform:translateY(100%)}to{transform:none}}
 .sheet .grip{width:38px;height:4px;border-radius:999px;background:var(--line);margin:0 auto 18px}
 
+.frame{position:relative;width:100%;aspect-ratio:9/16;width:min(100%,calc(72svh * 9 / 16));margin:0 auto 20px;border-radius:var(--r-card);
+       overflow:hidden;background:#BFE6FF;box-shadow:var(--sh-2)}
+.frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcap{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px 2px}
 
 /* ---- mascot ---- */
@@ -415,3 +420,7 @@ h2{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.015em}
 [data-kid] .t1{background:#FFE6E3}[data-kid] .t2{background:#FFF1C9}[data-kid] .t3{background:#D8F7E9}[data-kid] .t4{background:#E0E8FF}
 
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}}
+
+/* pinyin always in one face */
+.py,.q-hz small,.tone .py{font-family:var(--pyfont)}
+.abc:not(.hzopts) .opt{font-family:var(--pyfont)}

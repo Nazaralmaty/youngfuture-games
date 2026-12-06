@@ -1,6 +1,6 @@
-var VERSION = '1chinese-2026-12-06b';
+var VERSION = '1chinese-2026-12-06c';
 var SHELL = ['./', './index.html', './style.css', './app.js', './course.js', './db.js', 
-             './assets/Rubik.ttf', './assets/Nunito.ttf', './img/cover.jpg', './img/bao-hero.png'];
+             './assets/Rubik.ttf', './assets/Nunito.ttf', './assets/Onest.ttf', './img/cover.jpg', './img/bao-hero.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION)
@@ -22,7 +22,7 @@ function put(req, res) {
 self.addEventListener('fetch', function (e) {
   var req = e.request, url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== self.location.origin) return;
-  if (/\.mp3$/i.test(url.pathname)) return; // Safari plays audio by Range requests, keep them off the cache
+  if (/\.(mp3|mp4)$/i.test(url.pathname)) return; // Safari plays media by Range requests, keep them off the cache
   if (/\.(png|jpg|jpeg|webp|svg|ttf|woff2)$/i.test(url.pathname)) {
     e.respondWith(caches.match(req).then(function (hit) { return hit || fetch(req).then(function (res) { return put(req, res); }); }));
     return;
