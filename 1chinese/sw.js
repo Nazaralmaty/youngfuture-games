@@ -1,4 +1,4 @@
-var VERSION = '1chinese-2026-12-06';
+var VERSION = '1chinese-2026-12-06b';
 var SHELL = ['./', './index.html', './style.css', './app.js', './course.js', './db.js', 
              './assets/Rubik.ttf', './assets/Nunito.ttf', './img/cover.jpg', './img/bao-hero.png'];
 

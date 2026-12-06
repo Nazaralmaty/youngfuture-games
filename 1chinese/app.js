@@ -5,7 +5,7 @@ var DEMO = /[?&]demo=1/.test(location.search);
 var KEY = DEMO ? '1chinese.demo' : '1chinese.v1';
 
 function blank() {
-  return { phone: '', level: null, lang: 'kk', theme: 'system', kid: false, name: '', best: 0, p: {} };
+  return { phone: '', level: null, lang: 'kk', theme: 'system', kid: false, sfx: true, name: '', best: 0, p: {} };
 }
 
 var S = (function () {
@@ -27,7 +27,7 @@ function phoneShow(raw) {
 
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
 function prog(id) { return S.p[id] || (S.p[id] = {}); }
-function syncProfile() { DB.saveProfile({ phone: S.phone, name: S.name, level: S.level, lang: S.lang, theme: S.theme, kid: S.kid }); }
+function syncProfile() { DB.saveProfile({ phone: S.phone, name: S.name, level: S.level, lang: S.lang, theme: S.theme, kid: S.kid, sfx: S.sfx }); }
 function syncStep(lesson, step, right, total) { DB.saveStep(lesson, step, right, total); }
 
 if (DEMO) {
@@ -63,6 +63,7 @@ var LANG = {
     gamesNote:'Сабақта өткенді ойында бекіт.', gEar:'Жылдам құлақ', gEarNote:'45 секунд: сөзді естіп, иероглифін тап',
     best:'Рекорд', play:'Ойнау', score:'ұпай', combo:'комбо', newBest:'Жаңа рекорд!', time:'Уақыт бітті',
     profile:'Профиль', name:'Аты', notSet:'Көрсетілмеген', langLabel:'Интерфейс тілі',
+    sfxL:'Дыбыс эффектілері', sfxCap:'Дұрыс пен қате жауапқа дыбыс',
     kid:'Балалар режимі', kidCap:'Ашық түстер, ірі батырмалар, Бао жиі шығады',
     theme:'Безендіру тақырыбы', themeSystem:'Жүйелік', themeLight:'Ашық', themeDark:'Қараңғы', save:'Сақтау',
     wipe:'Деректерімді өшіру', wipeCap:'Профиль және прогресс',
@@ -95,6 +96,7 @@ var LANG = {
     gamesNote:'Закрепи пройденное в игре.', gEar:'Быстрое ухо', gEarNote:'45 секунд: услышь слово и найди иероглиф',
     best:'Рекорд', play:'Играть', score:'очков', combo:'комбо', newBest:'Новый рекорд!', time:'Время вышло',
     profile:'Профиль', name:'Имя', notSet:'Не указано', langLabel:'Язык интерфейса',
+    sfxL:'Звуковые эффекты', sfxCap:'Звук на верный и неверный ответ',
     kid:'Детский режим', kidCap:'Яркие цвета, крупные кнопки, Бао чаще рядом',
     theme:'Тема оформления', themeSystem:'Системная', themeLight:'Светлая', themeDark:'Тёмная', save:'Сохранить',
     wipe:'Удалить мои данные', wipeCap:'Профиль и прогресс',
@@ -190,7 +192,36 @@ function toast(text) {
   setTimeout(function () { el.remove(); }, 1700);
 }
 
+// Sound effects synthesised in Web Audio: no files, works offline; off with the Profile switch.
+var actx = null;
+function sfx(name) {
+  if (!S.sfx) return;
+  try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
+  if (actx.state === 'suspended') actx.resume();
+  var now = actx.currentTime;
+  function tone(f, at, dur, type, vol, f2) {
+    var o = actx.createOscillator(), g = actx.createGain();
+    o.type = type; o.frequency.setValueAtTime(f, now + at);
+    if (f2) o.frequency.exponentialRampToValueAtTime(f2, now + at + dur);
+    g.gain.setValueAtTime(0.0001, now + at);
+    g.gain.exponentialRampToValueAtTime(vol, now + at + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, now + at + dur);
+    o.connect(g); g.connect(actx.destination);
+    o.start(now + at); o.stop(now + at + dur + 0.03);
+  }
+  ({
+    ok:   function () { tone(880, 0, 0.16, 'triangle', 0.22); tone(1318.5, 0.09, 0.3, 'triangle', 0.22); },
+    no:   function () { tone(233, 0, 0.22, 'square', 0.06, 180); tone(175, 0.13, 0.32, 'square', 0.06, 120); },
+    flip: function () { tone(520, 0, 0.08, 'sine', 0.14, 980); },
+    win:  function () {
+      [523.3, 659.3, 784, 1046.5].forEach(function (f, i) { tone(f, i * 0.09, 0.32, 'triangle', 0.17); });
+      tone(1568, 0.38, 0.6, 'sine', 0.09);
+    }
+  })[name]();
+}
+
 function confetti() {
+  sfx('win');
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var box = document.createElement('div'), C = ['#E5372B', '#F2A93B', '#14A37F', '#3E8BFF', '#FF7FB0'];
   box.className = 'confetti';
@@ -529,6 +560,7 @@ function flipCard(c, onFlip) {
   veil.onclick = function (e) {
     if (e.target === veil || flip.classList.contains('back')) return close();
     flip.classList.add('back');
+    sfx('flip');
     onFlip();
   };
 }
@@ -557,10 +589,10 @@ function scrWords(id) {
           '<button class="btn" id="yes">' + t('know') + '</button></div>'
         : '<button class="btn" id="flip">' + t('showMean') + '</button>';
       if ($('#flip')) $('#flip').onclick = turn;
-      if ($('#yes')) $('#yes').onclick = function () { known++; queue.shift(); draw(); };
+      if ($('#yes')) $('#yes').onclick = function () { sfx('ok'); known++; queue.shift(); draw(); };
       if ($('#no')) $('#no').onclick = function () { queue.push(queue.shift()); draw(); };
     }
-    function turn() { if (!isOpen()) { el.classList.add('back'); dock(); } }
+    function turn() { if (!isOpen()) { el.classList.add('back'); sfx('flip'); dock(); } }
     el.onclick = turn;
     el.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turn(); } };
     dock();
@@ -671,6 +703,7 @@ function scrTask(id) {
         answered = true;
         var k = +b.getAttribute('data-k'), good = k === q.a;
         if (good) right++;
+        sfx(good ? 'ok' : 'no');
         $$('#opts .opt').forEach(function (el, n) {
           el.classList.add(n === q.a ? 'ok' : n === k ? 'no' : 'mute');
         });
@@ -748,6 +781,7 @@ function scrEar() {
         lock = true;
         var good = b.getAttribute('data-id') === cur.id;
         b.classList.add(good ? 'ok' : 'no');
+        sfx(good ? 'ok' : 'no');
         if (good) { combo++; score += Math.min(combo, 5); }
         else { combo = 0; left = Math.max(0, left - 3); }
         $('#sc').textContent = score;
@@ -811,6 +845,13 @@ function scrProfile() {
         '<span class="switch' + (S.kid ? ' on' : '') + '"><i></i></span>' +
       '</button>' +
     '</div>' +
+    '<div class="group kidrow">' +
+      '<button class="gr" id="rSfx" role="switch" aria-checked="' + S.sfx + '">' +
+        '<span class="ic">' + icon('sound', 22) + '</span>' +
+        '<span class="grow"><span class="val">' + t('sfxL') + '</span><span class="lbl">' + t('sfxCap') + '</span></span>' +
+        '<span class="switch' + (S.sfx ? ' on' : '') + '"><i></i></span>' +
+      '</button>' +
+    '</div>' +
     '<div class="group">' + row('edit', t('name'), S.name || t('notSet'), 'rName') + '</div>' +
     '<div class="group">' + row('globe', t('langLabel'), nameOf(LANGS, S.lang), 'rLang') + '</div>' +
     (S.kid ? '' : '<div class="group">' + row('moon', t('theme'), nameOf(THEMES, S.theme), 'rTheme') + '</div>') +
@@ -825,6 +866,10 @@ function scrProfile() {
   $('#rKid').onclick = function () {
     S.kid = !S.kid; save(); applyTheme(); syncProfile(); route();
     if (S.kid) confetti();
+  };
+  $('#rSfx').onclick = function () {
+    S.sfx = !S.sfx; save(); syncProfile(); route();
+    sfx('ok');
   };
   $('#rWipe').onclick = function () {
     openSheet(
