@@ -1,5 +1,6 @@
-var VERSION = '1math-2026-12-05';
-var SHELL = ['./', './index.html', './style.css', './app.js', './course.js', './db.js', './box3d.js',
+var VERSION = '1math-2026-12-07';
+var SHELL = ['./', './index.html', './style.css', './app.js', './course.js', '../lp/db.js', './box3d.js',
+             './content/_mx.js', './content/alg1.js', './content/alg2.js', './content/geo1.js', './content/geo2.js',
              './vendor/three.module.js', './vendor/three.core.js', './assets/Montserrat.ttf', './lesson/poster.jpg'];
 
 self.addEventListener('install', function (e) {

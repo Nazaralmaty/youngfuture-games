@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Дашборд · 1math · 1chinese</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Montserrat;src:url(../1math/assets/Montserrat.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{--bg:#F4F4F8;--card:#fff;--ink:#0E0A24;--muted:#646884;--faint:#B4B7CC;--line:#E4E5EE;--brand:#6D4BFF;--brand-soft:#EEEAFF;
+      --accent:#FF5C2F;--ok:#1E9E57;--ok-soft:#E3F6EA;--no:#E8365A;--no-soft:#FDE7EC;--gold:#8A6400;--gold-soft:#FFF4D6;
+      --zh:#E5372B;--sh:0 1px 2px rgba(14,10,36,.05),0 6px 18px rgba(14,10,36,.07);--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+header h1{font-size:22px;font-weight:900;letter-spacing:-.03em;flex:1;min-width:180px}
+.seg{display:inline-flex;background:var(--card);border-radius:999px;padding:4px;box-shadow:var(--sh)}
+.seg button{min-height:40px;padding:0 16px;border-radius:999px;font-weight:700;color:var(--muted)}
+.seg button.on{background:var(--brand);color:#fff}
+.seg.app button.on[data-app=chinese]{background:var(--zh)}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.kpi div{background:var(--card);border-radius:var(--r);padding:14px 16px;box-shadow:var(--sh)}
+.kpi b{display:block;font-size:28px;font-weight:900;letter-spacing:-.03em}
+.kpi span{font-size:13px;color:var(--muted)}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+.bar{display:flex;gap:10px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bar input{flex:1;min-width:180px;min-height:42px;border:0;background:var(--bg);border-radius:12px;padding:0 14px}
+table{width:100%;border-collapse:collapse}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.click{cursor:pointer}
+tr.click:hover td{background:#FAFAFD}
+.muted{color:var(--muted)}
+.prog{display:flex;align-items:center;gap:8px;min-width:120px}
+.prog i{flex:1;height:6px;border-radius:9px;background:var(--line);overflow:hidden;position:relative}
+.prog i::after{content:'';position:absolute;inset:0 auto 0 0;width:var(--p);background:var(--brand);border-radius:9px}
+.chip{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;margin:2px 4px 2px 0;white-space:nowrap}
+.st-submitted{background:var(--gold-soft);color:var(--gold)}.st-returned{background:var(--no-soft);color:var(--no)}.st-accepted{background:var(--ok-soft);color:var(--ok)}
+.empty{padding:40px 16px;text-align:center;color:var(--muted)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;background:var(--brand);color:#fff;font-weight:800}
+.btn.ok{background:var(--ok)}.btn.no{background:var(--no)}.btn.ghost{background:var(--bg);color:var(--ink)}
+.login{max-width:380px;margin:12vh auto;background:var(--card);border-radius:24px;padding:28px;box-shadow:var(--sh)}
+.login h1{font-size:24px;margin-bottom:6px}
+.login input{width:100%;min-height:50px;border:0;background:var(--bg);border-radius:14px;padding:0 16px;font-size:18px;font-weight:700;margin:6px 0 12px}
+.login .btn{width:100%;min-height:52px}
+.err{color:var(--no);font-size:14px;min-height:20px;margin-bottom:8px}
+.veil{position:fixed;inset:0;background:rgba(14,10,36,.45);display:flex;justify-content:flex-end;z-index:20}
+.side{width:min(640px,100%);height:100%;overflow:auto;background:var(--bg);padding:20px 18px 40px;animation:in .25s ease both}
+@keyframes in{from{transform:translateX(30px);opacity:0}to{transform:none;opacity:1}}
+.side h2{font-size:22px;letter-spacing:-.02em}
+.side .top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.side .top h2{flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0 18px}
+.les{background:var(--card);border-radius:14px;padding:10px 12px;box-shadow:var(--sh);font-size:13px}
+.les b{display:block;font-size:13.5px;margin-bottom:6px}
+.dots{display:flex;gap:4px}
+.dots i{width:16px;height:6px;border-radius:4px;background:var(--line)}
+.dots i.on{background:var(--brand)}
+.q{background:var(--ok-soft);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.q.bad{background:var(--no-soft)}
+.q p{font-weight:600;margin-bottom:4px}
+.q span{display:block;font-size:13.5px;color:var(--muted)}
+textarea{width:100%;min-height:90px;border:0;border-radius:14px;background:var(--card);box-shadow:var(--sh);padding:12px 14px;margin:10px 0}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 8px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:14px;z-index:30}
+.demo{background:var(--accent);color:#fff;text-align:center;font-size:12.5px;font-weight:700;padding:6px}
+@media (max-width:760px){.kpi{grid-template-columns:repeat(2,1fr)} .hide-m{display:none} td,th{padding:10px 10px}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+/*!
+ * 1math · 1chinese — admin and curator dashboard (one page for both platforms).
+ * Login: phone + six-digit code, the same account as in the 1English dashboard (en_admins) or a curator
+ * created with lp_add_staff (youngfuture-games/db/lp_platforms.sql). Data: lp_overview / lp_work_review.
+ * ?demo=1 — invented data, no login, no base.
+ */
+(function () {
+'use strict';
+var URL_BASE = 'https://ckayydaqncvnbecjlltf.supabase.co';
+var ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNrYXl5ZGFxbmN2bmJlY2psbHRmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk2ODE1MjUsImV4cCI6MjA3NTI1NzUyNX0.o_7QJTdpkl14axm8vDfVH7NahbTvJreHAuI62dYG6U8';
+var DEMO = /[?&]demo=1/.test(location.search);
+var SKEY = 'lp.dash.session';
+var APPS = {
+  math: { name: '1math', files: ['../1math/content/_mx.js', '../1math/content/alg1.js', '../1math/content/alg2.js', '../1math/content/geo1.js', '../1math/content/geo2.js', '../1math/course.js'] },
+  chinese: { name: '1chinese', files: ['../1chinese/content/hsk1a.js', '../1chinese/content/hsk1b.js', '../1chinese/content/hsk2a.js', '../1chinese/content/hsk2b.js', '../1chinese/course.js'] }
+};
+var COURSE = {}, DATA = null, APP = localStorage.getItem('lp.dash.app') || 'math', TAB = 'students', Q = '';
+var root = document.getElementById('root');
+
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]; }); }
+function ru(o) { return o == null ? '' : typeof o === 'string' ? o : (o.ru || o.kk || ''); }
+function toast(t) { var e = document.createElement('div'); e.className = 'toast'; e.textContent = t; document.body.appendChild(e); setTimeout(function () { e.remove(); }, 2200); }
+function phoneShow(d) { d = String(d || ''); return d.length === 11 ? '+' + d[0] + ' ' + d.slice(1, 4) + ' ' + d.slice(4, 7) + ' ' + d.slice(7, 9) + ' ' + d.slice(9) : d; }
+function ago(ts) {
+  if (!ts) return '—';
+  var m = (Date.now() - new Date(ts)) / 60000;
+  return m < 60 ? Math.max(1, Math.round(m)) + ' мин назад' : m < 1440 ? Math.round(m / 60) + ' ч назад' : Math.round(m / 1440) + ' дн назад';
+}
+
+/* ── course files: load each platform once, keep its MODULES and CTRL apart ── */
+function loadScript(src) {
+  return new Promise(function (ok) { var s = document.createElement('script'); s.src = src; s.onload = s.onerror = function () { ok(); }; document.head.appendChild(s); });
+}
+function loadCourse(app) {
+  if (COURSE[app]) return Promise.resolve(COURSE[app]);
+  window.L = {}; window.CTRL = {}; window.MODULES = null;
+  return APPS[app].files.reduce(function (p, f) { return p.then(function () { return loadScript(f); }); }, Promise.resolve())
+    .then(function () { return (COURSE[app] = { MODULES: window.MODULES || [], CTRL: window.CTRL || {} }); });
+}
+function steps(s) {
+  return ['video', 'slides', 'story', 'cards', 'text', 'dialog', 'tasks'].filter(function (k) { return s[k]; }).length;
+}
+
+/* ── auth ─────────────────────────────────────────────────────────────── */
+function session() { try { return JSON.parse(localStorage.getItem(SKEY)); } catch (e) { return null; } }
+function keep(d) {
+  if (!d) return localStorage.removeItem(SKEY);
+  localStorage.setItem(SKEY, JSON.stringify({ at: d.access_token, rt: d.refresh_token, exp: Date.now() + ((d.expires_in || 3600) - 60) * 1000 }));
+}
+function auth(path, body) {
+  return fetch(URL_BASE + '/auth/v1/token?grant_type=' + path, { method: 'POST', headers: { apikey: ANON, 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+    .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error_description || d.msg || 'Ошибка входа'); return d; }); });
+}
+function token() {
+  var s = session();
+  if (!s) return Promise.reject(new Error('no session'));
+  if (Date.now() < s.exp) return Promise.resolve(s.at);
+  return auth('refresh_token', { refresh_token: s.rt }).then(function (d) { keep(d); return d.access_token; });
+}
+function rpc(fn, body) {
+  return token().then(function (tk) {
+    return fetch(URL_BASE + '/rest/v1/rpc/' + fn, { method: 'POST', headers: { apikey: ANON, Authorization: 'Bearer ' + tk, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  }).then(function (r) { return r.text().then(function (t) { var d = t ? JSON.parse(t) : null; if (!r.ok) throw new Error((d && d.message) || 'HTTP ' + r.status); return d; }); });
+}
+
+function scrLogin(msg) {
+  root.innerHTML = '<div class="login"><h1>Дашборд 1math · 1chinese</h1>' +
+    '<p class="muted" style="margin-bottom:16px">Номер и шестизначный код — тот же вход, что в дашборде 1English. Куратора заводит админ.</p>' +
+    '<label class="muted">Номер телефона</label><input id="ph" type="tel" inputmode="numeric" value="+7">' +
+    '<label class="muted">Код</label><input id="cd" type="password" inputmode="numeric" maxlength="6">' +
+    '<div class="err" id="err">' + esc(msg || '') + '</div><button class="btn" id="go">Войти</button></div>';
+  document.getElementById('go').onclick = function () {
+    var d = document.getElementById('ph').value.replace(/\D/g, ''); if (d.length === 10) d = '7' + d; if (d[0] === '8') d = '7' + d.slice(1);
+    var c = document.getElementById('cd').value.trim();
+    if (d.length !== 11 || !/^\d{6}$/.test(c)) { document.getElementById('err').textContent = 'Номер из 11 цифр и код из 6 цифр'; return; }
+    auth('password', { email: d + '@1eng.kz', password: c }).then(function (r) { keep(r); load(); })
+      .catch(function (e) { document.getElementById('err').textContent = /Invalid/.test(e.message) ? 'Неверный номер или код' : e.message; });
+  };
+}
+
+/* ── data ─────────────────────────────────────────────────────────────── */
+function demoData(app) {
+  var C = COURSE[app], ids = [];
+  C.MODULES.forEach(function (m) { m.lessons.forEach(function (s) { if (steps(s)) ids.push([m.id, s.id]); }); });
+  var names = ['Айсұлтан', 'Дана', 'Нұрсұлтан', 'Аружан', 'Тимур', 'Әлия', 'Ерасыл', 'Мадина'];
+  var st = names.map(function (n, k) {
+    var lv = k % 3 === 2 && ids.length > 12 ? ids[12][0] : ids[0][0];
+    var mine = ids.filter(function (x) { return x[0] === lv; }).slice(0, (k * 3) % 11 + 1);
+    var stepsArr = [];
+    mine.forEach(function (x) { ['read', 'words', 'text', 'task'].forEach(function (s) { stepsArr.push({ lesson: x[1], step: s, right: s === 'task' ? 6 + k % 5 : null, total: s === 'task' ? 10 : null, at: new Date(Date.now() - k * 36e5 * 9).toISOString() }); }); });
+    return { id: 'd' + k, phone: '7701' + (1234500 + k * 37), name: n, level: lv, lang: k % 2 ? 'ru' : 'kk', created_at: new Date(Date.now() - 864e5 * (12 - k)).toISOString(), seen_at: new Date(Date.now() - k * 36e5 * 9).toISOString(), steps: stepsArr };
+  });
+  var pts = Object.keys(C.CTRL);
+  var works = st.slice(0, 6).map(function (s, k) {
+    var p = pts[k % Math.max(1, pts.length)], test = (C.CTRL[p] || { test: [] }).test;
+    var ans = test.map(function (q, n) { return (n + k) % 4 ? (q.kind === 'order' ? q.tiles.map(function (_, i) { return i; }) : q.a) : (q.kind === 'order' ? null : (q.a + 1) % 4); });
+    return { id: 'w' + k, student_id: s.id, point: p, status: ['submitted', 'submitted', 'accepted', 'returned', 'submitted', 'accepted'][k], answers: ans,
+             right: ans.filter(function (a, n) { return a === test[n].a || (test[n].kind === 'order' && a); }).length, total: test.length, tries: 1 + (k === 3 ? 1 : 0),
+             comment: k === 3 ? 'Повторите тему и пересдайте.' : null, submitted_at: new Date(Date.now() - k * 5e6).toISOString() };
+  });
+  return { admin: true, students: st, works: works };
+}
+
+function load() {
+  root.innerHTML = '<div class="empty">Загрузка…</div>';
+  loadCourse(APP).then(function () {
+    if (DEMO) return demoData(APP);
+    return rpc('lp_overview', { p_app: APP });
+  }).then(function (d) { DATA = d; draw(); })
+    .catch(function (e) { if (/no session|JWT|доступа/.test(e.message)) { keep(null); scrLogin(/доступа/.test(e.message) ? 'У этого номера нет доступа к платформе' : ''); } else root.innerHTML = '<div class="empty">Ошибка: ' + esc(e.message) + ' <button class="btn ghost" onclick="location.reload()">Ещё раз</button></div>'; });
+}
+
+/* ── views ────────────────────────────────────────────────────────────── */
+function lessonsOf(levelId) {
+  var m = COURSE[APP].MODULES.filter(function (x) { return x.id === levelId; })[0] || COURSE[APP].MODULES[0];
+  return m ? m.lessons.filter(function (s) { return steps(s); }) : [];
+}
+function pct(st) {
+  var ls = lessonsOf(st.level), all = 0, mine = 0;
+  ls.forEach(function (s) { all += steps(s); mine += st.steps.filter(function (x) { return x.lesson === s.id && x.step !== 'gen'; }).length; });
+  return all ? Math.min(100, Math.round(mine / all * 100)) : 0;
+}
+function avgTask(st) {
+  var t = st.steps.filter(function (x) { return x.step === 'task' && x.total; });
+  return t.length ? Math.round(t.reduce(function (a, x) { return a + x.right / x.total; }, 0) / t.length * 100) + '%' : '—';
+}
+function levelName(id) { var m = COURSE[APP].MODULES.filter(function (x) { return x.id === id; })[0]; return m ? ru(m.title) : (id || '—'); }
+function worksOf(st) { return DATA.works.filter(function (w) { return w.student_id === st.id; }); }
+function stName(id) { var s = DATA.students.filter(function (x) { return x.id === id; })[0]; return s ? (s.name || phoneShow(s.phone)) : '—'; }
+function ST(s) { return { submitted: 'на проверке', returned: 'возвращён', accepted: 'принят' }[s] || s; }
+function pointName(p) {
+  var out = p;
+  COURSE[APP].MODULES.forEach(function (m) {
+    var from = 1;
+    m.lessons.forEach(function (s, k) { if (COURSE[APP].CTRL[s.id]) { if (s.id === p) out = ru(m.title).replace(/^.*· /, '') + ' · уроки ' + from + '–' + (k + 1); from = k + 2; } });
+  });
+  return out;
+}
+
+function draw() {
+  var S = DATA.students, W = DATA.works, week = Date.now() - 7 * 864e5;
+  var queue = W.filter(function (w) { return w.status === 'submitted'; });
+  root.innerHTML = (DEMO ? '<div class="demo">Демо: данные выдуманные</div>' : '') + '<div class="wrap">' +
+    '<header><h1>Дашборд</h1>' +
+      '<div class="seg app">' + Object.keys(APPS).map(function (a) { return '<button data-app="' + a + '" class="' + (a === APP ? 'on' : '') + '">' + APPS[a].name + '</button>'; }).join('') + '</div>' +
+      (DEMO ? '' : '<button class="btn ghost" id="out">Выйти</button>') +
+    '</header>' +
+    '<div class="kpi">' +
+      '<div><b>' + S.length + '</b><span>учеников</span></div>' +
+      '<div><b>' + S.filter(function (s) { return new Date(s.seen_at) > week; }).length + '</b><span>заходили за 7 дней</span></div>' +
+      '<div><b>' + W.length + '</b><span>тестов недели сдано</span></div>' +
+      '<div><b style="color:' + (queue.length ? 'var(--accent)' : 'inherit') + '">' + queue.length + '</b><span>ждут проверки</span></div>' +
+    '</div>' +
+    '<div class="seg" style="margin-bottom:12px"><button data-tab="students" class="' + (TAB === 'students' ? 'on' : '') + '">Ученики</button>' +
+      '<button data-tab="queue" class="' + (TAB === 'queue' ? 'on' : '') + '">Проверка тестов' + (queue.length ? ' · ' + queue.length : '') + '</button></div>' +
+    '<div class="card" id="body"></div></div>';
+  root.querySelectorAll('[data-app]').forEach(function (b) { b.onclick = function () { APP = b.getAttribute('data-app'); localStorage.setItem('lp.dash.app', APP); load(); }; });
+  root.querySelectorAll('[data-tab]').forEach(function (b) { b.onclick = function () { TAB = b.getAttribute('data-tab'); draw(); }; });
+  if (document.getElementById('out')) document.getElementById('out').onclick = function () { keep(null); scrLogin(); };
+  if (TAB === 'students') students(); else queueView();
+}
+
+function students() {
+  var body = document.getElementById('body');
+  var list = DATA.students.filter(function (s) { var q = Q.toLowerCase(); return !q || (s.name || '').toLowerCase().indexOf(q) >= 0 || s.phone.indexOf(q.replace(/\D/g, '') || '~') >= 0; });
+  body.innerHTML = '<div class="bar"><input id="q" placeholder="Поиск по имени или номеру" value="' + esc(Q) + '"></div>' +
+    (list.length ? '<div style="overflow-x:auto"><table><thead><tr><th>Ученик</th><th class="hide-m">Уровень</th><th>Прогресс</th><th class="hide-m">Задачи</th><th>Тесты недели</th><th class="hide-m">Был</th></tr></thead><tbody>' +
+      list.map(function (s) {
+        var p = pct(s);
+        return '<tr class="click" data-st="' + s.id + '"><td><b>' + esc(s.name || 'Без имени') + '</b><div class="muted">' + esc(phoneShow(s.phone)) + '</div></td>' +
+          '<td class="hide-m">' + esc(levelName(s.level)) + '</td>' +
+          '<td><div class="prog"><i style="--p:' + p + '%"></i><span>' + p + '%</span></div></td>' +
+          '<td class="hide-m">' + avgTask(s) + '</td>' +
+          '<td>' + (worksOf(s).map(function (w) { return '<span class="chip st-' + w.status + '">' + w.right + '/' + w.total + '</span>'; }).join('') || '<span class="muted">—</span>') + '</td>' +
+          '<td class="hide-m muted">' + ago(s.seen_at) + '</td></tr>';
+      }).join('') + '</tbody></table></div>'
+      : '<div class="empty">' + (DATA.students.length ? 'Никого не нашли' : 'Учеников пока нет. Они появятся после первого входа на платформу.') + '</div>');
+  var q = document.getElementById('q');
+  q.oninput = function () { Q = q.value; var pos = q.selectionStart; students(); var n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); };
+  body.querySelectorAll('[data-st]').forEach(function (tr) { tr.onclick = function () { studentSide(tr.getAttribute('data-st')); }; });
+}
+
+function side(html, wire) {
+  var v = document.createElement('div'); v.className = 'veil';
+  v.innerHTML = '<div class="side">' + html + '</div>';
+  v.onclick = function (e) { if (e.target === v) v.remove(); };
+  document.body.appendChild(v);
+  v.querySelectorAll('[data-close]').forEach(function (b) { b.onclick = function () { v.remove(); }; });
+  if (wire) wire(v);
+  return v;
+}
+
+function studentSide(id) {
+  var s = DATA.students.filter(function (x) { return x.id === id; })[0]; if (!s) return;
+  var ls = lessonsOf(s.level);
+  side('<div class="top"><h2>' + esc(s.name || 'Без имени') + '</h2><button class="btn ghost" data-close>Закрыть</button></div>' +
+    '<p class="muted">' + esc(phoneShow(s.phone)) + ' · ' + esc(levelName(s.level)) + ' · язык ' + esc(s.lang || '—') + ' · с ' + new Date(s.created_at).toLocaleDateString('ru') + '</p>' +
+    '<h3>Уроки</h3><div class="grid">' + ls.map(function (l) {
+      var mine = s.steps.filter(function (x) { return x.lesson === l.id; }), task = mine.filter(function (x) { return x.step === 'task'; })[0];
+      var n = steps(l), done = mine.filter(function (x) { return x.step !== 'gen'; }).length;
+      return '<div class="les"><b>' + l.n + '. ' + esc(ru(l.title)) + '</b><div class="dots">' +
+        Array.apply(null, Array(n)).map(function (_, k) { return '<i class="' + (k < done ? 'on' : '') + '"></i>'; }).join('') + '</div>' +
+        (task ? '<div class="muted" style="margin-top:6px">задачи ' + task.right + '/' + task.total + '</div>' : '') + '</div>';
+    }).join('') + '</div>' +
+    '<h3>Тесты недели</h3>' + (worksOf(s).map(function (w) {
+      return '<button class="q" style="width:100%;text-align:left;background:var(--card);box-shadow:var(--sh)" data-w="' + w.id + '"><p>' + esc(pointName(w.point)) + '</p>' +
+        '<span><span class="chip st-' + w.status + '">' + ST(w.status) + '</span> ' + w.right + ' из ' + w.total + ' · попытка ' + w.tries + '</span></button>';
+    }).join('') || '<p class="muted">Ещё не сдавал</p>'),
+    function (v) { v.querySelectorAll('[data-w]').forEach(function (b) { b.onclick = function () { v.remove(); workSide(b.getAttribute('data-w')); }; }); });
+}
+
+function queueView() {
+  var body = document.getElementById('body');
+  var list = DATA.works.slice().sort(function (a, b) { return (a.status === 'submitted' ? 0 : 1) - (b.status === 'submitted' ? 0 : 1) || new Date(b.submitted_at) - new Date(a.submitted_at); });
+  body.innerHTML = list.length ? '<div style="overflow-x:auto"><table><thead><tr><th>Ученик</th><th>Тест</th><th>Результат</th><th>Статус</th><th class="hide-m">Сдан</th></tr></thead><tbody>' +
+    list.map(function (w) {
+      return '<tr class="click" data-w="' + w.id + '"><td><b>' + esc(stName(w.student_id)) + '</b></td><td>' + esc(pointName(w.point)) + '</td>' +
+        '<td><b>' + w.right + '</b> / ' + w.total + '</td><td><span class="chip st-' + w.status + '">' + ST(w.status) + '</span></td><td class="hide-m muted">' + ago(w.submitted_at) + '</td></tr>';
+    }).join('') + '</tbody></table></div>' : '<div class="empty">Сданных тестов пока нет</div>';
+  body.querySelectorAll('[data-w]').forEach(function (tr) { tr.onclick = function () { workSide(tr.getAttribute('data-w')); }; });
+}
+
+function answerText(q, a) {
+  if (a == null) return 'нет ответа';
+  if (q.kind === 'order') return Array.isArray(a) ? a.map(function (k) { return q.tiles[k]; }).join('') : String(a);
+  var o = Array.isArray(q.o) ? q.o : ru(q.o);
+  return 'ABCDE'[a] + ') ' + o[a];
+}
+function isRight(q, a) { return q.kind === 'order' ? Array.isArray(a) && a.map(function (k) { return q.tiles[k]; }).join('') === q.tiles.join('') : a === q.a; }
+
+function workSide(id) {
+  var w = DATA.works.filter(function (x) { return x.id === id; })[0]; if (!w) return;
+  var test = (COURSE[APP].CTRL[w.point] || {}).test || [], ans = w.answers || [];
+  side('<div class="top"><h2>' + esc(stName(w.student_id)) + '</h2><button class="btn ghost" data-close>Закрыть</button></div>' +
+    '<p class="muted">' + esc(pointName(w.point)) + ' · <b style="color:var(--ink)">' + w.right + ' из ' + w.total + '</b> · попытка ' + w.tries + ' · ' + ago(w.submitted_at) + '</p>' +
+    '<p style="margin:8px 0"><span class="chip st-' + w.status + '">' + ST(w.status) + '</span></p>' +
+    (w.prev_comment ? '<p class="muted">Прошлый комментарий: ' + esc(w.prev_comment) + '</p>' : '') +
+    '<h3>Ответы</h3>' + test.map(function (q, k) {
+      var good = isRight(q, ans[k]);
+      return '<div class="q ' + (good ? '' : 'bad') + '"><p>' + (k + 1) + '. ' + esc(ru(q.q)) + (q.hz ? ' ' + esc(q.hz) : '') + '</p>' +
+        '<span>Ответ: <b>' + esc(answerText(q, ans[k])) + '</b>' + (good ? '' : ' · верно: <b>' + esc(q.kind === 'order' ? q.tiles.join('') : answerText(q, q.a)) + '</b>') + '</span></div>';
+    }).join('') +
+    '<h3>Решение куратора</h3><textarea id="cm" placeholder="Комментарий ученику (обязателен, если возвращаете)">' + esc(w.comment || '') + '</textarea>' +
+    '<div class="acts"><button class="btn ok" id="acc">Принять</button><button class="btn no" id="ret">Вернуть на пересдачу</button></div>',
+    function (v) {
+      function send(status) {
+        var c = v.querySelector('#cm').value.trim();
+        if (status === 'returned' && !c) return toast('Напишите, что повторить');
+        (DEMO ? Promise.resolve() : rpc('lp_work_review', { p_id: w.id, p_status: status, p_comment: c }))
+          .then(function () { w.status = status; w.comment = c || null; v.remove(); toast(status === 'accepted' ? 'Принято' : 'Возвращено'); draw(); })
+          .catch(function (e) { toast(e.message); });
+      }
+      v.querySelector('#acc').onclick = function () { send('accepted'); };
+      v.querySelector('#ret').onclick = function () { send('returned'); };
+    });
+}
+
+if (DEMO || session()) load(); else scrLogin();
+})();
+</script>
+</body>
+</html>

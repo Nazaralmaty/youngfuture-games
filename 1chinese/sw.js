@@ -1,5 +1,6 @@
-var VERSION = '1chinese-2026-12-06c';
-var SHELL = ['./', './index.html', './style.css', './app.js', './course.js', './db.js', 
+var VERSION = '1chinese-2026-12-07';
+var SHELL = ['./', './index.html', './style.css', './app.js', './course.js', '../lp/db.js',
+             './content/hsk1a.js', './content/hsk1b.js', './content/hsk2a.js', './content/hsk2b.js',
              './assets/Rubik.ttf', './assets/Nunito.ttf', './assets/Onest.ttf', './img/cover.jpg', './img/bao-hero.png'];
 
 self.addEventListener('install', function (e) {
