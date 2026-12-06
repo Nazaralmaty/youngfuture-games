@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-serikov_coffee",
+  "date": "2026-12-06",
+  "lang": "ru",
+  "name": "Павел Сериков · Serikov Coffee Company",
+  "sub": "основатель первой компании-обжарщика кофе в Казахстане (Караганда, с 2009 года); @serikovcoffeecompany 18,6 тыс., личный @serikov_pavel",
+  "avatar": "",
+  "poster": "img/ms-serikov_coffee.jpg",
+  "reel": "https://www.instagram.com/reel/DgnMLCitLLj/",
+  "clip": "«Полиграф» · 43 с · фильм про бренд (kino-motion, 3D): пачку Serikov Blend проверяют на детекторе лжи, три вопроса, где обжарен кофе; на «В Караганде» линия ровная, на «за морем» пляшет; третий вопрос задают самому экзаменатору, и её «чай» оказывается стаканом Serikov; финал — три вопроса теста на serikovcoffee.kz и уголок пачки в её шкафу",
+  "episode": "https://serikovcoffee.kz",
+  "wa": "77057937000",
+  "email": "",
+  "ig": "serikov_pavel",
+  "src": [
+    "контакт: https://www.instagram.com/serikov_pavel/ (страница открыта 03.12, имя «Павел Сериков», 2 031 подписчик; в bio он Founder компании, Graph 03.12)",
+    "роль: https://bes.media/news/osnovatel-serikov-coffee-rynok-kofe-v-kazahstane-vyros-stremitelno-za-poslednie-3-4-goda/",
+    "WhatsApp +7 705 793 70 00: шапка https://serikovcoffee.kz/, линия компании",
+    "«Кофе обжариваем каждый день в Караганде»: https://serikovcoffee.kz/faq/",
+    "этикетка Serikov Blend «сорта из Африки и Южной Америки», фото пачки: https://serikovcoffee.kz/catalog/coffee/tyemnaya/56/",
+    "«Ответьте на три вопроса в тесте»: https://serikovcoffee.kz/company/about/",
+    "первая компания-обжарщик, с 2009 года: bio https://www.instagram.com/serikovcoffeecompany/",
+    "сюжеты: https://www.instagram.com/reel/Dgct5ceIRKp/, https://serikovcoffee.kz/catalog/coffee/novyy-god/, https://www.instagram.com/reel/Df4RElSoGg3/",
+    "музыка «Ode to Loneliness», Diego Nava, Mixkit Stock Music Free License"
+  ],
+  "check": "Микс ушами не слушан, только замерен. Придуманы: экзаменатор, допрос, оборот пачки и дата «ОБЖАРЕН 02.12.2026» на нём; на этикетке с их фото стоит «Год урожая 2024». Пачка собрана в 3D с их фото, стакан восстановлен по фото с сайта и их знаку. Шутка «Где? В Караганде» звучит как допрос, проверьте тон. В строке 20 слово «прячете» машина один раз услышала как «прячьте». Речь идёт плотно (темп 1,5–1,62), слушать внятность. На столе календарь «3 декабря 2026». Дата на обороте читается около секунды. WhatsApp — линия компании. 43 с фильма + 2,5 с карточки.",
+  "subject": "Короткий фильм про Serikov Coffee",
+  "text": "Павел, добрый день! Снял короткий фильм про Serikov Coffee: пачку допрашивают на полиграфе, где её обжарили. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три сюжета под вас: «Галочка», «Восемь окошек», «Внимание, азот». Какой снять следующим? Бесплатно.",
+  "flag": "дата «обжарен 02.12.2026» на обороте пачки придумана; шутка про допрос, тон"
+},
+{
   "id": "ms-bora_mebel_talgat",
   "date": "2026-12-06",
   "lang": "ru",
