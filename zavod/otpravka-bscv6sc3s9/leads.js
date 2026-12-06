@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ff-stolichnyi_hleb",
+  "date": "2026-12-06",
+  "lang": "ru",
+  "name": "Еркежан Ахай · Столичный хлеб",
+  "sub": "совладелица и CEO MIRAAS Bakery Production («Столичный хлеб», Астана: 3 завода, 4 фирменных магазина, кофейня Premium); @stolichnyi.hleb 4 267 подписчиков, у неё 755",
+  "avatar": "",
+  "poster": "img/ff-stolichnyi_hleb.jpg",
+  "reel": "https://www.instagram.com/reel/DgnbSwRttkE/",
+  "clip": "«Ночная смена» · 42,7 с · фильм из их кадров (их рилсы, без съёмки и моушна)",
+  "episode": "https://www.instagram.com/stolichnyi.hleb/",
+  "wa": "77019514069",
+  "email": "",
+  "ig": "yerkezhan_akhay",
+  "src": [
+    "роль: https://digitalbusiness.kz/2026-10-12/nachinali-so-150-tisyach-tenge-kak-semeynaya-hlebopekarnya-v-astane-virosla-v-gruppu-kompaniy-s-oborotom-6-mlrd-tenge/ «совладелица предприятий… Еркежан Ахай»; bio @yerkezhan_akhay «Co-owner & CEO | MIRAAS Bakery Production … Family Business @stolichnyi.hleb»",
+    "тартин без дрожжей и сахара, 20 часов ферментации: https://www.instagram.com/p/DdIhCQijFT7/",
+    "фирменные магазины (адреса на экране): https://www.instagram.com/p/Dd-vPgEjbbu/",
+    "логотип: вывеска магазина https://www.instagram.com/p/Dd-vPgEjbbu/, этикетка https://www.instagram.com/p/DedwvlYDUzT/",
+    "3 завода: bio https://www.instagram.com/stolichnyi.hleb/",
+    "WhatsApp: taplink https://stolichniyhleb.taplink.kz",
+    "все кадры и живые голоса — из их рилсов, журнал кадров с URL постов: партия_2026-12-06_ff/stolichnyi_hleb/CLAUDE.md"
+  ],
+  "check": "Тест форматов 06.12, Елжан посмотрел: «получился реально круто и очень душевно». Микс не слушан целиком. Исходники 720p: кадры из магазина увеличены ~2.1× и мягче цеха; лица в рамке замедлены интерполяцией, в конце 3-го и 4-го лица 1–2 кадра повторяются; лист «А премия будет?» первые 0.15 с въезжает. Лицензия музыки golden_hour_piano не выяснена. В конце наша карточка 2.5 с с их названием (как у фильмов).",
+  "subject": "Фильм про «Столичный хлеб» из ваших кадров",
+  "text": "Еркежан, добрый день! Смонтировал короткий фильм про «Столичный хлеб» из ваших же рилсов: про пекарей, которых никто не видит. Их хлеб в 8 утра уже на полке. Никто не заказывал, просто зацепили ваши ролики.\nПосмотрите: {reel}\nЕсли понравится, могу так же собирать из вашей съёмки регулярно."
+},
+{
   "id": "ms-mb_clinic_metanov",
   "date": "2026-12-06",
   "lang": "ru",
