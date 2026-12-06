@@ -158,7 +158,8 @@ h2{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
 .cover .swap{position:absolute;top:18px;right:16px;color:rgba(255,255,255,.72)}
 
 .bar{height:6px;border-radius:999px;background:var(--track);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--accent));transition:width .5s var(--ease)}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--accent));transform-origin:left;animation:grow .6s var(--ease) both}
+@keyframes grow{from{transform:scaleX(0)}}
 .steps{display:flex;gap:4px;margin-top:8px}
 .steps i{flex:1;height:4px;border-radius:999px;background:var(--track)}
 .steps i.on{background:var(--brand)}
@@ -236,7 +237,6 @@ h2{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
 
 /* slide lesson */
 .slide{background:var(--card);border-radius:26px;padding:22px 20px;box-shadow:var(--sh-2);position:relative;overflow:hidden;animation:enter .26s var(--ease) both}
-.slide::before{content:'';position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--brand),var(--accent),var(--cyan))}
 .slide.from-r{animation:fromR .3s var(--ease) both}.slide.from-l{animation:fromL .3s var(--ease) both}
 @keyframes fromR{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
 @keyframes fromL{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
@@ -318,7 +318,6 @@ h2{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
 .flip.back .flip-in{transform:rotateY(180deg)}
 .flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border-radius:26px;
             box-shadow:var(--sh-2);padding:26px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;overflow:hidden}
-.flip .face::before{content:'';position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--brand),var(--accent))}
 .flip .face.b{transform:rotateY(180deg);background:var(--board);color:var(--board-ink)}
 .flip .en{font-size:28px;font-weight:900;letter-spacing:-.03em;line-height:1.15}
 .flip .en.sm{font-size:14.5px;font-weight:600;line-height:1.45;color:rgba(237,235,255,.78)}
