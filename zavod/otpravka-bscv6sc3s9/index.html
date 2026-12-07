@@ -217,9 +217,10 @@ const chans = l => l.apply ? [l.tg ? 'tg' : 'wa', 'ig', 'hh'] : l.video ? ['wa',
 const VID = {};  // файл качается при открытии строки: iOS даёт поделиться только сразу после нажатия
 const loadVid = l => { if (l.video && !VID[l.id]) VID[l.id] = fetch(l.video).then(r => r.blob()).then(b => { VID[l.id] = new File([b], l.id + '.mp4', { type: 'video/mp4' }); }); };
 const SIGN = '\n\nЕлжан';
+const sign = l => l.lang === 'en' ? '\n\nElzhan' : SIGN;  // англоязычному лиду подпись латиницей
 const STORE = 'zavod-otpravka-opened';
-const TABS = { pod: 'Казахстан подкасты', ru: 'Россия и СНГ', gs: 'Гости', mk: 'Маркетологи', uc: 'Учителя', ps: 'Студии', ml: 'Мультики', ms: 'Моушн', kf: 'Фильм про бренд', ff: 'Фильм из кадров', ns: 'Поверх субтитров', kl: 'Клиники', md: 'Демо маркетологам', vm: 'Вакансии монтажёра', ny: 'Новый год' };  // префикс id → вкладка; без префикса — демо /zavod-sales
-const tabOf = l => { const p = l.id.split('-')[0]; if (p === 'ms' && /фильм про бренд/.test(l.clip || '')) return 'kf'; return p !== l.id && TABS[p] ? p : l.market === 'cis' ? 'ru' : 'pod'; };  // /zavod-sales: market cis — русскоязычные подкасты России и СНГ, отдельно от казахстанских; ms-строка с «фильм про бренд» в clip (так велит motion-sales/WORKER.md) — вкладка «Фильм про бренд», id не меняется, отметки отправки целы
+const TABS = { pod: 'Казахстан подкасты', ru: 'Россия и СНГ', gs: 'Гости', mk: 'Маркетологи', uc: 'Учителя', ps: 'Студии', ml: 'Мультики', ms: 'Моушн', kf: 'Фильм про бренд', ff: 'Фильм из кадров', ns: 'Поверх субтитров', en: 'Зарубеж (EN)', kl: 'Клиники', md: 'Демо маркетологам', vm: 'Вакансии монтажёра', ny: 'Новый год' };  // префикс id → вкладка; без префикса — демо /zavod-sales
+const tabOf = l => { const p = l.id.split('-')[0]; if (p === 'ms' && /фильм про бренд/.test(l.clip || '')) return 'kf'; return p !== l.id && TABS[p] ? p : l.market === 'cis' ? 'ru' : l.market === 'en' ? 'en' : 'pod'; };  // market en — англоязычные подкасты, тест 08.12  // /zavod-sales: market cis — русскоязычные подкасты России и СНГ, отдельно от казахстанских; ms-строка с «фильм про бренд» в clip (так велит motion-sales/WORKER.md) — вкладка «Фильм про бренд», id не меняется, отметки отправки целы
 
 const app = document.getElementById('app');
 const rowsEl = document.getElementById('rows');
@@ -247,7 +248,7 @@ const push = (k, m) => sb('', { method: 'POST', body: JSON.stringify({ lead_id: 
 const unpush = k => sb('?lead_id=eq.' + encodeURIComponent(k), { method: 'DELETE' }).catch(() => {});
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const body = l => l.text.replace('{reel}', l.reel) + SIGN;
+const body = l => l.text.replace('{reel}', l.reel) + sign(l);
 const initials = n => n.replace(/[«»"]/g, '').split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase();
 
 function day(iso, long) {
@@ -349,7 +350,7 @@ function renderList(current) {
 
 function renderThread(l) {
   if (!l) { threadEl.innerHTML = '<div class="empty" style="margin:auto">Выбери демо слева.</div>'; return; }
-  const lang = { ru: 'рус.', kk: 'каз.' }[l.lang] || '';
+  const lang = { ru: 'рус.', kk: 'каз.', en: 'англ.' }[l.lang] || '';
   const text = esc(l.text).replace('{reel}', l.reel ? `<a href="${esc(l.reel)}" target="_blank" rel="noopener">${esc(l.reel)}</a>` : '<i>ссылка появится после публикации</i>');
   threadEl.innerHTML = `
     <header class="th-head">
@@ -366,7 +367,7 @@ function renderThread(l) {
         <span class="play">${ICON.play}</span>
         <span class="card-foot"><b>${l.video ? 'Видео для отправки файлом' : !l.reel ? 'Рилс ещё не выложен' : /instagram\.com/.test(l.reel) ? 'Рилс в портфолио' : 'Демо-страница'}</b><span>${esc(l.video ? 'нажми «Видео», потом WhatsApp' : l.reel ? new URL(l.reel).hostname : 'instagram.com')}</span></span>
       </a>
-      <div class="bubble">${text}${esc(SIGN)}</div>
+      <div class="bubble">${text}${esc(sign(l))}</div>
       <p class="receipt" id="receipt">${esc(receiptText(l) || 'Не отправлено')}</p>
       <button class="mark" type="button" ${opened[ok(l)] ? `data-undo-id="${esc(l.id)}">Вернуть в неотправленные` : `data-drop-id="${esc(l.id)}">Не отправлю`}</button>
     </div>
