@@ -7,6 +7,27 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-karpachev",
+  "date": "2026-11-30",
+  "lang": "ru",
+  "name": "Егор Карпачев",
+  "sub": "гость подкаста «Пост как тост» (Тамара Акубардия) · стоматолог-ортопед, основатель агентства стажировок MTD Global, 7 223 в Instagram",
+  "avatar": "",
+  "poster": "img/zs-gs-karpachev.jpg",
+  "reel": "https://www.instagram.com/reel/Dgo_QyBsA8f/",
+  "clip": "Кейсы вместо стажа: Петербург и Москва · с 31:33 · 43 с",
+  "episode": "https://www.youtube.com/watch?v=KfbHfoIG3fs",
+  "wa": "",
+  "email": "mtd.global.info@gmail.com",
+  "ig": "dr.yegor",
+  "src": "Выпуск https://www.youtube.com/watch?v=KfbHfoIG3fs (19.11.2026, канал «Тамара Акубардия PRO Продажи для Врачей»): в описании «📸 Instagram: https://www.instagram.com/dr.yegor/» и «📲 Telegram: https://t.me/dr_yegor». Graph API business_discovery 06.12: dr.yegor — «Стоматолог Москва | Медицинские стажировки», 7 223 подписчика, 107 публикаций, последняя 12.10.2026, био «Dr Egor Karpachev • cases @dr.karpachev • founder mtd.global», сайт https://t.me/mtd_global. Email mtd.global.info@gmail.com — био Instagram mtd.global (Graph API 06.12: «Founded by Dr. Yegor 📩 mtd.global.info@gmail.com»). WhatsApp не найден (описание выпуска, https://mtd-global.ru: только https://t.me/mtd_global).",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-11-30_zavod/П1/). Email — общий ящик агентства MTD Global, не личный. Филлеры машиной НЕ ПРОВЕРЕНО. «Да, давай» (28.4–29.0 с) — две из трёх расшифровок, послушать. tailmouth не запустился (ошибка Vision), хвост проверен глазами; гейт hold красный на открытии 0.2–4.1 (три объекта стоят без крупного движения). Шоу называется «Пост как тост», ведущая в выпуске говорит «давайте выпьем» (9:17) — в клип и в кадр не попало.",
+  "subject": "Клип с вами из подкаста «Пост как тост»",
+  "text": "Егор, здравствуйте. Посмотрел ваш выпуск «Пост как тост» у Тамары Акубардии и собрал клип: в Петербурге смотрели на стаж, а в Москве на кейсы. С 31:33, 43 секунды. Слова ваши, я ничего не дописывал.\n\nКлип: {reel}\n\nСделать из этого выпуска ещё пару клипов с вами? Бесплатно.",
+  "market": "cis",
+  "tg": "dr_yegor"
+},
+{
   "id": "zs-gs-chernetskaya",
   "date": "2026-11-30",
   "lang": "ru",
