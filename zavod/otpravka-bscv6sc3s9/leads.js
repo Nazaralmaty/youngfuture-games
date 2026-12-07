@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-epifanov",
+  "date": "2026-11-30",
+  "lang": "ru",
+  "name": "Антон Епифанов",
+  "sub": "невролог, гость подкаста «Состояние» Ивана Самохина · YouTube о спине 1,3 млн, 184 тыс. в Instagram, онлайн-школа epifanov.online и клиники epifanov.clinic (в том числе Алматы)",
+  "avatar": "",
+  "poster": "img/zs-gs-epifanov.jpg",
+  "reel": "https://www.instagram.com/reel/DgpDLdkMdM4/",
+  "clip": "Опасный скачок нагрузки: женщина в 59 пошла курьером, 4 200 → 13–18 тыс. шагов, травма · с 35:10 · 47 с",
+  "episode": "https://www.youtube.com/watch?v=wJE9xuDsOms",
+  "wa": "79379903105",
+  "email": "epifanovonline@yandex.ru",
+  "ig": "doktorepifanov",
+  "src": "Выпуск https://www.youtube.com/watch?v=wJE9xuDsOms (канал «Состояние — Иван Самохин», 06.11.2026, глава 35:05 «Опасный скачок нагрузки»); в описании его контакты: instagram.com/doktorepifanov, vk.com/drepifanov, youtube @doktorepifanov. Graph API business_discovery doktorepifanov (06.12): «Епифанов Антон, НЕВРОЛОГ», 184 514 подписчиков, 1036 публикаций, последняя 04.12, био «YouTube о спине 1,3М / Лечим грыжу… / Обучаю @epifanov.online / Клиники @epifanov.clinic МСК, СПб, Смр, Грозный, Алматы». WhatsApp 79379903105 — виджет на https://epifanov.online («Пишу вам с сайта Epifanov.online»); email epifanovonline@yandex.ru — подвал https://epifanov.online.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-11-30_zavod/П1/). WhatsApp и email — линия онлайн-школы, не личные; лично — только Instagram doktorepifanov. Вопрос 4.3–9.5 с задаёт ведущий Иван Самохин, в кадре в это время мир без лица. В субтитрах «опорно-двигательным», он говорит «саппорт-двигательным» (оговорка). Гейты мастера 3: frame (legible.soft 4.8–5.5 с) красный, tailmouth не проверен машиной (Vision падает), хвост смотрел глазами. Филлеры по швам проверены p1check, на слух не проверены.",
+  "subject": "Клип с вами из подкаста «Состояние»",
+  "text": "Антон, здравствуйте. Посмотрел ваш выпуск у Ивана Самохина про ходьбу и собрал клип с вами: женщина в 59 пошла курьером и прибавила 400 % нагрузки. С 35:10, 47 секунд. Слова ваши, я ничего не дописывал.\n\nКлип: {reel}\n\nСделать из этого выпуска ещё пару клипов с вами? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-karpachev",
   "date": "2026-11-30",
   "lang": "ru",
