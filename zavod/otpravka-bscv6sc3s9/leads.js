@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-baskinwealth",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Barry Schwartz",
+  "sub": "host of the Long Term Investing Podcast · President and CIO of Baskin Wealth Management, Toronto (CFA, MBA); channel 4.6K subscribers",
+  "avatar": "",
+  "poster": "img/zs-zs-baskinwealth.jpg",
+  "reel": "https://www.instagram.com/reel/DgsSdRAAAtZ/",
+  "clip": "«Netflix from $130 to $67 over the Warner Brothers bid» · from 07:39 · 31 s",
+  "episode": "https://baskinwealth.com",
+  "wa": "",
+  "email": "info@baskinwealth.com",
+  "ig": "",
+  "src": "Email info@baskinwealth.com — the episode description https://www.youtube.com/watch?v=0M0ksVzu7Ec («info@baskinwealth.com») and the mailto on https://baskinwealth.com/contact/ ; the firm's general inbox, not Barry's own. Barry Schwartz, CFA, MBA, President & Chief Investment Officer — https://baskinwealth.com/about-us/our-people/ . He hosts the show and introduces himself on camera at 00:47 («I'm Barry Schwartz here with Ernest Wong»). No Instagram or WhatsApp found.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Мастер отгружен как SHIP: гейт endface красный на последних 0,5 с (лицо в овале сертификата не находится детектором в 4 из 15 кадров хвоста), tailmouth — сбой Vision на всех трёх мастерах, машиной не проверен. Цифры — его собственные с оговоркой «I think»: $130, $67, $70-plus billion. В клипе убрана фраза «going to blow its brains out». Письмо уходит на общий ящик фирмы, не лично Барри. Тизер 07:46 стоит перед 07:39.",
+  "subject": "A clip from your episode «Great Companies, Falling Stocks»",
+  "text": "Hi Barry, I watched «Great Companies, Falling Stocks» and cut a clip from it: Netflix going from about $130 to $67 over the Warner Brothers bid, while the fundamentals have never been better. From 07:39, 31 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-retireright",
   "date": "2026-12-08",
   "lang": "en",
