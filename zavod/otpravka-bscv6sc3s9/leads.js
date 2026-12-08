@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-meaningfulmoney",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Pete Matthew",
+  "sub": "host of the Meaningful Money Podcast (UK, with Roger Weeks) · owner of the Jacksons (regulated financial advice), Meaningful Academy (paid courses) and Meaningful Coaching · author of «The Meaningful Money Retirement Guide»",
+  "avatar": "",
+  "poster": "img/zs-zs-meaningfulmoney.jpg",
+  "reel": "https://www.instagram.com/reel/DgseX8eAr-g/",
+  "clip": "person A: proud DIY investor, 59, three pensions and no plan for which pot to draw from first · from 03:48 · 40 s",
+  "episode": "https://meaningfulmoney.tv",
+  "wa": "",
+  "email": "hello@meaningfulmoney.tv",
+  "ig": "",
+  "src": "email hello@meaningfulmoney.tv — episode description https://www.youtube.com/watch?v=hZDyD47N1Kg («Keep them coming at hello@meaningfulmoney.tv with the subject line \"Podcast Question\"»), the show's inbox, Pete answers listener mail from it on air; second inbox info@jacksonswealth.com — https://www.meaningfulmoney.tv/contact (curl 08.12). Instagram meaningfulmoney.tv — linked in the same description; Graph business_discovery 08.12: «Meaningful Money», 5 611 followers, 2 046 posts, last 04.12 (the show's account, not Pete's own). Pete names his three businesses at 02:00–02:27 of the episode (Meaningful Academy, Meaningful Coaching, the Jacksons); paid courses Build Wealth / Retirement Planning with a promo code in the description and at 34:46–35:17. Episode «The Spectrum of Financial Confidence», 25.11.2026, 42:49, channel Meaningful Money Podcast 4 240 subscribers (yt-dlp 08.12); main channel @MeaningfulMoney 150K.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Почта — общий ящик шоу hello@ (Пит отвечает слушателям в эфире), не личная; Instagram — аккаунт шоу, не Пита. Филлеры и вдохи машиной НЕ ПРОВЕРЕНЫ. «You know» в 9.96 с остался: стоит на склейке, но тишины перед «they're» нет (провал 0.04 с), чисто не вырезается. Слова: whisper ×2 + YouTube en сверены; «pot» — обе машины пишут «port», написано «pot» (pension pot); «They've got» и «it'll» — по медленному прочтению whisper. Портрет в последнем кадре — стоп-кадр его же выпуска (15 с ролика). Основной канал @MeaningfulMoney 150K выкладывает Shorts, поэтому угол «точнее», а не «у вас нет». Монтаж: 3 мастера из 3, ревью FIX применён; красные гейты отгружены как есть — zoomsmooth 18.90 с (лицевой бит, наклон головы к камере), hold 10.5–13.9 и 39.2–43.9, master (вдох 9.42 и две протяжные гласные без вердикта).",
+  "subject": "A clip from your episode «The Spectrum of Financial Confidence»",
+  "text": "Hi Pete, I watched «The Spectrum of Financial Confidence» and cut a clip from it: person A with three pensions and no plan for which pot to draw from first. From 03:48, 40 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-baskinwealth",
   "date": "2026-12-08",
   "lang": "en",
