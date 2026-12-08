@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-retireright",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Glen James",
+  "sub": "creator and host of Retire Right (Australian retirement-money show, 8.2K on YouTube) and the money money money podcast · former financial adviser, author of «12 Months to Retire Right» · show partner Tallowwood Wealth Advice",
+  "avatar": "",
+  "poster": "img/zs-zs-retireright.jpg",
+  "reel": "https://www.instagram.com/reel/DgsQsyuMe-S/",
+  "clip": "Glen reads Miki's letter: a $500 Canberra haircut, rates and 120K a year against the ASFA figures; his answer: «I get a buzz cut» · from 22:20 · 49 s",
+  "episode": "https://retireright.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "glenny.james",
+  "src": "Instagram glenny.james — Graph business_discovery 08.12: «Glen James», 7 528 followers, 1 352 posts, last 16.11, bio «podcaster & creator @moneypodcast.aus»; linked from the bio of moneypodcast.aus («👀 @glenny.james»), itself linked from https://moneypodcast.com.au (Graph 08.12: «Glen James», 83 059 followers, «I created and host the 'money money money' podcast»). No email: https://moneypodcast.com.au/contact, https://retireright.com.au/contact, https://www.tallowwoodwealth.com.au — forms only (curl 08.12). Host, former adviser, author: 01:33 of https://www.youtube.com/watch?v=AaZ9FUyrecM; episode 02.12.2026, 43:53, chapter 22:12 «how much you need to retire: the ASFA numbers…», description: show partner Tallowwood Wealth Advice, «Glen James has a financial interest». Show Instagram retireright.aus: 3 081 followers, 7 posts (Graph 08.12).",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Контакт — только Instagram: личный glenny.james (из био moneypodcast.aus), почты нет — на сайтах только формы; запасная дверь moneypodcast.aus (83 тыс., вероятно ведёт команда). 22:29–23:19 в выпуске на экране карточка письма «Miki says», Glen читает за кадром — эти 30 с идут мирами без лица; лицо — 0–8 с и 38–48 с (порог лица в спеке снижен до 0.28 с объяснением). Имя слушательницы произносится «Mickey», на карточке шоу «Miki» — в субтитрах Miki. Субтитры: whisper + YouTube en сверены по словам; «dot dot dot» Glen читает вслух. Филлеры и вдохи машиной НЕ ПРОВЕРЕНЫ; wordtime НЕ ПРОВЕРЕНО. Цифры на экране только сказанные ($500, 10K, 5%, 120K, 63, 55); цену ASFA за стрижку он не называет — на ярлыке ASFA только «$».",
+  "subject": "A clip from your episode «How much do you need to retire»",
+  "text": "Hi Glen, I watched «How much do you need to retire» and cut a clip from it: Miki's $500 haircut against your buzz cut. From 22:20, 49 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-propertyscout",
   "date": "2026-12-08",
   "lang": "en",
