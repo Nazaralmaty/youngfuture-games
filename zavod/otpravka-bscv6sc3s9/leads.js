@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-supremedental",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Supreme Dental Podcast (Frank Navarro)",
+  "sub": "co-owner of Supreme Dental Clinic (Los Algodones, Mexico) and host of the Supreme Dental Podcast, 9.26K YouTube subscribers; clinic Instagram 51K",
+  "avatar": "",
+  "poster": "img/zs-zs-supremedental.jpg",
+  "reel": "https://www.instagram.com/reel/DgtDyous_j1/",
+  "clip": "Bait and switch: the $9,999 car that is «sold», and a $1,200 implant quote vs the entire cost · from 55:24 · 51 s",
+  "episode": "https://www.supremedentalmx.com",
+  "wa": "",
+  "email": "supremedental@hotmail.com",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=6AIXBvzlVwc («The Hidden Cost of Cheap Dental Work in Mexico | Supreme Dental Podcast.», 09.09.2026, 69:16, chapter «Bait & Switch and False Advertising»). Frank = host and owner: «My wife and I are the owners of Supreme Dental Clinic» (01:52), Apple Podcasts «Frank Navarro's Supreme Dental Podcast Studio» https://podcasts.apple.com/us/podcast/id1741841183, clinic reel https://www.instagram.com/reel/DgP-BvKMiMw/. Email supremedental@hotmail.com (and supremecosmetic@hotmail.com): episode description «Book an appointment at». supremedentalmx@gmail.com: https://www.instagram.com/reel/DfiDtr9pPic/. Instagram supremedentalclinic: episode description and https://www.supremedentalmx.com. Phones 877 402 1860, 844 793 1880 (description), +1 (928) 503-0853 (Instagram caption). WhatsApp not found.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). supremedental@hotmail.com — ящик записи клиники, не личный адрес Фрэнка (личного email и Instagram не нашёл). Клип из двух мест выпуска: Фрэнк 55:24–55:40 и Эрнесто 58:12–58:45 (реплики про сёрфера между ними вырезаны). На 32.1 с в исходнике смена камеры на 0.17 с раньше конца слова «you?»: 5 кадров чужого плана заменены стоп-кадром Эрнесто (p1check по-прежнему видит склейку источника у края 212.67). На 18.3–19.9 с монтаж выпуска показывает слушающего Эрнесто, пока говорит Фрэнк: окно с лицом там убрано, вместо него прожектор над стоянкой. Реплику «But I have this now. But I got this one» Фрэнк произносит за продавца — голос не сверял ушами. tailmouth не проверен (ошибка инструмента Vision на всех трёх мастерах), хвост 51.1–54.3 — Эрнесто слушает, рот почти закрыт, в последние 0.6 с чуть приоткрыт, проверено глазом. Модель филлеров не запускалась (НЕ ПРОВЕРЕНО). Машины, бирка с ценой и импланты — иллюстрации их слов; цены только сказанные ($9,999, $25,000, $1,200), других цифр нет. Гейт hold красный на последнем мастере: телефон «calling» стоит 3.7 с (37.6–41.3), внутри меняются только кольца, пунктир и винт; бюджет мастеров исчерпан, не переделывал.",
+  "subject": "A clip from your episode «The Hidden Cost of Cheap Dental Work»",
+  "text": "Hi Frank, I watched «The Hidden Cost of Cheap Dental Work in Mexico» and cut a clip from it: your bait-and-switch car story and Ernesto's $1,200 implant quote. From 55:24, 51 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-meaningfulmoney",
   "date": "2026-12-08",
   "lang": "en",
