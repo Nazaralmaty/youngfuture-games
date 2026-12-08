@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-solofounders",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Solo Founders (Julian Weisser)",
+  "sub": "host and founder of Solo Founders (San Francisco): weekly studio show, 16.9K YouTube subscribers, and a three-month program for solo founders with a $100K investment",
+  "avatar": "",
+  "poster": "img/zs-zs-solofounders.jpg",
+  "reel": "https://www.instagram.com/reel/DgsBn1Kg9SY/",
+  "clip": "Yahia Bakour on the $1,000 tier he added just for fun · from 16:13 · 37 s",
+  "episode": "https://solofounders.com",
+  "wa": "",
+  "email": "team@solofounders.com",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=Lknozk2Rk7o (title, chapter 15:34 «The $1,000 plan he added just for fun», channel Solo Founders 16.9K, Julian on camera 15:50–16:03). Email team@solofounders.com: footer mailto on https://solofounders.com and https://solofounders.com/program. Instagram @solofounding and X https://x.com/solofounders: links on https://solofounders.com. Program «$100K investment», «1:1s with Julian»: https://solofounders.com/program. WhatsApp not found.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Адрес team@ — командный адрес шоу, не личный Джулиана. В клипе говорит гость Яхья Бакур, Джулиан только задаёт вопрос до клипа. Гейт master красный: 3 шва по карте слов whisper (14.52, 18.48, 30.90), огибающая показывает ≥0.14 с тишины на каждом — послушать. tailmouth не проверен (ошибка инструмента Vision), хвост 34.6–37.6 — Яхья слушает (кадр 18:11 эпизода), проверено глазом. Спорные слова: «$1,000» без «a», «this CEO», «tier» в конце — по YouTube и whisper. Филлеры машиной до конца не проверены. Схема страницы цен нарисована, не скрин его сайта.",
+  "subject": "A clip from your episode with Yahia Bakour",
+  "text": "Hi Julian, I watched «Side Project to $9M Raised, No Co-Founder» and cut a clip from it: Yahia on the $1,000 tier he added just for fun. From 16:13, 37 seconds, his words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ff-basqa_nurlan",
   "date": "2026-12-08",
   "lang": "ru",
