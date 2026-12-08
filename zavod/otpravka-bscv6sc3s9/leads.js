@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-rethinkinvesting",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Scott O'Neill",
+  "sub": "Founder and CEO of Rethink Group, co-founder of Rethink Investing (commercial property buyers agency, AUS & NZ) · guest on the channel's show Inside Commercial Property · 52.7K on Instagram",
+  "avatar": "",
+  "poster": "img/zs-zs-rethinkinvesting.jpg",
+  "reel": "https://www.instagram.com/reel/DgsLsI9MsMx/",
+  "clip": "Why he watches his rent roll, not the RBA: 65 tenants, a couple of weak ones, a factory on a five-year lease · from 8:40 · 40 s",
+  "episode": "https://www.rethinkinvesting.com.au",
+  "wa": "",
+  "email": "info@rethinkinvesting.com.au",
+  "ig": "scott_oneill_",
+  "src": "Episode https://www.youtube.com/watch?v=vVQ_GTe-4ZY (uploaded 2026-11-12, 59:59, channel Rethink Investing, 14.8K subscribers, chapter «Why Tenants Matter More Than the RBA», yt-dlp info.json 2026-12-08); description: «Founder and CEO of Rethink Group, co-founder of Rethink Investing» and «Follow Scott O'Neill: https://www.instagram.com/scott_oneill_/». Email info@rethinkinvesting.com.au: https://www.rethinkinvesting.com.au/ (curl 2026-12-08) and said by Scott in the episode at 11:56. Instagram scott_oneill_: Graph API business_discovery 2026-12-08, 52,674 followers, last post 2026-12-06, bio «CEO Rethink Group | 6,750+ deals | $7B+». Brand (Poppins, #081f2f / #d6c9ad / #668ba8): https://www.rethinkinvesting.com.au (brand_scan 2026-12-08).",
+  "check": "Мастер №3 из 3, правки Opus-ревью применены. Гейты 41/42: КРАСНЫЙ hold 13.7–16.7 с (сетка из 65 плиток стоит 3.0 с; на мастере №2 этот отрезок был зелёным, четвёртого мастера по бюджету нет). П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Филлеры по qa/master.py 0, на слух не проверено; wordtime не проверен (рилс на съёмке), липсинк не мерили. «like they've…» — его оборванная фраза перед «and they've been around», вырезать нельзя (0.09 с тишины). «Colorbond» — бренд заборов, YouTube пишет «color bond». Scott — гость шоу Inside Commercial Property (ведущий David Hamilton), но канал — его компании Rethink Investing. Email info@rethinkinvesting.com.au — общий адрес компании (он сам называет его в выпуске), личного нет; WhatsApp нет. У компании в Instagram 1 587 публикаций — монтажёр есть, Shorts канала слабые (15 за три месяца). Ставка ЦБ в ролике — только сравнение, кредитов в кадре нет.",
+  "subject": "A clip from your episode «When Interest Rates Rise»",
+  "text": "Hi Scott, I watched «When Interest Rates Rise, Smart Investors Buy Property» and cut a clip from it: why you watch your rent roll, not the RBA, and what a safe tenant looks like. From 8:40, 40 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-wisemoney",
   "date": "2026-12-08",
   "lang": "en",
