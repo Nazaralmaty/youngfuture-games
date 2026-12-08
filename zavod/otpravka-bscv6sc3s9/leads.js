@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-nicksakha",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Nick Sakha",
+  "sub": "host of the Nicholas Sakha YouTube channel (17.5K) · owner of Sakha Agencies, a P&C insurance agency in Las Vegas and Milwaukee («0 to 25 Million in 7 Years»), sells a creator program to agents (Insurance Creators), 38.9K on Instagram",
+  "avatar": "",
+  "poster": "img/zs-zs-nicksakha.jpg",
+  "reel": "https://www.instagram.com/reel/DgtFiAUM1K_/",
+  "clip": "Guest Jessica Lyng puts her brand at every step of a stranger's day: newsfeed in the morning, billboard on the drive, postcard in the mailbox, «I'm gonna smother them»; Nick: consistency breaks through · from 17:02 (plus Nick's line at 2:42) · 22 s",
+  "episode": "https://www.nicksakha.com",
+  "wa": "",
+  "email": "Nicholas.sakha@gmail.com",
+  "ig": "nicksakha",
+  "src": "Episode https://www.youtube.com/watch?v=USrss97gxBE («How Her Branding Gets 500+ Insurance Sales a Month Without Paid Leads | Jessica Lyng», uploaded 2026-11-30, 31:07, channel Nicholas Sakha, 17,500 subscribers, original track en-US; yt-dlp info.json 2026-12-08). Email Nicholas.sakha@gmail.com: https://insurancecreators.com/privacy-policy («You can contact us By email: Nicholas.sakha@gmail.com», curl 2026-12-08); agency address contact@sakhaagencies.com on https://sakhaagencies.com (backup). Instagram nicksakha: link in the episode description and on https://www.nicksakha.com; Graph API business_discovery 2026-12-08, «Nicholas Sakha | Insurance», 38,850 followers, last post 2026-12-06, bio «Building a 100M Insurance Agency @sakhaagencies». Paid offers: https://www.nicksakha.com/offers/nbJXHYGL/checkout (episode description), https://insurancecreators.com/instantcontent. Brand (#021c40 / #c19752, Oswald, Montserrat): https://www.nicksakha.com (brand_scan 2026-12-08).",
+  "check": "Мастер №3 (последний из трёх), правки Opus-ревью применены (плашка SEEN снята с головы Ника, открытка из почтового ящика стала склейкой в финальную сцену, в ленте телефона настоящие картинки). Гейты 38/38 зелёные, wordtime по TTS не проверен (рилс на съёмке); в preflight сняты MATERIAL, MUSIC и SCALE на лице Ника 17.1–21.2 с причиной. П1: Елжан не слушал, mp3 в П1/. Паразиты на слух не проверены: у Ника два «like», тихое «Yeah» Джессики за кадром и «Right.» после «opportunity» остались — тишины ≥ 0.10 с для шва нет. Клип собран из двух мест выпуска: реплика Ника 2:42–2:46 вставлена перед 17:02–17:39. Говорит в основном гостья Jessica Lyng, Ник — две реплики; письмо ему как хозяину шоу. Гостья в топе без рукавов: её лицо только узким кадром внутри объектов, плечи за краем, ленту смотрели. Email Nicholas.sakha@gmail.com взят со страницы privacy-policy его сайта Insurance Creators — что он читает этот ящик, не проверено; WhatsApp нет. Липсинк не мерили.",
+  "subject": "A clip from your episode with Jessica Lyng",
+  "text": "Hi Nick, I watched «How Her Branding Gets 500+ Insurance Sales a Month Without Paid Leads» and cut a clip from it: Jessica on showing up in a stranger's whole day, from the newsfeed to the mailbox. From 17:02, 22 seconds, only your and Jessica's words.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-supremedental",
   "date": "2026-12-08",
   "lang": "en",
