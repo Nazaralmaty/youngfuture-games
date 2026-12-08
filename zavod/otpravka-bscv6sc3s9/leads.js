@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-wealthofadvice",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Wealth of Advice (Matthew Sinclair)",
+  "sub": "Director & Chartered Financial Planner at Wealth of Advice (Durham, FCA-regulated), co-host of the weekly Retire Well podcast, 8.35K YouTube subscribers",
+  "avatar": "",
+  "poster": "img/zs-zs-wealthofadvice.jpg",
+  "reel": "https://www.instagram.com/reel/DgsFAq2MSna/",
+  "clip": "A client who wanted a watch and the son who told him to buy it · from 34:20 · 36 s",
+  "episode": "https://www.wealthofadvice.co.uk",
+  "wa": "",
+  "email": "retirewell@wealthofadvice.co.uk",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=15qA_45H-S0 (title, 24.11.2026, 38:28, chapter 30:02 «Inheritance Tax Planning», channel Wealth of Advice 8.35K; Matthew named by the lower third at 0:06, the clip is his close-up). Email retirewell@wealthofadvice.co.uk: episode description «Email us». Firm inbox enquiries@wealthofadvice.co.uk and phone 0191 384 1008: https://www.wealthofadvice.co.uk/ and the description. Title «Director & Chartered Financial Planner»: https://www.retirewellpodcast.co.uk/about and https://www.wealthofadvice.co.uk/about-us/meet-the-team/. LinkedIn linkedin.com/in/matthewapsinclair: https://www.retirewellpodcast.co.uk/. Instagram and WhatsApp not found.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). retirewell@ — общий ящик подкаста, не личный адрес Мэтью (личного не нашёл; есть LinkedIn). Гейт master красный: 4 «неясных участка» (UNCLEAR, модель филлеров не запускалась) — около 5.7 с («my | son»), 12.5 с («watch. | Straight»), 25.6 с и ещё один; послушать. Гейт zoomsmooth красный на 20.3 с (наезд 9 % за 0.17 с: он наклоняется вперёд, а камера отъезжает) — посмотреть это место. tailmouth не проверен (ошибка инструмента Vision), хвост 35.9–38.9 — Мэтью слушает Джо, рот закрыт, проверено глазом. В звуке осталась запинка «In, in a second meeting» (в субтитрах «In a») и самоисправление «this is your, this is one of…» — тишины для чистого шва нет. «your beneficiary» — по whisper ×3, YouTube пишет «a beneficiary». Портфели «годы работы», бирка «£££» и счётчик лет — иллюстрации, не его цифры. Последние 4 с клипа шоу показывает сплит-экран — в ролике его плитка.",
+  "subject": "A clip from your episode «Why These Popular Retirement Rules»",
+  "text": "Hi Matthew, I watched «97: Why These Popular Retirement Rules Could Cost You» and cut a clip from it: the client who wanted a watch and the son who told him to buy it. From 34:20, 36 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-fmidr",
   "date": "2026-12-08",
   "lang": "en",
