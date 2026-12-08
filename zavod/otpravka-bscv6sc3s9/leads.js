@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-jamessinclair",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "James Sinclair",
+  "sub": "host of James Sinclair's Podcast · founder and CEO of The Partyman Group («a £50 million business» in the episode description), 60K on Instagram",
+  "avatar": "",
+  "poster": "img/zs-zs-jamessinclair.jpg",
+  "reel": "https://www.instagram.com/reel/DgrrfD5sYT_/",
+  "clip": "Aston Martin: 1.26 billion in sales, a 364 million loss · «Never confuse a great brand with a great business» · from 15:30 · 49 s",
+  "episode": "https://jamessinclair.net",
+  "wa": "",
+  "email": "hello@jamessinclair.net",
+  "ig": "jamessinclairentrepreneur",
+  "src": "Episode https://www.youtube.com/watch?v=VkVa_3iIiMo (uploaded 2026-12-06, 45:43, channel James Sinclair's Podcast, 11.8K subscribers, yt-dlp info.json 2026-12-08); the description names him founder and CEO of The Partyman Group and links his Instagram. Email hello@jamessinclair.net: footer of https://www.jamessinclair.net/the-letter («James Sinclair Enterprises Ltd · Privacy policy · hello@jamessinclair.net»); https://jamessinclair.net/contact has only a form. Instagram jamessinclairentrepreneur: Graph API business_discovery 2026-12-08, name «James Sinclair», 60,335 followers, bio «Running a £55m business». Courses https://courses.jamessinclair.net/ .",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Мастер №3 из 3 сдан с красным гейтом hold: картинка стоит дольше 3 с на 9.4–13.0 и 14.8–18.0 (столб монет 1.26 млрд и счёт 370 млн), четвёртого мастера по бюджету нет. Email — общий адрес его компании (hello@), не личный; WhatsApp не найден. Фрагмент — его сольная рубрика «story time», гостя в кадре нет. Валюту он в этом куске не называет, в субтитрах и письме цифры без знака. Оговорка «imagining… imaginable» оставлена (шов там короче 0.10 с). Субтитры сверху над головой: подбородок у него лежит на микрофоне. Синхрон губ не мерен. Филлеры машиной не проверены. Instagram у него уже 4–5 Reels в неделю (9–185 лайков), Shorts на канале подкаста 0.",
+  "subject": "A clip from your episode «£85k/Month Construction Business»",
+  "text": "Hi James, I watched «£85k/Month Specialist Construction Business Needs MORE Leads» and cut a clip from it: your Aston Martin story, 1.26 billion in sales and still a 364 million loss before tax. From 15:30, 49 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-movesmartly",
   "date": "2026-12-08",
   "lang": "en",
