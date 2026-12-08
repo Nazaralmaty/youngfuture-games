@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-wisemoney",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "The Wise Money Show (Josh Gregory)",
+  "sub": "CFP®, owner at Korhorn Financial Group (Granger, Indiana), co-host of The Wise Money Show, season 12, 63.9K YouTube subscribers",
+  "avatar": "",
+  "poster": "img/zs-zs-wisemoney.jpg",
+  "reel": "https://www.instagram.com/reel/DgsJ8dPMMvE/",
+  "clip": "The crossover point: when expenses overtake retirement income, and what a pension changes · from 28:40 · 55 s",
+  "episode": "https://www.korhorn.com",
+  "wa": "",
+  "email": "info@korhorn.com",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=TWRL9eEn0YA («What a Pension Actually Does to Your Retirement Plan», S12 E14, 21.11.2026, 48:08, channel 63.9K). Josh = matched to his headshot https://www.korhorn.com/wp-content/uploads/2023/09/Joshua-Gregory.png; title «CERTIFIED FINANCIAL PLANNER™ / Owner»: https://www.korhorn.com/team. Email info@korhorn.com: https://www.korhorn.com/contact-korhorn-financial-advisors/ (linked from the episode description). Instagram thewisemoneyshow: episode description (Graph API 08.12: 192 followers, last post 29.07.2026). Phone 574-247-5898: episode description. WhatsApp not found.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). info@korhorn.com — общий ящик фирмы, не личный адрес Джоша (личного email и Instagram не нашёл; Instagram шоу thewisemoneyshow заброшен с 29.07). Гейт zoomsmooth красный на мастере #3: 9.80 с отъезд 10 % за 0.53 с и 10.33 с наезд 23 % за 1.07 с (доска с графиком подъезжает на «a crossover») — посмотреть это место; бюджет 3 мастеров исчерпан. tailmouth не проверен (ошибка инструмента Vision), хвост 55.2–58.3 — Джош слушает, рот закрыт, проверено глазом. 2 «неясных участка» на 29.84 («And») и 39.22 («income?») — по транскрипту речь, ушами не слушал; вдох на 20.0 с приглушён. Модель филлеров не запускалась (НЕ ПРОВЕРЕНО). Банка-копилка, черепаха и заяц — иллюстрации его слов, не его цифры. Ролик 58 с — длиннее нормы 28–50 с.",
+  "subject": "A clip from your episode «What a Pension Actually Does»",
+  "text": "Hi Josh, I watched «What a Pension Actually Does to Your Retirement Plan» and cut a clip from it: the crossover point Kevin once sketched for you on a whiteboard. From 28:40, 55 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-wealthofadvice",
   "date": "2026-12-08",
   "lang": "en",
