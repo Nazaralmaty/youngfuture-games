@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-propertyscout",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Australian Property Scout (Sam Gordon)",
+  "sub": "Founder of Australian Property Scout, a buyers agency (Strategic Investor of the Year 2020, Buyers Agent of the Year 2024, 725 verified reviews), host of the Scouting Australia podcast, 6.3K YouTube subscribers",
+  "avatar": "",
+  "poster": "img/zs-zs-propertyscout.jpg",
+  "reel": "https://www.instagram.com/reel/DgsO-jMswC-/",
+  "clip": "11 properties in COVID, 100,000 homes a year short, then a rental boom · from 05:56 · 35 s",
+  "episode": "https://australianpropertyscout.com.au",
+  "wa": "",
+  "email": "apsteam@australianpropertyscout.com.au",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=-MkSy_SnGV0 («Strong Mindset in Tough Times can Build Serious Wealth - with Sam Gordon and Todd Sloan», 15.11.2026, 80:32, channel Australian Property Scout 6,320 subscribers; his interview on Pizza & Property reposted on his channel). Sam named: episode intro «I'm your host Sammy Gordon» and the description («Sam has 17 years in the game… bought 11 properties in the first six months of COVID»). Email apsteam@australianpropertyscout.com.au: the same description («email us at»). Instagram @australianpropertyscout: the description and the footer of https://australianpropertyscout.com.au/. Awards and «725 verified reviews»: https://australianpropertyscout.com.au/. WhatsApp not found.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). apsteam@ — общий ящик команды, не личный адрес Сэма; Instagram тоже аккаунт компании. Клип — его интервью у Тодда Слоуна (Pizza & Property), выложенное на его канале; Тодду не пишем. Мастер красный по четырём гейтам, бюджет 3 мастера исчерпан: master — 2 шва (7.84 «What», 21.50 «They're») помечены по словарной карте whisper, по огибающей там тишина от −49 до −68 дБ, послушать; zoomsmooth 16.30 — он наклоняется к камере на крупном плане, камера стоит; endface — финал без его лица: монтаж выпуска переключается на Тодда, когда говорит Тодд, кадра, где Сэм молча слушает, нет; tailmouth не проверен (ошибка Vision). В звуке остались его оговорки «from, all right, from an, in an investing perspective» — тишины для шва нет, в субтитрах как сказано. Один вдох на 8.84 приглушён. Филлеры машиной проверены (0), на слух — нет. Домики, счётчик 100,000 и качели — иллюстрации его слов, цифры его.",
+  "subject": "A clip from your episode «Strong Mindset in Tough Times»",
+  "text": "Hi Sam, I watched «Strong Mindset in Tough Times can Build Serious Wealth» and cut a clip from it: 11 properties in COVID, 100,000 homes a year short, then the rental boom. From 05:56, 35 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-ontheramp",
   "date": "2026-12-08",
   "lang": "en",
