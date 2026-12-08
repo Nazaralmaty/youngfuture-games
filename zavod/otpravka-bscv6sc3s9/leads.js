@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-wesmoss",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Wes Moss",
+  "sub": "host of Money Matters (WSB radio, weekly) and the Retire Sooner Podcast · Chief Investment Strategist at Capital Investment Advisors, Atlanta; channel 19.3K subscribers",
+  "avatar": "",
+  "poster": "img/zs-zs-wesmoss.jpg",
+  "reel": "https://www.instagram.com/reel/DgtMpFisYbc/",
+  "clip": "his Instagram feed went from lacrosse and golf clips to the apocalypse, and «Not interested» filled it with sunshine again · from 11:41 · 48 s",
+  "episode": "https://www.wesmoss.com",
+  "wa": "",
+  "email": "wesmoss@yourwealth.com",
+  "ig": "",
+  "src": "Email wesmoss@yourwealth.com — https://www.wesmoss.com/contact/ (curl 08.12 and again 09.12: the page's schema.org Person block and the header mailto). Wes Moss is «Chief Investment Strategist at Capital Investment Advisors (CIA), bestselling author and host of MONEY MATTERS» — same page. Instagram retiresoonerteam — linked from the channel About of @WesMossMoneyMatters; Graph business_discovery 08.12: «Retire Sooner® Team», 1 159 followers, last post 2026-10-30, «Brought to you by Capital Investment Advisors and Wes Moss». His own account wesmossmoneymatters is linked from wesmoss.com but silent since 2021-04-06. Episode «From Panic Buying to Retirement Planning: Making Sense of Market Fear», 24.11.2026, 32:48: https://www.youtube.com/watch?v=lXD2MM07cPU — he opens it as the host at 00:00 and speaks the clip alone on camera.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Отгружено как SHIP после 3 мастеров: гейт master красный на всех трёх — 4 шва по карте слов (7.02, 13.24, 42.24, 46.44 с; по энергии в 0,10 с у каждого края реза ≤ −47 дБ, ухом не проверено) и 3 неясных участка без вердикта (филлеры машиной не проверены); hold красный на мастерах 2 и 3 — мир ленты 9.0–13.2 с. Тизер 15:34 стоит перед 11:41. Lynn — так он говорит («Lynn's»), кто она, не проверялось; её телефон в ролике — схема без её постов. Письмо на wesmoss@yourwealth.com с его сайта: что он читает его сам, не проверено. Instagram — командный аккаунт retiresoonerteam, личный молчит с 2021. На последнем кадре его портрет — кадр этого же выпуска.",
+  "subject": "A clip from your episode «From Panic Buying to Retirement Planning»",
+  "text": "Hi Wes, I watched «From Panic Buying to Retirement Planning» and cut a clip from it: how your Instagram feed went from lacrosse and golf clips to the apocalypse, and how «Not interested» filled it with sunshine again. From 11:41, 48 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-nicksakha",
   "date": "2026-12-08",
   "lang": "en",
