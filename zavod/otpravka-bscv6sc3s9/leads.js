@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-fmidr",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Dr. Mark Sherwood",
+  "sub": "co-host of The Authentic Longevity Podcast with Dr. Michele Sherwood · founder of the Functional Medical Institute in Tulsa (own podcast studio in the clinic), 134K on Instagram",
+  "avatar": "",
+  "poster": "img/zs-zs-fmidr.jpg",
+  "reel": "https://www.instagram.com/reel/DgsDUQ3MUZd/",
+  "clip": "The clinic story that got the scale removed: body fat −1 %, weight +1 lb, the scale goes to the dumpster · «Scale weight is such a terrible idea» · from 2:05 · 50 s",
+  "episode": "https://www.functionaldr.com",
+  "wa": "",
+  "email": "support@fmidr.com",
+  "ig": "drmarksherwood",
+  "src": "Episode https://www.youtube.com/watch?v=K7XaxjMhtWY (uploaded 2026-11-20, 28:56, channel The Authentic Longevity Podcast, 7,490 subscribers, chapter «1:49 The Clinic Story That Got the Scale Removed», yt-dlp info.json 2026-12-08). Email support@fmidr.com and the Instagram link: https://www.functionaldr.com/ and https://www.functionaldr.com/contact (curl 2026-12-08). Instagram drmarksherwood: Graph API business_discovery 2026-12-08, «Dr. Mark Sherwood», 133,930 followers, bio «Tune into Authentic Longevity Podcast», last post 2026-12-05. Brand (Rethink Sans, #012c63 / #034fb3 / #0fd0ff): https://www.functionaldr.com (brand_scan 2026-12-08).",
+  "check": "Мастер №3 (последний из трёх), правки Opus-ревью применены. Гейты 35/35 зелёные, wordtime по TTS не проверен (рилс на съёмке). П1: Елжан не слушал, mp3 в П1/. Паразиты по Scribe 0, на слух не проверено. Вдох 2.08 после «idea.» приглушён. «I headed all the way towards my office» три прочтения не сошлись, в субтитрах так. «No.» — его ответ на вопрос Михаль (вопрос вырезан), в кадре слово NO. Липсинк не мерили. frame: legible_ok 12.1–14.3, на проезде нарисованные весы уходят за край, кадры смотрели. Края: табличка ROOM 2 срезана справа на 7–12 с, пузырь доктора касается края около 10 с. Email support@fmidr.com — общий адрес клиники, не личный; WhatsApp нет. В Instagram у Марка уже 1–2 Reels в день, Shorts шоу слабые — лид оставлен.",
+  "subject": "A clip from your episode «How to Protect Muscle While Losing Weight»",
+  "text": "Hi Mark, I watched «How to Protect Muscle While Losing Weight: What the Doctors Say» and cut a clip from it: the patient who felt great until the clinic scale showed a pound more, and the scale that went to the dumpster. From 2:05, 50 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-solofounders",
   "date": "2026-12-08",
   "lang": "en",
