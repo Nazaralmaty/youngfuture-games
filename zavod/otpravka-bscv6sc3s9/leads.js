@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-movesmartly",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "John Pasalis",
+  "sub": "host of Move Smartly (Toronto), Broker and President of Move Smartly; 11.6K YouTube subscribers, weekly long episodes with guests",
+  "avatar": "",
+  "poster": "img/zs-zs-movesmartly.jpg",
+  "reel": "https://www.instagram.com/reel/Dgrpx1gsHdd/",
+  "clip": "Ron Butler on prices back at 2016 and the two sales on his street · from 04:35 · 41 s",
+  "episode": "https://www.movesmartly.com",
+  "wa": "",
+  "email": "askjohn@movesmartly.com",
+  "ig": "",
+  "src": "Email askjohn@movesmartly.com and Instagram @john.pasalis: episode description https://www.youtube.com/watch?v=fSsPw5Mc3QU («Instagram @john.pasalis or email: askjohn@movesmartly.com»); host and role: same description («hosted by John Pasalis, Broker and President of Move Smartly»); booking https://www.movesmartly.com/meetjohn; X https://x.com/JohnPasalis. WhatsApp not found.",
+  "check": "П1 Елжан не слушал. Филлер «and» на 2.78 с слеплен с «prices» без 0.10 с тишины — гейт master красный, плюс 4 шва по словам whisper (8.74, 12.70, 15.80, 21.90): послушать. tailmouth не проверен (ошибка инструмента Vision), хвост 38.4–41.5 — Рон слушает, проверено глазом. hold красный 27.8–30.9 (лицо Рона). График цен схематичный, не точные данные. Говорит в основном гость Рон Батлер, Джон — вопрос в начале. «there's at least a» по whisper, YouTube слышит «It's». Филлеры машиной не проверены до конца.",
+  "subject": "A clip from your episode «Canada Is Turning Into a Nation of Renters»",
+  "text": "Hi John, I watched «Canada Is Turning Into a Nation of Renters» and cut a clip from it: Ron Butler on prices back at 2016 and the two sales on his street. From 04:35, 41 seconds, your words and Ron's only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-konstantinovich",
   "date": "2026-11-30",
   "lang": "ru",
