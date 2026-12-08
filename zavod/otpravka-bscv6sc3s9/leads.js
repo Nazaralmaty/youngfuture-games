@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-ontheramp",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Alex Lindley",
+  "sub": "co-host of On The Ramp (UK independent-garage podcast, 4.35K on YouTube) · founder of LaunchControl garage software and Lindleys Autocentres · guest Norman Kerr, Kerrs Tyres",
+  "avatar": "",
+  "poster": "img/zs-zs-ontheramp.jpg",
+  "reel": "https://www.instagram.com/reel/DgsNU8TMUsv/",
+  "clip": "Norman Kerr on the £1,000 bonus his employer wouldn't pay, and the £15,000 rise offered the day he quit · from 12:28 · 41 s",
+  "episode": "https://www.ontheramp.co.uk",
+  "wa": "",
+  "email": "contribute@ontheramp.co.uk",
+  "ig": "",
+  "src": "email contribute@ontheramp.co.uk — https://www.ontheramp.co.uk/get-in-touch («please reach out to us at contribute@ontheramp.co.uk»), the show's inbox; Instagram ontherampuk — same page + Graph business_discovery 08.12: «On The Ramp», 2 534 followers, 453 posts, last 07.12; Alex Lindley as host, founder of Lindleys Autocentres and LaunchControl — https://www.ontheramp.co.uk/hosts; episode 27.11.2026, 74:57, guest Norman Kerr, sponsors Castrol and The Race Group, chapter 11:01 «the £1,000 bonus that started kerrs tyres» — https://www.youtube.com/watch?v=TjfT5ZGQHmU",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Контакт — общий ящик шоу и Instagram шоу, личного контакта Alex нет (alexlindley.co.uk без почты в HTML). В клипе говорит гость Norman Kerr, письмо — ведущему Alex. Субтитры сверены: whisper + YouTube en; спорные «I says» (YouTube) и «achieved a target» (два медленных чтения whisper) — послушать 31.7 и 16.4 с. Филлеры и вдохи машиной НЕ ПРОВЕРЕНЫ. Сабы английские — диалект Северной Ирландии, на слух не сверял. Мастер отгружен с красными гейтами: hold 15.2–18.4 (планер кварталов стоит 3.2 с, красный второй мастер подряд — по бюджету не чинил) и staleframes 3 из 21 кадров (2.0/14.0/20.0 — после мастера №3 в спеке менялся только хвост ≥ 42 с, кадры визуально те же; это сдвиг рендера воркеров, не старый спек).",
+  "subject": "A clip from your episode with Norman Kerr",
+  "text": "Hi Alex, I watched «From Tyre Fitter at 15» and cut a clip from it: Norman on the £1,000 bonus his employer wouldn't pay. From 12:28, 41 seconds, his words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-rethinkinvesting",
   "date": "2026-12-08",
   "lang": "en",
