@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-pumpedonproperty",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Pumped on Property (Ben Everingham)",
+  "sub": "Director of Pumped on Property, a licensed buyer's agency in Australia («over $750,000,000» bought for clients), host of the Pumped on Property show, 21.8K YouTube subscribers, 4.9K on Instagram",
+  "avatar": "",
+  "poster": "img/zs-zs-pumpedonproperty.jpg",
+  "reel": "https://www.instagram.com/reel/DgtORodMBQq/",
+  "clip": "A site bought $230,000 under its price four months earlier, and a Sydney unit at $510,000 against 650–705k comparables · from 11:52 · 39 s",
+  "episode": "https://pumpedonproperty.com",
+  "wa": "",
+  "email": "info@pumpedonproperty.com",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=_4zDeyXa8Lo («Is This The Greatest Buying Opportunity In 50 Years?», 26.10.2026, 29:20, channel Pumped on Property 21,800 subscribers). Ben named: the episode outro «My name's Ben, and I'm the director here at Pumped on Property» (28:20) and https://pumpedonproperty.com/ («Hi…I'm Ben Everingham»). Email info@pumpedonproperty.com: https://pumpedonproperty.com/contact/. Instagram @pumpedonproperty: the episode description and the site header (4,926 followers, Graph 09.12). «over $750,000,000»: the episode description. Phones +61 435 065 794 / +61 490 420 462 on /contact/, WhatsApp not confirmed.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). info@pumpedonproperty.com — общий ящик компании, не личный адрес Бена; Instagram тоже аккаунт компании; телефоны на сайте — линии для звонков, WhatsApp не подтверждён. Мастер красный по двум гейтам, бюджет 3 мастера исчерпан: zoomsmooth 24.53 с — Бен сам наклоняется к камере на крупном плане, камера стоит (на мастере #1 тот же кусок прошёл); tailmouth не проверен (ошибка Vision). Конец: после «sell» 0.04 с тишины до склейки (fade 0.02) — послушать. Фраза про Mornington Peninsula вырезана: «um» слит со словом, тишины для шва нет. В финальной плашке — стоп-кадр лица Бена из его же крупного плана (23.9 с). Филлеры машиной не проверены. Участки, башня из блоков по $100K, карта и улица Сиднея — иллюстрации его слов, цифры его.",
+  "subject": "A clip from «Is This The Greatest Buying Opportunity In 50 Years?»",
+  "text": "Hi Ben, I watched «Is This The Greatest Buying Opportunity In 50 Years?» and cut a clip from it: the site you picked up for $870,000 with a house on it and the Sydney unit at $510,000. From 11:52, 39 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-wesmoss",
   "date": "2026-12-08",
   "lang": "en",
