@@ -7,6 +7,30 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ff-underground_evgeniy",
+  "date": "2026-12-08",
+  "lang": "ru",
+  "name": "Евгений Баллес · Underground Fitness",
+  "sub": "основатель и владелец Underground Fitness (Астана: 11 залов, одна подписка в своём приложении, LIGHT 17 900 ₸/мес); @underground.astana 112 531 подписчик",
+  "avatar": "",
+  "poster": "img/ff-underground_evgeniy.jpg",
+  "reel": "https://www.instagram.com/reel/Dgr8oiUgPyG/",
+  "clip": "«Чипсы — свои» · 35,4 с · фильм из их кадров",
+  "episode": "https://undergroundgym.kz",
+  "wa": "77085965446",
+  "email": "",
+  "ig": "jeka_balles",
+  "src": [
+    "роль: https://digitalbusiness.kz/2026-01-08/vladelets-seti-fitnes-klubov-iz-kazahstana-rasskazal-kak-postroil-effektivniy-otdel-prodazh/ «Евгений Баллес — предприниматель, владелец сети фитнес-клубов Underground»; bio @jeka_balles «UNDERGROUND»; общий пост на обоих аккаунтах https://www.instagram.com/p/DgaDj4aNWHw/",
+    "11 залов, LIGHT 17 900 ₸ в месяц: https://www.instagram.com/reel/DgP275URMEY/ (подпись и живой голос ведущего «Lite всего за 17 900 тенге в месяц», «одна подписка открывает доступ ко всем 11 залам Underground по Астане»); bio @underground.astana «11 залов - одна карта»",
+    "скетчи: чипсы на дорожке https://www.instagram.com/reel/DgQNC3fRUj2/, повязка https://www.instagram.com/reel/DgSZoVZNUR9/, день ног https://www.instagram.com/reel/DgP-Ao-NNVl/, взгляд в камеру https://www.instagram.com/reel/DgUhDVZxDRZ/",
+    "все кадры и живой голос — из их рилсов, журнал кадров с URL: партия_2026-12-06_ff/underground_evgeniy/CLAUDE.md"
+  ],
+  "check": "Комедия из их же скетчей: чипсы на беговой дорожке, соседка отказалась — сначала (стоп-кадр на её удивлении, крошки), повязка на глаза, после дня ног едут на штанге (ускорение), «Зачем?» — стоп-кадр на молчащем взгляде с провалом музыки, потом живой голос их ведущего «Захожу сюда каждый день» и «одна подписка… ко всем 11 залам». Сквозной приём — табло беговой дорожки: калории от чипсов → ФОКУС 100 → 0.8 км/ч → залы 3/6/9/11 → 17 900 ₸/мес. Финал: «Чипсы — свои.». Субтитры по центру, до 32 знаков. Посмотреть: не перебор ли табло, смешно ли без звука. Микс на слух не проверен. Музыка Mixkit «Keep the Funk ON» (бесплатная коммерческая). В конце наша карточка 2.5 с.",
+  "subject": "Фильм про Underground Fitness из ваших кадров",
+  "text": "Евгений, добрый день! Смонтировал короткий фильм про Underground из ваших же рилсов: чипсы на беговой дорожке, повязка на глаза, штанга вместо коляски, а сюда всё равно возвращаются каждый день. Никто не заказывал, просто зацепили ваши скетчи.\nПосмотрите: {reel}\nЕсли понравится, могу так же собирать из вашей съёмки регулярно."
+},
+{
   "id": "ff-bota_tattiler",
   "date": "2026-12-08",
   "lang": "kk",
