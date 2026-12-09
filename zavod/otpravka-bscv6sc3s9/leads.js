@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-grahamcochrane",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Graham Cochrane",
+  "sub": "host of The Graham Cochrane Show (US, YouTube @GrahamCochrane 79.5K) · business coach, founder of The Effortless Business, author of «The Effortless Business» ($29.99 book), runs the $10K Offer Challenge and a $55,000 inner circle",
+  "avatar": "",
+  "poster": "img/zs-zs-grahamcochrane.jpg",
+  "reel": "https://www.instagram.com/reel/DgtkUrgM6QD/",
+  "clip": "why his number one immersion tool is a $29 book when two hours of his coaching cost $50,000 · from 16:36 · 33 s",
+  "episode": "https://effortlessbusiness.com/",
+  "wa": "",
+  "email": "graham@grahamcochrane.com",
+  "ig": "thegrahamcochrane",
+  "src": "email graham@grahamcochrane.com — https://www.grahamcochrane.com/contact («All other inquiries: Please email graham@grahamcochrane.com», curl 09.12; same page: booking@ for media / podcast requests, support@ for products). Instagram thegrahamcochrane — episode description https://www.youtube.com/watch?v=5aLNJsD_yZg («Follow Graham: https://www.instagram.com/thegrahamcochrane/») + site footer; Graph business_discovery 09.12: «Graham Cochrane | Business Coach & Keynote Speaker», 33 321 followers, 2 920 posts, website effortlessbusiness.com, ~2 reels a day 06.11–15.11, none after 15.11 (16:9 podcast frame letterboxed with a title). Book $29.99 — https://effortlessbusiness.com/ («$29.99 + Shipping & Handling»); $55,000 inner circle — episode 18:54–19:15; $10K Offer Challenge — description. Episode «How to Sell More Without Asking Anyone to Buy», 24.11.2026, 41:48, channel Graham Cochrane 79.5K (yt-dlp 09.12); Shorts 0 in the last two weeks (scout s4, newest 15.11). Book cover in the reel — the cut-out PNG from effortlessbusiness.com.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Почта graham@ — «все остальные запросы» с его сайта, личная по имени, но не проверено, что читает он сам. Instagram личный, рилсы шли ~2 в день до 15.11 и остановились — угол «клипы встали», не «у вас нет». Слова: whisper ×2 + YouTube en сверены; «You know» (YouTube пишет «Do you know»), «Because even though» (YouTube «Ethan»). Вырезано заикание «my, my hourly rate… $25,000 an hour» — чистого шва нет. Обложка книги в ролике — с его сайта. Монтаж: 3 мастера из 3, ревью FIX применён; отгружено с красными гейтами: master (3 неясных места в паузах 2.70, 18.54, 24.98 без вердикта), zoomsmooth 23.77 (он сам наклоняется к камере с книгой) и 4.90, hold 31.8–35.8. Микс на слух никто не проверял.",
+  "subject": "A clip from «How to Sell More Without Asking Anyone to Buy»",
+  "text": "Hi Graham, I watched «How to Sell More Without Asking Anyone to Buy» and cut a clip from it: why your number one immersion tool is a $29 book. From 16:36, 33 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-pumpedonproperty",
   "date": "2026-12-08",
   "lang": "en",
