@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-danjohn",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Dan John",
+  "sub": "host of the Dan John Podcast (#379, weekly), coach: Dan John University custom workouts and the Inner Circle private coaching group; 79.7K YouTube subscribers, 62.8K on Instagram",
+  "avatar": "",
+  "poster": "img/zs-zs-danjohn.jpg",
+  "reel": "https://www.instagram.com/reel/Dgtnj_sMTTT/",
+  "clip": "His first meet three weeks after meeting his coach Dick Notmeyer, 105 → 150 kg in a year, and why competing early ratchets everything up · from 31:17 · 50 s",
+  "episode": "http://danjohnuniversity.com",
+  "wa": "",
+  "email": "info@danjohnuniversity.com",
+  "ig": "coachdanjohn",
+  "src": "Episode https://www.youtube.com/watch?v=Qz_UxjxXlW8 (published 2026-12-03, 50:58, Dan John alone on camera). Email info@danjohnuniversity.com — FAQ of https://ic.danjohnuniversity.com/ (DanJohnInnerCircle.com from the episode description redirects there). Instagram coachdanjohn — episode description «Instagram: https://www.instagram.com/coachdanjohn/»; Graph business_discovery 09.12: «Daniel John», 62,817 followers, website https://linktr.ee/danjohnuniversity. Dick Notmeyer spelling — https://breakingmuscle.com/dan-john-coaching-and-the-importance-of-mentors/",
+  "check": "Мастер отгружен с красными гейтами (бюджет 3 мастера исчерпан): zoomsmooth 46.00 с — наезд 10 % за 0.13 с: это склейка паузы внутри лицевого бита «in competition, | A, you learn», кадр прыгает; frame legible.soft 35.5–36.0 (карта входит пустой и тёмной, красный на всех трёх мастерах); tailmouth — инструмент упал (Vision NSInvalidArgumentException), губы в хвосте не проверены. П1 Елжан не слушал (mp3 в B/П1/). Филлеры машиной не проверены (Scribe закрыт). «Because» в субтитрах мелькает на 0.2 с раньше слова (тайминг whisper). Email — общий ящик Dan John University, что его читает сам Дэн, не доказано; WhatsApp нет. «San Jose» по whisper ×5 (YouTube-субтитры: «Santa Rosa») — послушать 37–38 с.",
+  "subject": "A clip from your episode, Dan John Podcast #379",
+  "text": "Hi Dan, I watched Dan John Podcast #379 and cut a clip from it: the day Dick Notmeyer told you you'd lift in a meet three weeks later, and the jump from 105 to 150 kilos a year on. From 31:17, 50 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-financialfreedomuk",
   "date": "2026-12-08",
   "lang": "en",
