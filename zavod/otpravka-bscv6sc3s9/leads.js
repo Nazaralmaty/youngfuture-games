@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-strsecrets",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Mike Sjogren",
+  "sub": "founder of STR Secrets and Boutique Hotel Secrets (owns 2 hotels, paid coaching for hotel buyers) · his YouTube channel Short Term Rental Secrets, 6.9K subscribers · Instagram mike.sjogren, 90.8K followers",
+  "avatar": "",
+  "poster": "img/zs-zs-strsecrets.jpg",
+  "reel": "https://www.instagram.com/reel/DgtrGIXsOFp/",
+  "clip": "«That check changed the trajectory of my life»: a 70K salary and 60-hour weeks, an architectural photography side business, the first check for 250 bucks in 2014 · from 04:56 · 37 s",
+  "episode": "https://strsecrets.com",
+  "wa": "",
+  "email": "support@strsecrets.com",
+  "ig": "mike.sjogren",
+  "src": "Episode https://www.youtube.com/watch?v=hu6bzezGDFE («I Wasted 4 Years as a CPA. Then a $250 Check Changed My Life.», uploaded 2026-12-07, 45:57, channel Short Term Rental Secrets @strsecrets, 6,910 subscribers, chapter «\"I wasted four years\" and the side hustle that started it all», yt-dlp info.json 2026-12-09); description: «Mike recently joined Elliot, CEO of Roam Hospitality… Mike, founder of STR Secrets and Boutique Hotel Secrets… tells the full story». Email support@strsecrets.com: https://www.strsecrets.com/contact and the footer of https://strsecrets.com/ (curl 2026-12-09). Instagram mike.sjogren: linked from https://strsecrets.com/ (curl 2026-12-09); Graph API business_discovery 2026-12-09: 90,856 followers, 3,046 posts, last 2026-12-07, bio «I own 2 hotels, students own 27… Founder @strsecrets». Brand (green #65bc7b, slate #2f4054): https://strsecrets.com/ (brand_scan 2026-12-09); charcoal, white caps and yellow from the episode thumbnail.",
+  "check": "Мастер №3 из 3 (правки Opus-ревью применены одним заходом), отгружен как SHIP: гейт hold красный — на 21.0–24.2 с (W3, «money on the side… first taste») кадр стоит 3.2 с при пороге 3 с; 4-го мастера по бюджету нет. Мастер №2 сгорел по моей вине: я правил комментарии в spec.js во время рендера, build.sh отказался собирать. Остальные гейты 39/40 зелёные, wordtime НЕ ПРОВЕРЕНО (рилс на съёмке). П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Филлеры по qa/master.py 0, на слух не проверено. Фрагмент: тизер «That check changed the trajectory of my life» из 05:33 вынесен в начало, дальше 04:56–05:36; «It was like the first time I controlled my income» вырезано (с 05:37.7 общий план, Майк 40 px). «a architectural» — так он сказал. Время слов «70» и второго «and» поставлено вручную по энергии (whisper ошибся). Выпуск — интервью Elliot (CEO Roam Hospitality), выложенное на канале Майка; в кадре только правая половина сплита (Майк). Email support@strsecrets.com — ящик компании, личного нет; Instagram mike.sjogren личный (90.8K). WhatsApp нет. Shorts на канале 509, но последние три — 30.07, 03.09, 27.10 (41–114 просмотров), поэтому угол «точнее», а не «у вас нет вертикалей».",
+  "subject": "A clip from your episode «I Wasted 4 Years as a CPA»",
+  "text": "Hi Mike, I watched «I Wasted 4 Years as a CPA. Then a $250 Check Changed My Life.» and cut a clip from it: the 2014 photography check for 250 bucks that changed your trajectory. From 04:56, 37 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-htyc",
   "date": "2026-12-08",
   "lang": "en",
