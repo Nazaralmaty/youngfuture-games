@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-htyc",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Scott Anthony Barlow",
+  "sub": "founder and host of Happen To Your Career (US career-change show, 22.4K on YouTube) · paid 1:1 coaching with a team of coaches, book «Happen To Your Career»",
+  "avatar": "",
+  "poster": "img/zs-zs-htyc.jpg",
+  "reel": "https://www.instagram.com/reel/DgtqF7gMUmp/",
+  "clip": "Scott on the intention-behavior gap: «this is my year» said again every year, 422 studies, 28 % · from 07:32 · 50 s",
+  "episode": "https://happentoyourcareer.com/",
+  "wa": "",
+  "email": "scott@happentoyourcareer.com",
+  "ig": "",
+  "src": "Email scott@happentoyourcareer.com — Scott on camera at 46:25 of https://www.youtube.com/watch?v=20PklStncbE: «Drop me an email at scott@happentoyourcareer.com. Put conversation in the subject line» (en auto-subs). Second door support@happentoyourcareer.com — https://www.happentoyourcareer.com/contact (curl 09.12). Instagram happentoyourcareer — footer of https://happentoyourcareer.com (curl 09.12); Graph business_discovery 09.12: «Happen To Your Career», 812 followers, 241 posts, last 08.12, reels ~2 a week, 16:9 (e.g. https://www.instagram.com/reel/DgbHs02JOyk/). Host: «I'm Scott Anthony Barlow» 01:45 and 46:40 of the episode. Episode 30.11.2026, 46:44, channel @HappenToYourCareer 22 400 subscribers (yt-dlp meta 09.12); paid coaching and team — episode description «Schedule a conversation» and 45:58–46:20.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). У шоу есть монтажёр: в Instagram рилсы ~2 в неделю, горизонтальные 16:9 с моушн-графикой; 01.12 у них вышел рилс про костёр Конора из этого же выпуска (на репликах гостя). Наш клип — вертикальный, на собственном куске Скотта про исследование. Почта scott@ названа им самим в выпуске (46:25), отправкой не проверена; запасная — support@ с сайта. Из фрагмента вырезаны по длине три куска: «Pascal Sheeran pulled together 10 earlier meta-analyses covering the», вторая работа Sheeran & Webb и «then I want you to think about what you've said in the past». Слово «produced» (YouTube) против «produce» (медленный whisper) — в субтитрах produced. Лицо в кадре ~24 % речи: 07:40–07:50 выпуск прожигает свои субтитры поверх Скотта, этот кусок идёт миром. 28 бирюзовых человечков из 100 — рисунок его «28 %», не замер. Филлеры и вдохи машиной НЕ ПРОВЕРЕНЫ; wordtime НЕ ПРОВЕРЕНО; микс никто не слушал.",
+  "subject": "A clip from your episode «How to Change Careers After 20 Years»",
+  "text": "Hi Scott, I watched «How to Change Careers After 20 Years» and cut a clip from it: your part on the intention-behavior gap and Conor's campfire speech. From 07:32, 50 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-danjohn",
   "date": "2026-12-08",
   "lang": "en",
