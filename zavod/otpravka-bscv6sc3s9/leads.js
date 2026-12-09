@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-financialfreedomuk",
+  "date": "2026-12-08",
+  "lang": "en",
+  "name": "Phil Bygrave",
+  "sub": "co-host of The Financial Freedom Podcast (16.2K on YouTube) · runs Invest Multi-Let (HMO management, «Units managed 365», North West) and Property Portfolio Building (source, build, manage, Greater Manchester)",
+  "avatar": "",
+  "poster": "img/zs-zs-financialfreedomuk.jpg",
+  "reel": "https://www.instagram.com/reel/Dgtl9IjM1qi/",
+  "clip": "Why getting a tenancy is now «multiples harder»: an old CCJ for a parking ticket, a graduate with a 30K job who fails the checks, «you find another tenant» · from 13:18 · 45 s",
+  "episode": "https://invest-prop.co.uk",
+  "wa": "",
+  "email": "podcast@invest-prop.co.uk",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=EN86J99yNJQ («Episode 86: WRECKING RENTERS' RIGHTS ACT», uploaded 2026-10-23, 46:15, channel The Financial Freedom Podcast @TheFinancialFreedomPodcastUK, 16.2K subscribers, chapter «Increased difficulty for tenants», yt-dlp info.json 2026-12-09); description: «Connect with our hosts: Phil Bygrave» and «For all enquiries, please contact us at: podcast@invest-prop.co.uk», the same address said in the episode at 45:40. Business: https://invest-prop.co.uk/ («Units managed 365», Stockport / Altrincham / Warrington / Bury, better.living@invest-prop.co.uk, 0161 391 1610; curl 2026-12-09), https://propertyportfoliobuilding.co.uk/ (enquiries@propertyportfoliobuilding.co.uk; curl 2026-12-09). Instagram propertyportfoliobuildinguk: link in the episode description; Graph API business_discovery 2026-12-09: 5,976 followers, 368 posts, last 2026-07-31, bio «SOURCE • BUILD • MANAGE». Brand (navy #16283b, steel #33628c / #6e9bc4, red #cc1818): https://propertyportfoliobuilding.co.uk/ (brand_scan 2026-12-09).",
+  "check": "Мастер №2 из 3 (правки Opus-ревью применены одним заходом). Гейты 44/44 зелёные, wordtime НЕ ПРОВЕРЕНО (рилс на съёмке). П1 Елжан не слушал (mp3 в партия_2026-12-08_en/П1/). Филлеры и вдохи по qa/master.py 0, на слух не проверено. Фрагмент склеен из трёх мест выпуска: 13:18–13:48, 15:10–15:28 и последняя фраза «Not everyone's got a guarantor» из 14:56 перенесена в конец. Субтитры: «He provides a guarantor» — whisper слышит «prides/prizes», YouTube «applies», оставлено по смыслу; «in a voluntary arrangement» — YouTube пишет «an involuntary». Email podcast@invest-prop.co.uk — ящик подкаста обоих ведущих (Phil и Tim Witt), личного нет; запасные better.living@invest-prop.co.uk, enquiries@propertyportfoliobuilding.co.uk. Instagram propertyportfoliobuildinguk — аккаунт компании Phil, не личный (личного у Phil нет), последний пост 31.07.2026. WhatsApp нет, 0161 391 1610 — городской. Ревьюер просил финал в коридоре без лица — оставлен на его кадре по закону endface; брелок FLAT 2 несёт титры.",
+  "subject": "A clip from your episode «Wrecking Renters' Rights Act»",
+  "text": "Hi Phil, I watched «Episode 86: Wrecking Renters' Rights Act» and cut a clip from it: the tenant with an old CCJ and the graduate with a 30K job who still can't get a flat. From 13:18, 45 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-grahamcochrane",
   "date": "2026-12-08",
   "lang": "en",
