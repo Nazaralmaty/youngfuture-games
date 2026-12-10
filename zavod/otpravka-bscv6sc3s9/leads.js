@@ -7,6 +7,27 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-orakkyzy",
+  "date": "2026-12-10",
+  "lang": "ru",
+  "name": "Макпал Ораккызы",
+  "sub": "гостья Health Business Podcast | 103 kz · основательница MacDent (МИС для стоматологий и клиник, Астана; по её словам, 3 500 стоматологий за 7 лет, 4 страны)",
+  "avatar": "",
+  "poster": "img/zs-gs-orakkyzy.jpg",
+  "reel": "https://www.instagram.com/reel/DgyD2O0xrhT/",
+  "clip": "Планов лечения на 240–300 млн, на кассе 30–40: где 200 миллионов · с 29:34 · 33 с",
+  "episode": "https://www.youtube.com/watch?v=8fUlwqTdqD8",
+  "wa": "77711032035",
+  "email": "macdent.kz@gmail.com",
+  "ig": "makpal_orakkyzy",
+  "src": "Выпуск https://www.youtube.com/watch?v=8fUlwqTdqD8 (24.11.2026, 46:40, канал «Health Business | 103 kz» @medportal103kz, 7 490 подписчиков); описание: «говорим с Макпал Ораккызы, основательницей MacDent». Instagram makpal_orakkyzy — Graph API business_discovery 11.12: «Makpal», 1 825 подписчиков, 177 публикаций, последняя 01.12, био «CEO программы для клиник @macdent.kz · 12 лет в IT сфере», сайт macdent.kz. Telegram https://t.me/morakkyzy — og:title «Makpal Orakkyzy» (11.12), ссылка на него на https://macdent.kz. WhatsApp 77711032035 — https://macdent.kz: виджет api.whatsapp.com/send?phone=77711032035, подвал «MacDent Телефон: +7 771 103 20 35» (линия компании). Email macdent.kz@gmail.com — https://macdent.kz (mailto, почта компании). Instagram macdent.kz (Graph 11.12): «#1 МИС для стоматологий и клиник», 1 945 подписчиков. 3 500 стоматологий за 7 лет — её слова в выпуске 06:19; 4 страны — 28:30.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-10_kz/П1/). Начало — «Так, а где эти 200 миллионов, куда они делись?» из 31:56 (холодное начало), потом рассказ с 29:34; послушать швы на 2.8, 16.4 и 30.6 с. В клипе две реплики ведущей: «Дорого, неприятно.» (11.3 с, подпись есть) и «Конверсия сильно ниже» (27.8 с) — её чтения не сошлись (whisper «сильнее»), подписи нет. Филлеры машиной не проверены. Гейт RED: tailmouth — статичная обложка YouTube с двумя улыбающимися лицами в хвосте (3 мастера подряд), не губы спикера. WhatsApp и почта — линия компании MacDent с сайта; личные каналы — Instagram makpal_orakkyzy и Telegram morakkyzy. У канала 103 kz 209 Shorts; шоу уже получало наши демо по другим гостям.",
+  "subject": "Клип с вами из Health Business Podcast",
+  "text": "Макпал, здравствуйте. Посмотрел ваш выпуск в Health Business Podcast и собрал клип с вами: 240–300 миллионов в планах лечения против 30–40 на кассе и вопрос, где остальные 200. С 29:34, 33 секунды. Слова ваши, я ничего не дописывал.\n\nКлип: {reel}\n\nВ выпуске ещё четыре места на такой клип. Сделать? Бесплатно.",
+  "market": "kz",
+  "tg": "t.me/morakkyzy"
+},
+{
   "id": "zs-consilium",
   "date": "2026-12-10",
   "lang": "ru",
