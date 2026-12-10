@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-marso",
+  "date": "2026-12-10",
+  "lang": "ru",
+  "name": "Анна Марсо",
+  "sub": "гостья ALPHA GROUP · основательница студии интерьера и архитектуры MARSO (Москва, 282 тыс. в Instagram) и школы MARSO Academy (55 тыс.)",
+  "avatar": "",
+  "poster": "img/zs-gs-marso.jpg",
+  "reel": "https://www.instagram.com/reel/Dgx_9uUTs65/",
+  "clip": "Дом за полмиллиарда, диван с 3,7 до 2,6 млн: богатые — те, кто очень хорошо считает · с 15:31 · 39 с",
+  "episode": "https://www.youtube.com/watch?v=tMP_EuT1IBw",
+  "wa": "",
+  "email": "",
+  "ig": "anna.marso",
+  "src": "Выпуск https://www.youtube.com/watch?v=tMP_EuT1IBw (10.12.2026, 58:44, канал ALPHA GROUP @Alpha_ru). Instagram anna.marso — Graph API business_discovery 10.12: «ANNA MARSO», био «Interior designer, founder @marso.studio & @marso.academy», 2 983 подписчика, 48 публикаций, ссылка https://t.me/marsodesign (её канал, не личка). Instagram marso.studio — Graph 10.12: 282 319 подписчиков, последняя публикация 10.12, «Дизайн интерьера и архитектура полного цикла в Москве». Instagram marso.academy — Graph 10.12: 55 225 подписчиков. Сайт https://marso.academy (телефон школы +7 958 202-18-01, WhatsApp не проверен).",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-10_kz/П1/). Начало — «Как раз они богаты…» из 17:11 (холодное начало), потом история с 15:31: послушать швы на 2.8 и 13.5 с. Филлеры машиной не проверены. Гейты RED на трёх мастерах подряд: sfx (слой эффектов на 16.9 дБ под голосом при норме 10–16) и tailmouth (хвост — статичная карточка YouTube, Vision читает её лицо на обложке). Писать в личный Instagram anna.marso: в pool.jsonl person_ig пуст, перед доставкой его надо поставить. WhatsApp и почты нет, запасной канал — Instagram студии marso.studio. Студия в Москве.",
+  "subject": "Клип с вами из выпуска ALPHA GROUP",
+  "text": "Анна, здравствуйте. Посмотрел ваш выпуск у ALPHA GROUP и собрал клип с вами: дом за полмиллиарда, диван с 3,7 до 2,6 млн и вывод, что богатые очень хорошо считают. С 15:31, 39 секунд. Слова ваши, я ничего не дописывал.\n\nКлип: {reel}\n\nСделать из этого выпуска ещё пару клипов с вами? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-kaumenova",
   "date": "2026-12-10",
   "lang": "ru",
