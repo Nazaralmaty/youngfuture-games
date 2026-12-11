@@ -7,6 +7,27 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-shvetsov",
+  "date": "2026-12-10",
+  "lang": "ru",
+  "name": "Михаил Швецов",
+  "sub": "гость подкаста «Миллионщики» (Ольга Чебыкина) · основатель УК Mirotel Management (управление отелями, консалтинг), Новосибирск",
+  "avatar": "",
+  "poster": "img/zs-gs-shvetsov.jpg",
+  "reel": "https://www.instagram.com/reel/Dg0gnsBAWp_/",
+  "clip": "Котлер в одной фразе: «надо поднять выручку» против «каких блогеров нанять» · с 31:05 · 33 с",
+  "episode": "https://www.youtube.com/watch?v=wu6687ZPv2w",
+  "wa": "79831200837",
+  "email": "info@managementmirotels.ru",
+  "ig": "shvetsov_ma",
+  "src": "Instagram shvetsov_ma — ссылка на https://shvetsovworld.ru/ (его сайт; эпизод https://www.youtube.com/watch?v=wu6687ZPv2w даёт сайт и t.me/shvetsovworld); Graph API business_discovery 12.12: «Михаил Швецов | Отельер, девелопер», 2 979 подписчиков, 418 публикаций, био «Основатель @mirotel_management». Telegram t.me/shvetsov_ma — ссылка на https://shvetsovworld.ru/. WhatsApp 79831200837 (wa.me) и почта info@managementmirotels.ru — https://management.mirotels.ru/ (по ссылке clck.ru/3SpxKJ из описания t.me/mirotel_management); @mirotel_management 17 714 подписчиков (Graph 12.12).",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-10_kz/П1/). WhatsApp и почта — общие линии Mirotel Management, не его личные. Тизер «Если ты ставишь фиговую задачу…» звучит дважды: в начале и на своём месте. «так, как мы ставим задачи» — по YouTube и вшитой плашке шоу, whisper дважды слышит «только мы». Филлеры и вдохи машиной не проверены (QA final «НЕ ПРОВЕРЕНО»). В общем плане 31:05–31:09 и 31:24–31:28 он в карточке, крупно его нет. Гейт source красный — см. READY.",
+  "subject": "Клип с вами из подкаста «Миллионщики»",
+  "text": "Михаил, здравствуйте. Посмотрел ваш выпуск в «Миллионщиках» и собрал клип: Котлер в одной фразе и задача «надо поднять выручку» против «каких блогеров нанять». С 31:05, 33 секунды. Слова ваши, я ничего не дописывал.\n\nКлип: {reel}\n\nВ этом выпуске нашёл ещё пять таких моментов. Сделать из них клипы? Бесплатно.",
+  "market": "cis",
+  "tg": "t.me/shvetsovworld"
+},
+{
   "id": "zs-gs-aitzhanov",
   "date": "2026-12-10",
   "lang": "ru",
