@@ -475,9 +475,6 @@ h2{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
 .bn span span{display:block;font-size:13.5px;opacity:.85;margin-top:2px;line-height:1.4}
 .who + #bn:not(:empty){margin-top:18px}
 
-/* полоска демо-режима: видно, что данные выдуманные */
-.demo-strip{position:sticky;top:0;z-index:50;background:var(--accent);color:#fff;text-align:center;
-            font-size:12.5px;font-weight:700;padding:6px 12px calc(6px);letter-spacing:.01em}
 /* та же флип-карта в шаге «Словарь»: стоит на экране, а не всплывает */
 .flip.wflip{margin:0 auto;animation:enter .24s var(--ease) both}
 
@@ -575,48 +572,6 @@ h2{font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.02em}
 .nline{display:flex;gap:14px;align-items:flex-start;padding:9px 0}
 .nline b{display:block;font-size:17px;font-weight:700}
 .nline .cap{font-size:15px;line-height:1.4}
-
-/* куратор: на телефоне список, потом работа; на широком экране рядом */
-.csel{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
-.csel select,#demobar select{font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:var(--card);border:0;border-radius:12px;
-  min-height:44px;padding:0 30px 0 14px;box-shadow:inset 0 0 0 1.5px var(--line);appearance:none;-webkit-appearance:none;min-width:0;
-  background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
-  background-size:5px 5px;background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-repeat:no-repeat}
-.crow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:13px 16px}
-.crow + .crow{border-top:1px solid var(--line)}
-.crow.on{background:var(--bg)}
-.crow b{display:block;font-size:16px;font-weight:700}
-.cava{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--bg);color:var(--navy);font-weight:800}
-.crow.on .cava{background:var(--card)}
-.cend{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex:none}
-.cend .cap{font-size:12.5px}
-.chip.rem{min-height:44px;flex:none;box-shadow:inset 0 0 0 1.5px var(--line)}
-.chip.rem.ok{box-shadow:none}
-.chead{display:flex;align-items:flex-start;gap:12px;margin-bottom:16px}
-.cback{margin-bottom:12px}
-.cbtn{margin-top:6px}
-.cright{display:none}
-.cgrid.open .cleft{display:none}
-.cgrid.open .cright{display:block}
-@media (min-width:900px){
-  .app.wide{max-width:1160px}
-  .cgrid,.cgrid.open{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:32px;align-items:start}
-  .cgrid .cleft,.cgrid.open .cleft,.cright{display:block}
-  .cright{position:sticky;top:70px;padding-top:14px;max-height:calc(100vh - 80px);overflow-y:auto;padding-right:6px}
-  .cback{display:none}
-  .cleft .fchips{flex-wrap:wrap;overflow:visible}
-  .cempty{padding-top:160px}
-}
-
-/* панель демо */
-#demobar{position:sticky;top:0;z-index:35;background:var(--field);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
-.dbin{display:flex;align-items:center;gap:8px;max-width:480px;margin:0 auto;padding:6px 12px}
-.dbin .seg2{flex:1;background:var(--line);min-width:0}
-.dbin .seg2 button{height:38px;font-size:14px}
-.dbin select{flex:none}
-.dbtn{flex:none;min-width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:14px;font-weight:800;color:var(--navy)}
-body.demo .hero{margin-top:-14px}
-body.demo .hero .brand{top:30px} body.demo .hero .lang{display:none}
 
 /* ── ещё задания: форматы закрепления ───────────────────────────────── */
 .qlead{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin:2px 0 8px}

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F5F4F0">
+<meta name="robots" content="noindex">
+<title>1Chinese · дашборд</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="app/style.css">
+<style>
+  /* Дашборд 1Chinese — как у 1English, только две вкладки: ученики и
+     «завести ученика». Видят его аккаунты из en_admins: права проверяет
+     база (RLS и функции zh_*), страница лишь показывает ответ.
+     Свои классы — с приставкой d-, чтобы не попасть под .bar и .panel
+     из app/style.css. */
+  body{background:var(--bg)}
+  .dash{max-width:1180px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 20px 72px}
+  .d-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+  .d-head img{height:30px;width:auto}
+  .d-head h1{font-size:26px;letter-spacing:-.03em}
+  .d-tabs{display:flex;gap:4px;background:var(--card);border-radius:999px;padding:4px;
+          box-shadow:var(--sh-1);flex:1;min-width:240px;max-width:380px}
+  .d-tabs button{flex:1;border-radius:999px;padding:9px 14px;font-size:14px;font-weight:700;color:var(--muted)}
+  .d-tabs button.on{background:var(--navy);color:var(--on-navy)}
+  .d-out{margin-left:auto;font-size:14px;font-weight:700;color:var(--muted)}
+  .d-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:22px}
+  .d-kpi{background:var(--card);border-radius:var(--r-card);box-shadow:var(--sh-1);padding:16px 18px}
+  .d-kpi b{display:block;font-size:30px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .d-kpi span{font-size:13px;color:var(--muted);font-weight:700}
+  .d-box{background:var(--card);border-radius:var(--r-card);box-shadow:var(--sh-1);padding:18px;margin-bottom:22px}
+  .d-find{width:100%;background:var(--bg);border:0;border-radius:12px;padding:12px 14px;font-size:15px;margin-bottom:12px}
+  .d-wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+  th{text-align:left;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;
+     padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  td.n{text-align:right}
+  .d-prog{display:inline-block;width:90px;height:7px;border-radius:999px;background:var(--track);vertical-align:middle;margin-right:8px;overflow:hidden}
+  .d-prog i{display:block;height:100%;background:var(--ok)}
+  .d-mini{font-size:12.5px;color:var(--muted)}
+  .d-btn{background:var(--bg);border-radius:10px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--navy)}
+  .d-form{display:grid;gap:12px;max-width:440px}
+  .d-form label{font-size:13px;font-weight:700;color:var(--muted)}
+  .d-form input,.d-form select{width:100%;background:var(--bg);border:0;border-radius:12px;padding:13px 14px;font:inherit;font-size:16px;color:var(--ink)}
+  .d-msg{min-height:22px;font-size:14.5px;font-weight:600}
+  .d-msg.ok{color:var(--ok)}.d-msg.no{color:var(--accent)}
+  .d-login{max-width:380px;margin:10vh auto 0}
+  .d-login .field{margin-bottom:12px}
+  .d-err td{white-space:normal;font-size:13px}
+</style>
+</head>
+<body>
+<div class="dash" id="root"></div>
+<script src="app/db.js"></script>
+<script src="app/course.js"></script>
+<script>
+(function () {
+'use strict';
+var root = document.getElementById('root');
+var DATA = null, TAB = 'list', FIND = '';
+var LESSONS = 24;   /* готовых уроков: HSK 1 и HSK 2 по 12 */
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c];
+  });
+}
+function phoneShow(d) {
+  d = String(d || '');
+  return d.length === 11 ? '+' + d[0] + ' (' + d.slice(1, 4) + ') ' + d.slice(4, 7) + ' ' + d.slice(7, 9) + ' ' + d.slice(9) : d;
+}
+function ago(iso) {
+  if (!iso) return '—';
+  var m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 60) return m + ' мин назад';
+  if (m < 1440) return Math.round(m / 60) + ' ч назад';
+  return Math.round(m / 1440) + ' дн назад';
+}
+function dayKey(d) {
+  return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+}
+function streak(days) {
+  days = days || {}; var d = new Date(), n = 0;
+  if (!days[dayKey(d)]) d.setDate(d.getDate() - 1);
+  while (days[dayKey(d)]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+/* урок пройден, когда закрыты все пять шагов */
+function doneLessons(rows) {
+  var by = {};
+  rows.forEach(function (r) { if (r.step !== 'check') (by[r.lesson] = by[r.lesson] || {})[r.step] = 1; });
+  return Object.keys(by).filter(function (k) { return Object.keys(by[k]).length >= STEPS.length; }).length;
+}
+
+/* ── вход ─────────────────────────────────────────────────────────── */
+function login(err) {
+  root.innerHTML =
+    '<div class="d-login"><img src="assets/logo.png" alt="1Chinese" style="height:34px;width:auto;margin-bottom:24px">' +
+    '<h1 style="margin-bottom:8px">Дашборд</h1><p class="sub" style="margin-bottom:20px">Вход тем же номером и кодом, что в 1English. Пускает только админов.</p>' +
+    '<input class="field" id="ph" type="tel" placeholder="+7 701 123 45 67">' +
+    '<input class="field" id="cd" type="tel" inputmode="numeric" maxlength="6" placeholder="Код из шести цифр">' +
+    '<p class="d-msg no" id="er">' + esc(err || '') + '</p><div class="gap-sm"></div>' +
+    '<button class="btn" id="go">Войти</button></div>';
+  document.getElementById('go').onclick = function () {
+    var b = this; b.disabled = true; b.textContent = 'Секунду…';
+    DB.enter(document.getElementById('ph').value, document.getElementById('cd').value)
+      .then(load).catch(function (e) { login(e.noAccess ? 'Неверный номер или код' : e.message); });
+  };
+}
+
+/* ── данные ───────────────────────────────────────────────────────── */
+function load() {
+  root.innerHTML = '<p class="sub">Загружаю…</p>';
+  return DB.listAll().then(function (d) {
+    if (!d.isAdmin) { DB.signOut(); return login('Этот аккаунт не админ: его нет в en_admins.'); }
+    DATA = d; draw();
+  }).catch(function (e) { login(e.message); });
+}
+
+function draw() {
+  var st = DATA.students, pr = DATA.progress, by = {};
+  pr.forEach(function (r) { (by[r.student_id] = by[r.student_id] || []).push(r); });
+  var today = dayKey(new Date()), week = Date.now() - 7 * 864e5;
+  var activeWeek = st.filter(function (s) { return s.updated_at && new Date(s.updated_at) > week; }).length;
+  var todayN = st.filter(function (s) { return (s.days || {})[today]; }).length;
+
+  root.innerHTML =
+    '<div class="d-head"><img src="assets/logo.png" alt=""><h1>1Chinese</h1>' +
+      '<div class="d-tabs"><button data-t="list"' + (TAB === 'list' ? ' class="on"' : '') + '>Ученики</button>' +
+      '<button data-t="add"' + (TAB === 'add' ? ' class="on"' : '') + '>Завести</button></div>' +
+      '<button class="d-out" id="out">Выйти</button></div>' +
+    (TAB === 'add' ? addForm() :
+      '<div class="d-kpis">' +
+        '<div class="d-kpi"><b>' + st.length + '</b><span>учеников</span></div>' +
+        '<div class="d-kpi"><b>' + todayN + '</b><span>занимались сегодня</span></div>' +
+        '<div class="d-kpi"><b>' + activeWeek + '</b><span>заходили за неделю</span></div>' +
+        '<div class="d-kpi"><b>' + pr.filter(function (r) { return r.step === 'check' && r.total_count && r.right_count / r.total_count >= .8; }).length +
+          '</b><span>проверок сдано</span></div>' +
+      '</div>' +
+      '<div class="d-box"><input class="d-find" id="fd" placeholder="Поиск по имени или номеру" value="' + esc(FIND) + '">' +
+      '<div class="d-wrap"><table><thead><tr><th>Ученик</th><th>Уровень</th><th>Пройдено</th><th>Опыт</th><th>Серия</th><th>Был</th><th></th></tr></thead><tbody>' +
+      st.filter(function (s) {
+        var q = FIND.trim().toLowerCase();
+        return !q || (s.name || '').toLowerCase().indexOf(q) >= 0 || String(s.phone).indexOf(q.replace(/\D/g, '') || '@') >= 0;
+      }).map(function (s) {
+        var n = doneLessons(by[s.id] || []), pct = Math.round(n / LESSONS * 100);
+        return '<tr><td><b>' + esc(s.name || 'Без имени') + '</b><div class="d-mini">' + esc(phoneShow(s.phone)) + '</div></td>' +
+          '<td>' + esc((s.level || '—').replace(/^[a-d]-/, '').toUpperCase()) + '</td>' +
+          '<td><span class="d-prog"><i style="width:' + pct + '%"></i></span>' + n + ' / ' + LESSONS + '</td>' +
+          '<td class="n">' + (s.xp || 0) + '</td><td class="n">' + streak(s.days) + '</td>' +
+          '<td class="d-mini">' + ago(s.updated_at) + '</td>' +
+          '<td><button class="d-btn" data-reset="' + esc(s.phone) + '">Новый код</button></td></tr>';
+      }).join('') + '</tbody></table></div></div>' +
+      (DATA.errors.length ? '<div class="d-box"><h2 style="margin-bottom:10px">Последние ошибки у учеников</h2><div class="d-wrap"><table class="d-err"><tbody>' +
+        DATA.errors.map(function (e) { return '<tr><td class="d-mini">' + ago(e.created_at) + '</td><td>' + esc(e.message) + '</td><td class="d-mini">' + esc(e.source) + '</td></tr>'; }).join('') +
+        '</tbody></table></div></div>' : ''));
+
+  Array.prototype.forEach.call(root.querySelectorAll('[data-t]'), function (b) {
+    b.onclick = function () { TAB = b.getAttribute('data-t'); draw(); };
+  });
+  document.getElementById('out').onclick = function () { DB.signOut(); login(); };
+  var fd = document.getElementById('fd');
+  if (fd) fd.oninput = function () { FIND = fd.value; var p = fd.selectionStart; draw(); var f = document.getElementById('fd'); f.focus(); f.setSelectionRange(p, p); };
+  Array.prototype.forEach.call(root.querySelectorAll('[data-reset]'), function (b) {
+    b.onclick = function () {
+      var ph = b.getAttribute('data-reset');
+      var code = prompt('Новый код из шести цифр для ' + phoneShow(ph) + '. Он сменится и в 1English.');
+      if (code == null) return;
+      if (!/^\d{6}$/.test(code)) return alert('Код — ровно шесть цифр');
+      DB.resetCode(ph, code).then(function (r) { alert(typeof r === 'string' ? r : 'Готово'); })
+        .catch(function (e) { alert(e.message); });
+    };
+  });
+  if (TAB === 'add') wireAdd();
+}
+
+function addForm() {
+  return '<div class="d-box"><h2 style="margin-bottom:6px">Завести ученика</h2>' +
+    '<p class="sub" style="margin-bottom:16px">Номер попадёт в список допущенных к китайскому. Если человек уже учится в 1English, код останется прежним.</p>' +
+    '<div class="d-form">' +
+      '<div><label>Номер</label><input id="aPh" type="tel" placeholder="+7 701 123 45 67"></div>' +
+      '<div><label>Код (шесть цифр, только для нового аккаунта)</label><input id="aCd" type="tel" inputmode="numeric" maxlength="6"></div>' +
+      '<div><label>Имя</label><input id="aNm" type="text" maxlength="40"></div>' +
+      '<div><label>Уровень</label><select id="aLv">' + LEVELS.map(function (l) {
+        return '<option value="' + l.id + '">' + esc(l.code + ' · ' + l.title) + '</option>'; }).join('') + '</select></div>' +
+      '<p class="d-msg" id="aMsg"></p>' +
+      '<button class="btn" id="aGo">Завести</button>' +
+    '</div></div>';
+}
+function wireAdd() {
+  document.getElementById('aCd').value = String(Math.floor(100000 + Math.random() * 900000));
+  document.getElementById('aGo').onclick = function () {
+    var b = this, msg = document.getElementById('aMsg');
+    b.disabled = true; msg.className = 'd-msg'; msg.textContent = 'Секунду…';
+    DB.addStudent(document.getElementById('aPh').value, document.getElementById('aCd').value,
+                  document.getElementById('aNm').value.trim(), document.getElementById('aLv').value)
+      .then(function (r) {
+        var ok = /^Готово/.test(r || '');
+        msg.className = 'd-msg ' + (ok ? 'ok' : 'no'); msg.textContent = r || 'Готово';
+        b.disabled = false;
+        if (ok) DB.listAll().then(function (d) { DATA = d; });
+      }).catch(function (e) { b.disabled = false; msg.className = 'd-msg no'; msg.textContent = e.message; });
+  };
+}
+
+if (DB.init()) load(); else login();
+})();
+</script>
+</body>
+</html>

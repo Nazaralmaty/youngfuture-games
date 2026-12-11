@@ -8,7 +8,7 @@
 --   <номер>@1eng.kz и тот же шестизначный код. Один номер — один аккаунт на
 --   все курсы, поэтому второй язык можно продать человеку без новой
 --   регистрации.
---   Данные курса раздельные: zh_students, zh_progress, zh_works и остальные.
+--   Данные курса раздельные: zh_students, zh_progress, zh_allowed, zh_errors.
 --   Доступ тоже раздельный: в китайский пускают только номера из zh_allowed,
 --   в английский по-прежнему только из en_allowed. Купил один курс — второй
 --   закрыт, пока номер не добавят во второй список.
@@ -19,10 +19,12 @@
 --     список пускал всех — для платного курса так нельзя).
 --   * zh_delete_me стирает только китайские строки. Аккаунт в auth.users
 --     остаётся, иначе ученик потерял бы и английский.
---   * Кураторы сделаны проще, чем кабинет учителя 1English: куратор и список
---     его учеников по номеру, без ставок и расписания.
+--   * Кураторов и ручной проверки работ нет. После уроков 3, 6, 9 и 12 —
+--     автоматическая проверка, её результат лежит в zh_progress (step 'check').
+--   * Опыт и серия дней (как в приложениях-тренажёрах) лежат в профиле:
+--     xp — всего, days — {"ГГГГ-ММ-ДД": опыт за день} за последние 60 дней.
 --
--- ЗАВЕСТИ УЧЕНИКА (из SQL Editor или из будущего дашборда):
+-- ЗАВЕСТИ УЧЕНИКА (из SQL Editor или из dashboard.html):
 --   select public.zh_add_student('+7 701 123 45 67', '481902', 'Айгерім');
 --   Если номер уже есть в 1English, код не меняется: человек входит старым.
 -- ═══════════════════════════════════════════════════════════════════════════
@@ -41,21 +43,29 @@ create table if not exists public.zh_students (
   consent_at timestamptz,
   consent_v  text,
   news_seen  text check (length(news_seen) <= 40),
+  xp         int not null default 0 check (xp >= 0),
+  days       jsonb not null default '{}'::jsonb check (pg_column_size(days) <= 4000),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
 comment on table public.zh_students is '1Chinese: профиль ученика';
+-- если таблица уже была заведена прошлой версией файла
+alter table public.zh_students add column if not exists xp   int   not null default 0;
+alter table public.zh_students add column if not exists days jsonb not null default '{}'::jsonb;
 
 
 -- ── 2. Прогресс по шагам урока ─────────────────────────────────────────────
 create table if not exists public.zh_progress (
   student_id  uuid not null references public.zh_students on delete cascade,
-  lesson      text not null check (lesson ~ '^[abcd]([1-9]|1[0-4])$'),
-  step        text not null check (step in ('read','prac','text','task','words')),
+  lesson      text not null check (lesson ~ '^[abcd]([1-9]|1[0-2])$'),
+  -- read: объяснение, words: слова, write: иероглифы, task: практика,
+  -- text: диалог, check: проверка раздела (только уроки 3, 6, 9, 12)
+  step        text not null check (step in ('read','words','write','task','text','check')),
   right_count int check (right_count >= 0),
   total_count int check (total_count >= 0),
   updated_at  timestamptz not null default now(),
-  primary key (student_id, lesson, step)
+  primary key (student_id, lesson, step),
+  check (step <> 'check' or lesson ~ '^[abcd](3|6|9|12)$')
 );
 create index if not exists zh_progress_student_idx on public.zh_progress (student_id, updated_at desc);
 
@@ -122,7 +132,7 @@ create policy zh_progress_update on public.zh_progress for update using (auth.ui
 create policy zh_progress_delete on public.zh_progress for delete using (auth.uid() = student_id);
 
 
--- ── 5. Ошибки и игры ───────────────────────────────────────────────────────
+-- ── 5. Журнал ошибок ───────────────────────────────────────────────────────
 create table if not exists public.zh_errors (
   id         bigint generated always as identity primary key,
   student_id uuid references auth.users on delete set null,
@@ -138,145 +148,14 @@ drop policy if exists zh_errors_read  on public.zh_errors;
 create policy zh_errors_write on public.zh_errors for insert with check (auth.uid() = student_id);
 create policy zh_errors_read  on public.zh_errors for select using (public.en_is_admin());
 
--- Игр в первой версии нет, таблица заведена заранее, чтобы клиент не падал.
-create table if not exists public.zh_games (
-  id          bigint generated always as identity primary key,
-  student_id  uuid not null references public.zh_students on delete cascade,
-  game        text not null check (length(game) <= 40),
-  right_count int check (right_count >= 0),
-  wrong_count int check (wrong_count >= 0),
-  created_at  timestamptz not null default now()
-);
-create index if not exists zh_games_student_idx on public.zh_games (student_id, created_at desc);
-alter table public.zh_games enable row level security;
-drop policy if exists zh_games_write  on public.zh_games;
-drop policy if exists zh_games_read   on public.zh_games;
-drop policy if exists zh_games_delete on public.zh_games;
-create policy zh_games_write  on public.zh_games for insert with check (auth.uid() = student_id and public.zh_phone_ok());
-create policy zh_games_read   on public.zh_games for select using (auth.uid() = student_id or public.en_is_admin());
-create policy zh_games_delete on public.zh_games for delete using (auth.uid() = student_id);
 
-
--- ── 6. Кураторы ────────────────────────────────────────────────────────────
--- Куратор — аккаунт, который проверяет тесты, диктанты и эссе своих учеников.
--- Связь с учеником по номеру: карточку можно завести до первого входа.
-create table if not exists public.zh_curators (
-  id         uuid primary key references auth.users on delete cascade,
-  name       text check (length(name) <= 60),
-  phone      text check (phone ~ '^[0-9]{0,20}$'),
-  created_at timestamptz not null default now()
-);
-create table if not exists public.zh_curator_students (
-  id         uuid primary key default gen_random_uuid(),
-  curator_id uuid not null references public.zh_curators on delete cascade,
-  phone      text not null check (phone ~ '^[0-9]{11}$'),
-  name       text check (length(name) <= 60),
-  archived   boolean not null default false,
-  created_at timestamptz not null default now(),
-  unique (curator_id, phone)
-);
-alter table public.zh_curators         enable row level security;
-alter table public.zh_curator_students enable row level security;
-drop policy if exists zh_curators_read on public.zh_curators;
-drop policy if exists zh_curators_admin on public.zh_curators;
-drop policy if exists zh_curator_students_all on public.zh_curator_students;
-create policy zh_curators_read  on public.zh_curators for select using (auth.uid() = id or public.en_is_admin());
-create policy zh_curators_admin on public.zh_curators for all using (public.en_is_admin()) with check (public.en_is_admin());
-create policy zh_curator_students_all on public.zh_curator_students
-  for all using (curator_id = auth.uid() or public.en_is_admin())
-          with check (curator_id = auth.uid() or public.en_is_admin());
-
-create or replace function public.zh_is_curator_of(p_student uuid)
-returns boolean language sql stable security definer set search_path = public as $$
-  select public.en_is_admin() or exists (
-    select 1 from zh_students s join zh_curator_students c on c.phone = s.phone
-     where s.id = p_student and c.curator_id = auth.uid() and not c.archived);
-$$;
-
-
--- ── 7. Контроль: тесты, диктанты, эссе ─────────────────────────────────────
--- Как en_works: писать в таблицу напрямую нельзя никому, только через функции.
-create table if not exists public.zh_works (
-  id           uuid primary key default gen_random_uuid(),
-  student_id   uuid not null references auth.users on delete cascade,
-  kind         text not null check (kind in ('test','dict','essay')),
-  lesson       text not null check (lesson ~ '^[abcd]([1-9]|1[0-4])$'),
-  status       text not null default 'submitted' check (status in ('submitted','returned','accepted')),
-  answers      jsonb check (pg_column_size(answers) <= 8000),
-  body         text check (length(body) <= 6000),
-  right_count  int check (right_count >= 0),
-  total_count  int check (total_count >= 0),
-  tries        int not null default 1,
-  comment      text check (length(comment) <= 1000),
-  prev_comment text check (length(prev_comment) <= 1000),
-  reviewed_by  uuid references auth.users on delete set null,
-  submitted_at timestamptz not null default now(),
-  reviewed_at  timestamptz,
-  unique (student_id, kind, lesson),
-  check (kind = 'essay' or lesson ~ '^[abcd](3|6|9|12|14)$')
-);
-create index if not exists zh_works_queue_idx on public.zh_works (status, submitted_at);
-
-alter table public.zh_works enable row level security;
-drop policy if exists zh_works_read on public.zh_works;
-create policy zh_works_read on public.zh_works
-  for select using (student_id = auth.uid() or public.zh_is_curator_of(student_id));
-revoke insert, update, delete on public.zh_works from anon, authenticated;
-grant  select on public.zh_works to authenticated;
-
-create or replace function public.zh_work_submit(
-  p_kind text, p_lesson text, p_answers jsonb, p_body text, p_right int, p_total int)
-returns public.zh_works language plpgsql security definer set search_path = public as $$
-declare r public.zh_works;
-begin
-  if auth.uid() is null or not exists (select 1 from zh_students where id = auth.uid())
-     or not public.zh_phone_ok() then
-    raise exception 'нет доступа';
-  end if;
-  insert into zh_works as w (student_id, kind, lesson, answers, body, right_count, total_count)
-  values (auth.uid(), p_kind, p_lesson, p_answers, p_body, p_right, p_total)
-  on conflict (student_id, kind, lesson) do update
-     set status = 'submitted', answers = excluded.answers, body = excluded.body,
-         right_count = excluded.right_count, total_count = excluded.total_count,
-         tries = w.tries + 1, prev_comment = coalesce(w.comment, w.prev_comment), comment = null,
-         submitted_at = now(), reviewed_at = null, reviewed_by = null
-   where w.status = 'returned'
-  returning * into r;
-  if r.id is null then raise exception 'работа уже у куратора'; end if;
-  return r;
-end $$;
-
-create or replace function public.zh_work_review(p_id uuid, p_status text, p_comment text)
-returns public.zh_works language plpgsql security definer set search_path = public as $$
-declare r public.zh_works;
-begin
-  if p_status is null or p_status not in ('accepted','returned') then raise exception 'неизвестный статус'; end if;
-  if p_status = 'returned' and coalesce(trim(p_comment), '') = '' then raise exception 'нужен комментарий'; end if;
-  update zh_works set status = p_status, comment = nullif(trim(p_comment), ''),
-         reviewed_by = auth.uid(), reviewed_at = now()
-   where id = p_id and student_id <> auth.uid() and public.zh_is_curator_of(student_id)
-  returning * into r;
-  if r.id is null then raise exception 'нет доступа'; end if;
-  return r;
-end $$;
-
-revoke execute on function public.zh_is_curator_of(uuid) from public, anon;
-revoke execute on function public.zh_work_submit(text,text,jsonb,text,int,int) from public, anon;
-revoke execute on function public.zh_work_review(uuid,text,text) from public, anon;
-grant  execute on function public.zh_is_curator_of(uuid) to authenticated;
-grant  execute on function public.zh_work_submit(text,text,jsonb,text,int,int) to authenticated;
-grant  execute on function public.zh_work_review(uuid,text,text) to authenticated;
-
-
--- ── 8. «Удалить мои данные» в китайском ────────────────────────────────────
+-- ── 6. «Удалить мои данные» в китайском ────────────────────────────────────
 -- Только китайские строки. Аккаунт остаётся: он же вход в 1English.
 create or replace function public.zh_delete_me()
 returns text language plpgsql security definer set search_path = public as $$
 declare v_id uuid := auth.uid();
 begin
   if v_id is null then return 'Не вошли'; end if;
-  delete from public.zh_works    where student_id = v_id;
-  delete from public.zh_games    where student_id = v_id;
   delete from public.zh_progress where student_id = v_id;
   delete from public.zh_students where id = v_id;
   return 'Удалено';
@@ -285,7 +164,7 @@ revoke execute on function public.zh_delete_me() from public, anon;
 grant  execute on function public.zh_delete_me() to authenticated;
 
 
--- ── 9. Завести ученика китайского ──────────────────────────────────────────
+-- ── 7. Завести ученика китайского ──────────────────────────────────────────
 -- Номер уже есть (ученик 1English) — код не трогаем, добавляем доступ.
 -- Номера нет — заводим аккаунт так же, как en_add_student.
 create or replace function public.zh_add_student(
@@ -344,8 +223,8 @@ revoke execute on function public.zh_add_student(text, text, text, text) from pu
 grant  execute on function public.zh_add_student(text, text, text, text) to authenticated;
 
 
--- ── 10. Проверка ───────────────────────────────────────────────────────────
--- После Run: восемь строк, у всех rls_on = true.
+-- ── 8. Проверка ───────────────────────────────────────────────────────────
+-- После Run: четыре строки (zh_allowed, zh_errors, zh_progress, zh_students), у всех rls_on = true.
 select tablename, rowsecurity as rls_on
   from pg_tables
  where schemaname = 'public' and tablename like 'zh\_%'

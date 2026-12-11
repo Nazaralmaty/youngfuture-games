@@ -1,0 +1,245 @@
+/* 1Chinese · уроки (app/zh.js).
+   Всё лежит под .zl и префиксом z-, чтобы не задеть общие классы 1English
+   (.bar, .panel, .flip, .step). Цвета — только переменные из style.css,
+   поэтому тёмная тема работает сама. */
+
+:root{
+  --hz-font:'PingFang SC','Hiragino Sans GB','Noto Sans SC','Source Han Sans SC','Microsoft YaHei',sans-serif;
+  --gold:#E0A21B;
+  --gold-soft:#FBF3DF;
+  --fire:#E8662A;
+}
+:root[data-theme="dark"]{--gold-soft:#2C2614}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--gold-soft:#2C2614}}
+
+[lang="zh"],.zl .hz,.zl .z-wch{font-family:var(--hz-font)}
+.zl{display:flex;flex-direction:column;flex:1}
+
+/* ── плашка: серия, цель дня, опыт ─────────────────────────────────── */
+.z-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 22px}
+.z-pill{display:flex;flex-direction:column;align-items:flex-start;gap:2px;background:var(--card);
+        border-radius:16px;padding:12px 12px 11px;box-shadow:var(--sh-1);color:var(--faint);min-width:0}
+.z-pill b{font-size:19px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.1;margin-top:4px}
+.z-pill span{font-size:11.5px;font-weight:700;color:var(--muted);line-height:1.25}
+.z-pill.hot{color:var(--fire)}
+.z-pill.goal b{font-size:15px;margin-top:6px}
+.z-pill.done .z-ring{background:conic-gradient(var(--ok) 0 100%,var(--track) 0)}
+.z-ring{width:20px;height:20px;border-radius:50%;flex:none;
+        background:conic-gradient(var(--gold) calc(var(--p)*1%),var(--track) 0);
+        -webkit-mask:radial-gradient(circle,transparent 5.5px,#000 6px);mask:radial-gradient(circle,transparent 5.5px,#000 6px)}
+
+/* ── дорожка уроков ───────────────────────────────────────────────── */
+.z-path{display:flex;flex-direction:column;align-items:center;padding-bottom:8px}
+.z-unit{align-self:stretch;background:var(--navy);color:var(--on-navy);border-radius:18px;
+        padding:14px 16px;margin:6px 0 22px;box-shadow:var(--sh-1)}
+.z-unit span{display:block;font-size:12px;font-weight:700;opacity:.75;text-transform:uppercase;letter-spacing:.06em}
+.z-unit b{display:block;font-size:18px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.z-unit i{display:block;font-style:normal;font-size:13.5px;opacity:.82;margin-top:3px;line-height:1.35}
+.z-row{position:relative;display:flex;flex-direction:column;align-items:center;
+       transform:translateX(var(--dx));margin-bottom:22px;width:180px}
+.z-node{position:relative;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;
+        background:conic-gradient(var(--gold) calc(var(--p)*1%),var(--track) 0);
+        transition:transform .16s var(--ease)}
+.z-node:active{transform:scale(.93)}
+.z-face{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--card);
+        color:var(--navy);box-shadow:inset 0 -4px 0 rgba(10,49,97,.12),var(--sh-1)}
+.z-face b{font-size:24px;font-weight:800}
+.z-node.on .z-face{background:var(--navy);color:var(--on-navy);box-shadow:inset 0 -5px 0 rgba(0,0,0,.22)}
+.z-node.on{animation:zpulse 2.2s ease-in-out infinite}
+.z-node.done{background:var(--gold)}
+.z-node.done .z-face{background:var(--gold);color:#fff;box-shadow:inset 0 -5px 0 rgba(0,0,0,.16)}
+@keyframes zpulse{0%,100%{box-shadow:0 0 0 0 rgba(10,49,97,.0)}50%{box-shadow:0 0 0 8px rgba(10,49,97,.10)}}
+.z-cap{text-align:center;margin-top:8px;max-width:180px}
+.z-cap b{display:block;font-size:14px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.z-cap span{display:block;font-size:12.5px;color:var(--muted);line-height:1.3;margin-top:1px}
+.z-tip{position:absolute;top:-34px;z-index:2;background:var(--card);color:var(--navy);font-size:13px;font-weight:800;
+       padding:6px 12px;border-radius:10px;box-shadow:var(--sh-1);white-space:nowrap;
+       animation:zbob 1.6s ease-in-out infinite}
+.z-tip::after{content:'';position:absolute;left:50%;bottom:-5px;width:10px;height:10px;background:var(--card);
+              transform:translateX(-50%) rotate(45deg)}
+@keyframes zbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.z-ck{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border-radius:18px;
+      padding:14px;margin:0 0 26px;box-shadow:var(--sh-1);border:1.5px dashed var(--line)}
+.z-ck b{display:block;font-size:15.5px;font-weight:700;letter-spacing:-.01em}
+.z-ck .chev{color:var(--faint)}
+.z-ckic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;
+        background:var(--accent-soft);color:var(--accent)}
+.z-ck.done{border-style:solid;border-color:transparent}
+.z-ck.done .z-ckic{background:var(--ok-soft);color:var(--ok)}
+.z-ck.off{opacity:.55}
+.z-steps{background:var(--bg);border-radius:18px;overflow:hidden;margin-bottom:18px}
+.z-steps .step:first-child{border-top:0}
+.z-empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:30px 10px;color:var(--muted)}
+.z-empty .z-bao{width:130px}
+
+/* ── шаг: верх ────────────────────────────────────────────────────── */
+.z-top{display:flex;align-items:center;gap:12px;margin-bottom:18px;min-height:44px}
+.z-bar{flex:1;height:14px;border-radius:999px;background:var(--track);overflow:hidden}
+.z-bar i{display:block;height:100%;border-radius:999px;background:var(--ok);transform-origin:left;
+         transition:transform .45s var(--ease);box-shadow:inset 0 -4px 0 rgba(0,0,0,.08)}
+.z-combo{min-width:38px;display:flex;align-items:center;gap:2px;color:var(--fire);font-weight:800;font-size:15px}
+.z-bao{display:block;width:110px;height:auto;flex:none;align-self:auto;user-select:none;-webkit-user-drag:none}
+.z-bao.sm{width:78px}
+.z-bao.pop{animation:zpop .4s var(--ease) both}
+@keyframes zpop{from{opacity:0;transform:scale(.85) translateY(10px)}to{opacity:1;transform:none}}
+
+/* ── слайды ───────────────────────────────────────────────────────── */
+.z-scene{display:flex;align-items:flex-end;gap:10px;margin-bottom:18px}
+.z-say{position:relative;flex:1;background:var(--card);border-radius:20px 20px 20px 6px;padding:15px 16px;
+       font-size:16.5px;line-height:1.5;box-shadow:var(--sh-1);margin-bottom:16px;animation:enter .3s var(--ease) both}
+.z-show{display:flex;justify-content:center;margin-bottom:12px}
+.z-hz{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--card);
+      border-radius:22px;padding:18px 26px 16px;box-shadow:var(--sh-1);min-width:132px;transition:transform .16s var(--ease)}
+.z-hz:active{transform:scale(.96)}
+.z-hz .hz{font-size:64px;line-height:1.08;font-weight:500;color:var(--ink)}
+.z-hz .py{font-size:18px;font-weight:700;color:var(--navy)}
+.z-hz .mean{font-size:13.5px;color:var(--muted)}
+.z-hz .mini{position:absolute;top:10px;right:10px;color:var(--faint)}
+.z-pair,.z-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.z-grid .z-hz{padding:14px 10px 12px;min-width:0}
+.z-grid .z-hz .hz{font-size:42px}
+.z-tones{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.z-tone{display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--card);border-radius:18px;
+        padding:12px 8px;box-shadow:var(--sh-1)}
+.z-tone .contour{width:64px;height:40px;fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.z-tone.t1 .contour{stroke:#2F7DD1}.z-tone.t2 .contour{stroke:var(--ok)}
+.z-tone.t3 .contour{stroke:var(--gold)}.z-tone.t4 .contour{stroke:var(--accent)}
+.z-tone .py{font-size:22px;font-weight:800}
+.z-tone .sm{font-size:13px;color:var(--muted)}
+.z-tone .nm{font-size:12px;font-weight:700;color:var(--navy);text-align:center;line-height:1.25}
+.ping{animation:zping .5s var(--ease)}
+@keyframes zping{40%{transform:scale(1.06)}}
+
+/* ── карточки слов ────────────────────────────────────────────────── */
+.z-flip{width:100%;max-width:420px;height:320px;perspective:1200px;cursor:pointer;margin:0 auto}
+.z-flip .in{position:relative;width:100%;height:100%;transition:transform .5s var(--ease);transform-style:preserve-3d}
+.z-flip.back .in{transform:rotateY(180deg)}
+.z-flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+              background:var(--card);border-radius:26px;box-shadow:var(--sh-2);padding:26px 22px;
+              display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.z-flip .face.b{transform:rotateY(180deg)}
+.z-flip .hz.big{font-size:70px;line-height:1.05}
+.z-flip .hz.mid{font-size:20px;color:var(--muted)}
+.z-flip .py{font-size:20px;font-weight:700;color:var(--navy)}
+.z-flip .tr{font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.2}
+.z-flip .hint{font-size:13px;color:var(--muted)}
+.z-fveil{align-items:center;padding:16px}
+.z-fveil .z-flip{animation:rise .3s var(--ease) both}
+.z-snd{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 14px;border-radius:999px;
+       background:var(--navy);color:var(--on-navy);font-weight:700;font-size:15px;
+       box-shadow:inset 0 -4px 0 rgba(0,0,0,.18);transition:transform .16s var(--ease)}
+.z-snd:active{transform:scale(.94)}
+
+/* ── письмо иероглифов ────────────────────────────────────────────── */
+.z-wtop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.z-wtop > div{display:flex;align-items:center;gap:12px;min-width:0}
+.z-wch{font-size:46px;line-height:1;color:var(--navy)}
+.z-wmeta{display:flex;flex-direction:column;font-size:13.5px;color:var(--muted);line-height:1.35}
+.z-wmeta b{font-size:17px;color:var(--ink)}
+.z-wcap{font-size:13px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;margin:8px 0 10px}
+.z-pad{position:relative;width:100%;max-width:320px;aspect-ratio:1;margin:0 auto;background:var(--card);
+       border-radius:22px;box-shadow:var(--sh-2);touch-action:none;display:grid;place-items:center}
+.z-pad #hw{position:relative;z-index:1}
+.z-pad #hw svg{display:block}
+.z-mi{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);fill:none;
+      stroke:var(--line);stroke-width:.6;stroke-dasharray:2 2}
+.z-mi rect{stroke-dasharray:none;stroke-width:.8}
+.z-wfb{min-height:44px;margin-top:12px;font-size:14.5px;color:var(--muted);text-align:center;line-height:1.4}
+.z-wfb.no{color:var(--accent);font-weight:600}
+.z-wfb.ok{color:var(--ok);font-weight:700}
+
+/* ── практика ─────────────────────────────────────────────────────── */
+.z-q{font-size:21px;line-height:1.28;margin:0 0 14px}
+.z-qbox{display:flex;align-items:center;gap:12px;margin-bottom:18px;min-height:78px}
+.z-qin{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.z-qhz{font-size:46px;line-height:1.1;font-family:var(--hz-font)}
+.z-qpy{font-size:17px;font-weight:700;color:var(--navy)}
+.z-qtip:empty{display:none}
+.z-qtip{font-size:14px;color:var(--muted)}
+.z-opts{display:flex;flex-direction:column;gap:10px}
+.z-opts.hz,.z-opts.tone{display:grid;grid-template-columns:1fr 1fr}
+.z-opt{width:100%;text-align:left;padding:15px 16px;border-radius:16px;background:var(--card);
+       font-size:16.5px;font-weight:600;line-height:1.3;
+       box-shadow:inset 0 0 0 2px var(--line),inset 0 -4px 0 var(--line);transition:transform .12s var(--ease)}
+.z-opt:active{transform:scale(.98)}
+.z-opts.hz .z-opt{text-align:center;font-size:28px;font-weight:500;padding:18px 8px}
+.z-opts.tone .z-opt{text-align:center;font-size:24px;font-weight:800}
+.z-opt.pick{color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy),inset 0 -4px 0 var(--navy);background:var(--bg)}
+.z-opt.ok{color:var(--ok);background:var(--ok-soft);box-shadow:inset 0 0 0 2px var(--ok),inset 0 -4px 0 var(--ok)}
+.z-opt.no{color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 2px var(--accent),inset 0 -4px 0 var(--accent);
+          animation:nudge .35s}
+.z-opt.mute{opacity:.45}
+.z-pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.z-pairs > div{display:flex;flex-direction:column;gap:10px}
+.z-pairs .z-opt{text-align:center;min-height:58px;padding:10px 8px;font-size:15px}
+.z-pairs [data-l]{font-size:24px;font-weight:500}
+.z-pairs .z-opt.ok{opacity:.5;pointer-events:none}
+.z-order .line{min-height:66px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;padding:10px 0 12px;
+               border-bottom:2px solid var(--line);margin-bottom:18px}
+.z-order .pool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.z-tile{padding:10px 14px;border-radius:12px;background:var(--card);font-size:24px;
+        box-shadow:inset 0 0 0 2px var(--line),inset 0 -4px 0 var(--line)}
+.z-order.ok .line .z-tile{color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok),inset 0 -4px 0 var(--ok)}
+.z-order.no .line .z-tile{color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent),inset 0 -4px 0 var(--accent)}
+
+/* нижняя панель ответа: поднимается зелёной или красной */
+.z-dock{margin:auto calc(var(--pad) * -1) 0;padding:16px var(--pad) calc(14px + env(safe-area-inset-bottom));
+        background:linear-gradient(180deg,transparent,var(--bg) 22%)}
+.z-dock.ok,.z-dock.no{animation:rise .28s var(--ease) both;border-radius:22px 22px 0 0}
+.z-dock.ok{background:var(--ok-soft)}
+.z-dock.no{background:var(--accent-soft)}
+.z-dock.ok .btn{background:var(--ok);color:#fff}
+.z-dock.no .btn{background:var(--accent);color:#fff}
+.z-fb{display:flex;flex-direction:column;gap:4px;margin-bottom:14px}
+.z-fb b{display:flex;align-items:center;gap:8px;font-size:19px;font-weight:800}
+.z-dock.ok .z-fb b{color:var(--ok)}
+.z-dock.no .z-fb b{color:var(--accent)}
+.z-ans{font-size:15.5px;font-weight:700}
+.z-ans [lang="zh"]{font-size:19px}
+.z-why{font-size:14.5px;color:var(--ink);opacity:.85;line-height:1.45}
+
+/* ── диалог ───────────────────────────────────────────────────────── */
+.z-chat{display:flex;flex-direction:column;gap:14px;margin-bottom:10px}
+.z-note{font-size:13.5px;color:var(--muted);text-align:center;font-style:italic;padding:0 10px}
+.z-msg{display:flex;flex-direction:column;gap:5px;max-width:88%}
+.z-msg.li,.z-msg.lao{align-self:flex-end;align-items:flex-end}
+.z-who{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.z-ava{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;flex:none;font-size:15px;
+       background:var(--accent-soft);color:var(--accent);object-fit:cover}
+.z-ava.lao{background:var(--gold-soft);color:var(--gold)}
+img.z-ava{background:var(--bg)}
+.z-mb{position:relative;background:var(--card);border-radius:18px 18px 18px 6px;padding:12px 14px 12px;box-shadow:var(--sh-1)}
+.z-msg.li .z-mb,.z-msg.lao .z-mb{border-radius:18px 18px 6px 18px}
+.z-mb .hz{font-size:22px;line-height:1.45}
+.z-mb .py{font-size:14px;color:var(--navy);font-weight:600;margin-top:2px}
+.z-mb .tr{font-size:14.5px;color:var(--muted);margin-top:4px}
+.z-mb .z-snd{height:34px;padding:0 10px;margin-top:8px}
+.z-rw{font:inherit;color:var(--accent);border-bottom:2px dotted currentColor;padding:0 1px;font-family:var(--hz-font)}
+.z-rw.seen{color:var(--ok)}
+.z-count{text-align:center;font-size:13.5px;color:var(--muted);margin:6px 0 4px}
+
+/* ── итог шага ────────────────────────────────────────────────────── */
+.z-fin{align-items:center;justify-content:center;text-align:center;gap:10px;padding:30px 0 10px}
+.z-fin .z-bao{width:150px}
+.z-fin h1{font-size:28px}
+.z-score{font-size:17px;color:var(--muted);font-weight:600;max-width:300px}
+.z-gains{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:8px}
+.z-gain{display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:14px;font-size:15px}
+.z-gain.xp{background:var(--gold-soft);color:var(--gold)}
+.z-gain.fire{background:var(--accent-soft);color:var(--fire)}
+.z-gain b{color:var(--ink)}
+.z-goal{display:flex;align-items:center;gap:6px;color:var(--ok);font-weight:700;margin-top:6px}
+
+/* ── профиль: три числа ───────────────────────────────────────────── */
+.z-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 18px}
+.z-stats > div{background:var(--card);border-radius:16px;padding:12px;box-shadow:var(--sh-1);
+               display:flex;flex-direction:column;gap:2px}
+.z-stats span{color:var(--fire)}
+.z-stats > div:nth-child(2) span{color:var(--gold)}
+.z-stats > div:nth-child(3) span{color:var(--ok)}
+.z-stats b{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:4px}
+.z-stats i{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);line-height:1.25}
+
+@media (prefers-reduced-motion:reduce){
+  .z-node.on,.z-tip{animation:none}
+}

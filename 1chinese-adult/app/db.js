@@ -174,7 +174,8 @@
         .catch(function (err) { DB.online = false; console.warn('[db] профиль не сохранён:', err.message); return null; });
     },
 
-    /* Шаг урока: read (теория) | prac (практика) | text (чтение) | task | words. */
+    /* Шаг урока: read (объяснение) | words | write (иероглифы) | task | text (диалог)
+       и check — проверка раздела после уроков 3, 6, 9, 12. */
     saveStep: function (lesson, step, right, total) {
       if (!DB.ready) return Promise.resolve(null);
       return token().then(function (tk) {
@@ -221,27 +222,6 @@
         return req('/rest/v1/rpc/zh_am_i_allowed', { method: 'POST', token: tk, body: {} });
       }).then(function (v) { return v !== false; })
         .catch(function () { return true; });   /* база молчит — не запираем ученика */
-    },
-
-    /* Партия в игре. Шагов у урока три и других не будет, поэтому игра
-       не притворяется шагом, а лежит своей строкой: что играли, сколько
-       верных и сколько мимо. Таблицы может ещё не быть (патч к схеме
-       применяется руками) — тогда партия просто не уезжает, игра от
-       этого не ломается. */
-    saveGame: function (game, right, wrong) {
-      if (!DB.ready) return Promise.resolve(false);
-      return token().then(function (tk) {
-        return req('/rest/v1/zh_games', {
-          method: 'POST', token: tk, headers: { Prefer: 'return=minimal' },
-          body: {
-            student_id: session.user_id,
-            game: String(game || '').slice(0, 40),
-            right_count: right == null ? null : right,
-            wrong_count: wrong == null ? null : wrong
-          }
-        });
-      }).then(function () { DB.online = true; return true; })
-        .catch(function (err) { console.warn('[db] партия не сохранена:', err.message); return false; });
     },
 
     /* Журнал падений: без него о поломке у ученика не узнает никто. */
@@ -317,23 +297,12 @@
           req('/rest/v1/zh_progress?select=*', { token: tk }),
           req('/rest/v1/en_admins?select=id', { token: tk }),
           req('/rest/v1/zh_errors?select=*&order=created_at.desc&limit=20', { token: tk })
-            .catch(function () { return []; }),
-          req('/rest/v1/zh_games?select=*&order=created_at.desc&limit=500', { token: tk })
-            .catch(function () { return []; }),
-          /* учителя и их карточки. Патча кабинета учителя может ещё не
-             быть — тогда панель честно показывает «учителей нет», а не
-             роняет весь дашборд. */
-          req('/rest/v1/zh_curators?select=*&order=created_at', { token: tk })
-            .catch(function () { return []; }),
-          req('/rest/v1/zh_curator_students?select=*' +
-              '&order=archived,name', { token: tk })
             .catch(function () { return []; })
         ]);
       }).then(function (r) {
         return {
           students: r[0] || [], progress: r[1] || [],
-          isAdmin: (r[2] || []).length > 0, errors: r[3] || [], games: r[4] || [],
-          teachers: r[5] || [], cards: r[6] || []
+          isAdmin: (r[2] || []).length > 0, errors: r[3] || []
         };
       });
     },
@@ -347,7 +316,7 @@
       }).then(function () { keep(null); DB.ready = false; DB.userId = null; return true; });
     },
 
-    /* Общая дверь к PostgREST для отдельных экранов (кабинет учителя).
+    /* Общая дверь к PostgREST для отдельных экранов (дашборд).
        Токен и обновление токена берутся отсюда, а не переписываются
        заново: экранов будет больше, а способ войти — один. Защита не
        здесь, а в правилах RLS: этот же запрос из чужого браузера вернёт
@@ -365,12 +334,6 @@
       return token().then(function (tk) {
         return req('/rest/v1/rpc/' + name, { method: 'POST', token: tk, body: body || {} });
       });
-    },
-
-    /* Без входа: гость семейного приглашения (kids/, elders/). Пускают его
-       только функции en_invite_open / en_invite_ping — по токену ссылки. */
-    anonRpc: function (name, body) {
-      return req('/rest/v1/rpc/' + name, { method: 'POST', body: body || {} });
     },
 
     normPhone: normPhone
