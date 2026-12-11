@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Демо не может выйти в сеть за данными: запросы из скриптов закрыты,
+     а app/db.js с адресом базы здесь не подключён. -->
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5F4F0">
+<title>1Chinese · демо</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body class="demo">
+  <header id="demobar"></header>
+  <div class="app"><main class="view" id="view"></main></div>
+  <nav class="tabs off" id="tabs"></nav>
+  <script>window.ENG_DEMO = true; if (!location.hash) location.replace(location.pathname + location.search + '#/lessons');</script>
+  <script src="app/content/a1.js"></script>
+  <script src="app/content/a2.js"></script>
+  <script src="app/content/a3.js"></script>
+  <script src="app/content/a4.js"></script>
+  <script src="app/content/a5.js"></script>
+  <script src="app/content/a6.js"></script>
+  <script src="app/content/a7.js"></script>
+  <script src="app/content/a8.js"></script>
+  <script src="app/content/a9.js"></script>
+  <script src="app/content/a10.js"></script>
+  <script src="app/content/a11.js"></script>
+  <script src="app/content/a12.js"></script>
+  <script src="app/content/a13.js"></script>
+  <script src="app/content/a14.js"></script>
+  <script src="app/content/control_a.js"></script>
+  <script src="app/course.js"></script>
+  <script src="app/schedule.js"></script>
+  <script src="app/demo.js"></script>
+  <script src="app/control.js"></script>
+  <script src="app/app.js"></script>
+  <script>DEMO_BAR();</script>
+</body>
+</html>
