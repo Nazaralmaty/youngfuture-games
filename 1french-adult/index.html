@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F5F4F0">
+<meta name="description" content="1French · французский с нуля для взрослых: звуки, слова, живые фразы. Короткие уроки со звуком, диктантом и повторением слов, уровень A1.">
+<title>1French</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="1French">
+<link rel="stylesheet" href="app/style.css">
+<link rel="stylesheet" href="app/lessons.css">
+</head>
+<body>
+  <div class="app"><main class="view" id="view"></main></div>
+  <nav class="tabs off" id="tabs"></nav>
+  <script src="app/lang.js"></script>
+  <script src="app/db.js"></script>
+  <script src="app/content/a1.js"></script>
+  <script src="app/content/a2.js"></script>
+  <script src="app/content/a3.js"></script>
+  <script src="app/content/a4.js"></script>
+  <script src="app/content/a5.js"></script>
+  <script src="app/content/a6.js"></script>
+  <script src="app/content/a7.js"></script>
+  <script src="app/content/a8.js"></script>
+  <script src="app/content/a9.js"></script>
+  <script src="app/content/a10.js"></script>
+  <script src="app/content/a11.js"></script>
+  <script src="app/content/a12.js"></script>
+  <script src="app/content/b1.js"></script>
+  <script src="app/content/b2.js"></script>
+  <script src="app/content/b3.js"></script>
+  <script src="app/content/b4.js"></script>
+  <script src="app/content/b5.js"></script>
+  <script src="app/content/b6.js"></script>
+  <script src="app/content/b7.js"></script>
+  <script src="app/content/b8.js"></script>
+  <script src="app/content/b9.js"></script>
+  <script src="app/content/b10.js"></script>
+  <script src="app/content/b11.js"></script>
+  <script src="app/content/b12.js"></script>
+  <script src="app/course.js"></script>
+  <script src="app/audio.js"></script>
+  <script src="app/lessons.js"></script>
+  <script src="app/app.js"></script>
+  <script>
+    /* Офлайн. Регистрация после загрузки, чтобы не отнимать сеть у первого
+       экрана. Не поддерживает браузер — платформа работает как раньше. */
+    var secure = location.protocol === 'https:' ||
+                 location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    if ('serviceWorker' in navigator && secure) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
