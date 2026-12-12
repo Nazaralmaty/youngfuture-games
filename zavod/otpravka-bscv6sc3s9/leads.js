@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-revenko",
+  "date": "2026-12-13",
+  "lang": "ru",
+  "name": "Андрей Ревенко",
+  "sub": "гость подкаста «Давай в Дубай» · основатель Result Family Office (Дубай), своя AI-платформа ResultAI для брокеров, 20+ лет в private banking",
+  "avatar": "",
+  "poster": "img/zs-gs-revenko.jpg",
+  "reel": "https://www.instagram.com/reel/Dg3d81yPGSi/",
+  "clip": "Чат GPT дочки не засчитывает ответ, который сделал сам · с 52:00 · 69 с",
+  "episode": "https://t.me/resultnewsbot",
+  "wa": "wa",
+  "email": "request@result.ae",
+  "ig": "andrey.revenko",
+  "src": "Выпуск «Подкаст с Андреем Ревенко. Миллион в Дубае на ИИ для брокеров», канал «Давай в Дубай», 16.11.2026: https://www.youtube.com/watch?v=gCV9O07yyAA (в описании: «Instagram Андрея: https://www.instagram.com/andrey.revenko», Result Family Office, 40+ семей). Instagram andrey.revenko — Graph API business_discovery 13.12.2026: «Andrey Revenko • RESULT», 1 804 подписчика, последний пост 08.12, био «20+ лет в Private Banking». WhatsApp 971509373633 и request@result.ae — сайт офиса https://result.ae/ (в выпуске на 29:00: «Result.ae — это сайт моего офиса»). Номер +971561619333 из описания — ведущего, не ставлю.",
+  "check": "П1 Елжан не слушал (mp3 в партия_2026-12-13_zavod/П1/). Из середины вырезана фраза «Когда она даёт ответы из серии „расскажи…“, это хорошо» — внутри неё запинка без паузы. 4 шва whisper отмечает как близкие к словам (9.6, 13.0, 22.7, 26.0 с ролика), по энергии звука на всех тишина — послушать. Филлеры и вдохи машиной НЕ ПРОВЕРЕНЫ (Scribe закрыт). Время слов в субтитрах ±0.3 с. WhatsApp и email — общие линии его офиса Result Family Office, не личные. Instagram личный. Мастер #2 (68.98 с): 36/36 гейтов зелёные, ревью Opus PASS; мастер #1 краснел на zoomsmooth и leadform, исправлено в spec.",
+  "subject": "Клип с вами из подкаста «Давай в Дубай»",
+  "text": "Андрей, здравствуйте. Посмотрел ваш выпуск на «Давай в Дубай» и собрал клип: как чат GPT дочки не засчитывает ответ, который сделал сам. С 52:00, 69 секунд, слова только ваши.\n\nКлип: {reel}\n\nВ выпуске есть ещё два таких момента. Сделать их тоже? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-zs-carriejones",
   "date": "2026-12-13",
   "lang": "en",
