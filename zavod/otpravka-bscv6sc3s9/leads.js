@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-carriejones",
+  "date": "2026-12-13",
+  "lang": "en",
+  "name": "Dr. Carrie Jones",
+  "sub": "ND, MPH, women's hormone doctor · host of Hello Hormones · book «It's Probably Perimenopause» (Hachette, Feb 2027) · mentorship, consulting, speaking · YouTube 21.1K",
+  "avatar": "",
+  "poster": "img/zs-zs-carriejones.jpg",
+  "reel": "https://www.instagram.com/reel/Dg3baj3Jam4/",
+  "clip": "a lab told women ferritin 9 is «normal»; two societies moved the floor to 45, she says above 50 · from 2:16 · 49 s",
+  "episode": "https://www.drcarriejones.com",
+  "wa": "",
+  "email": "hello@drcarriejones.com",
+  "ig": "dr.carriejones",
+  "src": "Email hello@drcarriejones.com (mailto) and the bio, book, mentorship and consulting: https://www.drcarriejones.com/about (read 13.12). Instagram https://www.instagram.com/dr.carriejones/ — link in the description of https://www.youtube.com/watch?v=vXAUwQXiBnk (uploaded 2026-12-06, 27:54). YouTube @drcarriejones 21 100 subscribers, 228 shorts (yt-dlp 13.12).",
+  "check": "Склейку никто не слушал (P1 пропущен, mp3 в B/П1). Филлеры и вдохи машиной НЕ ПРОВЕРЕНЫ: гейт master нашёл 3 неясных участка, вердикта нет, мастер ушёл с этим красным. Одно «like…» перед «Well» оставлено: тишины перед ним меньше 0.10 с, вырезать можно было только с куском слова. Субтитр «Nine?» держится 0.32 с (это отдельная реплика, сразу за ней «What?»). Кусок 23.07–26.20 в её выпуске — стоковое видео с посторонней женщиной, в ролике его закрывает рисунок. 260 K в Instagram — из строки пула, не перемерено. WhatsApp не найден, только email и Instagram. У неё уже 228 shorts: заход «точнее, клип из длинного выпуска», а не «у вас нет вертикалей».",
+  "subject": "A clip from your episode on nutrients after 40",
+  "text": "Hi Carrie, I watched «11 Nutrients Women Over 40 Are Missing In Perimenopause» and cut a clip from it: the ferritin of 9 a lab called normal. From 2:16, 49 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-carex",
   "date": "2026-12-13",
   "lang": "ru",
