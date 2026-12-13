@@ -18,7 +18,7 @@
  * Активация сносит все чужие версии и сразу берёт управление: сломанная
  * версия чинится обычным push, а не просьбой «почистите браузер».
  */
-var VERSION = '1zh-2026-12-11b';
+var VERSION = '1zh-2026-12-13-0732';
 
 /* Что имеет смысл положить заранее: без этого набора приложение не
    нарисует ни одного экрана. Звук (au/*.mp3) сюда не входит: Safari
@@ -28,6 +28,20 @@ var SHELL = [
   './index.html',
   './manifest.json',
   './app/style.css',
+  './app/theme.css',
+  './app/look.css',
+  './app/world.js',
+  './app/look.js',
+  './img/guide-bye.webp',
+  './img/guide-face.webp',
+  './img/guide-greet.webp',
+  './img/guide-happy.webp',
+  './img/guide-hero.webp',
+  './img/guide-listen.webp',
+  './img/guide-oops.webp',
+  './img/guide-teach.webp',
+  './img/p-lao.webp',
+  './img/p-li.webp',
   './app/zh.css',
   './app/db.js',
   './app/course.js',
@@ -81,16 +95,7 @@ var SHELL = [
   './app/strokes/b9.js',
   './app/strokes/b10.js',
   './app/strokes/b11.js',
-  './app/strokes/b12.js',
-  './assets/logo.png',
-  './assets/logo-white.png',
-  './img/bao-hero.png',
-  './img/bao-teach.png',
-  './img/bao-listen.png',
-  './img/bao-greet.png',
-  './img/bao-happy.png',
-  './img/bao-bye.png',
-  './img/bao-oops.png'
+  './app/strokes/b12.js'
 ];
 
 self.addEventListener('install', function (e) {

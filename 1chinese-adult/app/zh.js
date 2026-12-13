@@ -161,9 +161,10 @@ global.ZH_UI = function (A) {
       b.addEventListener('click', function (e) { e.stopPropagation(); hear(b.getAttribute('data-au'), b); });
     });
   }
-  function bao(pose, cls) {
-    return '<img class="z-bao ' + (cls || '') + '" src="img/bao-' + (pose || 'teach') + '.png" alt="" draggable="false">';
-  }
+  /* маскот, главная, маршрут уроков — app/look.js (исходник lang-look/) */
+  var LK = global.LOOK(A, { x: x, trn: trn, title: title, stepsOf: stepsOf, stepsDone: stepsDone, nextStepOf: nextStepOf,
+    full: full, current: current, ckOpen: ckOpen });
+  function bao(pose, cls) { return LK.guide(pose, cls); }
   function shuffle(a) { return A.shuffle(a.slice()); }
 
   /* ── опыт и серия ─────────────────────────────────────────────────── */
@@ -219,7 +220,6 @@ global.ZH_UI = function (A) {
      Плашка с серией и целью дня, затем разделы по три урока. Урок —
      кружок на дорожке, после каждого раздела — проверка.
      ══════════════════════════════════════════════════════════════ */
-  var SHIFT = [0, 44, 66, 44, 0, -44, -66, -44];
 
   function strip() {
     var tx = todayXp(), pct = Math.min(1, tx / DAY_GOAL), st = streak();
@@ -242,31 +242,7 @@ global.ZH_UI = function (A) {
 
   function path(lv) {
     if (!lv.lessons.length) return '<div class="z-empty">' + bao('teach') + '<p>' + esc(x('empty')) + '</p></div>';
-    var cur = current(lv), html = '<div class="z-path">', k = 0;
-    lv.lessons.forEach(function (s, i) {
-      if (i % 3 === 0) {
-        var to = Math.min(s.n + 2, lv.lessons[lv.lessons.length - 1].n);
-        html += '<div class="z-unit"><span>' + esc(x('unit')(i / 3 + 1)) + '</span><b>' + esc(x('lessonsAB')(s.n, to)) + '</b>' +
-          '<i>' + lv.lessons.slice(i, i + 3).map(function (q) { return esc(trn(q.title).replace(/[\s·]*[一-鿿].*$/, '')); }).join(' · ') + '</i></div>';
-      }
-      var n = stepsOf(s).length, d = stepsDone(s), on = cur && cur.id === s.id, ok = full(s);
-      html += '<div class="z-row" style="--dx:' + SHIFT[k++ % SHIFT.length] + 'px">' +
-        (on ? '<span class="z-tip">' + esc(d ? x('cont') : x('start')) + '</span>' : '') +
-        '<button class="z-node' + (ok ? ' done' : '') + (on ? ' on' : '') + '" data-lesson="' + s.id + '" style="--p:' + Math.round(d / n * 100) + '" ' +
-          'aria-label="' + esc(x('lessonN')(s.n) + ', ' + title(s)) + '">' +
-          '<span class="z-face">' + (ok ? icon('check', 30) : '<b class="num">' + s.n + '</b>') + '</span></button>' +
-        '<span class="z-cap"><b>' + esc(title(s)) + '</b><span>' + esc(trn(s.sub)) + '</span></span>' +
-      '</div>';
-      if (global.CHECKPOINTS.indexOf(s.n) >= 0) {
-        var c = (S().p[s.id] || {}).check, open = ckOpen(lv, s.n), pass = c && c.right / c.total >= .8;
-        html += '<button class="z-ck' + (pass ? ' done' : '') + (open ? '' : ' off') + '" data-check="' + s.id + '">' +
-          '<span class="z-ckic">' + icon(pass ? 'check' : 'flag', 22) + '</span>' +
-          '<span class="grow"><b>' + esc(x('ckTitle')(s.n - 2, s.n)) + '</b>' +
-          '<span class="cap">' + esc(c ? x('ckBest')(c.right, c.total) : open ? x('ckCap') : x('ckLocked')(s.n - 2, s.n)) + '</span></span>' +
-          '<span class="chev">' + icon('right', 18) + '</span></button>';
-      }
-    });
-    return html + '</div>';
+    return LK.road(lv);
   }
 
   function wirePath(lv) {
@@ -278,9 +254,7 @@ global.ZH_UI = function (A) {
         A.go('#/check/' + id);
       };
     });
-    var on = $('.z-node.on');
-    if (on && on.scrollIntoView && on.getBoundingClientRect().top > global.innerHeight - 140)
-      setTimeout(function () { on.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 80);
+    LK.wireRoad(lv);
   }
 
   function sheet(s) {
@@ -781,8 +755,7 @@ global.ZH_UI = function (A) {
     }
     function line(l) {
       if (l.note) return '<div class="z-note">' + esc(trn(l.note)) + '</div>';
-      var who = l.who, ava = who === 'li' ? '<span class="z-ava li" lang="zh">丽</span>' : who === 'lao' ? '<span class="z-ava lao" lang="zh">师</span>'
-        : bao(who === 'both' ? 'happy' : 'greet', 'z-ava');
+      var who = l.who, ava = who === 'li' || who === 'lao' ? LK.person(who) : LK.face('z-ava');
       return '<div class="z-msg ' + esc(who) + '"><div class="z-who">' + ava + '<span>' + esc(x(who) || who) + '</span></div>' +
         '<div class="z-mb"><div class="hz" lang="zh">' + mark(l.hz) + '</div><div class="py">' + esc(l.py) + '</div>' +
         '<div class="tr">' + esc(trn(l.tr)) + '</div>' + (l.au ? sndBtn(l.au) : '') + '</div></div>';
@@ -828,7 +801,7 @@ global.ZH_UI = function (A) {
 
   return {
     strip: strip, path: path, wirePath: wirePath, screen: screen, check: check,
-    stats: stats, stepsOf: stepsOf, full: full, streak: streak, todayXp: todayXp, x: x, trn: trn, title: title,
+    stats: stats, stepsOf: stepsOf, full: full, streak: streak, todayXp: todayXp, look: LK, x: x, trn: trn, title: title,
     cardPop: cardPop
   };
 };

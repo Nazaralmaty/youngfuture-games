@@ -419,9 +419,9 @@ function scrLogin() {
 
   function askPhone() {
     paint(
-      '<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 0 40px">' +
-        '<img src="assets/logo.png" alt="' + esc(CFG.brand) + '" style="height:38px;width:auto;margin-bottom:28px">' +
-        '<h1 style="margin-bottom:8px">' + t('phone') + '</h1>' +
+      LX.look.login() +
+      '<div style="flex:1;display:flex;flex-direction:column;padding:0 0 30px">' +
+        '<h2 style="font-size:25px;margin-bottom:6px">' + t('phone') + '</h2>' +
         '<p class="sub" style="margin-bottom:22px">' + t('phoneNote') + '</p>' +
         '<input class="field" id="ph" type="tel" inputmode="numeric" value="+7">' +
         '<div class="gap-lg"></div>' +
@@ -492,10 +492,12 @@ function scrLogin() {
         if (!S.consent) S.consent = new Date().toISOString();
         save();
         syncProfile();
+        if (window.SKELETON) { view.className = 'view'; view.innerHTML = SKELETON('home'); window.scrollTo(0, 0); }
         return DB.pull().then(mergeServer);
       }).then(function () {
         go('#/home');
       }).catch(function (e) {
+        if (!view.contains(btn)) return go('#/home');
         addTry(phone);
         btn.disabled = false; btn.textContent = t('enter');
         err.textContent = e.noAccess ? t('noAccess') : e.message;
@@ -520,7 +522,7 @@ function courseCard(l, mine) {
   var st = levelStats(l);
   return '<button class="ccard' + (mine ? ' mine' : '') + '" data-lv="' + l.id + '">' +
     '<span class="pic">' +
-      '<img src="app/covers/' + l.id + '.jpg" alt="" loading="lazy">' +
+      '<img class="lz" src="img/cover-' + l.id + '.jpg" alt="" loading="lazy">' +
       '<span class="code">' + l.code + '</span>' +
       '<b' + (tx(l, 'title').length > 12 ? ' class="long"' : '') + '>' + esc(tx(l, 'title')) + '</b>' +
       '<i>' + esc(tx(l, 'tagline')) + '</i>' +
@@ -542,23 +544,9 @@ function scrHome() {
   var rest = COURSE.levels.filter(function (l) { return !mine || l.id !== mine.id; });
 
   paint(
-    '<div class="hero">' +
-      /* обложка школы, а не курса: под ней сразу лежит карточка курса
-         со своей картинкой, и две одинаковые читались бы как сбой */
-      '<img src="app/covers/school.jpg" alt="">' +
-      '<img class="brand" src="assets/logo-white.png" alt="' + esc(CFG.brand) + '">' +
-      '<div class="lang">' +
-        '<button data-l="kk"' + (S.lang === 'kk' ? ' class="on"' : '') + '>KZ</button>' +
-        '<button data-l="ru"' + (S.lang === 'ru' ? ' class="on"' : '') + '>RU</button>' +
-      '</div>' +
-    '</div>' +
-
-    '<div class="ava logo"><img src="assets/logo.png" alt=""></div>' +
-    '<div class="who">' +
-      '<h2>' + esc(CFG.brand) + '</h2>' +
-      '<p>' + t('brandLine1') + '<br>' + t('brandLine2') + '</p>' +
-    '</div>' +
-    (S.level ? LX.strip() : '') +
+    LX.look.hero() +
+    (mine ? LX.look.now(mine) : '') +
+    (S.level ? LX.strip() + LX.look.passport(mine) : '') +
 
     (mine
       ? '<h2 class="sect">' + t('myCourse') + '</h2>' + courseCard(mine, true) +
@@ -611,24 +599,7 @@ function scrLessons() {
   var lv = level(), st = levelStats(lv), ttl = tx(lv, 'title');
 
   paint(
-    '<button class="cover" data-nav="#/home">' +
-      '<img src="app/covers/' + lv.id + '.jpg" alt="" loading="lazy">' +
-      '<img class="brand" src="assets/logo-white.png" alt="' + esc(CFG.brand) + '">' +
-      '<span class="code">' + lv.code + '</span>' +
-      /* длинное название уровня не должно наезжать на предмет справа */
-      '<h2' + (ttl.length > 12 ? ' style="font-size:clamp(20px,6.2vw,28px)"' : '') + '>' + esc(ttl) + '</h2>' +
-      '<p>' + esc(tx(lv, 'tagline')) + '</p>' +
-      '<span class="swap">' + icon('right', 18) + '</span>' +
-    '</button>' +
-
-    '<div class="summary">' +
-      '<div class="row2">' +
-        '<span class="big num">' + st.pct + '%</span>' +
-        '<span class="eyebrow num">' + (st.total ? t('lessonsOf')(st.done, st.total) : t('soon')) + '</span>' +
-      '</div>' +
-      '<div class="bar"><i style="width:' + st.pct + '%"></i></div>' +
-    '</div>' +
-
+    LX.look.cover(lv, st, tx(lv, 'tagline'), st.total ? t('lessonsOf')(st.done, st.total) : t('soon'), ttl) +
     LX.strip() +
     '<div class="zl">' + LX.path(lv) + '</div>');
 
@@ -637,26 +608,9 @@ function scrLessons() {
 
 
 
-/* Аватар вместо фото. Фото никто не ставит, а пустой кружок с иконкой
-   выглядит как недоделка, поэтому рисуем силуэт по полу. Волосы — цветом
-   текста, лицо и плечи — тоном светлее (--skin), иначе на тёмной теме
-   картинка сливается в пятно. */
-function avatar(g, size) {
-  var hair = '', front = '';
-  if (g === 'm') {
-    hair = '<ellipse cx="32" cy="25" rx="14.5" ry="14" fill="currentColor"/>';
-  } else if (g === 'f') {
-    hair  = '<ellipse cx="32" cy="28" rx="17.5" ry="18" fill="currentColor"/>';
-    front = '<rect x="14.5" y="28" width="7" height="24" rx="3.5" fill="currentColor"/>' +
-            '<rect x="42.5" y="28" width="7" height="24" rx="3.5" fill="currentColor"/>';
-  }
-  var cy = g === 'f' ? 31 : (g === 'm' ? 29 : 27);
-  return '<svg viewBox="0 0 64 64" width="' + (size || 96) + '" height="' + (size || 96) + '" aria-hidden="true">' +
-    hair +
-    '<circle cx="32" cy="' + cy + '" r="12.5" fill="var(--skin)"/>' +
-    '<path d="M10 60c0-11 10-17 22-17s22 6 22 17z" fill="var(--skin)"/>' +
-    front +
-  '</svg>';
+/* Портрет вместо фото: по полу, пока не указан — маскот курса. */
+function avatar(g) {
+  return g ? '<img src="img/me-' + g + '.webp" alt="">' : LX.look.face();
 }
 
 /* ══════════════════════════════════════════════════════════════════════
@@ -689,7 +643,7 @@ function scrProfile() {
   paint(
     '<div class="head" style="justify-content:center"><h1 style="flex:0;font-size:22px">' + t('profile') + '</h1></div>' +
 
-    '<div class="ava' + (S.gender ? ' set' : '') + '">' + avatar(S.gender, 96) + '</div>' +
+    '<div class="ava me">' + avatar(S.gender) + '</div>' +
 
     '<div class="who">' +
       '<h2 id="nm">' + esc(S.name || t('notSetN')) + '</h2>' +

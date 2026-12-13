@@ -18,7 +18,7 @@
  * Активация сносит все чужие версии и сразу берёт управление: сломанная
  * версия чинится обычным push, а не просьбой «почистите браузер».
  */
-var VERSION = '1it-2026-12-11';
+var VERSION = '1it-2026-12-13-0732';
 
 /* Что имеет смысл положить заранее: без этого набора приложение не
    нарисует ни одного экрана. Звук (au/*.mp3) сюда не входит: Safari
@@ -28,6 +28,21 @@ var SHELL = [
   './index.html',
   './manifest.json',
   './app/style.css',
+  './app/theme.css',
+  './app/look.css',
+  './app/world.js',
+  './app/look.js',
+  './assets/fonts/native.woff',
+  './img/guide-bye.webp',
+  './img/guide-face.webp',
+  './img/guide-greet.webp',
+  './img/guide-happy.webp',
+  './img/guide-hero.webp',
+  './img/guide-listen.webp',
+  './img/guide-oops.webp',
+  './img/guide-teach.webp',
+  './img/p-a.webp',
+  './img/p-b.webp',
   './app/lessons.css',
   './app/lang.js',
   './app/db.js',
@@ -58,12 +73,7 @@ var SHELL = [
   './app/course.js',
   './app/audio.js',
   './app/lessons.js',
-  './app/app.js',
-  './app/covers/school.jpg',
-  './app/covers/a-start.jpg',
-  './app/covers/b-base.jpg',
-  './assets/logo.png',
-  './assets/logo-white.png'
+  './app/app.js'
 ];
 
 self.addEventListener('install', function (e) {

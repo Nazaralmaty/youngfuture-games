@@ -192,7 +192,7 @@ global.LX_UI = function (A) {
   }
   function sndBtn(text, label, slow) {
     return '<button class="z-snd' + (slow ? ' slow' : '') + '" data-au="' + esc(plain(text)) + '"' + (slow ? ' data-slow="1"' : '') +
-      ' aria-label="' + esc(x(slow ? 'slow' : 'listen')) + '">' + icon(slow ? 'turtle' : 'sound', 22) +
+      ' aria-label="' + esc(x(slow ? 'slow' : 'listen')) + '">' + (slow ? '<b class="z-slow">0,6×</b>' : icon('sound', 22)) +
       (label ? '<span>' + esc(label) + '</span>' : '') + '</button>';
   }
   function wireSound(root) {
@@ -201,31 +201,10 @@ global.LX_UI = function (A) {
     });
   }
 
-  /* ── гид: рисованный портрет, без картинок-файлов ─────────────────────
-     Позы меняют брови, глаза и рот. Цвета волос, кожи и одежды — в CFG.guide. */
-  function face(pose, who) {
-    var g = who || CFG.guide, mouth, brows = 'M38 41q5-3 10 0M62 41q5-3 10 0', eyes;
-    eyes = '<circle cx="43" cy="49" r="3.2"/><circle cx="67" cy="49" r="3.2"/>';
-    if (pose === 'happy' || pose === 'greet') { mouth = '<path d="M44 62q11 11 22 0" class="lip"/>'; eyes = '<path d="M39 50q4-5 8 0M63 50q4-5 8 0" class="ln"/>'; }
-    else if (pose === 'oops') { mouth = '<ellipse cx="55" cy="65" rx="4.5" ry="5.5" class="o"/>'; brows = 'M38 39q5 -5 10 -1M62 38q5 -4 10 1'; }
-    else if (pose === 'listen') { mouth = '<path d="M47 64q8 4 16 0" class="ln"/>'; }
-    else if (pose === 'bye') { mouth = '<path d="M46 63q9 7 18 0" class="ln"/>'; eyes = '<path d="M39 50q4-4 8 0" class="ln"/><circle cx="67" cy="49" r="3.2"/>'; }
-    else if (pose === 'teach') { mouth = '<path d="M46 63q9 6 18 0" class="ln"/>'; brows = 'M38 40q5-4 10 0M62 38q5-3 10 1'; }
-    else { mouth = '<path d="M45 62q10 9 20 0" class="lip"/>'; }
-    var extra = pose === 'listen' ? '<path d="M92 44q7 8 0 18M99 38q11 14 0 30" class="snd"/>'
-      : pose === 'greet' || pose === 'bye' ? '<g class="hand"><circle cx="96" cy="76" r="8"/><path d="M90 70l-4-10M95 68l-1-11M100 69l2-10M104 73l5-7"/></g>' : '';
-    return '<svg viewBox="0 0 110 110" aria-hidden="true">' +
-      '<circle cx="55" cy="55" r="53" fill="' + g.bg + '"/>' +
-      '<path d="M18 110q4-26 37-26t37 26z" fill="' + g.top + '"/>' +
-      '<rect x="48" y="72" width="14" height="14" rx="5" fill="' + g.skin + '"/>' +
-      (g.long ? '<path d="M27 52q-2-32 28-34t28 34v28q-6 4-12 2V50H39v32q-6 2-12-2z" fill="' + g.hair + '"/>' : '') +
-      '<ellipse cx="55" cy="52" rx="25" ry="27" fill="' + g.skin + '"/>' +
-      '<path d="' + (g.long ? 'M30 47q2-24 25-25t25 25q-12-3-20-12-8 9-30 12z' : 'M30 46q0-22 25-23t25 23q-6-2-9-8-10 6-32 4-5 2-9 4z') + '" fill="' + g.hair + '"/>' +
-      '<g class="face-f" fill="#2A1E1A" stroke="#2A1E1A">' + eyes + '<path d="' + brows + '" class="ln"/>' + mouth + '</g>' +
-      '<circle cx="40" cy="60" r="4" fill="#F28B82" opacity=".35"/><circle cx="70" cy="60" r="4" fill="#F28B82" opacity=".35"/>' +
-      extra + '</svg>';
-  }
-  function bao(pose, cls) { return '<span class="z-bao z-guide ' + (cls || '') + '">' + face(pose) + '</span>'; }
+  /* маскот, главная, маршрут уроков — app/look.js (исходник lang-look/) */
+  var LK = global.LOOK(A, { x: x, trn: trn, title: title, stepsOf: stepsOf, stepsDone: stepsDone, nextStepOf: nextStepOf,
+    full: full, current: current, ckOpen: ckOpen });
+  function bao(pose, cls) { return LK.guide(pose, cls); }
   function shuffle(a) { return A.shuffle(a.slice()); }
 
   /* ── опыт и серия ─────────────────────────────────────────────────── */
@@ -301,7 +280,6 @@ global.LX_UI = function (A) {
   /* ══════════════════════════════════════════════════════════════════
      ПУТЬ УРОВНЯ (вкладка «Уроки»)
      ══════════════════════════════════════════════════════════════ */
-  var SHIFT = [0, 44, 66, 44, 0, -44, -66, -44];
 
   function strip() {
     var tx = todayXp(), pct = Math.min(1, tx / DAY_GOAL), st = streak();
@@ -328,35 +306,10 @@ global.LX_UI = function (A) {
     return lv.lessons.filter(function (s) { return s.n > n - 3 && s.n <= n; })
       .every(function (s) { return !!(S().p[s.id] || {}).task; });
   }
-  function shortTitle(q) { return trn(q.title).replace(/\s*[·:—].*$/, ''); }
 
   function path(lv) {
     if (!lv.lessons.length) return '<div class="z-empty">' + bao('teach') + '<p>' + esc(x('empty')) + '</p></div>';
-    var cur = current(lv), html = reviewRow() + '<div class="z-path">', k = 0;
-    lv.lessons.forEach(function (s, i) {
-      if (i % 3 === 0) {
-        var to = Math.min(s.n + 2, lv.lessons[lv.lessons.length - 1].n);
-        html += '<div class="z-unit"><span>' + esc(x('unit')(i / 3 + 1)) + '</span><b>' + esc(x('lessonsAB')(s.n, to)) + '</b>' +
-          '<i>' + lv.lessons.slice(i, i + 3).map(function (q) { return esc(shortTitle(q)); }).join(' · ') + '</i></div>';
-      }
-      var n = stepsOf(s).length, d = stepsDone(s), on = cur && cur.id === s.id, ok = full(s);
-      html += '<div class="z-row" style="--dx:' + SHIFT[k++ % SHIFT.length] + 'px">' +
-        (on ? '<span class="z-tip">' + esc(d ? x('cont') : x('start')) + '</span>' : '') +
-        '<button class="z-node' + (ok ? ' done' : '') + (on ? ' on' : '') + '" data-lesson="' + s.id + '" style="--p:' + Math.round(d / n * 100) + '" ' +
-          'aria-label="' + esc(x('lessonN')(s.n) + ', ' + title(s)) + '">' +
-          '<span class="z-face">' + (ok ? icon('check', 30) : '<b class="num">' + s.n + '</b>') + '</span></button>' +
-        '<span class="z-cap"><b>' + esc(title(s)) + '</b><span>' + esc(trn(s.sub)) + '</span></span>' +
-      '</div>';
-      if (global.CHECKPOINTS.indexOf(s.n) >= 0) {
-        var c = (S().p[s.id] || {}).check, open = ckOpen(lv, s.n), pass = c && c.right / c.total >= .8;
-        html += '<button class="z-ck' + (pass ? ' done' : '') + (open ? '' : ' off') + '" data-check="' + s.id + '">' +
-          '<span class="z-ckic">' + icon(pass ? 'check' : 'flag', 22) + '</span>' +
-          '<span class="grow"><b>' + esc(x('ckTitle')(s.n - 2, s.n)) + '</b>' +
-          '<span class="cap">' + esc(c ? x('ckBest')(c.right, c.total) : open ? x('ckCap') : x('ckLocked')(s.n - 2, s.n)) + '</span></span>' +
-          '<span class="chev">' + icon('right', 18) + '</span></button>';
-      }
-    });
-    return html + '</div>';
+    return reviewRow() + LK.road(lv);
   }
 
   function wirePath(lv) {
@@ -372,9 +325,7 @@ global.LX_UI = function (A) {
       if (!due().length) return A.toast(x('rvCap')(0));
       A.go('#/review');
     };
-    var on = $('.z-node.on');
-    if (on && on.scrollIntoView && on.getBoundingClientRect().top > global.innerHeight - 140)
-      setTimeout(function () { on.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 80);
+    LK.wireRoad(lv);
   }
 
   function sheet(s) {
@@ -889,7 +840,7 @@ global.LX_UI = function (A) {
     function who(l) {
       if (l.who === 'g') return { name: x('guide'), ava: bao('greet', 'z-ava') };
       var p = (CFG.people || {})[l.who] || { name: { ru: l.who, kk: l.who }, ini: '?', bg: '#ddd' };
-      return { name: trn(p.name), ava: '<span class="z-ava pp" style="background:' + p.bg + '">' + face('hero', p) + '</span>' };
+      return { name: trn(p.name), ava: LK.person(l.who) };
     }
     function line(l) {
       if (l.note) return '<div class="z-note">' + esc(trn(l.note)) + '</div>';
@@ -939,8 +890,8 @@ global.LX_UI = function (A) {
 
   return {
     strip: strip, path: path, wirePath: wirePath, screen: screen, check: check, review: review,
-    stats: stats, stepsOf: stepsOf, full: full, streak: streak, todayXp: todayXp, x: x, trn: trn, title: title,
-    cardPop: cardPop, face: face, due: due
+    stats: stats, stepsOf: stepsOf, full: full, streak: streak, todayXp: todayXp, look: LK, x: x, trn: trn, title: title,
+    cardPop: cardPop, due: due
   };
 };
 })(window);

@@ -214,7 +214,7 @@ class DiskLoader extends ResourceLoader {
   for (const s of ALL) {
     const id = s.id;
     await nav('#/lesson/' + id + '/read');
-    ok($$('.z-say').length === 1 && !!$('.z-guide svg'), id + ': слайд с репликой гида');
+    ok($$('.z-say').length === 1 && !!$('.z-guide'), id + ': слайд с репликой гида');
     await untilFin(id + ' слайды', async () => { const b = $('#nx'); if (!b) return false; await click(b); return true; });
     await nav('#/lesson/' + id + '/words');
     await untilFin(id + ' слова', async () => {

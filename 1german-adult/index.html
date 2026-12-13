@@ -3,20 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#F5F4F0">
+<meta name="theme-color" content="#F7F6F2">
 <meta name="description" content="1German · немецкий с нуля для взрослых: звуки, слова, живые фразы. Короткие уроки со звуком, диктантом и повторением слов, уровень A1.">
 <title>1German</title>
-<link rel="icon" href="assets/logo.png">
+<link rel="icon" href="assets/icon-192.png">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="1German">
-<link rel="stylesheet" href="app/style.css">
-<link rel="stylesheet" href="app/lessons.css">
+<!--look--><style>/* каркас: виден, пока едут стили и уроки */
+:root{--pad:20px;--ease:ease;--bg:#F7F6F2;--track:#DFDDD4;--card:#FFFFFF;--land:#F2F0EA;--shine:rgba(255,255,255,.75)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#131315;--track:#3A3A40;--card:#1F1F22;--land:#1C1C1E;--shine:rgba(255,255,255,.07)}}:root[data-theme="dark"]{--bg:#131315;--track:#3A3A40;--card:#1F1F22;--land:#1C1C1E;--shine:rgba(255,255,255,.07)}
+body{margin:0;background:var(--bg)}*{box-sizing:border-box}.app{max-width:480px;margin:0 auto;min-height:100svh;display:flex;flex-direction:column}.view{flex:1;display:flex;flex-direction:column;padding:14px 20px 96px}.skw{flex:1;display:flex;flex-direction:column;animation:skin .3s .12s both}@keyframes skin{from{opacity:0}}.sk{display:block;flex:none;border-radius:18px;background:var(--track);position:relative;overflow:hidden}.sk::after{content:'';position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(100deg,transparent 20%,var(--shine) 50%,transparent 80%);animation:sk 1.5s ease-in-out infinite}@keyframes sk{60%,100%{transform:translateX(100%)}}.sk.hero{height:min(112vw,440px);margin:-14px calc(var(--pad) * -1) 0;border-radius:0 0 30px 30px}.sk.now{height:176px;margin:-64px 0 14px;border-radius:26px;background:var(--card);box-shadow:var(--sh-1)}.sk.cov{height:206px;border-radius:26px;margin-bottom:14px}.sk.cov.low{height:112px}.sk.row3{height:78px;border-radius:22px;margin-bottom:26px}.sk.h{width:46%;height:24px;border-radius:9px;margin:4px 0 14px}.sk.p{width:72%;height:15px;border-radius:7px;margin-bottom:22px}.sk.ln{height:8px;margin:18px 0 22px 56px}.sk.stage{height:300px;border-radius:28px;margin-bottom:14px}.sk.pill{height:56px;border-radius:99px;flex:1;margin-bottom:12px}.skw > .sk.pill{flex:none}.sk.tile{flex:1;height:138px;border-radius:22px;margin-bottom:22px}.skb{display:flex;gap:10px;margin-top:auto}.skw .sk.h + .skb{margin-top:0}.skm{position:relative;height:640px;margin:0 calc(var(--pad) * -1);background:var(--land);border-radius:30px 30px 0 0}.skm .sk{position:absolute}.sk.dot{border-radius:50%}.sk.tx{width:42%;height:18px;border-radius:8px}</style><!--/look-->
 </head>
 <body>
   <div class="app"><main class="view" id="view"></main></div>
   <nav class="tabs off" id="tabs"></nav>
+<!--look--><script>
+window.SKELETON = function (kind) {
+  var b = function (c, st) { return '<i class="sk ' + c + '"' + (st ? ' style="' + st + '"' : '') + '></i>'; };
+  if (kind === 'lessons') return '<div class="skw">' + b('cov') + b('row3') + '<div class="skm">' +
+    [['60%', 20, 130], ['10%', 220, 52], ['78%', 340, 52], ['10%', 460, 52]].map(function (q) { return b('dot', 'left:' + q[0] + ';top:' + q[1] + 'px;width:' + q[2] + 'px;height:' + q[2] + 'px'); }).join('') +
+    b('tx', 'left:6%;top:60px') + b('tx', 'left:30%;top:236px') + b('tx', 'left:24%;top:356px') + b('tx', 'left:30%;top:476px') + '</div></div>';
+  if (kind === 'lesson') return '<div class="skw">' + b('ln') + b('stage') + b('cov low') + '<span class="skb">' + b('pill') + b('pill') + '</span></div>';
+  if (kind === 'login') return '<div class="skw">' + b('stage') + b('h') + b('p') + b('pill') + b('pill') + '</div>';
+  return '<div class="skw">' + b('hero') + b('now') + b('row3') + b('h') + '<span class="skb">' + b('tile') + b('tile') + b('tile') + '</span>' + b('cov') + '</div>';
+};
+(function(){var s={};try{s=JSON.parse(localStorage.getItem("1de.v1"))||{}}catch(e){}
+if(s.theme==="light"||s.theme==="dark")document.documentElement.setAttribute("data-theme",s.theme);
+var r=location.hash.replace(/^#\/?/,"").split("/")[0];
+document.getElementById("view").innerHTML=SKELETON(!s.phone?"login":!s.level||r==="home"?"home":/^(lesson|check|review)$/.test(r)?"lesson":"lessons")})();
+</script>
+  <link rel="stylesheet" href="app/style.css">
+  <link rel="stylesheet" href="app/lessons.css">
+  <link rel="stylesheet" href="app/theme.css">
+  <link rel="stylesheet" href="app/look.css">
+<!--/look-->
   <script src="app/lang.js"></script>
   <script src="app/db.js"></script>
   <script src="app/content/a1.js"></script>
@@ -45,6 +66,8 @@
   <script src="app/content/b12.js"></script>
   <script src="app/course.js"></script>
   <script src="app/audio.js"></script>
+  <script src="app/world.js"></script>
+  <script src="app/look.js"></script>
   <script src="app/lessons.js"></script>
   <script src="app/app.js"></script>
   <script>
