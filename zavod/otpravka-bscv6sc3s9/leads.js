@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-kevinlao",
+  "date": "2026-12-13",
+  "lang": "en",
+  "name": "Kevin Lao, CFP®",
+  "sub": "host of «Planning for Retirement w/ Kevin Lao» (YouTube, 5.7K subscribers, no Shorts) · owner of Imagine Financial Security, fee-only retirement planning for households with $1M+ saved, Chattanooga TN",
+  "avatar": "",
+  "poster": "img/zs-zs-kevinlao.jpg",
+  "reel": "https://www.instagram.com/reel/Dg4CJZwNn8Q/",
+  "clip": "The November pullback and Tiger Woods' four double bogeys: is your portfolio built so you never sell losers to live · from 08:57 · 52 s",
+  "episode": "https://www.imaginefinancialsecurity.com",
+  "wa": "",
+  "email": "info@imaginefinancialsecurity.com",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=pn_equMID_s (uploaded 2026-12-01, solo, Kevin on camera; channel 5 700 subs, yt-dlp 13.12). Email info@imaginefinancialsecurity.com: https://www.imaginefinancialsecurity.com/contact/ (also the footer of / and /about/). Firm, address, «Fee-Only Retirement Planning for Retirees and Pre-Retirees with $1M+ Saved»: https://www.imaginefinancialsecurity.com/about/. No Instagram (site links only facebook.com/KevinLaoCFP and linkedin.com/in/kevin-lao-cfp). Tiger photo: https://commons.wikimedia.org/wiki/File:20080609_Tiger_Woods_(cropped).jpg (CC BY 2.0, Jim Epler, credit on screen).",
+  "check": "Склейку никто не слушал (P1 пропущен, mp3 в П1/). Email — общий ящик фирмы, не личный. Мастер отгружен с красными гейтами (одни и те же на двух мастерах подряд): субтитр «No.» 0.48 с при пороге 0.5; первый звук 0.12 с при пороге 0.05 из reel.json (закон завода ≤ 0.25); 3 неясных места машина не разобрала, вердикта нет, филлеры и вдохи НЕ ПРОВЕРЕНО. «okay» перед «in order to fund my lifestyle» осталось (после него 0.08 с тишины, чисто не вырезать). Факт про четыре дабл-богги Тайгера на US Open 2008 — его слова, по вебу не сверял. Тизер в начале («The question shouldn't be…») взят из того же отрезка 08:57–10:22.",
+  "subject": "A clip from your episode «I Checked 5 Years of Returns»",
+  "text": "Hi Kevin, I watched «I Checked 5 Years of Returns: Rebalance Now If You're Retiring Soon» and cut a clip from it: the November pullback and Tiger winning the 2008 U.S. Open with four double bogeys. From 8:57, 52 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-evanmarckatz",
   "date": "2026-12-13",
   "lang": "en",
