@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-tobiadekeye",
+  "date": "2026-12-13",
+  "lang": "en",
+  "name": "Tobi Adekeye",
+  "sub": "host and owner of Wealth on Your Terms (YouTube, 104K subscribers, 2 Shorts in 14 days) · licensed realtor, On The Block Realty Brokerage, Vaughan ON",
+  "avatar": "",
+  "poster": "img/zs-zs-tobiadekeye.jpg",
+  "reel": "https://www.instagram.com/reel/Dg4vn5cwvIW/",
+  "clip": "Dr. Andy's first year in the UK: no call until he took his medical degree off his CV · from 12:55 · 60 s",
+  "episode": "https://www.youtube.com/@TobiAdekeye",
+  "wa": "",
+  "email": "tobi@wealthonyourtermshub.com",
+  "ig": "tobi.adekeye",
+  "src": "Episode https://www.youtube.com/watch?v=X1sYz3vWec4 («He Became Financially Free Without a Six-Figure Salary: The ABBA Framework», uploaded 2026-11-19, 59:55, channel «Tobi Adekeye | Wealth on Your Terms», 104K subscribers; guest Dr. Andy, founder of Moneywise Doctor — description). Email tobi@wealthonyourtermshub.com — same description, «For partnerships and business inquiries». Instagram https://www.instagram.com/tobi.adekeye/ (her own, linked in the description); show https://www.instagram.com/wealthonyourtermshub/. Realtor, On The Block Realty Brokerage — episode description; sponsored posts on IG tobi.adekeye (scout s5, партия_2026-12-08_en/POOL_s5.md).",
+  "check": "Склейку никто не слушал (P1 пропущен, mp3 в B/П1/«zs-tobiadekeye — I had to remove my medical degree.mp3»). Филлеры и вдохи НЕ ПРОВЕРЕНЫ: master.py красный — 5 неясных участков без вердикта. Шов 12 (≈42.3 с, «certificate | I got») режет через 0.02 с после взрыва «t» в «certificate» (−48 дБ на резе, фейд 20 мс): cut.py не умеет поставить этот один край, карта тишины не видит взрыв — послушать 42.0–42.6 с. Шов 10 (37.66 с, «called | After») гейт отмечает по карте слов, по огибающей тишина 0.10 с. Шов K6|K7 «job | I applied» — слитная речь 0.05+0.06 с с фейдом. Субтитр «while I do my master's» — на слух «why do my masters», взял по смыслу. Клип склеен из 12:55–13:35, 14:02–14:06, 14:13–14:34 (первая фраза взята из 14:02 как хук). Письмо — Тоби (ведущая, владелица канала), говорит в клипе в основном гость Dr. Andy, она — три реплики.",
+  "subject": "A clip from your episode with Dr. Andy",
+  "text": "Hi Tobi, I watched «He Became Financially Free Without a Six-Figure Salary» and cut a clip from it: Dr. Andy's first year in the UK, when a doctor got no call until he took his medical degree off his CV. From 12:55, 60 seconds, nothing added.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-scr",
   "date": "2026-12-13",
   "lang": "ru",
