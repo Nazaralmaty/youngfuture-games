@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lokontsev",
+  "date": "2026-12-13",
+  "lang": "ru",
+  "name": "Алексей Локонцев",
+  "sub": "гость «Переговорки #6» (медиа барбер-культуры) · основатель сети барбершопов ТОПГАН, ~250 точек, оборот 4,4 млрд ₽, франшиза; Instagram @lokoncev 372 тыс.",
+  "avatar": "",
+  "poster": "img/zs-gs-lokontsev.jpg",
+  "reel": "https://www.instagram.com/reel/Dg4kL0_hsk3/",
+  "clip": "45 минут под закрытой дверью Чоп-Чопа и как вся сеть Фидель досталась ему · с 01:18 · 53 с",
+  "episode": "https://www.instagram.com/lokontsev/",
+  "wa": "wa",
+  "email": "info@topgun.ru",
+  "ig": "lokontsev",
+  "src": "Выпуск https://www.youtube.com/watch?v=rKDC5OA3gXM (10.12.2026, 32:32; в описании «основатель сети ТОПГАН»). Instagram @lokoncev — https://www.instagram.com/lokoncev/ (og 13.12: «Aleksey Lokoncev», 372K подписчиков, 1 160 публикаций); vk.com/lokoncev и его имя как основателя — в бандле сайта топган.рф https://xn--80af5abfq.xn--p1ai/assets/index-g6Cd9-D4.js. Телефон 8 (926) 557-79-97 — там же, модалка франшизы: «позвоните владельцу франшизы Алексею Локонцеву… Он ответит»; info@topgun.ru — там же (общий ящик компании). ~250 точек, 4,4 млрд ₽ — https://expert.ru/intervyu/aleksey-lokontsev-v-kazhdoy-kvartire-u-menya-est-potentsialnyy-klient ; франшиза 1 млн ₽ — https://www.forbes.ru/brandvoice/508560-ekspansia-nacinaetsa-kak-topgun-namerena-rassirit-set-barbersopov ; выкуп FIDEL в конце 2024 — https://topfranchise.ru/stati/kak-otkryt-barbershop-po-franshize-topgun/",
+  "check": "Обрезку никто не слушал (П1 пропущен, mp3 в партия_2026-12-13_zavod/П1/). Филлеры и вдохи машиной не проверены до конца: QA нашёл 7 «неясных» мест (7.99, 9.23, 13.56, 19.98, 24.68, 26.15, 36.85 с) — вердикт не писал, послушать. «все Фидели» (38.6 с) — по whisper ×6 и topfranchise; YouTube слышит «семь Фиделей». В строке пула был Instagram lokontsev — это не он (6 подписчиков), верный @lokoncev. WhatsApp на 79265577997 не проверен (номер с сайта франшизы, говорит, что отвечает сам). Email — общий ящик компании. Он уже сам режет нарезки из своих интервью (07:34 выпуска) — заход «сильнее», а не «у вас нет». Шоу медиа барбер-культуры — не наш клиент.",
+  "subject": "Клип с вами из «Переговорки #6»",
+  "text": "Алексей, здравствуйте. Посмотрел «Переговорку #6» и собрал клип с вами: 45 минут под дверью Чоп-Чопа и как сеть Фидель в итоге купили вы. С 01:18, 53 секунды, только ваши слова.\n\nКлип: {reel}\n\nВ выпуске есть ещё два таких же сильных места. Сделать из них клипы? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-slautina",
   "date": "2026-12-13",
   "lang": "ru",
