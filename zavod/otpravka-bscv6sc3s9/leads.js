@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-dobbins",
+  "date": "2026-12-13",
+  "lang": "en",
+  "name": "Andrew Dobbins",
+  "sub": "owner of Intelligent Design Home Services, Tucson AZ (HVAC, plumbing, electrical, solar, roofing; on pace for $22M this year) · guest of Tommy Mello's show · hosts the Sales Wars podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-dobbins.jpg",
+  "reel": "https://www.instagram.com/reel/Dg5Ga4ih6hQ/",
+  "clip": "two weeks from missing payroll, $500K in debt, a GM staging a mutiny → he moves into the office, takes every sales call, closes 100% for three months · from 22:04 · 48 s",
+  "episode": "https://idesignac.com",
+  "wa": "",
+  "email": "info@idesignac.com",
+  "ig": "",
+  "src": "Episode https://www.youtube.com/watch?v=4CSaKFAUZxg (Tommy Mello, uploaded 2026-12-01, 77:09; description: «Find Andrew: Sales Wars podcast on YouTube, Instagram and Facebook»). Email info@idesignac.com — https://idesignac.com home page (also service@idesignac.com). Instagram saleswarspodcast — https://www.instagram.com/saleswarspodcast/ (page name «Andrew Dobbins», 539 followers, 81 posts); he names it in the episode at 66:20. Company Instagram intelligentdesigntucson 853 followers, 12 reels 28.10–10.12 (Graph API 13.12). $22M pace, five trades, 23 000 reviews — episode description and host intro 0:20–1:00. Sales Wars YouTube UC6L1i6mAt1TTUsl24CAmaGg 163 subscribers, last Short 2026-08-10.",
+  "check": "П1 Елжан не слушал (mp3: П1/gs-dobbins — I was about two weeks away.mp3). Гейт master КРАСНЫЙ: 2 неясных участка без вердикта — 18.25–18.47 «had» и 21.12–21.47 «And» (протяжная гласная: сросшееся «ээ» или растянутое слово) — послушать. Филлеры и вдохи машиной не проверены (Scribe закрыт). Шов 35.71 «this.|» — 0.06 с тишины по карте слов (резали в провал −67 дБ, cut.py 0 предупреждений), под 0.10 с; конец 48.46 «months.» 0.065 с. YouTube-субтитры слышат «bank in in that 3 months» — возможное «in in» ≈47.4, не вырезается (нет тишины). «She's», «this.», «right?» в словах взяты из YouTube en subs. Email — общий ящик компании info@idesignac.com (не личный); Instagram — аккаунт его шоу Sales Wars (страница «Andrew Dobbins»); WhatsApp нет. Реальных кадров компании нет — только рисунок (на mini нет _инструменты/media.py). Партия без _en, но WORKER.md открывает её для market en.",
+  "subject": "A clip from your episode with Tommy Mello",
+  "text": "Hi Andrew, I watched your episode with Tommy Mello, «2 Weeks From Missing Payroll to a $22M Home Service Business», and cut a clip from it: the three months you slept at the office and closed every sale. From 22:04, 48 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-zs-tobiadekeye",
   "date": "2026-12-13",
   "lang": "en",
