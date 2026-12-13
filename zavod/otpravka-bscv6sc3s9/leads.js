@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-shawnseit",
+  "date": "2026-12-13",
+  "lang": "en",
+  "name": "Dr. Shawn Seit",
+  "sub": "founder of Rejuuv Medi Spa (3 clinics in Toronto: Markham, North York, Yorkville) · guest of Justin Pascua · clinic Instagram rejuuvmedi 13.9K",
+  "avatar": "",
+  "poster": "img/zs-gs-shawnseit.jpg",
+  "reel": "https://www.instagram.com/reel/Dg4pSs0vfcn/",
+  "clip": "a patient he didn't recognise two weeks later · from 15:47 · 62 s",
+  "episode": "http://www.rejuuvmedispa.com/",
+  "wa": "",
+  "email": "customercare@rejuuvmedispa.com",
+  "ig": "drshawnseit",
+  "src": "Episode https://www.youtube.com/watch?v=4Hxwtuwz1Xg (uploaded 2026-12-08, 38:11, channel Justin Pascua @justinpascua_ 1 090 subscribers). Email customercare@rejuuvmedispa.com — http://www.rejuuvmedispa.com/ (home page, 13.12). Instagram https://www.instagram.com/drshawnseit/ (his own, linked from the episode description; Graph API 13.12: «Founder of @rejuuvmedi», 7 017 followers, last post 2025-02-09). Clinic Instagram https://www.instagram.com/rejuuvmedi/ (linked from the description; 13 897 followers, 10 reels 19.11–12.12).",
+  "check": "Склейку никто не слушал (P1 пропущен, mp3 в B/П1). Филлеры и вдохи НЕ ПРОВЕРЕНЫ: гейт master красный — филлер 31.82 с, вдох 19.34 с (не глушил: глушение даёт дыру в голосе), 15 неясных участков без вердикта. Гейт blocks красный на мастерах #2 и #3: фигура дамы заложена на листе в 1.82 с, за 0.2 с до склейки на лист (2.02), в кадре её не видно, гейт считает. На 48.5–50.8 с (крупно сердце) у правого края светлая полоса ~100 px — край листа. Почта — общий ящик клиники customercare@, не личная; его IG drshawnseit молчит с 02.2025 (IG клиники rejuuvmedi активен, ~3 промо-рилса в неделю, клипов с его речью нет). Канал ведущего Justin Pascua ~1 K подписчиков. В words.js склеено «I, I» whisper в одно «I» (по YouTube-субтитрам).",
+  "subject": "A clip from your episode «From Poor Immigrant Kid to 3 Clinics»",
+  "text": "Hi Dr. Shawn, I watched «From Poor Immigrant Kid to 3 Medical Clinics» and cut a clip from it: the patient who walked in looking down and two weeks later you didn't recognise her. From 15:47, 62 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-eskenazi",
   "date": "2026-12-13",
   "lang": "en",
