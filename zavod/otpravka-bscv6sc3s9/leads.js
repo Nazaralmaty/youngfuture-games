@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-zs-evanmarckatz",
+  "date": "2026-12-13",
+  "lang": "en",
+  "name": "Evan Marc Katz",
+  "sub": "dating coach for successful women · host of the Love U Podcast · coaching and Love U Digital course · YouTube 44K, Instagram 30.2K",
+  "avatar": "",
+  "poster": "img/zs-zs-evanmarckatz.jpg",
+  "reel": "https://www.instagram.com/reel/Dg4ByeuhIFA/",
+  "clip": "age range +5 years: «6, 7, 8 means an old man who is dying» → «you can't like them if you don't see them» · from 14:12 · 56 s",
+  "episode": "https://www.evanmarckatz.com",
+  "wa": "",
+  "email": "",
+  "ig": "realevanmarckatz",
+  "src": "Episode https://www.youtube.com/watch?v=NedKuzSwxDg (uploaded 2026-12-07, 29:27, max 720p); channel @evanmarckatz 44 000 subscribers, shorts list (yt-dlp 13.12). Instagram https://www.instagram.com/realevanmarckatz/ — linked from https://www.evanmarckatz.com/ and https://www.evanmarckatz.com/contact; Graph API business_discovery 13.12: «Evan Marc Katz | Dating Advisor for Successful Women», 30 212 followers, 3 335 posts, last 11.12, website http://www.evanmarckatz.com/the-love-u-podcast. Coaching https://www.evanmarckatz.com/now (in the episode description).",
+  "check": "Склейку никто не слушал (P1 пропущен, mp3 в B/П1). Филлеры и вдохи НЕ ПРОВЕРЕНЫ: гейт master красный — 3 вдоха (25.36, 27.26, 29.96 с) на 14–29 дБ над фоном не заглушены (глушение дало бы дыры), 3 неясных участка (29.54, 40.02, 43.17) без вердикта. Гейт frame красный: legible.smear 13.8–15.2 с — исходник только 720p, лицо растянуто ~2.7×. «And I'm like» взято по субтитрам YouTube, whisper слышит «I was like». Шов 18.12 с «online. | One»: перед «One» только 0.08–0.10 с тишины. Единственный контакт — Instagram realevanmarckatz: email и WhatsApp нет (адрес в политике сайта битый). Два других куска этого выпуска он уже выложил как Shorts — заход «точнее», не «у вас нет вертикалей».",
+  "subject": "A clip from your episode «The Hidden Cost of Playing it Safe in Love»",
+  "text": "Hi Evan, I watched «The Hidden Cost of Playing it Safe in Love» and cut a clip from it: the client who caps her age range at +5 because 6–8 means nursing a dying old man. From 14:12, 56 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-trishin",
   "date": "2026-12-13",
   "lang": "ru",
