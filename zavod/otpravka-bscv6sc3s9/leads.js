@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-eskenazi",
+  "date": "2026-12-13",
+  "lang": "en",
+  "name": "Dr. Benjamin Eskenazi",
+  "sub": "plastic surgeon, founder of Avabello Aesthetics, Miami Beach · guest of The Grind & The Glory Podcast (YouTube, 10.1K subscribers) · IG @iamyoursurgeon 11.6K",
+  "avatar": "",
+  "poster": "img/zs-gs-eskenazi.jpg",
+  "reel": "https://www.instagram.com/reel/Dg4njDHA0LE/",
+  "clip": "A Dallas med spa whose supervising doctor showed up twice in two or three years · from 52:09 · 40 s",
+  "episode": "https://www.avabello.com/",
+  "wa": "",
+  "email": "",
+  "ig": "iamyoursurgeon",
+  "src": "Episode https://www.youtube.com/watch?v=3KoOsoKEYGg (uploaded 2026-11-20, 84 min, Dr. Eskenazi on camera as guest). Instagram @iamyoursurgeon: Graph business_discovery 13.12, the episode description, and he says it on air at 81:10. Practice, Miami Beach: https://www.avabello.com/ , https://www.avabello.com/contact , https://www.avabello.com/contact-us , https://www.avabello.com/about (no email, phone only).",
+  "check": "Склейку никто не слушал (P1 пропущен, mp3 в П1/). Контакт только личный Instagram (DM), email не найден. Мастер #3 отгружен с красными гейтами (бюджет 3 мастера исчерпан): zoomsmooth 10.03 (новая склейка после ревью — его собственный скачок кадра 124→139 px под наездом) и 22.53 (он откидывается назад во время отъезда, пик 3.5 %/кадр); endface 37.30–37.63 (отъезд перед титром); неясное место 18.88–19.02 не прослушано, филлеры и вдохи НЕ ПРОВЕРЕНО. Фраза про «50 miles» выпала (сросшееся «uh»). Ревью FIX применён. Мастер #2 без этих красных, но до FIX — reel_001/out/_архив/reel_master2.mp4.",
+  "subject": "A clip from your episode «Filler Can Blind You»",
+  "text": "Hi Dr. Eskenazi, I watched «Filler Can Blind You» on The Grind & The Glory and cut a clip from it: the Dallas med spa whose supervising doctor showed up twice in two or three years. From 52:09, 40 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-lokontsev",
   "date": "2026-12-13",
   "lang": "ru",
