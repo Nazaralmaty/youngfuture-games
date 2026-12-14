@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-marx",
+  "date": "2026-12-15",
+  "lang": "en",
+  "name": "Dustin Marx",
+  "sub": "guest of Andrew Brown's show · founder and CEO of Mother Modern Plumbing (Fort Worth / DFW, Texas): 18 technicians, from $15K to about seven figures a month",
+  "avatar": "",
+  "poster": "img/zs-gs-marx.jpg",
+  "reel": "https://www.instagram.com/reel/Dg8TWgIB7kw/",
+  "clip": "why half of Mother's profit goes to the team, and only with education · from 16:44 · 53 s",
+  "episode": "https://callmother.com",
+  "wa": "",
+  "email": "info@callmother.com",
+  "ig": "",
+  "src": "Episode «How a Plumbing Business Went From $15K to $1M a Month», channel Andrew Brown (@andrewbrowntrades, 2 520 subs), 08.12.2026, 25:46: https://www.youtube.com/watch?v=q4vPapgHJqg (description links LinkedIn https://www.linkedin.com/in/dustin-marx-b60496a4; $15K → seven figures a month at 1:10–1:17, 18 technicians at 9:14–9:36). Email info@callmother.com — https://callmother.com (page source, 14.12.2026). Instagram mothermodernplumbing — linked from https://callmother.com; Graph business_discovery 14.12.2026: «Mother Modern Plumbing | DFW Plumber», 750 followers, 273 posts, last 11.12.2026. Brand colours from callmother.com CSS (navy #131443, pink #ff3b6d). Van photo — Mother's own media via their site / Instagram.",
+  "check": "Все гейты мастера #2 зелёные (31/31 + leadform, notext, blocks, mastersheet); ревью Opus: FIX из трёх пунктов применён одним мастером (часы у нижнего края на 41 с убраны; бит 7 теперь начинается на бригаде, средний мастер выходит из ряда, его место остаётся пунктиром; начало обрезано на 2 кадра, первый звук 0.14 → 0.08 с). Обрезку никто не слушал (П1 пропущен, mp3 в П1/). Филлеры и вдохи по Scribe НЕ ПРОВЕРЕНЫ (Scribe закрыт); вдох 103.45–103.80 в исходнике приглушён; «Yes.» ведущего без субтитра (0.46 с). Email info@callmother.com — общий ящик компании, не личный Дастина; Instagram mothermodernplumbing — аккаунт компании, личный IG не найден (dustinmarx — нет такого). WhatsApp нет (US, телефоны на сайте — линии звонков).",
+  "subject": "A clip from your episode «From $15K to $1M a Month»",
+  "text": "Hi Dustin, I watched «How a Plumbing Business Went From $15K to $1M a Month» and cut a clip from it: why half of Mother's profit goes to your team, and why only with education. From 16:44, 53 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-medina",
   "date": "2026-12-14",
   "lang": "en",
