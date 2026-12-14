@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "kl-evidence_clinic",
+  "date": "2026-12-15",
+  "lang": "ru",
+  "name": "Зарема Габдильашимова · Evidence Clinic",
+  "sub": "основатель и CEO Evidence Clinic (Астана), доктор медицинских наук · клиника 37 тыс., личный 39 тыс.",
+  "avatar": "",
+  "poster": "img/kl-evidence_clinic.jpg",
+  "reel": "https://www.instagram.com/reel/Dg8gn96PIru/",
+  "clip": "Три врача на кухне · 41 с · документальный моушн",
+  "episode": "https://evidenceclinic.taplink.ws/",
+  "wa": "77051468446",
+  "email": "",
+  "ig": "doctor_zarema_gt",
+  "src": [
+    "tie: bio @evidenceclinic.kz «Основатель @doctor_zarema_gt» ↔ bio @doctor_zarema_gt «Founder CEO @evidenceclinic.kz», Graph 15.12",
+    "wa 77051468446: https://evidenceclinic.taplink.ws/ (кнопка «Можно записаться на приём?») + подписи «💬+7-705-146-84-46» — линия клиники, не личный",
+    "рубрика и омега: https://www.instagram.com/reel/Dgu0rlBorTF/ (09.12.2026)",
+    "форум «Evidence PRO: Менопауза» 18.10, 400 участников: https://www.instagram.com/reel/Deq0lq2O2OY/; фото зала — кадр https://www.instagram.com/reel/DermxaJO9Yz/",
+    "адрес Кабанбай батыра 11/2: https://www.instagram.com/reel/DgpyVTAMFPy/",
+    "логотип: аватар taplink"
+  ],
+  "check": "Микс не слушан ухом. Гейт static красный на всех трёх мастерах (22.6 %, лимит 5 %): медленные наезды — формат vox, бюджет мастеров исчерпан. Открытие медленнее эталона 253 (motion 3.3 против 8.2), на 7.5–12 с стопка стикеров почти стоит. Строка 9 голоса читается медленно (3.1 слога/с), слова совпадают. В кадре «три врача» за столом четыре руки. Музыка viral_good_man_broken_heart из набора Елжана: лицензия commercial, не подтверждена. Пишем в WhatsApp клиники, не лично ей; в Instagram — её личный @doctor_zarema_gt.",
+  "subject": "Ролик про Evidence Clinic",
+  "text": "Зарема Толымбековна, добрый день! Сделал короткий документальный ролик про Evidence Clinic: как вопрос про омегу уходит с кухни к врачу. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: менструации 1–2 дня, вакцинация от ВПЧ, УЗИ премиум-класса. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "kl-nk_klinikasy",
   "date": "2026-12-15",
   "lang": "ru",
