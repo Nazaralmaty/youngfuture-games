@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-medina",
+  "date": "2026-12-14",
+  "lang": "en",
+  "name": "Mike Medina",
+  "sub": "Owner & CEO of M1A1 Construction Services (commercial and federal roofing, Houston TX) · guest of Brad Lea, Dropping Bombs; M1A1 co-sponsored the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-medina.jpg",
+  "reel": "https://www.instagram.com/reel/Dg7tM4jhQcF/",
+  "clip": "knew nothing about roofing, fired a crew for being three minutes late, refused to go into sales and was let go → now owns a nationwide roofing company · from 16:32 · 49 s",
+  "episode": "https://www.m1a1construction.com",
+  "wa": "",
+  "email": "mike@m1a1construction.com",
+  "ig": "mikemedina_bjj",
+  "src": "Episode https://www.youtube.com/watch?v=FYj4loch99g (BRAD LEA TV, «I Knew Nothing About Roofing Then Closed $18M in 6 Months», 2026-11-23, 57:04; description: «This episode was sponsored by Cardiff & M1A1 Construction», Instagram (Personal) mikemedina_bjj, business m1a1construction). Email mike@m1a1construction.com and phone (469) 438-4150 — contact block «Mike Medina · Owner & CEO» on https://www.m1a1construction.com/components-3.jsx (general admin@m1a1construction.com same file). Past performance (FBI Dallas $1.7M, Passport Center Tucson $1.1M, FAA Irving $797K) — https://www.m1a1construction.com/data.js. Crew photo in the clip (burleson-1) and amber accent #e0a84a — m1a1construction.com site assets. Host channel 386K subscribers → the lead is the guest.",
+  "check": "П1 Елжан не слушал (mp3: П1/gs-medina — Sales is not for me.mp3). Гейт master КРАСНЫЙ на мастерах #1 и #2: 2 шва «по словам» — 25.38 «But|you're» и 27.10 «you're|late» (рез исходника в тишине −95…−105 дБ по env.py, расхождение карты слов whisper; без правки words_1.json не чинится) — послушать эти два места. Гейт tailmouth КРАСНЫЙ на #1 и #2: хвост 49.06–52.2 — финальная карточка с обложкой выпуска, Vision меряет рот на лице Майка в миниатюре, не в дубле; живого лица в хвосте нет. Фраза «Sales is not for me, I hate people» звучит дважды: холодное открытие в 0.00 и на своём месте в 40.02 (намеренно). Филлеры и вдохи машиной не проверены (Scribe закрыт). WhatsApp не проверен (номер (469) 438-4150 с сайта, в wa не ставил). Ревью Opus: PASS.",
+  "subject": "A clip from your episode with Brad Lea",
+  "text": "Hi Mike, I watched «I Knew Nothing About Roofing Then Closed $18M in 6 Months» and cut a clip from it: the crew you fired for being three minutes late, the sales job you refused, and where it led. From 16:32, 49 seconds, your words only.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-volsh",
   "date": "2026-12-14",
   "lang": "ru",
