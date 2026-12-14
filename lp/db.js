@@ -13,7 +13,7 @@ window.DB = (function () {
   var APP = window.LP_APP;
   var OFF = /[?&]demo=1/.test(location.search);
   var QKEY = 'lp.' + APP + '.queue';
-  var phone = '';
+  var key = ''; // phone digits, or 'g:<uuid>' for a trial guest who has not left a number yet
 
   function rpc(fn, body, token) {
     var h = { apikey: ANON, 'Content-Type': 'application/json' };
@@ -31,8 +31,8 @@ window.DB = (function () {
   function keep(q) { try { localStorage.setItem(QKEY, JSON.stringify(q.slice(-200))); } catch (e) {} }
   // A write: try now; a network failure parks it. A server refusal (4xx) is final — retrying will not help.
   function send(fn, body) {
-    if (OFF || !phone) return Promise.resolve(null);
-    body = Object.assign({ p_app: APP, p_phone: phone }, body);
+    if (OFF || !key) return Promise.resolve(null);
+    body = Object.assign({ p_app: APP, p_phone: key }, body);
     return rpc(fn, body).catch(function (e) {
       if (!e.status || e.status >= 500) { var q = queue(); q.push([fn, body]); keep(q); }
       throw e;
@@ -50,12 +50,19 @@ window.DB = (function () {
 
   return {
     rpc: rpc,
-    // Returns {profile, progress, works} or null when offline / demo.
-    enter: function (p) {
-      phone = p || '';
-      if (OFF || !phone) return Promise.resolve(null);
-      return flush().then(function () { return rpc('lp_enter', { p_app: APP, p_phone: phone }); })
+    // Returns {profile, progress, works} or null when offline / demo. src (first visit's ref/utm) is kept only
+    // when the base creates the student.
+    enter: function (k, src) {
+      key = k || '';
+      if (OFF || !key) return Promise.resolve(null);
+      return flush().then(function () { return rpc('lp_enter', { p_app: APP, p_phone: key, p_src: src || null }); })
         .catch(function () { return null; });
+    },
+    // The guest left a number: their progress moves to it. Same answer as enter(); null when offline (retry later).
+    claim: function (guest, ph) {
+      if (OFF) { key = ph; return Promise.resolve(null); }
+      return flush().then(function () { key = ph; return rpc('lp_claim', { p_app: APP, p_guest: guest, p_phone: ph }); })
+        .catch(function () { key = ph; return null; });
     },
     saveProfile: function (o) {
       return send('lp_save_profile', { p_name: o.name || '', p_level: o.level || null, p_lang: o.lang, p_prefs: o.prefs || {} })
@@ -71,7 +78,7 @@ window.DB = (function () {
     },
     deleteMe: function () {
       var p = send('lp_delete_me', {}).catch(function () {});
-      return p.then(function () { phone = ''; });
+      return p.then(function () { key = ''; });
     }
   };
 })();

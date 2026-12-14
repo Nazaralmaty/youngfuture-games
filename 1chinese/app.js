@@ -6,7 +6,7 @@ var KEY = DEMO ? '1chinese.demo' : '1chinese.v1';
 var NEWS_ID = '2026-12-levels';
 
 function blank() {
-  return { phone: '', level: null, lang: 'kk', theme: 'system', kid: false, sfx: true, name: '', best: 0, solved: 0,
+  return { phone: '', guest: '', claimed: false, src: null, level: null, lang: 'kk', theme: 'system', kid: false, sfx: true, name: '', best: 0, solved: 0,
            days: [], miss: [], news: {}, p: {}, w: {} };
 }
 
@@ -14,6 +14,24 @@ var S = (function () {
   try { return Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); }
   catch (e) { return blank(); }
 })();
+
+// Trial entry: the first open gets a guest key, so lessons start without a number and progress still reaches the
+// base. The number comes later on #/login ("save progress"); lp_claim moves the guest's progress onto it.
+function newGuest() {
+  var u = window.crypto && crypto.randomUUID ? crypto.randomUUID()
+    : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+        var r = crypto.getRandomValues(new Uint8Array(1))[0] % 16; return (c === 'x' ? r : (r & 3 | 8)).toString(16); });
+  S.guest = 'g:' + u;
+}
+// First touch: who sent the visitor (?ref=name for partners, utm_* for ads, the referring site).
+function visitSource() {
+  var q = new URLSearchParams(location.search), o = { at: new Date().toISOString() };
+  ['ref', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (q.get(k)) o[k] = q.get(k).slice(0, 80); });
+  if (document.referrer && document.referrer.indexOf(location.host) < 0) o.from = document.referrer.slice(0, 200);
+  return o;
+}
+if (!DEMO && !S.phone && !S.guest) { newGuest(); S.src = visitSource(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function dbKey() { return S.phone || S.guest; }
 
 function phoneDigits(raw) {
   var d = String(raw || '').replace(/\D/g, '');
@@ -33,7 +51,7 @@ function syncProfile() {
   DB.saveProfile({ name: S.name, level: S.level, lang: S.lang,
                    prefs: { theme: S.theme, kid: S.kid, sfx: S.sfx, best: S.best, solved: S.solved, news: S.news } });
 }
-function syncStep(lesson, step, right, total) { touchDay(); DB.saveStep(lesson, step, right, total); }
+function syncStep(lesson, step, right, total) { touchDay(); DB.saveStep(lesson, step, right, total); YM.goal('step_' + step); }
 
 function today() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
 function touchDay() {
@@ -62,7 +80,9 @@ if (DEMO) {
 
 var LANG = {
   kk: {
-    enter:'Кіру', phone:'Телефон нөмірі', phoneNote:'Нөмір — сіздің кіруіңіз. Код керек емес.',
+    saveTitle:'Прогресті сақтаңыз', saveNote:'Нөміріңізді жазыңыз: нәтиже сақталады, кез келген телефоннан жалғастырасыз. Код керек емес.',
+    saveGo:'Сақтау', saveCap:'Телефон нөмірі арқылы, 10 секунд', saved:'Прогресс сақталды', keepRes:'Нәтижені сақтау',
+    guest:'Қонақ · прогресс осы телефонда', ctrlPhone:'Тест кураторға нөмір арқылы жіберіледі.',
     hello:'Сәлем! Қытай тілін бірге үйренейік.',
     brandLine1:'Қытай тілі нөлден: Бао панда, дыбыс, ойын.', brandLine2:'HSK 1 және HSK 2 · 24 сабақ · апталық тест',
     myCourse:'Менің курсым', otherCourses:'Басқа курстар', allCourses:'Курстар',
@@ -115,7 +135,9 @@ var LANG = {
     newsMiss:'Қатемен жұмыс', newsMissCap:'Қате орындалған тапсырмалар жиналып, қайта шығады.', newsGo:'Түсінікті'
   },
   ru: {
-    enter:'Войти', phone:'Номер телефона', phoneNote:'Номер — ваш вход. Код не нужен.',
+    saveTitle:'Сохраните прогресс', saveNote:'Оставьте номер: результат сохранится, и вы продолжите с любого телефона. Код не нужен.',
+    saveGo:'Сохранить', saveCap:'По номеру телефона, 10 секунд', saved:'Прогресс сохранён', keepRes:'Сохранить результат',
+    guest:'Гость · прогресс на этом телефоне', ctrlPhone:'Тест уходит куратору, для этого нужен номер.',
     hello:'Привет! Давай учить китайский вместе.',
     brandLine1:'Китайский с нуля: панда Бао, звук, игра.', brandLine2:'HSK 1 и HSK 2 · 24 урока · тест недели',
     myCourse:'Мой курс', otherCourses:'Другие курсы', allCourses:'Курсы',
@@ -385,14 +407,14 @@ function pickSheet(title, items, current, onPick) {
 
 function scrLogin() {
   paint(
+    head('', '#/home') +
     '<div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 0 40px">' +
-      '<div class="login-bao">' + bao('hero') + '<span class="bubble">你好!</span></div>' +
-      '<div style="margin-bottom:22px">' + logo(true) + '</div>' +
-      '<h1 style="margin-bottom:8px">' + t('phone') + '</h1>' +
-      '<p class="sub" style="margin-bottom:22px">' + t('phoneNote') + '</p>' +
-      '<input class="field" id="ph" type="tel" inputmode="numeric" autocomplete="tel" value="+7">' +
+      '<div class="login-bao">' + bao('hero') + '<span class="bubble">加油!</span></div>' +
+      '<h1 style="margin-bottom:8px">' + t('saveTitle') + '</h1>' +
+      '<p class="sub" style="margin-bottom:22px">' + t('saveNote') + '</p>' +
+      '<input class="field ym-disable-keys ym-hide-content" id="ph" type="tel" inputmode="numeric" autocomplete="tel" value="+7">' +
       '<div class="gap-lg"></div>' +
-      '<button class="btn" id="go" disabled>' + t('enter') + '</button>' +
+      '<button class="btn" id="go" disabled>' + t('saveGo') + '</button>' +
     '</div>', true);
 
   var ph = $('#ph');
@@ -411,7 +433,7 @@ function scrLogin() {
   $('#go').onclick = function () {
     S.phone = phoneDigits(ph.value); save();
     $('#go').disabled = true;
-    DB.enter(S.phone).then(function (d) { mergeServer(d); syncProfile(); go('#/home'); });
+    claim().then(function (d) { mergeServer(d); syncProfile(); YM.goal('register'); toast(t('saved')); go('#/home'); });
   };
 }
 
@@ -471,6 +493,10 @@ function scrHome() {
       '<div><b class="num">' + streak() + '</b><span>' + t('statStreak') + '</span></div>' +
       '<div><b class="num">' + S.solved + '</b><span>' + t('statSolved') + '</span></div>' +
       '<div><b class="num">' + Object.keys(S.w).length + '</b><span>' + t('statTests') + '</span></div></div>' : '') +
+    (mine && !S.phone ? '<button class="next" data-nav="#/login">' + bao('happy', 'nbao') +
+            '<span class="grow"><span class="eyebrow">' + t('saveCap') + '</span>' +
+            '<b>' + t('saveTitle') + '</b></span>' +
+            '<span class="go">' + icon('check', 22) + '</span></button>' : '') +
     (nx ? '<button class="next" data-nav="#/lesson/' + nx.s.id + '/' + nx.k + '">' + bao('teach', 'nbao') +
             '<span class="grow"><span class="eyebrow">' + t('nextUp') + '</span>' +
             '<b>' + esc(t('lessonN')(nx.s.n) + ' · ' + t(STEP_NAME[nx.k])) + '</b>' +
@@ -902,7 +928,8 @@ function scrTask(id) {
       if (!was || was.right < right) prog(id).task = { right: right, total: total };
       save(); syncStep(id, 'task', right, total);
       finScreen(t('tasks'), '#/lessons', right, total,
-        '<button class="btn" id="plus">' + t('plus10') + '</button><div class="gap-sm"></div>' +
+        (S.phone ? '' : '<button class="btn" data-nav="#/login">' + t('keepRes') + '</button><div class="gap-sm"></div>') +
+        '<button class="btn' + (S.phone ? '' : ' quiet') + '" id="plus">' + t('plus10') + '</button><div class="gap-sm"></div>' +
         '<button class="btn quiet" id="again">' + t('again') + '</button><div class="gap-sm"></div>');
       $('#plus').onclick = function () { location.replace('#/lesson/' + id + '/gen'); };
       $('#again').onclick = function () { scrTask(id); };
@@ -1030,13 +1057,13 @@ function scrPoint(id) {
     '</div>' +
     (w && w.comment ? '<div class="note-c"><span class="eyebrow">' + t('curatorSays') + '</span><p>' + esc(w.comment) + '</p></div>'
       : w && w.status === 'submitted' ? '<p class="sub" style="margin:0 4px 14px">' + t('waiting') + '</p>' : '') +
-    (!w ? '<p class="sub" style="margin:0 4px 14px">' + t('testRules') + '</p>' : '') +
+    (!w ? '<p class="sub" style="margin:0 4px 14px">' + t('testRules') + (S.phone ? '' : ' ' + t('ctrlPhone')) + '</p>' : '') +
     (!open ? '<p class="sub lockline">' + icon('lock', 18) + ' ' + esc(t('locked')(pt.from, pt.to)) + '</p>' : '') +
     '<div class="dock">' +
       (w && w.answers && w.answers.length ? '<button class="btn quiet" id="rev">' + t('review') + '</button><div class="gap-sm"></div>' : '') +
       (!w || w.status === 'returned' ? '<button class="btn" id="start"' + (open ? '' : ' disabled') + '>' + (w ? t('retake') : t('startTest')) + '</button>' : '') +
     '</div>', true);
-  if ($('#start')) $('#start').onclick = function () { location.replace('#/control/' + id + '/run'); };
+  if ($('#start')) $('#start').onclick = function () { if (!S.phone) return go('#/login'); location.replace('#/control/' + id + '/run'); };
   if ($('#rev')) $('#rev').onclick = function () { reviewSheet(C[id].test, w.answers); };
 }
 
@@ -1112,6 +1139,13 @@ function scrRun(id) {
 }
 
 /* ── server copy ──────────────────────────────────────────────────────── */
+function claim() {
+  return DB.claim(S.guest, S.phone).then(function (d) {
+    if (d) { S.claimed = true; save(); }
+    return d;
+  });
+}
+
 function mergeServer(d) {
   if (!d) return false;
   var changed = false, p = d.profile || {}, pr = p.prefs || {};
@@ -1244,8 +1278,9 @@ function scrProfile() {
     '<div class="ava">' + (S.kid ? bao('hero') : icon('profile', 56)) + '</div>' +
     '<div class="who">' +
       '<h2>' + esc(S.name || t('notSet')) + '</h2>' +
-      '<p>' + esc(phoneShow(S.phone)) + '</p>' +
+      '<p>' + esc(S.phone ? phoneShow(S.phone) : t('guest')) + '</p>' +
     '</div>' +
+    (S.phone ? '' : '<div class="group">' + row('check', t('saveCap'), t('saveTitle'), 'rSave') + '</div>') +
     '<div class="group kidrow">' +
       '<button class="gr" id="rKid" role="switch" aria-checked="' + S.kid + '">' +
         '<span class="ic">' + icon('panda', 22) + '</span>' +
@@ -1271,6 +1306,7 @@ function scrProfile() {
       '</button>' +
     '</div>');
 
+  if ($('#rSave')) $('#rSave').onclick = function () { go('#/login'); };
   $('#rKid').onclick = function () {
     S.kid = !S.kid; save(); applyTheme(); syncProfile(); route();
     if (S.kid) confetti();
@@ -1291,7 +1327,8 @@ function scrProfile() {
         veil.querySelector('#yes').onclick = function () {
           DB.deleteMe().then(function () {
             var lang = S.lang;
-            close(); S = blank(); S.lang = lang; save(); applyTheme(); toast(t('wiped')); go('#/login');
+            close(); S = blank(); S.lang = lang; newGuest(); save(); applyTheme(); toast(t('wiped'));
+            DB.enter(dbKey(), null); go('#/home');
           });
         };
       });
@@ -1356,8 +1393,8 @@ function route() {
   var r = parts[0] || '';
 
   Array.prototype.forEach.call(document.querySelectorAll('.veil'), function (el) { el.remove(); });
-  if (!S.phone) { if (r !== 'login') return location.replace('#/login'); }
-  else if (!S.level && r !== 'home') return location.replace('#/home');
+  if (r === 'login' && S.phone) return location.replace('#/home');
+  if (!S.level && r !== 'home' && r !== 'login') return location.replace('#/home');
 
   if (r === 'login')    { drawTabs(null); return scrLogin(); }
   if (r === 'home')     { drawTabs(S.level ? '#/home' : null); scrHome(); return news(); }
@@ -1391,9 +1428,11 @@ function route() {
 window.addEventListener('hashchange', route);
 route();
 
-// Pull the server copy once per open: progress from another phone, the curator's verdicts.
-if (S.phone && !DEMO) {
-  DB.enter(S.phone).then(function (d) {
+// Pull the server copy once per open: progress from another phone, the curator's verdicts. A guest who left a number
+// while offline has the move of their progress retried here.
+if (!DEMO) {
+  YM.user(S.guest);
+  (S.phone && S.guest && !S.claimed ? claim() : DB.enter(dbKey(), S.src)).then(function (d) {
     if (mergeServer(d) && !/\/(run|read|task|gen|words|text)$|^#\/(miss|game)/.test(location.hash)) route();
   });
 }

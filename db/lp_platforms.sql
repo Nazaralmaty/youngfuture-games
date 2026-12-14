@@ -3,7 +3,9 @@
 -- Запускать можно повторно: ничего не удаляет и не дублирует.
 --
 -- Ученик входит по номеру телефона без кода (так задуманы обе платформы),
--- поэтому у ученика нет аккаунта в auth. Браузер ученика не читает и не пишет
+-- поэтому у ученика нет аккаунта в auth. Пробный вход: первый заход без номера
+-- заводит гостя (ключ «g:<uuid>» из браузера), прогресс гостя пишется в базу сразу;
+-- номер он оставляет позже, lp_claim переносит прогресс гостя на номер. Браузер ученика не читает и не пишет
 -- таблицы напрямую: только функции lp_* с проверкой номера и размера данных.
 -- Персонал (админ 1English из en_admins или куратор из lp_staff) входит в
 -- дашборд номером и шестизначным кодом через Supabase Auth, как в 1English.
@@ -12,7 +14,10 @@
 create table if not exists public.lp_students (
   id         uuid primary key default gen_random_uuid(),
   app        text not null check (app in ('math', 'chinese')),
-  phone      text not null check (phone ~ '^7[0-9]{10}$'),
+  phone      text check (phone ~ '^7[0-9]{10}$'),
+  guest      uuid unique,                -- ключ пробного входа; остаётся после того, как гость оставил номер
+  src        jsonb check (pg_column_size(src) <= 2000),   -- первый источник: ref, utm_*, сайт-реферер
+  claimed_at timestamptz,                -- когда гость оставил номер
   name       text check (length(name) <= 40),
   level      text check (length(level) <= 20),
   lang       text check (lang in ('kk', 'ru')),
@@ -21,6 +26,15 @@ create table if not exists public.lp_students (
   seen_at    timestamptz not null default now(),
   unique (app, phone)
 );
+
+-- База, созданная до пробного входа, догоняет таблицу выше.
+alter table public.lp_students alter column phone drop not null;
+alter table public.lp_students add column if not exists guest uuid unique;
+alter table public.lp_students add column if not exists src jsonb check (pg_column_size(src) <= 2000);
+alter table public.lp_students add column if not exists claimed_at timestamptz;
+do $$ begin
+  alter table public.lp_students add constraint lp_students_who check (phone is not null or guest is not null);
+exception when duplicate_object then null; end $$;
 
 create table if not exists public.lp_progress (
   student_id  uuid not null references public.lp_students on delete cascade,
@@ -74,24 +88,41 @@ create or replace function public.lp_norm_phone(p text) returns text language sq
   end from (select regexp_replace(coalesce(p, ''), '[^0-9]', '', 'g') d) x;
 $$;
 
+-- Ключ гостя «g:<uuid>» → uuid, иначе null.
+create or replace function public.lp_guest(p text) returns uuid language sql immutable as $$
+  select case when p ~* '^g:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$' then substr(p, 3)::uuid end;
+$$;
+
+-- p_phone во всех функциях ученика — его ключ: номер или «g:<uuid>» гостя.
 create or replace function public.lp_me(p_app text, p_phone text) returns uuid
 language plpgsql security definer set search_path = public as $$
-declare v uuid; ph text := public.lp_norm_phone(p_phone);
+declare v uuid; g uuid := public.lp_guest(p_phone); ph text := public.lp_norm_phone(p_phone);
 begin
-  if ph is null or p_app not in ('math', 'chinese') then raise exception 'bad phone'; end if;
-  select id into v from lp_students where app = p_app and phone = ph;
+  if p_app not in ('math', 'chinese') or (g is null and ph is null) then raise exception 'bad phone'; end if;
+  if g is not null then select id into v from lp_students where app = p_app and guest = g;
+  else select id into v from lp_students where app = p_app and phone = ph; end if;
   return v;
 end $$;
 
--- Вход: заводит ученика при первом входе, возвращает профиль, прогресс и работы.
-create or replace function public.lp_enter(p_app text, p_phone text) returns jsonb
+-- Вход: заводит ученика (или гостя) при первом входе, возвращает профиль, прогресс и работы.
+-- p_src — первый источник перехода, пишется только при заведении.
+drop function if exists public.lp_enter(text, text);
+create or replace function public.lp_enter(p_app text, p_phone text, p_src jsonb default null) returns jsonb
 language plpgsql security definer set search_path = public as $$
-declare v uuid; ph text := public.lp_norm_phone(p_phone);
+declare v uuid; g uuid := public.lp_guest(p_phone);
+        ph text := case when g is null then public.lp_norm_phone(p_phone) end;
+        vsrc jsonb := case when jsonb_typeof(p_src) = 'object' and pg_column_size(p_src) <= 2000 then p_src end;
 begin
-  if ph is null or p_app not in ('math', 'chinese') then raise exception 'bad phone'; end if;
-  insert into lp_students (app, phone) values (p_app, ph)
-    on conflict (app, phone) do update set seen_at = now()
-  returning id into v;
+  if p_app not in ('math', 'chinese') or (g is null and ph is null) then raise exception 'bad phone'; end if;
+  if g is not null then
+    insert into lp_students (app, guest, src) values (p_app, g, vsrc)
+      on conflict (guest) do update set seen_at = now()
+    returning id into v;
+  else
+    insert into lp_students (app, phone, src) values (p_app, ph, vsrc)
+      on conflict (app, phone) do update set seen_at = now()
+    returning id into v;
+  end if;
   return jsonb_build_object(
     'profile', (select to_jsonb(s) - 'id' - 'app' from lp_students s where s.id = v),
     'progress', coalesce((select jsonb_agg(jsonb_build_object('lesson', lesson, 'step', step,
@@ -147,9 +178,38 @@ begin
   return jsonb_build_object('point', r.point, 'status', r.status, 'tries', r.tries);
 end $$;
 
+-- Гость оставил номер. Номер новый — гость становится учеником с этим номером. Номер уже есть
+-- (учился раньше) — прогресс гостя переносится к нему, лучший результат остаётся, гость удаляется.
+-- Повторный вызов безопасен: возвращает то же, что lp_enter по номеру.
+create or replace function public.lp_claim(p_app text, p_guest text, p_phone text) returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare g uuid := public.lp_guest(p_guest); ph text := public.lp_norm_phone(p_phone);
+        gid uuid; pid uuid; gsrc jsonb;
+begin
+  if g is null or ph is null or p_app not in ('math', 'chinese') then raise exception 'bad phone'; end if;
+  select id into gid from lp_students where app = p_app and guest = g and phone is null;
+  select id into pid from lp_students where app = p_app and phone = ph;
+  if gid is not null and pid is null then
+    update lp_students set phone = ph, claimed_at = now(), seen_at = now() where id = gid;
+  elsif gid is not null then
+    insert into lp_progress as p (student_id, lesson, step, right_count, total_count, done_at)
+      select pid, lesson, step, right_count, total_count, done_at from lp_progress where student_id = gid
+      on conflict (student_id, lesson, step) do update
+         set right_count = greatest(coalesce(p.right_count, 0), coalesce(excluded.right_count, 0)),
+             total_count = coalesce(excluded.total_count, p.total_count);
+    insert into lp_works (student_id, point, status, answers, right_count, total_count, tries, submitted_at)
+      select pid, point, status, answers, right_count, total_count, tries, submitted_at from lp_works where student_id = gid
+      on conflict (student_id, point) do nothing;
+    delete from lp_students where id = gid returning src into gsrc;
+    update lp_students set src = coalesce(src, gsrc), guest = coalesce(guest, g),
+           claimed_at = coalesce(claimed_at, now()), seen_at = now() where id = pid;
+  end if;
+  return public.lp_enter(p_app, ph, null);
+end $$;
+
 create or replace function public.lp_delete_me(p_app text, p_phone text) returns void
 language sql security definer set search_path = public as $$
-  delete from lp_students where app = p_app and phone = public.lp_norm_phone(p_phone);
+  delete from lp_students where id = public.lp_me(p_app, p_phone);
 $$;
 
 -- ── персонал ────────────────────────────────────────────────────────────────
@@ -169,6 +229,7 @@ begin
     'admin', public.en_is_admin(),
     'students', coalesce((select jsonb_agg(jsonb_build_object(
         'id', s.id, 'phone', s.phone, 'name', s.name, 'level', s.level, 'lang', s.lang,
+        'trial', s.guest is not null, 'src', s.src, 'claimed_at', s.claimed_at,
         'created_at', s.created_at, 'seen_at', s.seen_at,
         'steps', coalesce((select jsonb_agg(jsonb_build_object('lesson', p.lesson, 'step', p.step,
                    'right', p.right_count, 'total', p.total_count, 'at', p.done_at))
@@ -225,7 +286,8 @@ end $$;
 
 revoke execute on function public.lp_me(text, text) from public, anon, authenticated;
 revoke execute on function public.lp_add_staff(text, text, text, text) from public, anon;
-grant execute on function public.lp_enter(text, text) to anon, authenticated;
+grant execute on function public.lp_enter(text, text, jsonb) to anon, authenticated;
+grant execute on function public.lp_claim(text, text, text) to anon, authenticated;
 grant execute on function public.lp_save_profile(text, text, text, text, text, jsonb) to anon, authenticated;
 grant execute on function public.lp_save_step(text, text, text, text, int, int) to anon, authenticated;
 grant execute on function public.lp_work_submit(text, text, text, jsonb, int, int) to anon, authenticated;

@@ -96,7 +96,7 @@ var root = document.getElementById('root');
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]; }); }
 function ru(o) { return o == null ? '' : typeof o === 'string' ? o : (o.ru || o.kk || ''); }
 function toast(t) { var e = document.createElement('div'); e.className = 'toast'; e.textContent = t; document.body.appendChild(e); setTimeout(function () { e.remove(); }, 2200); }
-function phoneShow(d) { d = String(d || ''); return d.length === 11 ? '+' + d[0] + ' ' + d.slice(1, 4) + ' ' + d.slice(4, 7) + ' ' + d.slice(7, 9) + ' ' + d.slice(9) : d; }
+function phoneShow(d) { if (!d) return 'Гость, без номера'; d = String(d); return d.length === 11 ? '+' + d[0] + ' ' + d.slice(1, 4) + ' ' + d.slice(4, 7) + ' ' + d.slice(7, 9) + ' ' + d.slice(9) : d; }
 function ago(ts) {
   if (!ts) return '—';
   var m = (Date.now() - new Date(ts)) / 60000;
@@ -164,7 +164,8 @@ function demoData(app) {
     var mine = ids.filter(function (x) { return x[0] === lv; }).slice(0, (k * 3) % 11 + 1);
     var stepsArr = [];
     mine.forEach(function (x) { ['read', 'words', 'text', 'task'].forEach(function (s) { stepsArr.push({ lesson: x[1], step: s, right: s === 'task' ? 6 + k % 5 : null, total: s === 'task' ? 10 : null, at: new Date(Date.now() - k * 36e5 * 9).toISOString() }); }); });
-    return { id: 'd' + k, phone: '7701' + (1234500 + k * 37), name: n, level: lv, lang: k % 2 ? 'ru' : 'kk', created_at: new Date(Date.now() - 864e5 * (12 - k)).toISOString(), seen_at: new Date(Date.now() - k * 36e5 * 9).toISOString(), steps: stepsArr };
+    return { id: 'd' + k, phone: k > 5 ? null : '7701' + (1234500 + k * 37), name: k > 5 ? null : n, trial: k > 1,
+             src: k > 1 ? { ref: ['aruzhan_kaznu', 'tengrinews', 'aruzhan_kaznu', '', 'aruzhan_kaznu', ''][k - 2] || undefined } : null, level: lv, lang: k % 2 ? 'ru' : 'kk', created_at: new Date(Date.now() - 864e5 * (12 - k)).toISOString(), seen_at: new Date(Date.now() - k * 36e5 * 9).toISOString(), steps: stepsArr };
   });
   var pts = Object.keys(C.CTRL);
   var works = st.slice(0, 6).map(function (s, k) {
@@ -227,6 +228,7 @@ function draw() {
       '<div><b>' + W.length + '</b><span>тестов недели сдано</span></div>' +
       '<div><b style="color:' + (queue.length ? 'var(--accent)' : 'inherit') + '">' + queue.length + '</b><span>ждут проверки</span></div>' +
     '</div>' +
+    funnel(S) +
     '<div class="seg" style="margin-bottom:12px"><button data-tab="students" class="' + (TAB === 'students' ? 'on' : '') + '">Ученики</button>' +
       '<button data-tab="queue" class="' + (TAB === 'queue' ? 'on' : '') + '">Проверка тестов' + (queue.length ? ' · ' + queue.length : '') + '</button></div>' +
     '<div class="card" id="body"></div></div>';
@@ -236,9 +238,26 @@ function draw() {
   if (TAB === 'students') students(); else queueView();
 }
 
+// Trial funnel: opened → picked a course → finished a lesson's tasks → left a number; and where they came from.
+function funnel(S) {
+  var trial = S.filter(function (s) { return s.trial; });
+  if (!trial.length) return '';
+  var picked = trial.filter(function (s) { return s.level; });
+  var tasked = trial.filter(function (s) { return s.steps.some(function (x) { return x.step === 'task'; }); });
+  var saved = trial.filter(function (s) { return s.phone; });
+  function cell(n, label) { return '<div><b>' + n + '</b><span>' + label + (n && n !== trial.length ? ' · ' + Math.round(n / trial.length * 100) + '%' : '') + '</span></div>'; }
+  var by = {};
+  trial.forEach(function (s) { var k = s.src && (s.src.ref || s.src.utm_source || (s.src.from && s.src.from.replace(/^https?:\/\/(www\.)?/, '').split('/')[0])) || 'прямой заход'; by[k] = (by[k] || 0) + 1; });
+  var top = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }).slice(0, 8);
+  return '<h3 style="margin:0 0 8px">Пробный вход</h3><div class="kpi">' +
+    cell(trial.length, 'зашли без номера') + cell(picked.length, 'выбрали курс') +
+    cell(tasked.length, 'решили задания урока') + cell(saved.length, 'оставили номер') + '</div>' +
+    '<p class="muted" style="margin:-4px 0 14px">Откуда: ' + top.map(function (k) { return esc(k) + ' — ' + by[k]; }).join(' · ') + '</p>';
+}
+
 function students() {
   var body = document.getElementById('body');
-  var list = DATA.students.filter(function (s) { var q = Q.toLowerCase(); return !q || (s.name || '').toLowerCase().indexOf(q) >= 0 || s.phone.indexOf(q.replace(/\D/g, '') || '~') >= 0; });
+  var list = DATA.students.filter(function (s) { var q = Q.toLowerCase(); return !q || (s.name || '').toLowerCase().indexOf(q) >= 0 || (s.phone || '').indexOf(q.replace(/\D/g, '') || '~') >= 0; });
   body.innerHTML = '<div class="bar"><input id="q" placeholder="Поиск по имени или номеру" value="' + esc(Q) + '"></div>' +
     (list.length ? '<div style="overflow-x:auto"><table><thead><tr><th>Ученик</th><th class="hide-m">Уровень</th><th>Прогресс</th><th class="hide-m">Задачи</th><th>Тесты недели</th><th class="hide-m">Был</th></tr></thead><tbody>' +
       list.map(function (s) {
@@ -270,7 +289,9 @@ function studentSide(id) {
   var s = DATA.students.filter(function (x) { return x.id === id; })[0]; if (!s) return;
   var ls = lessonsOf(s.level);
   side('<div class="top"><h2>' + esc(s.name || 'Без имени') + '</h2><button class="btn ghost" data-close>Закрыть</button></div>' +
-    '<p class="muted">' + esc(phoneShow(s.phone)) + ' · ' + esc(levelName(s.level)) + ' · язык ' + esc(s.lang || '—') + ' · с ' + new Date(s.created_at).toLocaleDateString('ru') + '</p>' +
+    '<p class="muted">' + esc(phoneShow(s.phone)) + ' · ' + esc(levelName(s.level)) + ' · язык ' + esc(s.lang || '—') + ' · с ' + new Date(s.created_at).toLocaleDateString('ru') +
+      (s.src ? ' · пришёл: ' + esc(s.src.ref || s.src.utm_source || s.src.from || 'прямой заход') + (s.src.utm_campaign ? ' / ' + esc(s.src.utm_campaign) : '') : '') +
+      (s.claimed_at ? ' · номер оставил ' + new Date(s.claimed_at).toLocaleDateString('ru') : '') + '</p>' +
     '<h3>Уроки</h3><div class="grid">' + ls.map(function (l) {
       var mine = s.steps.filter(function (x) { return x.lesson === l.id; }), task = mine.filter(function (x) { return x.step === 'task'; })[0];
       var n = steps(l), done = mine.filter(function (x) { return x.step !== 'gen'; }).length;
