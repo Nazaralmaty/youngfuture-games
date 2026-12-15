@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-nazy_flowers_talgat",
+  "date": "2026-12-15",
+  "lang": "ru",
+  "name": "Талгат Дусембаев · Nazy Flowers",
+  "sub": "основатель сети Nazy Flowers (Актобе, 24/7; филиалы Актау, Арал, Атырау) · @nazy_flowers 39 тыс.",
+  "avatar": "",
+  "poster": "img/ms-nazy_flowers_talgat.jpg",
+  "reel": "https://www.instagram.com/reel/Dg9G6EaIxGM/",
+  "clip": "Намёк понят · 38 с · документальный моушн",
+  "episode": "https://www.instagram.com/nazy_flowers/",
+  "wa": "wa",
+  "email": "",
+  "ig": "talgat.nazy",
+  "src": [
+    "tie: bio @talgat.nazy «Строю сеть @nazy_flowers по KZ» (ig_check 15.12) + https://www.youtube.com/watch?v=H8NXPAAO4qE «Талгат Дусембаев, основатель бренда \"Nazy Flowers\"»",
+    "wa 77089408422: wa.me в био компании (Graph 24.11), линия компании, не личный. В био 15.12 стоит wa.me/7075510919 — в нём не хватает цифры",
+    "24/7, Маресьева 48, «Для заказа пишите WhatsApp»: био @nazy_flowers, Graph 15.12.2026",
+    "подпись «Отправь этот Reels своему мужчине — пусть это будет его намёк заказать тебе красивый букет от NAZY FLOWERS» и букет: https://www.instagram.com/reel/DgNB0UcIi_h/",
+    "«Актобе, ну и мороз!», композиции не боятся минуса, нобилис, фото изморози: https://www.instagram.com/p/DgrR3N3iM6V/",
+    "мандариновая корзина: https://www.instagram.com/p/DgwZAfjiEYd/ (обрезано до корзины); нобилис: https://www.instagram.com/p/Dgy_gJxCEja/; ёлочка: https://www.instagram.com/p/Dg644EHiAHd/",
+    "хвоя и мандарины: https://www.instagram.com/reel/Dgwvw_EpSRu/"
+  ],
+  "check": "Микс не слушан ухом. Ударение в «Маресьева» не прослушано: whisper распознал «море Сива». Гейт static красный на всех трёх мастерах (16.1 / 9.9 / 9.9 %, лимит 5 %): медленные наезды формата vox. Открытие спокойнее эталона 253 (motion 0–2.5 с: 6.7 после правки). Муж, жена, чат и ответ «Намёк понят» — сюжетный вымысел, не отзыв. Витрина на улице и в машине сгенерирована, это не их салон. Номер WhatsApp в кадре не показан. Музыка viral_dragonfly из набора Елжана, лицензия не подтверждена. Пишем в WhatsApp компании, лично — в Instagram @talgat.nazy (он молчит с 07.2024).",
+  "subject": "Ролик про Nazy Flowers",
+  "text": "Талгат, добрый день! Сделал короткий документальный ролик про Nazy Flowers: намёк из Reels в час ночи и магазин на Маресьева, 48, открытый всю ночь. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: букет с переноской, комбо с шариками, ёлочка из нобилиса. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-lafarfor_gulsara",
   "date": "2026-12-15",
   "lang": "ru",
