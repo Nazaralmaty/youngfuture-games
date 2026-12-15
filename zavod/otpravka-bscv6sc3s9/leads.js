@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-samidel_dinara",
+  "date": "2026-12-15",
+  "lang": "ru",
+  "name": "Динара Абдуллина · SAMIDEL'",
+  "sub": "основательница и дизайнер SAMIDEL' (Астана, шоу-рум Кабанбай батыра 9; Алматы) · бренд 123 тыс., личный 6,8 тыс.",
+  "avatar": "",
+  "poster": "img/ms-samidel_dinara.jpg",
+  "reel": "https://www.instagram.com/reel/Dg9cnQdI2Xb/",
+  "clip": "Одно слово · 35 с · документальный моушн",
+  "episode": "https://www.instagram.com/_samidel_/",
+  "wa": "wa",
+  "email": "",
+  "ig": "dinara__abdullina",
+  "src": [
+    "tie: bio @dinara__abdullina «Founder of @lcs_astana, @_samidel_» (curl 15.12 07:50, _src/tie_bio.txt); основательница и дизайнер — Google AI Mode 01.12",
+    "wa 77027788870: bio @_samidel_ wa.me/77027788870 + подписи «📲 +7 702 77 888 70» — линия бренда, не личный",
+    "Made in KZ, «Авторские принты на ткань с этно колоритом», филиал в Алматы: bio @_samidel_ (Graph 15.12)",
+    "шоу-рум Кабанбай батыра 9, ЖК «Премьера» + Kaspi 0-0-24 до 31 декабря: https://www.instagram.com/p/Dg7pOZWHBSM/",
+    "Алматы, два адреса: https://www.instagram.com/p/DgvasiuESvE/",
+    "фото шапана со спины (кадр 2.2 с): https://www.instagram.com/reel/DfxOUlWqSJg/; кимоно https://www.instagram.com/p/DgIVqDxCshh/; жилет https://www.instagram.com/p/DgvZ0zXEalc/; принт крупно Df2WFf1iudD"
+  ],
+  "check": "Микс не слушан ухом. Гейт static красный на всех трёх мастерах (25.8 → 11.5 → 10.9 %, лимит 5 %): медленные наезды формата vox, бюджет мастеров исчерпан. Ревью Opus: два FIX применены в мастере #3 (в фойе теперь женщина в их шапане со спины вместо фото на парапете, провал темпа на 8–11 с убран). Женщина в фойе — модель из их рилса DfxOUlWqSJg, вырезана со спины, лица нет; кадр 720p, мягкий. Whisper слышит в строке 9 «Самедель» вместо «Самидель». Фойе, незнакомка и её вопрос — сюжетная выдумка, не отзыв. Музыка viral_echo_sax_end из набора Елжана: лицензия commercial, не подтверждена. Пишем в WhatsApp бренда, не лично ей; в Instagram — её личный @dinara__abdullina.",
+  "subject": "Ролик про SAMIDEL'",
+  "text": "Динара, добрый день! Сделал документальный ролик про SAMIDEL': узор на шапане принимают за итальянский, а ответ — одно слово, Астана. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: Kaspi 0-0-24 до 31 декабря, двухсторонние жилеты, шоу-рум в Esentai. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-nazy_flowers_talgat",
   "date": "2026-12-15",
   "lang": "ru",
