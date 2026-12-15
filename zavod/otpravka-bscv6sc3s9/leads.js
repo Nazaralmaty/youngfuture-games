@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-caviarhouse_marat",
+  "date": "2026-12-15",
+  "lang": "ru",
+  "name": "Марат Есбаев · Caviar House",
+  "sub": "владелец Caviar House Kazakhstan (бутики в Астане, Алматы, Атырау) · @caviarhouse.kz 35 тыс., личный @maratesbaev 4,7 тыс.",
+  "avatar": "",
+  "poster": "img/ms-caviarhouse_marat.jpg",
+  "reel": "https://www.instagram.com/reel/Dg9q7m2IX-t/",
+  "clip": "Марка · 43 с · документальный моушн",
+  "episode": "http://caviarhouse.kz/",
+  "wa": "wa",
+  "email": "",
+  "ig": "maratesbaev",
+  "src": [
+    "tie: bio @maratesbaev «Икорный Король Казахстана • Владелец икорного магазина @caviarhouse.kz» (ig_check 15.12); он же в кадре их рилса https://www.instagram.com/reel/DgIfZDmo7dP/ («меня зовут Марат Есбаев»). Связь односторонняя: в био компании его нет",
+    "wa 77777453434: сайт http://caviarhouse.kz/ «Единый номер по РК» +7 777 745 34 34 — линия компании, не личный",
+    "акцизная марка и сертификаты, Астана | Алматы | Атырау: био @caviarhouse.kz, Graph 15.12.2026",
+    "полоска акцизной марки на крышках: https://www.instagram.com/p/DfZe_7LiDYY/, банка GRAND 500 г: https://www.instagram.com/p/DgFbiFhiH5U/",
+    "Malossol, без заморозки и консервантов: https://www.instagram.com/reel/Dfq06zkIs_p/",
+    "10 лет, бутики в трёх городах: https://www.instagram.com/reel/Dg7pblaIoWk/",
+    "наборы для деловых партнёров от 36 000 ₸: https://www.instagram.com/reel/DfWomvpoGMZ/, https://www.instagram.com/reel/Dfzw4b2oMPs/; доставка за 60 минут, 10:00–22:00: сайт",
+    "набор DUO: https://www.instagram.com/p/DfHx2yCiH1O/"
+  ],
+  "check": "Микс не слушан ухом. Гейт static красный на всех трёх мастерах (18.1 / 13.4 / 13.1 %, лимит 5 %): медленные наезды формата vox и тёмная стена с табло. Открытие спокойнее эталона 253 (motion 0–2.5 с: 4.7 после правки ревьюера, у 253 — 8.2). Партнёр, стол, «30 декабря» и кивок — сюжетный вымысел, не отзыв. Стол, рука с банкой и бланк заказа сгенерированы, это не их зал; на банку в руке наложена их настоящая крышка (фото DfZe_7LiDYY). Стол в концовке немного отличается сервировкой от стола в начале. Логотипы на сайте (Rixos, Selfie restaurant & bar) не их — в ролик не брали. Номер WhatsApp в кадре на бланке: +7 777 745 34 34, единый номер с сайта. Музыка viral_thank_you из набора Елжана, лицензия не подтверждена. Пишем в WhatsApp компании, лично — в Instagram @maratesbaev.",
+  "subject": "Ролик про Caviar House",
+  "text": "Марат, добрый день! Сделал короткий документальный ролик про Caviar House: партнёр сначала ищет на крышке акцизную марку, потом открывает банку при всех. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: банка GRAND, гастробоксы, перламутровые ложечки. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-komilfo_fariza",
   "date": "2026-12-15",
   "lang": "ru",
