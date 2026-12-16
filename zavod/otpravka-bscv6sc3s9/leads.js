@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-venera_kopeeva",
+  "date": "2026-12-16",
+  "lang": "ru",
+  "name": "Венера Копеева · Venera Collection",
+  "sub": "модельер-дизайнер, основатель Venera Collection, своё производство в Астане (Евразия-3, 1 этаж) · @veneracollection_kz 49,3 тыс., @venera.kopeeva 41,1 тыс.",
+  "avatar": "",
+  "poster": "img/ms-venera_kopeeva.jpg",
+  "reel": "https://www.instagram.com/reel/DhBS2ZgopF0/",
+  "clip": "Made in Kazakhstan · 41 с · документальный моушн",
+  "episode": "https://www.instagram.com/veneracollection_kz/",
+  "wa": "",
+  "email": "",
+  "ig": "venera.kopeeva",
+  "src": [
+    "tie: био @veneracollection_kz «Основатель: @venera.kopeeva», био @venera.kopeeva «Модельер-дизайнер | Основатель @veneracollection_kz / Собственное производство/Астана» (media.py 16.12.2026)",
+    "WhatsApp нет ни в одном био, сайта нет: wa пустой, писать в Instagram @venera.kopeeva",
+    "«Made in Kazakhstan» в подписи 24 из 25 последних постов; пост с фото блузы с бантом: https://www.instagram.com/reel/DgiOQgWBSl2/ (его подпись и кадр напечатаны в ролике)",
+    "«Шесть лет назад… в команде было всего три человека. Сегодня нас уже 30!», месяц без выходных к kfw.astana: https://www.instagram.com/reel/DgXlhWUoBsp/",
+    "«Когда-то я начинала с рынка»: https://www.instagram.com/reel/DgLJrURIpNk/",
+    "дебют на kfw.astana, коллекция L’ART DU NOIR («Искусство чёрного»), фото с подиума: https://www.instagram.com/reel/DgIfHlIIgFd/; показ 24 ноября: https://www.instagram.com/reel/DgCAergolUI/",
+    "«проще привезти и продать», «можно скопировать модель», посадка под наших женщин: https://www.instagram.com/p/Dgk-K_RuPZ-/",
+    "Евразия-3, 1 этаж: био @veneracollection_kz"
+  ],
+  "check": "Микс не слушан ухом. Гейт static красный на всех трёх мастерах (11,4 / 9,2 / 8,1 %, лимит 5 %), по правилу партии отдаю RED; остальные гейты зелёные. Ревью Opus: правки по виду F (лекало целиком на мате) и темпу открытия (пять их постов падают на стол) применены в мастере 3. Whisper слышит в строке 8 «Коллекция искусства чёрного» вместо «Коллекция „Искусство чёрного“»: голос не переозвучен. Второй хук («А в ноябре её бренд вышел на подиум») стоит на 12,2 с, а не до 10 с. Базар, ларёк, цех, окно и стены сгенерированы, это не их помещения; на ларьке вдали размытые силуэты людей в ч/б. Покупательница, которая говорит «значит, рынок», придумана для сюжета. Музыка cine_funk_chase (Mixkit, бесплатная лицензия). WhatsApp нет, пишем в Instagram @venera.kopeeva.",
+  "subject": "Ролик про Venera Collection",
+  "text": "Венера, добрый день! Сделал короткий документальный ролик про Venera Collection: как цех с подписью «Made in Kazakhstan» дошёл с рынка до подиума KFW. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: академия, образ для Майры Ильясовой, платье со стойкой. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-brovist_uralsk",
   "date": "2026-12-16",
   "lang": "ru",
