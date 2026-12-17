@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bilimkana_osmonalieva",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Эльнура Осмоналиева · Билимкана",
+  "sub": "Учредитель сети школ Bilimkana: 14 школ в Кыргызстане и одна в Алматы; личный Instagram @elnuraosmonalieva 22 847, школа @bilimkana_american 20 695",
+  "avatar": "",
+  "poster": "img/ms-bilimkana_osmonalieva.jpg",
+  "reel": "https://www.instagram.com/reel/DhEX0RjBBrP/",
+  "clip": "Монета · 47 с · документальный моушн",
+  "episode": "https://bilimkana.kg",
+  "wa": "",
+  "email": "",
+  "ig": "elnuraosmonalieva",
+  "src": [
+    "pool.jsonl: Эльнура Осмоналиева — учредитель сети Bilimkana (Forbes.kz, weproject.media 13.05.2026); @bilimkana_american и @bilimkana_almaty называют её «наш учредитель» (25.11.2026)",
+    "Instagram @elnuraosmonalieva, 22 847 подписчиков (проверено 18.12.2026), в био @bilimkana_american, @bilimkana_almaty, @bilimkana_karabalta",
+    "bilimkana.kg: «14 школ в Кыргызстане и одна школа в Алматы», «Отправить заявку» у каждой школы",
+    "instagram.com/p/DgZylO6CGLt и instagram.com/reel/DgZoQyhIaYa (01.12.2026): 26–28 ноября, Арбат, Центральный музей, колледж «Туран», пять лабораторий, «пробовали чеканить монеты»",
+    "Bilimkana American School, пр. Ч. Айтматова, 337 — био @bilimkana_american",
+    "WhatsApp: на bilimkana.kg только линии отдельных школ, личного номера нет — поле пустое"
+  ],
+  "check": "Микс на слух не проверен: голос Kore и трек Mixkit «Pop Track 03» (04_review/review_pop с 20 с, Mixkit Stock Music Free License); все треки 09_viral уже стоят в соседних роликах. Первую фразу переозвучивали один раз (whisper слышал «чеканил»). Whisper слышит «в школы» вместо «в школе», на слух проверить. Второй хук «Но откуда тогда взялась я?» звучит на 11.8 с, позже 10 с. Прогноз hookscore: пролистают 43 % (норма меньше 25 %), монета в первом кадре мелкая. На 3 и 18 с монета на краю кадра в движении. Вид монеты придуман (розетка без номинала), настоящую компания не показывала. Поездку делала Bilimkana American School, её нет в списке bilimkana.kg, поэтому в конце назван сайт сети. Писать в Instagram: личного WhatsApp нет.",
+  "subject": "Поездка учеников Bilimkana American School в Алматы 26–28 ноября: пять лабораторий колледжа «Туран», в пятой школьники чеканили монеты",
+  "text": "Эльнура, добрый день! Сделал ролик про Билимкану: монета, которую школьник отчеканил в «Туране», рассказывает о поездке в Алматы. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: ниточки на День Благодарности, «Біз қазақша сөйлейміз», лагерь в Чон-Кемине. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-txtgroup_turaev",
   "date": "2026-12-18",
   "lang": "ru",
