@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lancaster_kaniyev",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Берик Каниев · Lancaster Group",
+  "sub": "сооснователь (2003) и председатель совета директоров Lancaster Group (порт ЕРСАЙ в Курыке, ER Sai Caspian Contractor, Lancaster Mining); Forbes «50 влиятельных бизнесменов» 2026, №29 · личный @berik_kaniyev 11 тыс.",
+  "avatar": "",
+  "poster": "img/ms-lancaster_kaniyev.jpg",
+  "reel": "https://www.instagram.com/reel/DhDAlWdIOs2/",
+  "clip": "Обратно налегке · 32 с · документальный моушн",
+  "episode": "http://lancasterholding.com/",
+  "wa": "",
+  "email": "",
+  "ig": "berik_kaniyev",
+  "src": "Роль: forbes.kz https://forbes.kz/articles/50-samyh-vliyatelnyh-biznesmenov-kazahstana-2026-712fa4 (№29), https://forbes.kz/ranking/object/77, https://cyclowiki.org/wiki/Lancaster_Group; bio @berik_kaniyev «Founder of Lancaster Group» (Graph 17.12, 11 046). Факты ролика: Lancaster Group Kazakhstan владеет ERSAI полностью — https://lancasterholding.com/ru/history; «единственный порт в регионе, способный принимать негабаритные грузы весом до 1000 тонн», семь причалов, круглогодичная навигация — https://lancasterholding.com/ru/news/kazahstan-usilivaet-pozicii-na-kaspii (16.12.2026); причал 1 для негабаритных и тяжеловесных грузов, краны до 1 000 т, SPMT, работа круглый год — https://ersai.kz/ru/business/logistics/; «село Курык» — https://ersai.kz/ru/; CTA Telegram @ersai_kazakhstan_tg — шапка ersai.kz «Связаться». Знак «E» и цвета с ersai.kz. Всё нарисовано кодом, фигуры бумажные без лиц; капитан и инженер — условная сторона груза, не сотрудники ЕРСАЙ. Стол Poly Haven CC0. Музыка Mixkit «The Journey» (Ahjay Stelino, в manifest). WhatsApp не найден: на сайтах только телефон Lancaster +7 727 330-70-08, почта и Telegram ЕРСАЙ.",
+  "check": "Микс никто не слушал ушами: проверь, как голос говорит «Курык» и «ЕРСАЙ», и последнюю реплику капитана через фильтр рации. Мастер 2 из 3. Красный один гейт: static 17,8 % при пределе 5 % (на мастере 1 было 22 %, усилил наезды и отъезды камеры); почти стоит камера на барже 0–2 с, на кране 7 с, на крюке над модулем 23 с и на закрытой обложке в конце. Остальные зелёные: master (−14,2 LUFS, TP −1,3), cutsound, hookscore (55 %, 5 из 5), sfx, musicgap, hold, shotlen, flashcount, ending, subcontrast, script, redact. Отчёт script: спор 2 из 4, это не красный. Слабые места: льдины на 12–13 с мелкие; на 13,8–15 с камера уходит за стоящую страницу, полторы секунды в кадре стол и оборот страницы, пока она ложится; кадр всплытия баржи на 25 с снят низко, мокрая полоса борта читается слабо. Берик — председатель большого холдинга, ответ не гарантирован. Писать только в Instagram: WhatsApp не найден.",
+  "subject": "Ролик про порт ЕРСАЙ: кто снимет тысячу тонн",
+  "text": "Берик, добрый день! Сделал короткий документальный ролик про порт ЕРСАЙ: кто на Каспии снимет с баржи тысячу тонн. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: сухой док 141 × 111 м, терминал с Atasu на 120 000 TEU, футбольный центр «Жас Қыран». Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-novamotors_yestay",
   "date": "2026-12-17",
   "lang": "ru",
