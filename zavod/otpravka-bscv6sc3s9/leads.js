@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-muradbuildings_nazarov",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Мурад Назаров · Murad Buildings",
+  "sub": "основатель Murad Buildings (Ташкент, с 2003: Nest One, Soy Bo'yi, Regnum Plaza, Sarbon) · личный @murad_nazarov_tashkent 632 тыс., @murad_buildings 172 тыс.",
+  "avatar": "",
+  "poster": "img/ms-muradbuildings_nazarov.jpg",
+  "reel": "https://www.instagram.com/reel/DhDIB7ZoWlQ/",
+  "clip": "Через забор · 34 с · документальный моушн",
+  "episode": "http://mbc.uz",
+  "wa": "",
+  "email": "",
+  "ig": "murad_nazarov_tashkent",
+  "src": "Роль: weproject.media https://weproject.media/articles/detail/kto-est-kto-murad-nazarov/ (Мурад Назаров — основатель Murad Buildings); bio @murad_nazarov_tashkent «Founder of Murad Buildings» (Graph 17.12, 632 тыс.). Факты ролика: пекарня с лепёшками, гостевая комната с общим залом и кухней, чайхана, где можно вместе готовить, набережная, корпуса 13–16 этажей — https://mbc.uz/project/soy-boyi; слоган «Соседи у воды. Здесь начинается ваша махалля» — https://mbc.uz/news/company/soy-boyi-fest-murad-buildings-otkryla-vtoruiu-ocered-zilogo-kompleksa-soy-boyi; кнопка «Заявка» — https://mbc.uz. Логотип и цвета с mbc.uz. Стол Poly Haven CC0. Музыка Mixkit «Follow Me Home» (Arulo, Mixkit Free License, в manifest). Фигуры нарисованы кодом, без лиц; отец и дочь — условные покупатели, не сотрудники и не клиенты Murad Buildings. WhatsApp не найден: на сайте только телефон +998 78 122 88 22.",
+  "check": "Микс никто не слушал ушами; проверь на слух, как голос произносит «Сой Бойи». Мастер 2 из 3. Красный один гейт: static 22,9 % при пределе 5 % (на первом мастере 26,6 %; лёгкая ручная камера и наезды сильнее снизили немного: неподвижны большие плоскости книги и стола, особенно на 0–1 с, на скамейке отца 21–23 с и на закрытой обложке в конце). Остальные зелёные: master (−14,0 LUFS, TP −1,6), cutsound, hookscore (55 %, 5 из 5), motion, flashcount, sfx (14,2 дБ под голосом), musicgap, music_repeat, hold, shotlen, ending, subcontrast, script, redact. Отчёт script: спор 1 из 4, это не красный. Слабые места: на 12,5–13,5 с вторая страница переворачивается прямо перед камерой и закрывает кадр размытым пятном; на 24,0–24,6 с третья страница пустая, чайхана поднимается чуть позже слова «В чайхане». Рынок Узбекистан (второй рынок). Мурад — крупный личный бренд, ответ не гарантирован. Писать только в Instagram: WhatsApp не найден.",
+  "subject": "Ролик про Murad Buildings: через забор",
+  "text": "Мурад, добрый день! Сделал короткий документальный ролик про Murad Buildings: как отец из махалли нашёл соседей во дворе Soy Bo'yi. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: последние квартиры Nest One, Sarbon в Новом Ташкенте, ключи Regnum Plaza. Какую сделать следующей? Бесплатно.",
+  "market": "uz"
+},
+{
   "id": "ms-teamuni_abdurahmanov",
   "date": "2026-12-17",
   "lang": "ru",
