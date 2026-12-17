@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-cau_gulamov",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Камран Гуламов · Central Asian University",
+  "sub": "ректор Central Asian University (Ташкент, бывший AKFA University, с 2019; шесть школ, Медицинская школа с клинической базой AKFA Medline), член правления AKFA Group; личный Instagram @kamran_akfa 175 279, университет @cauniversity.official 151 917",
+  "avatar": "",
+  "poster": "img/ms-cau_gulamov.jpg",
+  "reel": "https://www.instagram.com/reel/DhDJh_soOjY/",
+  "clip": "Стетоскоп · 39 с · документальный моушн",
+  "episode": "https://centralasian.uz",
+  "wa": "",
+  "email": "",
+  "ig": "kamran_akfa",
+  "src": [
+    "Роль: Камран Гуламов — ректор / президент Central Asian University с 02.2023, член правления AKFA Group (weproject.media, wiki, asugsvsummit.com — ссылки в pool.jsonl role_url); bio @kamran_akfa «Building what doesn't exist. Education • Healthcare • Beyond», сайт профиля centralasian.uz, посты про CAU (медолимпиада, Cleveland Clinic, CAU App)",
+    "centralasian.uz/akfa-university: AKFA Medline University Hospital — главная клиническая база Медицинской школы, практика с первого курса через клинические ротации; аккредитация JCI; основан в 2019 как AKFA University",
+    "centralasian.uz/facility: Medical Simulation Labs; общежитие на 600 студентов в кампусе",
+    "centralasian.uz/medical: MD 6 лет; simulation training before the ward; приём на 2027/28 открывается 1 февраля 2027; centralasian.uz/waiting-list — лист ожидания",
+    "Логотип CAU (#001966, золотая линия #c18e1c) — static.tildacdn.net …/CAU_Logo.png; WhatsApp на сайте и в bio не найден (только Telegram t.me/cau_admission), канал — его Instagram",
+    "Не клиент: среди папок КОНТЕНТ ЗАВОД КЛИЕНТЫ/ нет CAU и AKFA"
+  ],
+  "check": "Микс на слух не проверен: голоса Kore (внучка) и Charon (дед), трек Mixkit «Beautiful Dream» (cine_dream, Mixkit Free License; в партии и последних роликах не стоит), фоном тиканье часов. Гейт static 18,4 % при пороге 5 % (у эталона 256 — 16,5 %); потрачены все 3 мастера: v1 35,9 %, v2 22,0 %, в v3 камера медленно облетает объекты. Отчёт script: спор 1 из 4. На хуке справа обрезан краем кадра корпус «Симуляционный центр» с надписью; главный корпус CAU и стетоскоп целые. На 15–16 с внизу тёмно-синий край страницы под субтитром. На 23 с при переезде камеры кадр сильно размыт. Шлагбаум «6 КУРС» и табличка «1 КУРС» на общих планах мелкие, книга целиком на 34–35 с мелкая. Не утверждаем, что первокурсники лечат больных: только то, что на сайте (практика в AKFA Medline с первого курса). WhatsApp нет, писать в его Instagram. Людей в кадре нет, манекен в окне без лица.",
+  "subject": "студенты-медики CAU начинают практику в больнице AKFA Medline (аккредитация JCI) с первого курса, до неё — симуляционный центр в кампусе; внучка просит у деда-врача стетоскоп, дед говорит «рано, я свой надел на шестом курсе», и в конце отдаёт его; CTA — приём на следующий учебный год открывается 1 февраля, лист ожидания на сайте",
+  "text": "Камран, добрый день! Сделал документальный ролик про CAU: почему студенту-медику стетоскоп нужен уже на первом курсе. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: 74-е место из 3 292 на Bloomberg, медолимпиада на 25 стран, общежитие на 600 студентов. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-muradbuildings_nazarov",
   "date": "2026-12-17",
   "lang": "ru",
