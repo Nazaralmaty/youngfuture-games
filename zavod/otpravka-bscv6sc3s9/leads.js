@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-mnu_narikbayev",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Талгат Нарикбаев · Maqsut Narikbayev University",
+  "sub": "Председатель Правления Maqsut Narikbayev University (Астана, частный университет, бывший КАЗГЮУ); личный Instagram @talgat_narikbayev 5.1k, у университета @mnu.kz 99k",
+  "avatar": "",
+  "poster": "img/ms-mnu_narikbayev.jpg",
+  "reel": "https://www.instagram.com/reel/DhDK-Gio2Vj/",
+  "clip": "Меморандум · 41 с · документальный моушн",
+  "episode": "https://mnu.kz",
+  "wa": "wa",
+  "email": "",
+  "ig": "talgat_narikbayev",
+  "src": [
+    "Instagram @talgat_narikbayev (Graph 17.12.2026: 5 129, био «- Председатель Правления @mnu.kz.», посты RU/KK, последний 16.12)",
+    "mnu.kz/ru/ подвал: «Нарикбаев Талгат Максутович, Председатель Правления АО «Университет КАЗГЮУ имени М.С. Нарикбаева»»",
+    "wa 77001703030 — линия приёмной комиссии компании («Admission — Задать вопрос о поступлении», mnu.taplink.kz), не личный номер",
+    "instagram.com/p/DWwV8z9lp55 (05.04.2026, Т. Нарикбаев): 12 место среди 800+ команд, лучший результат в истории страны, 1 место за лучший меморандум",
+    "instagram.com/reel/DWnZPkfDxMh (02.04.2026): выход в топ-40 среди 800 команд",
+    "mnu.kz/ru/mass_media/kazahstanskie-studenty-pobedili-v-pismennom-konkurse-i-zanyali-12-e-mesto-v-turnire-jessup-v-vashingtone/",
+    "mnu.kz/ru/news/mnu-law-school-is-to-represent-kazakhstan-at-the-jessup-cup-for-the-23rd-time/ — более 20 лет подряд, 23-й раз в 2025",
+    "адрес Қорғалжын тас жолы, 8 — instagram.com/p/DgdD9pxkTNL; логотип mnu.kz/wp-content/themes/mnu-theme/assets/img/logo.svg",
+    "Музыка Mixkit «Beautiful Dream» (Diego Nava), Mixkit Free License"
+  ],
+  "check": "Микс на слух не проверен: голоса Kore (секретарь) и Alnilam (судья), трек Mixkit «Beautiful Dream»; судья на 12,6–15,9 с тише на 3 дБ и с лёгким эхом комнаты. WhatsApp — линия приёмной комиссии, не личный номер Талгата; писать лучше в его личный Instagram. Судья — придуманный голос сомнения, не цитата реального судьи; в ролике «двадцать лет», «12-е место», «первое у меморандума» взяты из его поста и сайта MNU. На 0,8 с обложка смазана в движении, тему держит субтитр. Синяя полоска папки внизу стопки на 20–23 с тонкая, видна слабо. На 16–19 с общий план: стопка, которая тает, мелкая. Ролик 41 с, чуть длиннее желаемых 30–40.",
+  "subject": "Jessup 2026: команда MNU — 12-е место среди 800+ команд, лучший результат в истории Казахстана, и 1-е место в мире за лучший меморандум; бумажный суд кладёт синюю папку KAZAKHSTAN в самый низ стопки, в конце она наверху под красной печатью «1»",
+  "text": "Талгат Максутович, добрый день! Сделал документальный ролик про Maqsut Narikbayev University: меморандум из Астаны положили вниз стопки из 800, а он стал лучшим в мире на Jessup. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть три темы: библиотека 24/7, Legal Month, AI + X. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-cau_gulamov",
   "date": "2026-12-17",
   "lang": "ru",
