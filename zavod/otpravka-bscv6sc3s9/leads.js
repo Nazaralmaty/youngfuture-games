@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-asklepiy_talibov",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Саид Талибов · ASKLEPIY Group",
+  "sub": "Совладелец ASKLEPIY Group (фармгруппа, Узбекистан: дистрибуция, сеть аптек OXYmed, NIKA PHARM); личный Instagram @talibov13 33K, у компании @asklepiygroup 5 153",
+  "avatar": "",
+  "poster": "img/ms-asklepiy_talibov.jpg",
+  "reel": "https://www.instagram.com/reel/DhEL6t-yUyl/",
+  "clip": "Весна отменяется · 33 с · документальный моушн",
+  "episode": "https://asklepiygroup.uz",
+  "wa": "",
+  "email": "",
+  "ig": "talibov13",
+  "src": [
+    "Instagram @talibov13 (личный, 33K, 622 поста; био «Cовладелец @asklepiygroup»; Graph не читает, публичный embed instagram.com/talibov13/embed/ — последний пост 15.11.2026)",
+    "Instagram @cashtalkuz — био «Проект Саида Талибова @talibov13»; weproject.media 31.07.2024 называет его CEO группы (сейчас на сайте CEO — Анвар Толибов)",
+    "asklepiygroup.uz/ru — 14 офисов по Узбекистану (2 в Ташкенте), OXYmed 156 аптек, 5 000 000+ клиентов в год, NIKA PHARM GMP; WhatsApp на сайте и в био нет, тел. +998 93 555 39-89 — линия компании, не помечена WhatsApp",
+    "instagram.com/reel/DehH4qrSXYI (15.10.2026) — ASKLEPIY Distribution: 30+ лет, 400+ партнёров, 14 филиалов, 15 000+ м²",
+    "asklepiygroup.uz/ru/news/prilozenie-oxymed — приложение онлайн-аптеки OXYmed для заказа лекарств",
+    "Логотип asklepiygroup.uz/assets/img/logo.png, зелёный #61BF1A",
+    "Музыка Pixabay «Himalayan Village Flute» (oqu), Pixabay Content License; фактура стола wood_table_worn (Poly Haven, CC0)"
+  ],
+  "check": "Микс на слух не проверен: бобо Algenib, фармацевт Zephyr, трек Pixabay «Himalayan Village Flute» с 21,4 с (подъём под выстрел 26,6 с), ветер под первыми 9 с. Голос озвучен через OpenRouter (на kie кончился баланс); L12 переозвучена один раз: в первом дубле whisper слышал «Опсимед», во втором «OXYmed». Прогноз hookscore: выйдет из пробной раздачи 32 %, 2 пункта из 5. В общих планах страницы II склады и кресты мелкие, сугроб читается слабо, пролом сугроба фургоном почти не виден. Ячейка заполняется быстро, за 0,4 с. На 9 с страница II ложится через кадр, около 0,4 с тёмно-зелёной изнанки. Тот же Саид указан сооснователем, CEO на сайте другой человек. WhatsApp нет.",
+  "subject": "Аптека OXYmed в заметённом горном кишлаке: на полке пустое место, старик уверен, что из Ташкента до весны никто не приедет. Бумажная книга-раскладушка: страница II разворачивает 14 филиалов ASKLEPIY и 156 аптек OXYmed, фургон из ближайшего филиала едет назад через сгиб, пробивает сугроб, коробка встаёт в пустую ячейку; финал — заказ в приложении OXYmed",
+  "text": "Саид, добрый день! Сделал короткий документальный ролик про ASKLEPIY Group: как лекарство из ближнего филиала доезжает до заметённого кишлака. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: приложение OXYmed, NIKA PHARM, ASKLEPIY Distribution. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-apex_shamsutdinov",
   "date": "2026-12-17",
   "lang": "ru",
