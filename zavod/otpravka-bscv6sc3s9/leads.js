@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kusto_utemisov",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Мурат Утемисов · Kusto Home",
+  "sub": "CEO Kusto Home, член совета директоров Kusto Group (девелопер, Алматы); личный Instagram @murat_utemissov 7 959, компания @kusto_home 37 435",
+  "avatar": "",
+  "poster": "img/ms-kusto_utemisov.jpg",
+  "reel": "https://www.instagram.com/reel/DhCByxYISuY/",
+  "clip": "Вдох · 31 с · документальный моушн",
+  "episode": "https://kustohome.com (worker: verify the real site)",
+  "wa": "wa",
+  "email": "",
+  "ig": "murat_utemissov",
+  "src": [
+    "pool.jsonl: Утемисов — CEO Kusto Home, BOD Kusto Group (youtube.com/watch?v=R1-SQ-3e1Gg, описание выпуска); Instagram @murat_utemissov, в био «CEO @kusto_home, BOD @kustogroup»",
+    "WhatsApp 77717555370 — общая линия отдела продаж с kusto-diamond.kz (wa.me), не личный номер",
+    "kusto-diamond.kz: «Система фильтрации воздуха — часть стандартной комплектации каждой квартиры»; «Выгода до 16 000 000 теңге, весь декабрь»",
+    "instagram.com/reel/DgxIXRAIYJy (10.12.2026): отдел продаж ул. Брауна, 24/4",
+    "kustogroup.com/meetthebusiness/real-estate/kusto-kazakhstan; логотипы и цвета бренда — kusto-diamond.kz"
+  ],
+  "check": "Микс на слух не проверен: голос Achird и трек Mixkit «Follow Me Home» (03_story/story_home, Mixkit Stock Music Free License); треки 09_viral не взяты, у всех в manifest лицензия «not cleared». Второй хук звучит на 11.1 с, по правилу нужно не позже 10 с. Посмотреть 5–7 с: город снят общим планом, облачко у труб мелкое и сливается с дымом. В 0.3–0.6 с оборот второй страницы на миг закрывает кадр. Фильтр показан только образом (облачко меняет цвет): как он работает и насколько чище воздух, компания не публиковала. WhatsApp — линия отдела продаж, не личный номер Утемисова, основной канал — его Instagram. В его био ещё «депутат маслихата Алматы»: решить, писать ли.",
+  "subject": "ЖК Diamond: система фильтрации воздуха в стандартной комплектации каждой квартиры",
+  "text": "Мурат, добрый день! Сделал короткий ролик про ЖК Diamond от Kusto Home: вдох с гор входит в спальню белым, потому что сначала проходит фильтр. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: сейсмостойкость 9+, японский двор Накане, тишина за дверью. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-bigroup_rakhimbayev",
   "date": "2026-12-17",
   "lang": "ru",
