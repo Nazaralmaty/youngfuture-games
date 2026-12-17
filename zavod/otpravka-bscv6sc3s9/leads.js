@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-apex_shamsutdinov",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Шухрат Шамсутдинов · Apex Development",
+  "sub": "CEO Apex Development (Ташкент; Mirabad Square: Mirabad Towers, Regent Park) · личный @shuhrat.shamsutdinov 10,8 тыс., @apex.development 26,9 тыс.",
+  "avatar": "",
+  "poster": "img/ms-apex_shamsutdinov.jpg",
+  "reel": "https://www.instagram.com/reel/DhDpksioCgF/",
+  "clip": "Своя есть · 36 с · документальный моушн",
+  "episode": "http://apexdev.uz",
+  "wa": "",
+  "email": "",
+  "ig": "shuhrat.shamsutdinov",
+  "src": "Роль: apexdev.uz https://apexdev.uz/novosti-startovali-prodazhi-vtorogo-lota-mirabad-square-rezidencii-regent-park («CEO Apex Development Шухрат Шамсутдинов представил концепцию Regent Park», 28.05.2026); bio @shuhrat.shamsutdinov «@apex.development @apex.construction.uz 17 years experience in Real Estate Development» (Graph 17.12, 10,8 тыс.). Факты ролика: Nasiya Savdo с Apex Moliya — «без скрытых процентов», «заранее знаете цену и график платежей», «никакого риба», «итоговая цена и график остаются без изменений», консультация в офисе продаж — https://apexdev.uz/novosti-nasiya-savdo; Mirabad Square, сквер-парк с фонтанами — https://apexdev.uz, https://apexdev.uz/novosti-skver-park-v-centre-tashkenta; Mirabad Towers и Regent Park на стройке — https://apexdev.uz/novosti-ekskliuzivnoe-novogodnee-predlozenie-v-mirabad-square; офис продаж ул. Авлиё-ота, 124 — https://apexdev.uz. Словесный знак APEX DEVELOPMENT с apexdev.uz. Стол Poly Haven CC0. Музыка Mixkit «Skyline» (Eugenio Mininni, Mixkit Free License, в manifest). Фигуры нарисованы кодом, без лиц; мама и сын — условные покупатели, не сотрудники и не клиенты Apex. Чисел, цены и срока рассрочки в ролике нет. WhatsApp не найден: на сайте только +998 55 055 55 55 и t.me/apex_development.",
+  "check": "Микс никто не слушал ушами; проверь на слух, как голос произносит «Насия савдо», «Мирабад Сквер» и «Риба». Мастер 2 из 3. Красный один гейт: static 35,5 % при пределе 5 % (на мастере 1 было 33,1 %): неподвижны большие плоскости книги и стола, хуже всего на закрытой обложке в конце и на паузах у доски; гейт не трогал. Остальные зелёные: master (−14,1 LUFS, TP −1,6), cutsound, hookscore (55 %, 5 из 5), motion, flashcount, sfx (14,8 дБ под голосом), musicgap (на мастере 1 был красный, начало трека сдвинуто на 2,6 с), music_repeat, hold, shotlen, ending, subcontrast (на мастере 1 был красный на 33,75 с), script, redact. Отчёт script: спор 2 из 4, не красный. Слабые места: на 0–1 с мама и доска на переднем плане не в фокусе, резкая только башня; на 16–17 с перелёт от доски к договору смазан, договор читается с 17,5 с. Рынок Узбекистан (второй рынок). Писать только в Instagram: WhatsApp не найден.",
+  "subject": "Ролик про Apex Development: своя есть",
+  "text": "Шухрат, добрый день! Сделал короткий документальный ролик про Apex Development: как мама с красным карандашом искала спрятанные проценты. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: лифты Otis, двор на высоте 11 м, последние двушки Mirabad Towers. Какую сделать следующей? Бесплатно.",
+  "market": "uz"
+},
+{
   "id": "ms-baholding_tojimirzaeva",
   "date": "2026-12-17",
   "lang": "ru",
