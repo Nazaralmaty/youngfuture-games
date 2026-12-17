@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-teamuni_abdurahmanov",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Хикмат Абдурахманов · TEAM University",
+  "sub": "Сооснователь и CEO TEAM University (Ташкент, предпринимательский университет); личный Instagram @hikmat_abdurahmanov 19.5k, у университета @teamuni_uz 18 819",
+  "avatar": "",
+  "poster": "img/ms-teamuni_abdurahmanov.jpg",
+  "reel": "https://www.instagram.com/reel/DhDHRt1IMgL/",
+  "clip": "Маршрут 70 · 41 с · документальный моушн",
+  "episode": "https://www.instagram.com/teamuni_uz/",
+  "wa": "wa",
+  "email": "",
+  "ig": "hikmat_abdurahmanov",
+  "src": [
+    "Instagram @hikmat_abdurahmanov (Graph 17.12.2026: 19.5k, био «Cofounder at @teamuni_uz … Предприниматель. Hamkorlik uchun ➡️ +998935156422», посты на русском, последний 29.11)",
+    "wa 998935156422 — его линия «для сотрудничества» (Hamkorlik uchun) из био; есть ли на номере WhatsApp, не проверено",
+    "instagram.com/teamuni_uz — био «70% practical education»",
+    "instagram.com/reel/Dfro5RnMNTN (13.11) — выпускник, CEO пекарни в 22, продукция в 133 торговые точки Ташкента и области",
+    "teamuni.uz/ru — реальные кейсы, общение с действующими предпринимателями, «Онлайн-заявка»; гостевые лекции предпринимателей — instagram.com/reel/DgzS6xmt3N5",
+    "instagram.com/p/Df5I4hKiJ8x — участие бизнеса в оценке студентов (British Council Going Global 2026)",
+    "instagram.com/p/DhCXHecjSgt — адрес ул. Темура Малика, 146; логотип teamuni.uz/front/images/logo.svg",
+    "Музыка Mixkit «Motivating Mornings» (Ahjay Stelino), Mixkit Stock Music Free License"
+  ],
+  "check": "Микс на слух не проверен: голоса Sadachbia (диктор) и Orus (студент), трек Mixkit «Motivating Mornings». Номер 998935156422 из его био помечен «для сотрудничества», WhatsApp на нём не проверен. Прогноз hookscore слабый (8 %): первые 0,3 с почти без движения, обложка открывается с 0,15 с. На 19–22 с размытый автобус занимает низ кадра под столом «Экзамен», карточка оценки мелкая. Над кафедрой «Гость» висит лампа на тонком проводе, выглядит как шарик в воздухе. Счётчик «133 точки» небольшой, над картой. Пекарня без названия, выпускник в кадре не появляется.",
+  "subject": "«70 % practical education» TEAM University: автобус 70 везёт студента от кампуса через остановки «Кейс», «Гость», «Экзамен» к пекарне выпускника, которую возят в 133 точки Ташкента; директором он стал в 22",
+  "text": "Хикмат, добрый день! Сделал короткий документальный ролик про TEAM University: автобус 70 везёт студента от кампуса к пекарне выпускника. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: Pre-Foundation, EMBA с Kozminski, №1 в рейтинге. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-kustogroup_kopbayev",
   "date": "2026-12-17",
   "lang": "ru",
