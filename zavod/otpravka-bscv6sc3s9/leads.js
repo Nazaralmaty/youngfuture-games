@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kustogroup_kopbayev",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Канат Копбаев · Kusto Group",
+  "sub": "Основатель-партнёр, управляющий директор и член совета директоров Kusto Group; личный Instagram @kanat_kopbayev 18.1K; @kustogroup 9 555",
+  "avatar": "",
+  "poster": "img/ms-kustogroup_kopbayev.jpg",
+  "reel": "https://www.instagram.com/reel/DhDFwRzId2-/",
+  "clip": "Тазы и мешок · 46 с · документальный моушн",
+  "episode": "https://www.kustogroup.com/",
+  "wa": "",
+  "email": "",
+  "ig": "kanat_kopbayev",
+  "src": [
+    "instagram.com/p/Dd8xP_KjCVm — KazPetFood × Wagner Feedmill and Silo Plants GmbH, €31 млн, 29.09.2026 Берлин, завод в г. Алатау, 27 000 т сухого и влажного корма в год, 350 рабочих мест",
+    "digitalbusiness.kz/2026-06-24/kanat-kopbaev-rasskazal-kak-poterya-20-mln-nauchila-ego-stroit-biznes-imperii — цитата Копбаева «из Европы… минимальные специализированные добавки… зерно, ячмень и, конечно же, мясо — у нас в избытке», премиум-корм для Европы, Кореи, Японии, Китая; «управляющий директор и член совета директоров Kusto Group Pte Ltd»",
+    "instagram.com/p/Dc0njBZDHj5 — KazPetFood и казахский тазы (День тазы и тобета 03.09.2026)",
+    "kazpetfood.kz/KPF-logotype.png — логотип KazPetFood",
+    "kustogroup.com/leadership/leader_kanat.php — «A founding partner of Kusto Group… Kusto Board Member»",
+    "Instagram @kanat_kopbayev (Graph 17.12.2026: 18.1K, био «@kustogroup / @baige.federation / @newvisionforum / @ulttyqsezim.kz», пост 16.12); @kustogroup (Graph 17.12.2026: 9 555, пост 16.12)",
+    "WhatsApp не найден: на kustogroup.com только сингапурские номера офиса +65, на kazpetfood.kz номера нет",
+    "Серия: instagram.com/reel/DcBI_vVsbEA (Kusto Logistics, 14.08.2026), kustogroup.com/news/kazbeef-becomes-first-kazakh-business-to-receiveglobalgap-certification, instagram.com/p/DfExjSSjB_D (Compass, 29.10.2026)",
+    "Музыка Mixkit «You Got Jazz» (Diego Nava), Mixkit Stock Music Free License"
+  ],
+  "check": "Микс на слух не проверен: голоса Fenrir (тазы) и Alnilam (мешок), трек Mixkit «You Got Jazz». Распознавание слышит «постаранись», «cars pet food», «куста групп» — это его написание, строки не переозвучивал; послушать 4,7 с, 19,2 с и 43,2 с. Ролик 46 с, длиннее цели 30–40 с. Тазы и коровы нарисованы кодом плоскими карточками. Нижняя часть кадра под книгой часто пустой стол. На 31,0 с знак «ИМПОРТ» въезжает в кадр размытым у левого нижнего края на пролёте камеры, к 31,5 с он целиком. Финал — закрытая книга, а не точный ракурс первого кадра. Гейт статики красный по букве (39 %, книга держит одну камеру), остальные гейты зелёные. Та же группа, что kusto_utemisov (Kusto Home) в этой партии: Елжан решает, слать одному из двух или обоим. WhatsApp не найден, канал только его Instagram.",
+  "subject": "Завод кормов для питомцев KazPetFood (Kusto Group) в Алатау: соглашение с немецкой Wagner на €31 млн, первая очередь 27 000 тонн сухого и влажного корма в год, 350 рабочих мест",
+  "text": "Канат, добрый день! Сделал документальный ролик про KazPetFood: тазы спорит с привозным мешком корма, а Kusto Group строит завод в Алатау на 27 000 т. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: хаб Kusto Logistics, KazBeef, комплекс Compass. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-lancaster_kaniyev",
   "date": "2026-12-17",
   "lang": "ru",
