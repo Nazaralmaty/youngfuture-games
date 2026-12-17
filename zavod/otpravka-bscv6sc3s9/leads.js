@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-freedom_turlov",
+  "date": "2026-12-17",
+  "lang": "ru",
+  "name": "Тимур Турлов · Freedom Holding",
+  "sub": "Основатель и CEO Freedom Holding (NASDAQ: FRHC), президент FIDE; личный Instagram @timurturlov 186 839",
+  "avatar": "",
+  "poster": "img/ms-freedom_turlov.jpg",
+  "reel": "https://www.instagram.com/reel/DhCcnqZol7f/",
+  "clip": "Корабль и карта · 37 с · документальный моушн",
+  "episode": "https://freedomholdingcorp.com",
+  "wa": "",
+  "email": "",
+  "ig": "timurturlov",
+  "src": [
+    "bankffin.kz/ru/cards/araldy-saqta/common: кешбэк до 10 % в фонд «Freedom Шапағат»; береговая линия отступила на 100–150 км; высажено саженцев 18 000; площадь проекта 60 га; карту открывают в Freedom SuperApp",
+    "bankffin.kz/images/araldy-saqta/card_l.png — дизайн карты (обложка книги); bankffin.kz/images/logo.svg — логотип и цвета",
+    "Instagram @timurturlov (Graph 17.12.2026: 186 839, био «CEO at Freedom Holding (NASDAQ:#FRHC) / President FIDE / President KazChess»); его пост 04.11.2026 о карте по аналогии с Araldy Saqta — instagram.com/p/DfUucR_iJrX",
+    "WhatsApp не найден: у банка короткий номер 595, личного нет; основной канал — его Instagram",
+    "Музыка Mixkit «The Journey» (Ahjay Stelino), Mixkit Stock Music Free License"
+  ],
+  "check": "Микс на слух не проверен: голоса Charon (корабль) и Kore (карта), трек Mixkit «The Journey». Freedom — банк и телеком, а SKILL такие компании исключает; main выбрал строку сознательно (pool why), решить, писать ли. Карта формально «карта-депозит»: в ролике нет ни слова о депозите, ставке или доходе. В первой реплике у слова «корабль» мягкий выдох около 0,2 с перед «на», не переозвучивал. Посмотреть 15–18 с: справа в кадре стоит стеной следующая страница, табличка фонда и монета мелкие. В 8–11 с корма корабля срезана левым краем, в кадре нос и карта. Субтитр «18 000.» стоит одновременно с табличкой «18 000» на странице. WhatsApp пустой.",
+  "subject": "Карта Araldy Saqta (Freedom Bank): кешбэк до 10 % уходит в фонд «Freedom Шапағат», который сажает саксаул на осушенном дне Арала; высажено 18 000 саженцев, 60 га",
+  "text": "Тимур, добрый день! Сделал короткий документальный ролик про карту Araldy Saqta от Freedom Bank: кешбэк с хлеба становится саксаулом на дне Арала. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: QJ League, Дома шахмат в Шымкенте, AI Compliance. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-kusto_utemisov",
   "date": "2026-12-17",
   "lang": "ru",
