@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-target_jalilov",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Бехзод Жалилов · Target International School",
+  "sub": "Основатель бренда Target (Ташкент): школа Target International School, Target Consulting, Target Edu; личный Instagram @bekhzod.jalilov 54 тыс., у школы @targetschool.uz 68 869",
+  "avatar": "",
+  "poster": "img/ms-target_jalilov.jpg",
+  "reel": "https://www.instagram.com/reel/DhF38h2hUft/",
+  "clip": "Глава первая · 42 с · документальный моушн",
+  "episode": "https://target.uz",
+  "wa": "",
+  "email": "",
+  "ig": "bekhzod.jalilov",
+  "src": [
+    "Instagram @bekhzod.jalilov (личный, 54 тыс., в био «“Target” brendi asoschisi», @targetschool.uz, @target_consulting.uz, @targetedu.uz)",
+    "Instagram @targetschool.uz (68 869, в био «Owner: @bekhzod.jalilov», Specialized in Business and IT, 1–11 классы)",
+    "instagram.com/reel/DguzWoBtWuY/ (09.12.2026) — кафе ученика GOLD FOOD, 24/7, «biznesni kitobdan emas, amaldan o‘rganamiz», приём на 2026–2027 идёт",
+    "instagram.com/p/Df6ymbPgnaY/ (19.11.2026) — чемпионат стартапов: питч 3 минуты, MVP обязателен, 1 место 1 200 000 сумов",
+    "instagram.com/reel/Df9Fxm8A799/ (20.11.2026) — бизнес-ярмарка начальной школы на английском",
+    "target.uz — 4 школы, 5000+ выпускников, телефон +998 71 200 07 37; Telegram t.me/targetschooluz; WhatsApp не указан",
+    "Логотип нарисован кодом по favicon target.uz; музыка Mixkit «Training» (Ahjay Stelino), лицензия Mixkit; фактура стола wood_table_worn (Poly Haven, CC0)"
+  ],
+  "check": "Микс и голоса на слух не проверены: книга Charon, табличка Zephyr, трек Mixkit «Training». Послушать ударение в «Таргет Скул». Диалог учебника и таблички придуман, факты из постов школы: ярмарка на английском, чемпионат (3 минуты, MVP обязателен, 1 200 000 сумов), кафе ученика GOLD FOOD 24/7. Школа ведёт аккаунт на узбекском, ролик на русском. Здания нарисованы, это не их корпус и не само кафе; лица и имени ученика нет. WhatsApp не найден, только городской +998 71 200 07 37 и Telegram t.me/targetschooluz, поэтому писать в личный Instagram. Прогноз hookscore: выйдет из пробной раздачи 35 %, 4 пункта из 5. Слабые места: старт спокойный (первые 0,3 с почти без движения); при закрытии книги на 36,1–36,6 с быстрый проброс по столу; на 25–26,4 с табличка «ГЛАВА 1» на второй странице перекрывает парту; спор в сценарии 1 из 4. Микс не слушан ухом.",
+  "subject": "Бумажный Ташкент встаёт из учебника бизнеса. Учебник говорит: бизнес после школы, сначала диплом. Картонная табличка OPEN отвечает фактами школы: ярмарка в начальной школе на английском, чемпионат стартапов, куда без рабочего прототипа не пускают (защита три минуты, приз 1 200 000 сумов), и кафе ученика GOLD FOOD, открытое круглосуточно. Учебник застревает на первой главе и закрывается обложкой Target, табличка на ней переворачивается на «ПРИЁМ ОТКРЫТ» с телефоном школы",
+  "text": "Бехзод, добрый день! Сделал короткий документальный ролик про Target International School: ученик держит кафе открытым круглосуточно. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: BinoMarket, стартап EDUNYX, пять тысяч выпускников. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-sharqurylys_bektemirova",
   "date": "2026-12-18",
   "lang": "ru",
