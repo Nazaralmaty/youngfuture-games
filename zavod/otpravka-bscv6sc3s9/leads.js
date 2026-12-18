@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-yakubovs_yakubov",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Ахтам Якубов · Yakubov's International School",
+  "sub": "основатель Yakubov's International School (Ташкент, «первая юридическая школа Узбекистана»: залы суда, 0–11 классы, Мирабад и Юнусабад), Yakubov's Kids, Sino texnikum, первый ректор KIU · личный @akhtamyakubov ~43 тыс., школа @yakubovs_school ~40 тыс.",
+  "avatar": "",
+  "poster": "img/ms-yakubovs_yakubov.jpg",
+  "reel": "https://www.instagram.com/reel/DhGOAtaR4-Q/",
+  "clip": "Расписка · 48 с · документальный моушн",
+  "episode": "https://kiu.uz",
+  "wa": "998781136677",
+  "email": "",
+  "ig": "akhtamyakubov",
+  "src": "Роль и связь: bio @yakubovs_school «⭐️ Asosçi: @akhtamyakubov» и его bio «@kiu_university_uz 1-rektori, asoschi / @yakubovs_school, @yakubovs_kids, @sinotexnikum asoschisi» (Graph 18.12, 43 тыс.); https://kiu.uz/?p=1908 . Факты ролика: «первая юридическая школа в Узбекистане», «Imitatsion sud zallari. 0-11 sinflar» — bio @yakubovs_school; зал суда, обвинение, защита, приговор, дело на 48 миллиардов — https://www.instagram.com/reel/Dg2dpucyheX/ ; «без расписки долг в суде доказать трудно» — https://www.instagram.com/reel/Dgcq_hwNGw0/ ; бесплатная консультация +998 78 113-66-77 — https://yakubovs.uz/ и bio школы; щит и цвета — логотип с yakubovs.uz. Контакт: WhatsApp +998 78 113 66 77 — линия школы (bio @yakubovs_school, сайт), не личный номер Якубова; личный — только Instagram.",
+  "check": "Микс никто не слушал ушами: друг и отец — голоса Achird и Charon, двор без комнаты, музыка «Curiosity» (Diego Nava, Mixkit), 15 звуков. Гейты: static 33.9 % при пределе 5 % (у принятых книг партии 24–27 %, долгая обложка с номером в конце) — красный, не чинил; «Сорок восемь миллиардов» звучит дважды намеренно (друг ошарашенно повторяет за отцом), отмечено в reel.json restart_ok; hookscore 4 из 5; script: спор 1 из 4. Длина 48 с (желательно 30–40). Слабые места: на «Дети в суд играют?» кадр через плечо друга размыт, друг почти не виден; вещдок «5 000 000 сум» мелкий; на 41 с у левого края мелькает складывающаяся страница. Сценка вымышлена: отец, друг, дочка, долг 5 млн сум и дата 25.12 — не факты; о школе только её собственные слова. «Якубовс скул» — так произносит голос. Контакт — линия школы, не личный. Мастер 1 из 3.",
+  "subject": "Ролик про Yakubov's International School: расписка, которую составила ученица",
+  "text": "Ахтам, добрый день! Сделал короткий документальный ролик про Yakubov's International School: расписка другу, которую составила ученица. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: серебро олимпиады USA, 22 национальных сертификата, общежитие. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-olzhaagro_khojanazarov",
   "date": "2026-12-18",
   "lang": "ru",
