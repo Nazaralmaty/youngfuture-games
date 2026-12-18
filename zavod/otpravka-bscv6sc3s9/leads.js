@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ixlos_ashirmetova",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Махсума Аширметова · Ixlos School",
+  "sub": "основатель и директор частной школы Ixlos School (Ташкент, Юнусабад, 1–11 классы, уклон в финансы и IT) и основатель ABCO Xalqaro moliya akademiyasi (9 лет, 18 000+ выпускников) · личный @maxsuma_ashirmetova ~135 тыс., @ixlos_school 64 тыс., @abco_akademiya 97 тыс.",
+  "avatar": "",
+  "poster": "img/ms-ixlos_ashirmetova.jpg",
+  "reel": "https://www.instagram.com/reel/DhFrituOr84/",
+  "clip": "До пятницы · 40 с · документальный моушн",
+  "episode": "https://ixlosschool.uz",
+  "wa": "",
+  "email": "",
+  "ig": "maxsuma_ashirmetova",
+  "src": "Роль: ixlosschool.uz, блок «Maktab rahbariyati» — «ABCO Xalqaro moliya akademiyasi va Ixlos School xususiy maktabi asoschisi. Maktab direktori» https://ixlosschool.uz ; связь в три стороны: bio @ixlos_school «Asoschi: @maxsuma_ashirmetova», bio @abco_akademiya «Asoschi: @maxsuma_ashirmetova», её bio «Asoschi @ixlos_school • @abco_akademiya» (ig_check 18.12). Факты ролика: группы A/B/C обновляются каждую неделю по экзамену, отстающим — субботние уроки (в старших классах математика и английский), приём — тест по математике и английскому, проходной балл не меньше 60, заявка на сайте — всё https://ixlosschool.uz (блоки «A/B/C guruh tizimi», FAQ, форма «Ariza qoldirish»); герб и цвета — https://ixlosschool.uz/brand/ixlos-school-crest.svg и CSS сайта. Музыка: «Pop Track 03», Lily J, Mixkit. Контакт: WhatsApp на сайте и в bio не найден — только телефоны школы +998 77 113 36 00, +998 78 113 36 00 и Telegram t.me/ixlos_maktabi; личный — Instagram.",
+  "check": "Микс никто не слушал ушами: Малика — Kore, брат — Fenrir, музыка «Pop Track 03» (Mixkit, не из 09_viral: там нет лицензии), 13 звуков; whisper слышит все слова, «Ихлос Скул» в конце — проверить произношение, переозвучки не было. Гейты: всё зелёное, кроме static 31.3 % при пределе 5 % (выше принятых книг партии, 17–27 %: крупный план магнита на «До пятницы» и закрытая обложка держатся долго); hookscore 5 из 5; motion 3.4 / 4.1 / 4.0, начало 0–2.5 с медленное (0.5). Длина 40.2 с. Слабые места: на 10–11 с, пока ложится страница II, кадр в смазе; на 19 с субтитр «В субботу? Я бы спал» проходит по размытому переднему плану; Малика на самокате мелкая на улице недели. Драматизация: Малика, брат, её недели в группах придуманы; сценка стоит на опубликованном правиле (группы каждую неделю по экзамену, субботние уроки). Цену и «бесплатно» про школу не говорим. Аудитория узбекоязычная, ролик на русском. Контакта WhatsApp нет — писать в Instagram. Мастер 1 из 3 (звук перемикширован без перерендера кадров).",
+  "subject": "Ролик про Ixlos School: из слабой группы в сильную за две пятницы",
+  "text": "Махсума, добрый день! Сделал короткий документальный ролик про Ixlos School: семиклассница за две пятницы из слабой группы в сильную. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: German Math Olympiad, бухучёт с 2027 года, диплом бухгалтера в школе. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-asaxiy_allaev",
   "date": "2026-12-18",
   "lang": "ru",
