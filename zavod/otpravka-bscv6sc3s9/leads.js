@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lumosmind_davlatovich",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Мавлон Давлатович · Lumos Mind",
+  "sub": "основатель Lumos Mind (Ташкент): частная школа 1–11 классов с углублённым арабским и английским, два здания, Чиланзар и Самарканд Дарвоза; 25 лет в образовании, «5000+ shogirdlar» · личный @mavlon.davlatovich ~1.5 тыс., школа @lumosmindschool 33 тыс.",
+  "avatar": "",
+  "poster": "img/ms-lumosmind_davlatovich.jpg",
+  "reel": "https://www.instagram.com/reel/DhGaF5DOtc7/",
+  "clip": "Два трамвая · 37 с · документальный моушн",
+  "episode": "https://www.yellowpages.uz/kompaniya/lumos-school",
+  "wa": "",
+  "email": "",
+  "ig": "mavlon.davlatovich",
+  "src": "Роль и контакт: bio @lumosmindschool «1-11 sinflar / Sharq tillarga ixtisoslashgan ta'lim / Asoschi @mavlon.davlatovich / (90) 934 11 45 Chilonzor / (95)800 58 00, (78)-998-01-28» https://www.instagram.com/lumosmindschool/ ; его bio «Ta'lim sohasida 25 yillik tajriba / Asoschi @lumosmindschool @lumosmindchilanzar / 5000+ shogirdlar» (18.12, ~1.5 тыс.). Факты ролика: «Ingliz va arab tillarini chuqur o'rganish», Chilonzor va Samarqand Darvoza, +998 95 800 58 00 — https://www.instagram.com/reel/Dg9CK0rstvi/ ; «Qishki qabul davom etmoqda!» — https://www.instagram.com/reel/DhGKQFJPipJ/ ; учителя из Великобритании и ЮАР, «Ingliz tilida jonli muloqot har kuni» — https://www.instagram.com/reel/DfpYhyaslSW/ ; Telegram t.me/LumosMind «Arab va Ingliz tiliga ixtisoslashgan xususiy maktab · 1-11 sinf»; юр. имя Lumos School, Чиланзар-17, 46 — https://www.yellowpages.uz/kompaniya/lumos-school ; вывеска LUMOS SCHOOL на фасаде — кадр из их рилса, логотип — их пост. WhatsApp не найден, сайта нет; фамилия основателя не найдена.",
+  "check": "Микс никто не слушал ушами: мама — Kore, дочка — Zephyr, без комнаты, музыка viral_dragonfly, 12 звуков. Арабская строка письма «مرحبا يا أمي» («Здравствуй, мама») набрана через Chrome, связки букв проверены на глаз, носителем не читана. Гейты: всё зелёное, кроме static 35.7 % при пределе 5 % (у принятых книг партии 24–27 %; держат письмо сверху и закрытая обложка в конце); hookscore 5 из 5; motion 2.3 / 3.4 / 2.4 — спокойнее соседей, первые 2.5 с почти без движения. Слабые места: в хуке нижняя половина кадра — стол, трамваи мелкие; на 28 с табличка ARAB · INGLIZ срезана правым краем. Драматизация: мама, дочка, трамваи, письмо — не факты; номер +998 95 800 58 00 и «Qishki qabul davom etmoqda» на обложке — их реальные (bio, пост 18.12). Обращение по имени и отчеству: фамилии нет. Мастер 2 из 3.",
+  "subject": "Ролик про Lumos Mind: арабский и английский едут навстречу и не сталкиваются",
+  "text": "Мавлон Давлатович, добрый день! Сделал короткий документальный ролик про Lumos Mind: арабский и английский едут навстречу и не сталкиваются. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: SAT в школе, Identity & Tech, робототехника с 1 класса. Какую сделать следующей? Бесплатно.",
+  "market": "uz"
+},
+{
   "id": "ms-pdp_mirzayev",
   "date": "2026-12-18",
   "lang": "ru",
