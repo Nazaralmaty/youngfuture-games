@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-pdp_mirzayev",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Одилбек Мирзаев · PDP Academy",
+  "sub": "Основатель PDP (PDP Academy, PDP University, PDP School, PDP Junior, Ташкент); личный Instagram @odilbekmirzayev 5K, у компании @pdpuz 83K",
+  "avatar": "",
+  "poster": "img/ms-pdp_mirzayev.jpg",
+  "reel": "https://www.instagram.com/reel/DhGUcYbsGJj/",
+  "clip": "Самолётик из резюме · 46 с · документальный моушн",
+  "episode": "https://pdp.uz",
+  "wa": "",
+  "email": "",
+  "ig": "odilbekmirzayev",
+  "src": [
+    "Instagram @odilbekmirzayev (личный, 5 043; био «Founder — @pdp.university | @pdpschool | @pdpuz.junior | @pdpuz», ig_check 18.12; последний пост 19.10)",
+    "kun.uz 14.07.2022 «PDP asoschisi Odilbek Mirzayev» — kun.uz/news/2022/07/14/ozbekistonning-silikon-vodiysini-quryapmiz-ayti-talim-giganti",
+    "academy.pdp.uz — 6 направлений, Foundation с экзаменом и сертификатом, AI Backend Engineer 5 месяцев, сертификат с личным номером и QR-кодом, 10 000+ выпускников, 1 000+ получают больше 13 млн сум, джун в Ташкенте 8–12 млн, средняя по стране 7,1 млн (Milliy statistika qo‘mitasi 2026 H1), бесплатная консультация, тел. +998 78 777 47 47 (линия компании, не WhatsApp)",
+    "Instagram @pdpuz 83K (Graph 18.12): био «10 000+ bitiruvchi, 75–80 % ishli»; новый филиал 13.12 — instagram.com/p/Dg2xBNmRgBU, instagram.com/reel/Dg5AkG7h-4B",
+    "Знак academy.pdp.uz (зелёное кольцо #00B533 с жёлтой точкой #FFCC19), og-картинка",
+    "Музыка Pixabay «Himalaya Journey» (sounovamusic), Pixabay Content License; фактура стола wood_table_worn (Poly Haven, CC0)"
+  ],
+  "check": "Микс на слух не проверен: кадровичка Zephyr, парень Puck, трек «Himalaya Journey» с 57 с, 14 бумажных звуков, писк сканера на QR. Голос через OpenRouter, один дубль: whisper слышит «просят» вместо «просит», «Хм» не распознал, «в понедельник» слышит как «понедельник» — переслушать эти места. Ролик 46 с, длиннее цели 30–40. Прогноз hookscore: выйдет из пробной раздачи 47 %, 5 пунктов из 5. В кадре 0 резюме мелкое, читается со 2 с. Сертификат стоит почти неподвижно около 5 с (25,8–31,2), держат скан и рамка QR. На 15 с страница II ложится через кадр, около 0,5 с тёмного края. На 34–35 с табло въезжает обрезанным справа. Бренд говорит по-узбекски, ролик на русском. Компания средняя, ниже планки крупных (планку опустил Елжан 18.12). WhatsApp нет.",
+  "subject": "Кадровичка читает резюме: диплома нет, опыта ноль, а просит 8 миллионов. Бумажная книга-раскладушка Ташкента: график зарплат джуна и средней по стране, окно парня загорается монитором, резюме складывается в самолётик и летит через PDP Academy, экзамен Foundation и курс AI Backend к сертификату с QR-кодом; скан, окно кадровика горит, часы на 10:00; финал — бесплатная консультация на сайте и закрытая обложка PDP Academy",
+  "text": "Одилбек, добрый день! Сделал короткий документальный ролик про PDP Academy: как парня без диплома берут джуном после пяти месяцев учёбы. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: кибербезопасность, Agentic Engineering, новый филиал у Tashkent City. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-yakubovs_yakubov",
   "date": "2026-12-18",
   "lang": "ru",
