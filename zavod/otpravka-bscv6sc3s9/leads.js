@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-registon_tulovov",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Авазбек Туловов · Registon",
+  "sub": "Основатель Registon (Ташкент): учебный центр, больше 63 филиалов по Узбекистану, частная школа Registan School; @registan_lc 59 413 подписчиков, @registan_school 95 583, личный Instagram @avazbek_tulovov 5,6 тыс.",
+  "avatar": "",
+  "poster": "img/ms-registon_tulovov.jpg",
+  "reel": "https://www.instagram.com/reel/DhF0CZeAEyj/",
+  "clip": "Следующая страница · 39 с · документальный моушн",
+  "episode": "https://rgn.uz",
+  "wa": "",
+  "email": "",
+  "ig": "avazbek_tulovov",
+  "src": [
+    "Связь с компанией: rgn.uz/biz-haqimizda «Avazbek Tulovov, \"Registon\" ta'lim loyihasi asoschisi»; био instagram.com/avazbek_tulovov «Registon ta'lim loyihasi asoschisi / @registan_lc / @registan_school»",
+    "Одна комната в 2013, первый филиал Ширин 14.08.2014, одна комната на два урока (химия и история), «Bitta xonadan — 63+ filialgacha», «Hikoyaning keyingi sahifasi — sizniki» — rgn.uz/biz-haqimizda/ (18.12.2026)",
+    "63+ филиалов, ближайший к дому, первый пробный урок бесплатный — instagram.com/p/DgeTDWJoeYp/ (03.12.2026); IELTS 7.0 в 15 лет и «keyinroq boshlayman» — instagram.com/reel/DghXAipRBC0/ (04.12.2026); каникулы с 28.12 — instagram.com/p/DhDIrFOBFww/",
+    "Телефон +998 55 055 27 00 (общая линия компании), t.me/Registan_LC — rgn.uz; WhatsApp ни на сайте, ни в био нет — wa пустой",
+    "Музыка Mixkit «Sports Highlights» (Ahjay Stelino), Mixkit free licence; дерево Poly Haven (CC0); логотип с rgn.uz; шрифты OFL"
+  ],
+  "check": "Микс на слух не проверен: тетрадь Kore, доска Algenib, вне кадра доска звучит тише, с эхом комнаты. Музыка не из 09_viral, взял Mixkit «Sports Highlights», в партии её нет. Аккаунты пишут по-узбекски, ролик и письмо по-русски. Хук слабый по hookscore (3 из 5): обложка с текстом стоит первые 0,3 с. На 0 и 39 с края обложки чуть срезаны кадром, текст целый. На 10–11 с пролёт в сильном размытии, 20–28 с камера почти стоит у дома филиала. Людей в кадре нет.",
+  "subject": "Пустая тетрадь для IELTS откладывает начало «на после каникул» и спорит с доской из единственной комнаты первого филиала Registon (2014, Ширин): слева химия, справа история. Каждую отговорку доска закрывает фактом: больше 63 филиалов, ближайший у дома; первый урок бесплатный; их ученик сдал IELTS на 7.0 в пятнадцать. На пустой странице пишется «1-dars», книга закрывается на обложке Registon",
+  "text": "Авазбек, добрый день! Сделал короткий документальный ролик про Registon: как из одной комнаты на два урока выросло больше 63 филиалов. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: программа «2+6», RegApp для родителей, платформа на 16 языках. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-prima_zharkymbaev",
   "date": "2026-12-18",
   "lang": "ru",
