@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bilimgroup_kenzhekhanuly",
+  "date": "2026-12-19",
+  "lang": "ru",
+  "name": "Рауан Кенжеханулы · Bilim Group",
+  "sub": "основатель Bilim Group (15+ образовательных продуктов), президент общества «Қазақ тілі»; Instagram 8.9K",
+  "avatar": "",
+  "poster": "img/ms-bilimgroup_kenzhekhanuly.jpg",
+  "reel": "https://www.instagram.com/reel/DhGzMQ5PAW7/",
+  "clip": "Сағыныш · 45 с · документальный моушн",
+  "episode": "https://bilim.group",
+  "wa": "",
+  "email": "",
+  "ig": "rauan_kenzhekhan",
+  "src": [
+    "https://www.instagram.com/rauan_kenzhekhan/ (контакт, bio «Founder / Bilim Group»)",
+    "https://bilim.group",
+    "https://ru.wikipedia.org/wiki/Кенжеханулы,_Рауан",
+    "https://ru.wikipedia.org/wiki/WikiBilim",
+    "https://kk.wikipedia.org/wiki/WikiBilim",
+    "https://kk.wikipedia.org/wiki/Рауан_Кенжеханұлы"
+  ],
+  "check": "Микс не слушал ушами, только замеры (−14 LUFS). Герои — статичные рисунки на деформации, рты не двигаются. Темп 82 события/мин, ниже ориентира 120. Год перевода в Google не назван: источники расходятся. Строки 8 и 11 озвучены медленно. Музыка заменена на лицензионную (Mixkit, The Journey), сведение после замены проверено только приборами.",
+  "subject": "Bilim Group: как казахский попал в Википедию и переводчик",
+  "text": "Рауан, добрый день! Сделал короткий документальный ролик про Bilim Group: как казахский попал в Википедию и в переводчик. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: Kitap.kz из Открытой библиотеки, урок OnlineMektep, подготовка к ЕНТ в iTest. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-lumosmind_davlatovich",
   "date": "2026-12-18",
   "lang": "ru",
