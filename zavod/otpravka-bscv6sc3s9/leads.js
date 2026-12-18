@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-prima_zharkymbaev",
+  "date": "2026-12-18",
+  "lang": "ru",
+  "name": "Эльдар Жаркымбаев · СК PRIMA",
+  "sub": "учредитель и генеральный директор СК PRIMA (Бишкек, застройщик бизнес-класса: строятся VIVA, ROTTERDAM, PRIMA ISLAND, БЦ PRIMA; сданы Ак-Марал и Восточный квартал) · личный @eldar_zharkymbaev ~2,3 тыс., @prima.bishkek 35 тыс.",
+  "avatar": "",
+  "poster": "img/ms-prima_zharkymbaev.jpg",
+  "reel": "https://www.instagram.com/reel/DhFyNmmv_V4/",
+  "clip": "Котлован · 40 с · документальный моушн",
+  "episode": "https://prima.kg",
+  "wa": "996504434444",
+  "email": "",
+  "ig": "eldar_zharkymbaev",
+  "src": "Роль: bio @eldar_zharkymbaev «@prima.bishkek / Учредитель и генеральный директор / Строю недвижимость в Бишкеке», bio @prima.bishkek «Founder & CEO: @eldar_zharkymbaev» https://www.instagram.com/prima.bishkek/ (Graph 18.12). Факты ролика: объекты, этажность, адреса, сдан / строится — https://prima.kg ; VIVA 7 Апреля / Горького, 3 блока по 14 этажей — https://prima.kg/viva ; ноябрь: плита 11-го этажа блока А — https://www.instagram.com/reel/DfrmeocoefX/ ; декабрь: опалубка 12-го этажа — https://www.instagram.com/reel/Dg4ZfqFAGrd/ ; Ак-Марал: ключи в сентябре — https://www.instagram.com/p/DdJYJz9gki5/ , сдан ПСО — https://www.instagram.com/reel/Dfg50JEMq0y/ ; Восточный квартал «Объект сдан» — https://prima.kg ; Роттердам рядом с VIVA, 4 башни, 2030 — https://prima.kg/rotterdam , https://www.instagram.com/reel/Dcd1JACqSQi/ ; показ объекта и заявка — https://www.instagram.com/reel/Df8_bPlssz_/ ; рендеры фасадов и логотип с prima.kg. Музыка: personal_travel (Mixkit #737, Mixkit Stock Music Free License). Контакт: WhatsApp +996 504 43 44 44 — линия компании (кнопка wa.me на prima.kg), личного WhatsApp не нашёл; личный — Instagram.",
+  "check": "Микс никто не слушал ушами: пассажирка — Kore, таксист — Charon, музыка personal_travel (Mixkit), 12 звуков. Whisper услышал «нагорьково» вместо «на Горького» — проверить на слух в первой секунде; ударения «Ак-Марал», «Прима» заданы, проверить. Переозвучки не было. Гейты: всё зелёное, кроме static 24.0 % при пределе 5 % (у принятых книг партии 17–31 %); hookscore 5 из 5; motion 3.2 / 5.5 / 5.0, начало 0–2.5 с медленное (0.8); отчёт script: спор 2 из 4 (таксист отвечает, а не возражает). Длина 39.9 с. Слабые места: около 15–16 с, пока ложится вторая страница, кадр почти пустой и в смазе; в пробке нижнюю треть занимает коричневый стол под субтитрами; фасады плоские, как печать. Драматизация: пассажирка и таксист придуманы, всё, что он говорит про дома, — из постов и сайта PRIMA. Имя: кириллического написания в источниках нет, взял «Эльдар» (в пуле «Элдар») — глянь его профиль перед отправкой. WhatsApp — общая линия компании, не личный. Мастер 1 из 3.",
+  "subject": "Ролик про PRIMA: таксист считает этажи VIVA",
+  "text": "Эльдар, добрый день! Сделал короткий документальный ролик про PRIMA: таксист, который считает этажи VIVA, спорит с пассажиркой про котлован на Горького. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: PRIMA ISLAND, БЦ PRIMA, потолки 3–4 метра в VIVA. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-najot_adhamov",
   "date": "2026-12-18",
   "lang": "ru",
