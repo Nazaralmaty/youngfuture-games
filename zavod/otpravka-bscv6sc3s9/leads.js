@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-mentorme_ruslan",
+  "date": "2026-12-19",
+  "lang": "ru",
+  "name": "Руслан Жексебайулы · Mentor Me",
+  "sub": "основатель и CEO Mentor Me (поступление в магистратуру и PhD за рубежом на гранты), Instagram 26.7K",
+  "avatar": "",
+  "poster": "img/ms-mentorme_ruslan.jpg",
+  "reel": "https://www.instagram.com/reel/DhJG6fRhBsq/",
+  "clip": "Сорок на тридцать · 36 с · моушн-ролик",
+  "episode": "https://www.instagram.com/mentorme_kz/",
+  "wa": "77779961633",
+  "email": "",
+  "ig": "ruslan_edu_",
+  "src": [
+    "https://www.instagram.com/ruslan_edu_/ (контакт, bio «Founder & CEO @mentorme_kz, 2× выпускник «Болашак»»)",
+    "https://www.instagram.com/mentorme_kz/",
+    "https://mentorme.kz (бесплатная консультация 30–40 минут, IELTS 7.0+)",
+    "https://www.instagram.com/p/DgAnDXMjmlN/ (для «Болашака» нужен Unconditional Offer)",
+    "https://www.instagram.com/p/Det4fggiHCQ/",
+    "https://www.instagram.com/reel/Df4dRqlIv8s/ (пр. Гагарина, 124)",
+    "WhatsApp +7 777 996 1633 — линия компании, mentorme.kz"
+  ],
+  "check": "Микс не слушал ушами, только замеры (−14 LUFS). Герои вымышлены, рты не двигаются. Строка 7 может звучать вопросом. Музыка Mixkit, в бит не попадает (musicsync 0 %). Темп 86 событий/мин, ниже ориентира 120. На 12–13 с камера пролетает над верстаком назад, на 33 с щит CTA проходит под углом. WhatsApp — общая линия компании, не личный. Built on the mini.",
+  "subject": "Mentor Me: приглашение с условием ещё не повод для рамки",
+  "text": "Руслан, добрый день! Сделал короткий ролик про Mentor Me: почему приглашение из вуза с условием ещё не повод для рамки. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: грант CSC в Китай, стипендия DSU в Италии, «Болашак» в Великобританию. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-choco_mukhoryapov",
   "date": "2026-12-19",
   "lang": "ru",
