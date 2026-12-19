@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-qazgranit_abdikhalikova",
+  "date": "2026-12-19",
+  "lang": "ru",
+  "name": "Шолпан Абдихаликова · QazGranit",
+  "sub": "основатель и президент QazGranit (до 2025 — City Stone), гранитный завод в Алматы; Instagram @sholpan.abdikhalikova, 2 813 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-qazgranit_abdikhalikova.jpg",
+  "reel": "https://www.instagram.com/reel/DhJVyPuykF9/",
+  "clip": "Из того же блока · 44 с · моушн-ролик",
+  "episode": "https://qazgranit.kz",
+  "wa": "77080555511",
+  "email": "",
+  "ig": "sholpan.abdikhalikova",
+  "src": [
+    "https://www.instagram.com/sholpan.abdikhalikova/ (2 813 подписчиков, в био «@qazgranit зауытының президенті»)",
+    "https://manshuq.com/articles/career-kak-otkryt-pervyi-granitnyi-zavod-v-kazahstane-i-zavoevat-rynok-istoriya-sholpan%20abdihalikovoi-06-2025 (резка вместо откалывания, остатки — в 3-сантиметровую брусчатку для дворов, 65 % комфортных школ, поставщик один)",
+    "https://weproject.media/articles/detail/o-sozdanii-samogo-krupnogo-granitnogo-zavoda-v-kazakhstane-s-nulya-stereotipakh-i-slozhnostyakh/ (блоки → слябы → ступени и плитки, из остатков брусчатка; муж — соучредитель)",
+    "https://baribar.kz/242621/e-iri-granit-zauytyn-sal-an-sholpan-bdihaly-ovamen-s-hbat/ (полированный — внутрь, термообработанный не скользит — на улицу и наружные ступени)",
+    "https://www.instagram.com/reel/DGdEhfWIJ4-/ (термообработка, @citystonekz)",
+    "https://www.instagram.com/reel/C9z18ybo4yC/ (школа № 97, первая комфортная школа)",
+    "https://www.instagram.com/reel/DV71i07DLWi/ и bio @qazgranit wa.me/+77080555511 (номер для просчёта — линия компании)"
+  ],
+  "check": "Решить: Шолпан с октября в основном ведёт в Instagram работу партии Respublica (председатель Алматинского филиала) — писать ли ей перед выборами/после, решай сам; в ролике политики нет. Мастеров 3 из 3; в третьем: живое пламя под горелкой и светлая шершавая плита за ним, школа с краном в окне, следы по крыльцу и двору, слово ДВОР выходит из-под снега целиком, планы ближе. Гейт static красный: 8.4 % (лимит 5 %, было 11.0 %); movecurve зелёный, мёртвых стоп 0 %. Табло считает 0→13→27→41→54→65 %, промежуточные цифры мелькают по 0.15 с. Длина 43.6 с (цель 30–40). Сцена инсценирована: мастер и подрядчица придуманы, людей в кадре нет; правила (резка, обрезки в брусчатку 3 см, огонь для уличных ступеней, 65 % комфортных школ) — из статей manshuq и baribar. Микс никто не слушал, только замер: −14.0 LUFS, TP −1.8; whisper на финальном миксе слышит все слова верно. ig.mp4 46.1 с, 5.22 МБ. Сайт qazgranit.kz — заглушка Tilda. WhatsApp +7 708 055 55 11 — линия компании (био @qazgranit), не личный.",
+  "subject": "QazGranit: один гранитный блок — нескользкое крыльцо школы и двор из его обрезков",
+  "text": "Шолпан, добрый день! Сделал короткий ролик про QazGranit: подрядчица сдаёт школу зимой, а крыльцо и двор вышли из одного гранитного блока. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: куртинский гранит и мороз, шоурум с образцами, монтаж под ключ. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-prioritet_dzhanalieva",
   "date": "2026-12-19",
   "lang": "ru",
