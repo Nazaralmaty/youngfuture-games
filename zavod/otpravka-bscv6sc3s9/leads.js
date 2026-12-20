@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-alelagro_seissembaev",
+  "date": "2026-12-21",
+  "lang": "ru",
+  "name": "Маргулан Сейсембаев · Алель Агро",
+  "sub": "совладелец «Алель Агро» (20,64 % через Seimar Ltd), основатель Seimar Investment Group; Instagram @margulan_seissembai 2 213 885; «Алель Агро» — птицеводство полного цикла, бренд «Алель», Instagram @alelagrojsc 306 735",
+  "avatar": "",
+  "poster": "img/ms-alelagro_seissembaev.jpg",
+  "reel": "https://www.instagram.com/reel/DhL5F-JJZAe/",
+  "clip": "Каждая по Халал · 34 с · моушн-ролик",
+  "episode": "https://www.instagram.com//",
+  "wa": "",
+  "email": "",
+  "ig": "margulan_seissembai",
+  "src": [
+    "https://www.instagram.com/margulan_seissembai/ (контакт; 2 213 885 подписчиков, пост 19.12.2026)",
+    "https://kz.kursiv.media/2025-08-20/svan-galimzhan-esenov-i-semya-sejsembaevyh-poluchat-milliardy-dividendov-ot-alel-agro/ (Seimar Ltd 20,64 % «Алель Агро»)",
+    "https://weproject.media/articles/detail/10-almatintsev-chey-biznes-pomogaet-gorodu/ (@margulan_seissembai — основатель Seimar Investment Group)",
+    "https://alelagro.kz/ (9 000 птиц/час, всё Халал, «видим каждую партию — от яйца до коробки», свои рефрижераторы)",
+    "https://alelagro.kz/proizvodstvo/ (убой и переработка по стандарту Халал, два комбикормовых завода, инкубаторы, родительское стадо)",
+    "https://alelagro.kz/kachestvo/ , https://alelagro.kz/o-kompanii/ (сертификат Халал ДУМК с 2015, № KZ00003)",
+    "https://alelagro.kz/gde-kupit/ (фирменные магазины, Magnum, Magnum Go)",
+    "WhatsApp: нет. В био @alelagrojsc номер +7 707 507 0152 — линия для соискателей, не взят; на сайте отдел продаж +7 (727) 225 43 60, только телефон",
+    "Музыка: C.B.P.D — Arulo, Mixkit Stock Music Free License (https://assets.mixkit.co/music/400)"
+  ],
+  "check": "Микс ушами не слушал, только замеры: мастер −14.1 LUFS, TP −1.4; ig.mp4 −14.2 LUFS, TP −1.8. Whisper по финальному миксу не гонял, голос с первой сборки не менялся. Сцена придумана: технолог и покупательница — голоса, не сотрудник и не покупатель «Алель Агро»; людей в кадре нет, только их вещи. Завод, склады, птичники и магазин нарисованы бумажными по фото с сайта, пачка — их фото. Убоя в кадре нет. Посмотрите 21–24 с: машина и книга целиком идут мелким общим планом. Бумага светлая, глубоких теней почти нет. Маргулан — совладелец, не операционный директор, письмо может не дойти до маркетинга. WhatsApp не нашёл. Мастеров 2, сдаю второй. Собрано на mini.",
+  "subject": "«Алель Агро»: покупательница сомневается в халале курицы, пока технолог не проводит её от яйца до коробки",
+  "text": "Маргулан, добрый день! Сделал короткий ролик про «Алель Агро»: покупательница не верит в халал, пока технолог не ведёт её от яйца до коробки. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕщё три темы: свои комбикормовые заводы, инкубатор в Жамбыле, фирменные магазины «Алель». Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-parfumgallery_makhmudova",
   "date": "2026-12-20",
   "lang": "ru",
