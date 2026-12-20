@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-matkasym_matkasymov",
+  "date": "2026-12-20",
+  "lang": "ru",
+  "name": "Убай Маткасымов · Matkasym",
+  "sub": "основатель и CEO Matkasym (Бишкек, мебель и товары для дома, свой завод); Instagram @ubaimatkasymov 57.7K, компания @matkasym_home.kg 82K",
+  "avatar": "",
+  "poster": "img/ms-matkasym_matkasymov.jpg",
+  "reel": "https://www.instagram.com/reel/DhLViuLhanO/",
+  "clip": "Четыре щелчка · 38 с · моушн-ролик",
+  "episode": "https://www.akchabar.kg/news/ikea-po-kirgizski-matkasimov-sovmestno-s-rkfr-rasshiryaet-proizvodstvo-i-eksport-icodlcaqzszemrui",
+  "wa": "996502902905",
+  "email": "",
+  "ig": "ubaimatkasymov",
+  "src": [
+    "https://www.instagram.com/ubaimatkasymov/ (контакт, 57 680 подписчиков, в bio @matkasym_home.kg и другие аккаунты компании)",
+    "https://weproject.media/articles/detail/ubay-matkasymov-o-korporativnoy-kulture-bez-strogikh-tseley-dedlaynov-kpi-i-shtrafov-v-kompanii-matk/ («основатель и CEO компании Matkasym»; переработанные материалы; покупатель участвует в сборке)",
+    "https://economist.kg/biznes/2021/11/20/ya-nachal-biznes-s-1000-somov-istoriya-osnovatelya-kompanii-matkasymov/ (закупают использованные пластиковые бутылки, делают детали для гладильных досок; вывески «Маткасымов» на крышах)",
+    "https://www.akchabar.kg/news/ikea-po-kirgizski-matkasimov-sovmestno-s-rkfr-rasshiryaet-proizvodstvo-i-eksport-icodlcaqzszemrui (мощности завода втрое: с 430 тысяч до 1.3 млн единиц)",
+    "https://www.instagram.com/reel/DgcESS0OGXm/ (доска SAKURA, жёлтый чехол, фиолетовые колпачки на ножках)",
+    "https://www.instagram.com/reel/Dfuakm4OZti/ и https://www.instagram.com/reel/DfP4sTkOUh-/ (WhatsApp 0502 902 905 — линия компании, не личный)"
+  ],
+  "check": "Четвёртый мастер по FIX.md. Отгружен КРАСНЫМ по одному гейту: static 11.0 % при пороге 5 % (у третьего было 10.1 %). Остальные зелёные: −14.2 LUFS / TP −1.3, flashcount 0, sfx 16/мин, movecurve OK. Микс человеком не прослушан, только замеры. Хук 0–10.8 с: один разгоняющийся наезд с дугой от всей доски к ножкам, дека в кадре всё время, камера под неё не заходит; доска качается сильнее, пока не встал первый колпачок; четыре прыжка колпачков с тихими щелчками. Замер движения на хуке 2.6 / 2.5 / 2.9 / 3.0 по 2.5 с (у третьего 2.4 / 2.3 / 1.7), до 8+ эталона 253 всё ещё далеко: сплошной наезд без склеек выше не даёт. Лист «СБОРКА» убран: перед колпачками он лежал под субтитрами, сбоку его резал край кадра. Светлое поле у края страниц снято с печати, край страницы под фургоном и в последнем плане больше не виден. Покупательница, её квартира, сборщик и доставка придуманы для сцены; какие детали доски делают из бутылок, не опубликовано, в ролике показаны колпачки ножек. «В год» у 430 000 → 1.3 млн — наша формулировка «мощностей» из akchabar. WhatsApp — линия компании, личного номера нет. Собрано на pro.",
+  "subject": "Matkasym: доска встаёт на четыре колпачка с завода, который перерабатывает бутылки",
+  "text": "Убай, добрый день! Сделал короткий ролик про Matkasym: доска встаёт на четыре колпачка с завода, который перерабатывает бутылки. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: новые мебельные линии, старт с 1000 сомов, фамилия как бренд. Какую сделать следующей? Бесплатно.",
+  "market": "kg"
+},
+{
   "id": "ms-saharvosk_nazarova",
   "date": "2026-12-20",
   "lang": "ru",
