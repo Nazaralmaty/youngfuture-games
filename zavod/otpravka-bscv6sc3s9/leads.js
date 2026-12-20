@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-saharvosk_nazarova",
+  "date": "2026-12-20",
+  "lang": "ru",
+  "name": "Альбина Назарова · SAHAR&VOSK",
+  "sub": "основатель сети студий эстетики SAHAR&VOSK (бренд SV) и косметики SV Lab; Instagram @nazarovaalbina 70 901, компания @saharvosk_ufa 32 952",
+  "avatar": "",
+  "poster": "img/ms-saharvosk_nazarova.jpg",
+  "reel": "https://www.instagram.com/reel/DhLUKXJhQon/",
+  "clip": "Без десяти три · 37 с · моушн-ролик",
+  "episode": "https://saharvosk-franch.com/",
+  "wa": "",
+  "email": "",
+  "ig": "nazarovaalbina",
+  "src": [
+    "https://www.instagram.com/nazarovaalbina/ (контакт; био «Founder: @saharvosk_ufa @sv.lab», 70 901 подписчик)",
+    "https://www.instagram.com/saharvosk_ufa/ (био «Основатель сети @nazarovaalbina», 32 952)",
+    "https://saharvosk-franch.com/ (раздел «Об основателе»; телефон франшизы +7 930 035 20 88 не помечен как WhatsApp → wa пустой)",
+    "https://www.instagram.com/p/DhIK3RhiX8r/ («31 декабря студии SAHARVOSK будут работать до 15:00»)",
+    "https://www.instagram.com/p/DgCsUR1FbVD/ (сертификаты на ручной массаж в конверте с ленточкой, боксы SV LAB)",
+    "https://www.instagram.com/reel/DgX3w32IKGO/ (боксы с косметикой собственного производства SV Lab)",
+    "https://www.instagram.com/reel/DgX9wImIw-m/ (баттер для губ зимой)",
+    "https://saharvosk.ru/ (приложение SAHARVOSK, запись онлайн)",
+    "Музыка: A New Life — Eugenio Mininni, Mixkit Stock Music Free License (https://assets.mixkit.co/music/543/543.mp3)"
+  ],
+  "check": "Микс не слушал ушами, только замеры (мастер −13.9 LUFS, TP −2.0); whisper по финалу не гонял. Администратор и покупатель придуманы, это не сотрудник и не клиент SAHAR&VOSK, сцена 31 декабря выдумана, правдиво только время работы до 15:00 из их поста. Подарки нарисованы, не фото их товара. Улица за стеной — гравюра с памятником Салавату Юлаеву, остальные дома условные. Хук идёт шагом, не рывком камеры: проверка movecurve на 0–1.7 с красная (пик 0.7 % масштаба на кадр), мастеров больше не осталось. Возврат камеры на 28.3–29.0 с идёт сверху над студией без задней стены: посмотрите, не выглядит ли это странно. Мастеров 3: №1 красный по гейту music (у соседа prioritet_dzhanalieva файл тоже назывался bed_mix.wav, трек другой; переименовал в bed_climb_new_life_mix.wav), №2 зелёный, но камера проходила сквозь стену на 28.7 с, №3 зелёный, отправлен. WhatsApp не нашёл. Сеть в основном в России (Уфа), в Алматы 8 и в Астане 4 студии. Собрано на mini.",
+  "subject": "SAHAR&VOSK: подарки жене, маме и сестре за десять минут до закрытия 31 декабря",
+  "text": "Альбина, добрый день! Сделал короткий ролик про SAHAR&VOSK: подарки жене, маме и сестре за десять минут до закрытия 31 декабря. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: корпоративные боксы SV Lab, час себе перед праздником, скидка на первый визит. Какую сделать следующей? Бесплатно.",
+  "market": "ru"
+},
+{
   "id": "ms-dekos_mamasaidov",
   "date": "2026-12-20",
   "lang": "ru",
