@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-parfumgallery_makhmudova",
+  "date": "2026-12-20",
+  "lang": "ru",
+  "name": "Гульчехра-бегим Махмудова · Parfum Gallery",
+  "sub": "основательница Begim (1990) и сети Parfum Gallery, Ташкент; Instagram @gulia_begim, 46.1K подписчиков",
+  "avatar": "",
+  "poster": "img/ms-parfumgallery_makhmudova.jpg",
+  "reel": "https://www.instagram.com/reel/DhL4Ao6Bhg2/",
+  "clip": "Самарканд на запястье · 42 с · моушн-ролик",
+  "episode": "https://parfumgallery.uz",
+  "wa": "",
+  "email": "",
+  "ig": "gulia_begim",
+  "src": [
+    "https://www.instagram.com/gulia_begim/ (46 145 подписчиков, био «Founder, CEO @begimperfumes @parfumgallery.uz»)",
+    "https://parfumgallery.uz/about (с 1990 года, 6 магазинов в Ташкенте и моно-бутик MAC, «подберём ваш шлейф», флаконы, которые редко стоят на витрине)",
+    "https://weproject.media/articles/detail/gulchekhra-begim-makhmudova-o-znakomstve-s-iv-sen-loranom-i-sozdanii-seti-parfyumernykh-magazinov-v/ (золотошвейный чапан, подаренный Ив Сен-Лорану; его предложение стать дистрибьютором; Treasure Collection made in France, Samarkand Spirit)",
+    "https://weproject.media/articles/detail/25-zhenshchin-kotorye-upravlyayut-uspeshnymi-kompaniyami-v-tsentralnoy-azii/ (150 мировых брендов, дистрибьютор YSL более 30 лет)",
+    "https://parfumgallery.uz (флакон и коробка Samarkand Spirit, телефон +998 90 122 00 03 в шапке сайта; WhatsApp на сайте и в био не найден)"
+  ],
+  "check": "Микс никто не слушал: голоса Kore (консультант) и Achird (покупатель), подложка world_handpan, гейты по замеру −14.0 LUFS, пик −2.1. В подложке перед ударом 37.55 (флакон уходит в коробку) у трека своя пауза почти в тишину, гейт musicgap её поймал: под неё положен райзер из аккорда самого трека, пик на ударе. Послушать 35.5–37.6. Реплики 8 «За чапан?» (медленная) и 10 (пауза после «раз») tts trim пометил, whisper слышит их верно, не переозвучивал. Наш клиент fragrancia (FRAGRANCIA ASIA, Алматы) тоже парфюмерия, рынок другой: решить, отправлять ли. Консультант и покупатель нарисованные персонажи, не их сотрудники; основательницы и Сен-Лорана в кадре нет, только чапан. «Десять минут на запястье» придумано для сцены, компания такого не заявляла. Все гейты и зонды зелёные, края проверены на полосе 1 fps. ig.mp4 в 720p: на 1080p при 5.3 МБ пролёт над картой (20–22 с) рассыпался на квадраты. ig_clean 42.4 с, ig.mp4 с нашей карточкой 44.9 с, 5.2 МБ.",
+  "subject": "Parfum Gallery: «Самарканд» на запястье и чапан для Сен-Лорана",
+  "text": "Гульчехра-бегим, добрый день! Сделал короткий ролик про Parfum Gallery: покупатель пришёл за французским, а через десять минут просит завернуть «Самарканд». Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: Ruby of Temur, ваши консультанты, бутик MAC. Какую сделать следующей? Бесплатно.",
+  "market": "uz"
+},
+{
   "id": "ms-cmk_zhakhmetov",
   "date": "2026-12-21",
   "lang": "ru",
