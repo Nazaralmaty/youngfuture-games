@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ratata_zokirov",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Бобир Зокиров · Ratata Motors",
+  "sub": "основатель и CEO Ratata Motors, машины в рассрочку в Дубае; Instagram @bobirzokirov_ 395 тыс., @ratatamotors 173 тыс.",
+  "avatar": "",
+  "poster": "img/ms-ratata_zokirov.jpg",
+  "reel": "https://www.instagram.com/reel/DhOd9T3hBD_/",
+  "clip": "Справку уберите · 38 с · моушн-ролик",
+  "episode": "https://www.instagram.com/ratatamotors/",
+  "wa": "971541442288",
+  "email": "",
+  "ig": "bobirzokirov_",
+  "src": [
+    "https://www.instagram.com/bobirzokirov_/ (контакт; в био «Founder & CEO @ratatamotors», «Building a 1,000-car business in Dubai»)",
+    "https://www.instagram.com/ratatamotors/ (био: No banks, No interest, No income proof; 10:00–23:59 Daily; WhatsApp only 054 144 2288)",
+    "https://www.instagram.com/reel/DhI_0A7owG6/ (Форд: первый взнос 5000, в месяц 2900; подпись «Only 5000 aed»)",
+    "https://www.instagram.com/reel/DhNmc5yOAwP/ (рассрочка без банковской выписки)",
+    "https://maps.app.goo.gl/RxRPDVQ2aMgcA4Ha9 (адрес: Аль-Барша, Дубай)",
+    "WhatsApp 054 144 2288 = +971 54 144 2288: линия компании из био @ratatamotors, не личный номер",
+    "Музыка: Arulo — Complicated, Mixkit Stock Music Free License (https://assets.mixkit.co/music/281/281.mp3)"
+  ],
+  "check": "Микс ушами не слушал, только замеры и whisper (все фразы расслышаны; в «дирхамов» первая буква звучит глухо, послушайте 0:02). Сцена придумана: курьер и продавщица — голоса, не реальные клиент и сотрудник; людей в кадре нет. Цена Форда (5 000 и 2 900 дирхамов) взята на слух из их ролика от 19.12, машина могла уже уйти. «Без процентов» и «без справки» — обещания из их био, сам не проверял. Логотип не нашёл: название набрано шрифтом. WhatsApp — линия компании, не личный номер основателя; пишет он в основном по-узбекски, ролик на русском. Машины бумажные и простые, фары на «Беру Форд» видны слабо. Строка в плане стояла как book-reel, начата до вашего «book-reel не делай» 22.12. Справка в кадре висит перед сиденьем скутера, а не лежит на нём. В папке партии остались пустые assets/vo от скрипта разметки музыки. Собрано на mini.",
+  "subject": "Ratata Motors: курьеру без справки о зарплате продают Форд в рассрочку, если успеет до 23:59",
+  "text": "Бобир, добрый день! Сделал короткий ролик про Ratata Motors: курьер без справки о зарплате берёт Форд в рассрочку и успевает до 23:59. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕщё три темы: тысяча машин в Дубае, Audi Q5, почему только WhatsApp. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-numeo_paiziev",
   "date": "2026-12-22",
   "lang": "ru",
