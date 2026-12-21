@@ -7,6 +7,29 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ny-hanym_official",
+  "date": "2026-12-21",
+  "lang": "ru",
+  "name": "Айкумус Дюсен · HANYM & ULY MYRZA",
+  "sub": "основатель HANYM & ULY MYRZA, @hanym_official 155K, личный @aikumus.dusen",
+  "avatar": "",
+  "poster": "img/ny-hanym_official.jpg",
+  "reel": "https://www.instagram.com/reel/DhOSUr3BRHo/",
+  "clip": "Новогодний ролик · 17 с · общая основа + логотип бренда",
+  "episode": "https://www.instagram.com/hanym_official/",
+  "wa": "77712505630",
+  "email": "",
+  "ig": "aikumus.dusen",
+  "src": [
+    "роль и связь: person post https://www.instagram.com/p/DfkrwObkmt3/ 11.11 «гоу в мой бутик @hanym_official … За 16 лет работы @ulymyrzahanym»; person page name «АЙКУМУС ДЮСЕН |ПРЕДПРИНИМАТЕЛЬ»; company name «HANYM & ULY MYRZA»; bios not read (no Graph); https://www.youtube.com/watch?v=hTrKr_mt8zk (her own channel: «пригласили на телеканал муззон как основателя КАЗАХСТАНСКОГО бренда ULY MYRZA &HANYM»)",
+    "WhatsApp 77712505630: @ulymyrzahanym post https://www.instagram.com/p/DfhLMGXgOUO/ 09.11 (vacancy contact 8 771 250 56 30), company store line, not hers",
+    "логотип: аватар @hanym_official (публичная страница 01.12.2026)"
+  ],
+  "check": "партия_2026-11-23_motion/pool.jsonl; 155k boutique, 16 years, own HANYM line, jackets 105–349k ₸, daily posts; founder 72k with her own YouTube; weak: the house also runs a men's line ULY MYRZA (@ulymyrzahanym 32k) and resells brands; gate был: hold: house HANYM & ULY MYRZA sells men's clothing too (company bio «For men @uly_myrza»), near client 726men; tie confirmed both ways by Graph 24.11 (person bio «CEO:@hanym_official», company bio «CEO @aikumus.dusen»), 155k; Elzhan decides, a reel would cover only the women's line — снят правилом 30.11 (конкурент клиента — обычный лид)",
+  "subject": "Новогодний ролик для HANYM",
+  "text": "Айкумус, добрый день! Сделал новогодний ролик с логотипом HANYM: снег на шерсти, красный шёлк над ночной улицей, салют. Никто не заказывал, попробовал на вашем бренде.\nПосмотрите: {reel}\nЕсли зайдёт, напишите: соберу такой же с вашей коллекцией в кадре."
+},
+{
   "id": "ms-chiochio_nabiullin",
   "date": "2026-12-21",
   "lang": "ru",
