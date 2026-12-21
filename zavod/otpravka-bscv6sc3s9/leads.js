@@ -7,6 +7,29 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ny-aisha_ash_fashion",
+  "date": "2026-12-21",
+  "lang": "ru",
+  "name": "Маржан Желдибаева · Aisha_Ash",
+  "sub": "основатель-дизайнер Aisha_Ash, @aisha_ash_fashion 160K, личный @marzhan_zheldibaeva",
+  "avatar": "",
+  "poster": "img/ny-aisha_ash_fashion.jpg",
+  "reel": "https://www.instagram.com/reel/DhOXPuMvylG/",
+  "clip": "Новогодний ролик · 17 с · общая основа + логотип бренда",
+  "episode": "https://www.instagram.com/aisha_ash_fashion/",
+  "wa": "77022694773",
+  "email": "",
+  "ig": "marzhan_zheldibaeva",
+  "src": [
+    "роль и связь: company bio (Graph 01.12) «Founder @marzhan_zheldibaeva»; person bio (public page 01.12) «Основатель-дизайнер @aisha_ash_fashion»; bio @marzhan_zheldibaeva «Основатель-дизайнер @aisha_ash_fashion @naila_home_kz»",
+    "WhatsApp 77022694773: company captions «Для заказа: +77022694773», company line",
+    "логотип: аватар @aisha_ash_fashion (публичная страница 01.12.2026)"
+  ],
+  "check": "скаут lead-scout s214 01.12 (Graph); 160k brand since 2015, own sewing, sets 69 000 ₸, Kaspi Red; weak: founder account small (1k), one caption with a price",
+  "subject": "Новогодний ролик для Aisha Ash",
+  "text": "Маржан, добрый день! Сделал новогодний ролик с логотипом Aisha Ash: снег на шерсти, красный шёлк над ночной улицей, салют. Никто не заказывал, попробовал на вашем бренде.\nПосмотрите: {reel}\nЕсли зайдёт, напишите: соберу такой же с вашей коллекцией в кадре."
+},
+{
   "id": "ny-sman",
   "date": "2026-12-21",
   "lang": "kk",
