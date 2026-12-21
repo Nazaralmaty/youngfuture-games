@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-seabreeze_rybalko",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Елена Рыбалко · Sea Breeze",
+  "sub": "исполнительный директор Dream Group International, руководитель Sea Breeze Magazine, Instagram @lrybalko, 2 931 подписчик",
+  "avatar": "",
+  "poster": "img/ms-seabreeze_rybalko.jpg",
+  "reel": "https://www.instagram.com/reel/DhOmqdtgKH6/",
+  "clip": "Седьмая палуба · 39 с · моушн-ролик",
+  "episode": "https://seabreeze.az",
+  "wa": "",
+  "email": "",
+  "ig": "lrybalko",
+  "src": [
+    "https://weproject.media/articles/detail/11-predprinimateley-iz-baku-kotorye-vdokhnovlyayut-ves-azerbaydzhan/ (Нардаран, 30 минут от центра Баку)",
+    "https://weproject.media/articles/detail/zhenshchiny-lidery-elena-rybalko-o-rabote-ispolnitelnym-direktorom-v-dream-group-international-i-svo/ (роль, @lrybalko, связь с Sea Breeze)",
+    "https://www.instagram.com/p/Dg6ybKgjYD9/ (Caspian Dream Liner: полуостров, 11 этажей, 226 квартир, сдача в мае 2029)",
+    "https://www.instagram.com/lrybalko/ (ig_check 22.12: 2 931 подписчик)",
+    "https://www.instagram.com/seabreezeresortbaku/ (сайт seabreezeapp.az в био)"
+  ],
+  "check": "Решить до отправки: писать ли этому лиду вообще. В ленте курорта есть вино и бар на крыше лайнера, а журнал Елены 07.12.2026 анонсировал спецвыпуск про «крупнейшее казино Европы» на территории Sea Breeze: instagram.com/reel/DgpULAVxDi4/. В ролике ничего из этого нет.\nСрок сдачи: в её журнале май 2029, на prian.ru 2027. В ролике стоит дата из журнала.\nПридуманы сотрудница Лейла, её старый адрес, директор, разговор, карточка и сами палубы 7 и 8. Лайнер смоделирован по их рендерам, это не их картинка.\nПослушать: сведение человек не слышал. Распознавание услышало в реплике 10 «До мае успею, впишите меня» вместо «До мая успею. Впишите и меня», в реплике 11 «свободно ли» вместо «свободна ли».\nТелефон на столе закрывает верх карточки, на чтение нового адреса это не влияет. Гейты мастера зелёные.",
+  "subject": "Sea Breeze: адрес «лайнер, седьмая палуба»",
+  "text": "Елена, добрый день! Сделал короткий ролик про Caspian Dream Liner: сотрудница диктует директору новый адрес, лайнер, седьмая палуба. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы под вас: Гранатовый бульвар, детский планетарий, OCEANMAN. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-zs-torgov",
   "date": "2026-12-22",
   "lang": "ru",
