@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kaspi_lomtadze",
+  "date": "2026-12-21",
+  "lang": "ru",
+  "name": "Михаил Ломтадзе · Kaspi.kz",
+  "sub": "сооснователь и CEO Kaspi.kz (ir.kaspi.kz); Instagram @mikheil.lomtadze ~31 тыс., в био «Co-founder & CEO of Kaspi.kz»; Kaspi.kz — суперприложение: платежи, маркетплейс, доставка, Instagram @kaspi.kz",
+  "avatar": "",
+  "poster": "img/ms-kaspi_lomtadze.jpg",
+  "reel": "https://www.instagram.com/reel/DhOMs_rNscu/",
+  "clip": "Восемь пар на север · 31 с · моушн-ролик",
+  "episode": "https://kaspi.kz",
+  "wa": "",
+  "email": "",
+  "ig": "mikheil.lomtadze",
+  "src": [
+    "https://www.instagram.com/mikheil.lomtadze/ (контакт; в био «Co-founder & CEO of Kaspi.kz»)",
+    "https://ir.kaspi.kz (менеджмент: Михаил Ломтадзе, сооснователь и CEO)",
+    "https://guide.kaspi.kz/partner/ru/shop/delivery/shipping (Kaspi Доставка: в областные города 2–3 дня; пункт приёма Kaspi.kz; возврат продавцу бесплатно; продавать по всему Казахстану; Postomat 3 дня)",
+    "https://kaspi.kz/shop , https://guide.kaspi.kz/partner/ru/shop (CTA «Магазин на Kaspi.kz»)",
+    "_src/img/BigKaspi.svg, guide.kaspi.kz/cdn/content/kkz/images/Postomat.png (логотип и вид Postomat)",
+    "WhatsApp: нет. Публичной линии продаж у компании нет, 9999 и 2323 — короткие номера поддержки, не взяты",
+    "Музыка: Ahjay Stelino — Fun and Games, Mixkit Stock Music Free License (https://assets.mixkit.co/music/6)"
+  ],
+  "check": "Микс ушами не слушал, только замеры: мастер −14.3 LUFS, TP −1.6; ig.mp4 −14.4 LUFS, TP −1.8. Голос с первой сборки не менялся, whisper тогда расслышал все слова. Сцена придумана: продавщица из Жалагаша и покупатель из Петропавловска — голоса, не реальные продавец и клиент Kaspi; людей в кадре нет, только их вещи. Телефон нарисован бумажным, это не скриншот приложения; кредитов, рассрочки и денег в кадре нет. Посмотрите 23–24 с: носок из ячейки Postomat бумажный и плоский, читается слабо. Первая цветокоррекция делала красный Kaspi малиновым, в мастере оставлен кадр без неё, бумага светлая и тёплая. Ломтадзе — CEO крупнейшей компании, шанс ответа маленький. WhatsApp не нашёл. Мастеров 3, сдаю третий. Собрано на mini.",
+  "subject": "Kaspi.kz: продавщица из Жалагаша обещает носки в Петропавловск за три дня, покупатель не верит",
+  "text": "Михаил, добрый день! Сделал короткий ролик про Kaspi.kz: продавщица из Жалагаша обещает носки в Петропавловск за три дня, покупатель не верит. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕщё три темы: бесплатный Postomat до 31 января, 114,5 млн покупок за квартал, три дня в ячейке. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-baai_nurlybay",
   "date": "2026-12-21",
   "lang": "ru",
