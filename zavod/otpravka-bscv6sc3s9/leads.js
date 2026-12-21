@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-homealliance_umrdinov",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Сардор Умрдинов · Home Alliance",
+  "sub": "основатель и CEO Home Alliance (ремонт техники, отопление, сантехника, электрика в США, 1,000+ мастеров, 30+ городов); Instagram @sardorum 2 244, русский аккаунт @sardorumr 57 561, компания @home_alliance 2 168",
+  "avatar": "",
+  "poster": "img/ms-homealliance_umrdinov.jpg",
+  "reel": "https://www.instagram.com/reel/DhOajJ3B9VQ/",
+  "clip": "Двенадцать лет · 33 с · моушн-ролик",
+  "episode": "https://homealliance.com",
+  "wa": "",
+  "email": "",
+  "ig": "sardorum",
+  "src": [
+    "https://www.instagram.com/sardorum/ (контакт; «Founder & CEO of @home_alliance / Russian account @sardorumr», 2 244)",
+    "https://www.instagram.com/sardorumr/ (русский аккаунт, 57 561)",
+    "https://homealliance.com/how-it-works («Our expert techs bring the parts…», «clear, upfront pricing. You pay after the job is done, with cash or credit card», «often in under an hour»)",
+    "https://homealliance.com/about (основатель, 1,000+ technicians, 30+ cities, same day service, $800 в 2003 году)",
+    "https://homealliance.com/services/appliance-repair («Warm fridge or freezer»)",
+    "https://homealliance.com («Book a Service», (877) 777-0796, логотип)",
+    "https://www.instagram.com/reel/DgQnPMazPJM/ (возражение «Я лучше куплю новый в магазине»)",
+    "Музыка: Kids — Michael Ramir C., Mixkit Stock Music Free License (https://assets.mixkit.co/music/786/786.mp3)"
+  ],
+  "check": "Нарисованный стиль, начат до смены жанра 22.12, принят как есть. Сцена, хозяйка и мастер придуманы. Микс ушами не слушал, только замеры: мастер −14.0 LUFS, TP −1.7, ig.mp4 −14.1 LUFS, TP −1.9. Whisper по финальному миксу не гонял, голос проверен по дублям; в реплике «Ладно. Только до семи.» слово «только» растянуто, оставил. Придумано: сцена, хозяйка и мастер (нарисованные, не клиентка и не сотрудник), возраст холодильника, гости, слова диалога. Страница магазина в телефоне и карточка «Цена» нарисованы, суммы на них нет. С сайта: деталь с собой и ремонт на месте, цена до работы, оплата после, карта или наличные, телефон, кнопка «Book a Service», логотип. Посмотрите 21.7–24 с: камера уходит через окно на вечернюю улицу и возвращается через облако. На 18.7, 20.3 и 29 с персонаж режется краем кадра, пока камера едет. Наезд в первые 1.7 с медленный: movecurve красный (пик 0.3 % на кадр при норме 4), это не гейт движка. Гейты движка на мастере 2 зелёные, слои кадра (frame.layers) гейт на этом движке не проверяет. Только отчёт: событий 81 в минуту при ориентире 120–150, монтаж попадает в сетку музыки на 25 %. Мастеров 2 из 3: в первом гейт frame принял гладкий бок холодильника за растянутый край, бок и тёмные полки заштрихованы. WhatsApp не нашёл: на сайте только телефоны. Русский аккаунт @sardorumr крупнее (57 561), писать можно и туда. Собрано на mini.",
+  "subject": "Home Alliance: старый холодильник чинят на месте, пока хозяйка ждёт гостей к семи",
+  "text": "Сардор, добрый день! Сделал короткий ролик про Home Alliance: хозяйка уже выбрала новый холодильник, а мастер чинит старый до прихода гостей. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: Passport, помощь по видеозвонку, 800 долларов в 2003 году. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-baholding_abdullaev",
   "date": "2026-12-22",
   "lang": "ru",
