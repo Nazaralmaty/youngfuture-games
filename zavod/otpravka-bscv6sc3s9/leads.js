@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-befit_navruzov",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Жахонгир Наврузов · BEFIT",
+  "sub": "сооснователь и CEO сети фитнес-клубов BEFIT (Ташкент), Instagram @navruzov.j, 175 тыс. подписчиков",
+  "avatar": "",
+  "poster": "img/ms-befit_navruzov.jpg",
+  "reel": "https://www.instagram.com/reel/DhRB0lCBCrX/",
+  "clip": "Две минуты, и домой · 50 с · моушн-ролик",
+  "episode": "https://befit.uz/",
+  "wa": "",
+  "email": "",
+  "ig": "navruzov.j",
+  "src": [
+    "https://www.instagram.com/navruzov.j/ (личный аккаунт, в био: CEO/Co-Founder @befit.uz)",
+    "https://www.weproject.media/articles/detail/zhakhongir-navruzov-o-sozdanii-seti-klubov-befit-i-stremlenii-razvivat-sport-v-uzbekistane/ (сооснователь и генеральный директор)",
+    "https://befit.uz/befit-eco/ (3 сквош-корта, телефон +998 99 205 00 33)",
+    "https://befit.uz/ (часы работы по будням 07:00–23:00)",
+    "https://en.wikipedia.org/wiki/Squash_(sport) (холодный мяч почти не прыгает, его греют ударами)"
+  ],
+  "check": "Отец, дочь, вечер и все реплики придуманы. Основателя никто не играет, его семейную историю из интервью я в ролик не брал. Корт нарисован по фото с их сайта, а логотип с номером на передней стене придуман: на фото стена пустая. Номер +998 99 205 00 33 взят со страницы BEFIT ECO, это линия клуба. WhatsApp не нашёлся, писать в личный Instagram navruzov.j. Звук никто не слушал ушами: проверь удары мяча на 12–17-й секунде.",
+  "subject": "BEFIT ECO: сквош-корт, где холодный мяч надо сначала разогреть",
+  "text": "Жахонгир, добрый день! Сделал короткий моушн-ролик про BEFIT ECO: отец зашёл за дочкой на корт на две минуты и остался до закрытия. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: Navruz Squash Open, HYROX в BEFIT BOX, клуб BEFIT SKY. Какую сделать следующей? Бесплатно.",
+  "market": "uz"
+},
+{
   "id": "zs-gs-kamilina-paris",
   "date": "2026-12-22",
   "lang": "ru",
