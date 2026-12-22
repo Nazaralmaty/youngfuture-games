@@ -200,7 +200,7 @@ a{color:inherit;text-decoration:none}
 </div>
 <div class="hud" id="hud" role="status" aria-live="polite"></div>
 
-<script>document.write('<script src="leads.js?' + Date.now() + '"><\/script>')</script><!-- без кэша: Pages держит leads.js 10 мин, новая строка не видна -->
+<script>document.write('<script src="leads.js?' + Date.now() + '"><\/script><script src="vtoroe.js?' + Date.now() + '"><\/script>')</script><!-- без кэша: Pages держит leads.js 10 мин, новая строка не видна -->
 <script>
 const ICON = {
   tg: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 3.6 2.9 10.8c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM9.4 13.4l8.9-5.6c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.2-1.5-4.7Z"/></svg>',
@@ -220,9 +220,9 @@ const chans = l => l.apply ? [l.tg ? 'tg' : 'wa', 'ig', 'hh'] : l.video ? ['wa',
 const VID = {};  // файл качается при открытии строки: iOS даёт поделиться только сразу после нажатия
 const loadVid = l => { if (l.video && !VID[l.id]) VID[l.id] = fetch(l.video).then(r => r.blob()).then(b => { VID[l.id] = new File([b], l.id + '.mp4', { type: 'video/mp4' }); }); };
 const SIGN = '\n\nЕлжан';
-const sign = l => l.lang === 'en' ? '\n\nElzhan' : SIGN;  // англоязычному лиду подпись латиницей
+const sign = l => l.talk ? '' : l.lang === 'en' ? '\n\nElzhan' : SIGN;  // англоязычному лиду подпись латиницей
 const STORE = 'zavod-otpravka-opened';
-const TABS = { vp: 'Набрали просмотры', pod: 'Казахстан подкасты', ru: 'Россия и СНГ', gs: 'Гости', mk: 'Маркетологи', uc: 'Учителя', ps: 'Студии', ml: 'Мультики', ms: 'Моушн', kf: 'Фильм про бренд', ff: 'Фильм из кадров', ns: 'Поверх субтитров', en: 'Зарубеж (EN)', kl: 'Клиники', md: 'Демо маркетологам', vm: 'Вакансии монтажёра', ny: 'Новый год' };  // префикс id → вкладка; без префикса — демо /zavod-sales
+const TABS = { vk: 'Вторые касания', vp: 'Набрали просмотры', pod: 'Казахстан подкасты', ru: 'Россия и СНГ', gs: 'Гости', mk: 'Маркетологи', uc: 'Учителя', ps: 'Студии', ml: 'Мультики', ms: 'Моушн', kf: 'Фильм про бренд', ff: 'Фильм из кадров', ns: 'Поверх субтитров', en: 'Зарубеж (EN)', kl: 'Клиники', md: 'Демо маркетологам', vm: 'Вакансии монтажёра', ny: 'Новый год' };  // префикс id → вкладка; без префикса — демо /zavod-sales
 const tabOf = l => { if (l.views) return 'vp'; const p = l.id.split('-')[0]; if (p === 'ms' && /фильм про бренд/.test(l.clip || '')) return 'kf'; return p !== l.id && TABS[p] ? p : l.market === 'cis' ? 'ru' : l.market === 'en' ? 'en' : 'pod'; };  // market en — англоязычные подкасты, тест 08.12  // /zavod-sales: market cis — русскоязычные подкасты России и СНГ, отдельно от казахстанских; ms-строка с «фильм про бренд» в clip (так велит motion-sales/WORKER.md) — вкладка «Фильм про бренд», id не меняется, отметки отправки целы
 
 const app = document.getElementById('app');
@@ -246,7 +246,7 @@ function build() {
   const first = ALL.filter(l => !isSecond(l));
   const waiting = () => first.flatMap(l => {
     const m = opened[ok(l)];
-    if (!m || m.state === 'dropped' || Date.now() - m.at < WAIT_DAYS * 864e5) return [];
+    if (l.talk || !m || m.state === 'dropped' || Date.now() - m.at < WAIT_DAYS * 864e5) return [];
     if (l.market === 'en' && m.ch === 'mail') return [];  // письмам на Запад второе шлёт routine.py
     return [{ ...l, touch: 2, wait: m, date: new Date(m.at).toLocaleDateString('sv-SE'), flag: '', check: '' }];
   });
@@ -292,7 +292,7 @@ const clock = ts => new Date(ts).toLocaleString('ru-RU', { day: 'numeric', month
 // Куда ведёт канал: href, копировать ли текст (когда приложение не принимает готовый текст), почему недоступен.
 function route(l, ch) {
   if (l.wait) return { off: 'текст не готов' };  // первый текст второй раз не уходит
-  if (!l.reel && !l.video) return { off: 'рилс не выложен' };
+  if (!l.reel && !l.video && !l.talk) return { off: 'рилс не выложен' };
   // Елжан 04.11.2026: видео клиенту только через Instagram, файлом в WhatsApp или ссылкой YouTube. Другая ссылка в тексте не уходит.
   if (ch !== 'vid' && l.reel && l.text.includes('{reel}') && !/^https:\/\/(www\.)?(instagram\.com|youtube\.com|youtu\.be)\//.test(l.reel)) return { off: 'ссылка на сторонний сайт' };
   if (ch === 'vid') return { href: l.video };
@@ -368,7 +368,7 @@ function renderList(current) {
           <span class="row-top"><b class="nm">${esc(l.name)}</b><time datetime="${esc(l.date)}">${day(l.date)}</time>${ICON.chev}</span>
           ${l.views ? `<span class="flag">${l.views.toLocaleString('ru-RU')} просмотров</span>` : ''}
           ${l.flag ? '<span class="flag">Стоит проверить</span>' : ''}
-          <span class="pv">${esc(l.wait ? waitText(l) : l.reel || l.video ? body(l) : l.text.replace('{reel}', '…'))}</span>
+          <span class="pv">${esc(l.wait ? waitText(l) : l.reel || l.video || l.talk ? body(l) : l.text.replace('{reel}', '…'))}</span>
         </span>
       </a>
       <div class="chips">${chans(l).map(ch => action(l, ch, 'chip')).join('')}<span class="receipt-mini">${esc(receiptText(l))}</span></div>
@@ -386,21 +386,21 @@ function renderThread(l) {
     </header>
     <div class="th-body">
       <p class="stamp"><b>${esc(day(l.date, true))}</b></p>
-      <p class="sys">${esc(l.clip)}${l.episode ? ` · <a href="${esc(l.episode)}" target="_blank" rel="noopener">выпуск на YouTube</a>` : ''}</p>
+      <p class="sys">${esc(l.talk ? 'Уже отвечал тебе, это личный текст' : l.clip)}${l.episode ? ` · <a href="${esc(l.episode)}" target="_blank" rel="noopener">выпуск на YouTube</a>` : ''}</p>
       ${l.flag ? `<p class="sys flagline"><span class="flag">Стоит проверить</span><br>${esc(l.flag)}</p>` : ''}
       ${l.check ? `<p class="sys check"><b>Проверить до отправки.</b> ${esc(l.check)}</p>` : ''}
-      <a class="card${l.reel || l.video ? '' : ' pending'}" ${l.reel || l.video ? `href="${esc(l.reel || l.video)}" target="_blank" rel="noopener"` : 'aria-disabled="true"'}>
+      ${l.talk && !l.reel ? '' : `<a class="card${l.reel || l.video ? '' : ' pending'}" ${l.reel || l.video ? `href="${esc(l.reel || l.video)}" target="_blank" rel="noopener"` : 'aria-disabled="true"'}>
         <img src="${esc(l.poster || '')}" alt="Кадр клипа">
         <span class="play">${ICON.play}</span>
         <span class="card-foot"><b>${l.video ? 'Видео для отправки файлом' : !l.reel ? 'Рилс ещё не выложен' : /instagram\.com/.test(l.reel) ? 'Рилс в портфолио' : 'Демо-страница'}</b><span>${esc(l.video ? 'нажми «Видео», потом WhatsApp' : l.reel ? new URL(l.reel).hostname : 'instagram.com')}</span></span>
-      </a>
+      </a>`}
       <div class="bubble">${l.wait ? `<i>${esc(waitText(l))}</i>` : text + esc(sign(l))}</div>
       <p class="receipt" id="receipt">${esc(receiptText(l) || 'Не отправлено')}</p>
       <button class="mark" type="button" ${opened[ok(l)] ? `data-undo-id="${esc(l.id)}">Вернуть в неотправленные` : `data-drop-id="${esc(l.id)}">Не отправлю`}</button>
     </div>
     <footer class="composer">
       <div class="tiles">${chans(l).map(ch => action(l, ch, 'tile')).join('')}</div>
-      <button class="copy" type="button" data-copy-id="${esc(l.id)}"${!l.wait && (l.reel || l.video) ? '' : ' disabled'}>Скопировать текст <kbd>C</kbd></button>
+      <button class="copy" type="button" data-copy-id="${esc(l.id)}"${!l.wait && (l.reel || l.video || l.talk) ? '' : ' disabled'}>Скопировать текст <kbd>C</kbd></button>
       ${l.src ? `<p class="src">${esc(l.src)}</p>` : ''}
     </footer>`;
   threadEl.scrollTop = 0;
@@ -512,7 +512,7 @@ document.addEventListener('keydown', e => {
 addEventListener('hashchange', e => { fromList = !new URL(e.oldURL).hash; show(); });
 wide.addEventListener('change', show);
 document.getElementById('title').textContent = TITLE;
-Object.assign(document.getElementById('other'), SECOND ? { href: './', textContent: '‹ Первые касания' } : { href: '?vtorye', textContent: 'Вторые касания ›' });
+Object.assign(document.getElementById('other'), SECOND ? { href: './', textContent: '‹ Первые касания' } : { href: '?vtorye', textContent: 'Кто не ответил ›' });
 show();
 // База — правда для всех устройств. Первый раз отметки этого браузера, которых там нет, уходят в базу.
 sb('?select=*').then(r => r.ok ? r.json() : Promise.reject(r.status)).then(rows => {
