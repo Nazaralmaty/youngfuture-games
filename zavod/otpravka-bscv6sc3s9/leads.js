@@ -7,6 +7,27 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-miroshnichenko",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Алексей Мирошниченко",
+  "sub": "основатель Masterpiece Group (Дубай), гость «Я БИЗНЕС»",
+  "avatar": "",
+  "poster": "img/zs-gs-miroshnichenko.jpg",
+  "reel": "https://www.instagram.com/reel/DhOwq1MsObx/",
+  "clip": "как таксист нашёл пассажиру номер в Бурдж-эль-Арабе на 25% дешевле · с 14:26 · 40 с",
+  "episode": "https://www.masterpiece.ae",
+  "wa": "971566576244",
+  "email": "",
+  "ig": "alekseydubai",
+  "src": "Выпуск https://www.youtube.com/watch?v=AsFVj7CNg0w («Илья Варлахов | Я БИЗНЕС», 25.11.2026, 50:06; описание: основатель Masterpiece Group, ссылка на Instagram). Instagram https://www.instagram.com/alekseydubai/ — Graph API business_discovery 22.12: «Alexey Miroshnichenko», 1 854 подписчика, последний пост 18.12, био «Основатель: @masterpiecegroupdubai & @masterpiece.properties». WhatsApp wa.me/971566576244 и Telegram https://t.me/masterpiecegroup — https://www.masterpiece.ae (22.12). Цвет — логотип https://masterpiece.ae/wp-content/uploads/2024/10/logo-header.svg.",
+  "check": "Рез не слушан (П1 mp3 в партия_2026-12-16_zavod/П1/). Филлеры НЕ ПРОВЕРЕНО: 3 неясных участка (9.07, 14.28, 16.57), Scribe закрыт. Красные гейты после трёх мастеров: master (эти 3 участка), onetext (подписи карандашом вместе с субтитрами 34 с, форма besbay 029). Его оговорка «плати четыре, останавливайся три» вырезана. Вопрос «дешевле, гипотетически, возьмёте через меня?» склеен из двух его фраз. «Здрасте» — по whisper, в субтитрах YouTube «Здравствуйте». Ревьюер просил начать с «ты» и закончить раньше или на фразе про возможности Дубая — чистой паузы для шва нет, речь оставлена, конец на «всё классно». WhatsApp и Telegram — линии компании, личный канал — Instagram; email не найден. Фото Wikimedia: Бурдж-эль-Араб — HabibullahQureshi, CC BY-SA 4.0, кадрировано, люди на пляже убраны ретушью; такси CC0.",
+  "subject": "Клип с вами из выпуска «Я БИЗНЕС»",
+  "text": "Алексей, здравствуйте. Посмотрел ваш выпуск у Ильи Варлахова и собрал из него клип: пассажир не верит, что таксист найдёт номер в «Парусе» дешевле, а вы звоните в отель. С 14:26, 40 секунд, слова только ваши.\n\nКлип: {reel}\n\nПрислать ещё один? Бесплатно.",
+  "market": "cis",
+  "tg": "https://t.me/masterpiecegroup"
+},
+{
   "id": "zs-gs-lebedev",
   "date": "2026-12-22",
   "lang": "ru",
