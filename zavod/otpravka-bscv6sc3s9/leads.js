@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-cherop-cherubet",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Mary Cherop",
+  "sub": "Founder & CEO, Cherubet Foods (Nairobi) · guest of Financially Incorrect",
+  "avatar": "",
+  "poster": "img/zs-gs-cherop-cherubet.jpg",
+  "reel": "https://www.instagram.com/reel/DhTmmCiJkqP/",
+  "clip": "She walks into Nakumatt's head office with a cooler box, thinks she has been brought to security, and leaves with two outlets · from 28:45 · 69 s",
+  "episode": "https://cherubetfoods.com",
+  "wa": "",
+  "email": "info@cherubetfoods.com",
+  "ig": "cherubetfoods",
+  "src": "Episode https://www.youtube.com/watch?v=lB99xkizuC0, 06.12.2026, 1:32:26. Email and phone: https://cherubetfoods.com/contact, read 24.12.2026. Instagram https://www.instagram.com/cherubetfoods/. Pack photo: https://www.instagram.com/p/DL9nBs3IOUa/.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта и Instagram общие, компании Cherubet Foods: личных адресов Mary Cherop не нашли. Последний свой пост бренда 10.05.2026. На странице контактов есть телефон +254 711 902 699, WhatsApp на нём не проверен. Порядок слов как в выпуске, но пропущены куски: к директору её отвела сотрудница Teresia (в клипе «she» читается как девушка на ресепшене) и разговор о документах и НДС между «I've never done business in my life» и «pick two outlets». Фото пачки Githeri взято из поста бренда, это сегодняшняя упаковка, а не 2007 года. Послушать швы на 17,2 и 27,9 с: тишины там 0,07–0,13 с. На 43–46 с крышка сумки обрезана левым краем кадра.",
+  "subject": "A clip from your Financially Incorrect episode",
+  "text": "Hi Mary, I watched your episode of Financially Incorrect and cut a clip from it: you walk into Nakumatt with a cooler box, think they took you to security, and get your first two outlets. It starts around 28:45 and runs 69 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-osullivan-gifts",
   "date": "2026-12-24",
   "lang": "en",
