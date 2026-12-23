@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-jay-sodfather",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Jay, the Sodfather",
+  "sub": "The Sodfather Sod Supply (Calgary, Canada), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-jay-sodfather.jpg",
+  "reel": "https://www.instagram.com/reel/DhS2Zkgu9Kw/",
+  "clip": "his first sod job at 15 and a single mom at the kitchen window · from 1:11 · 47 s",
+  "episode": "http://www.sodfatheryyc.com",
+  "wa": "+14039694913",
+  "email": "contact@sodfatheryyc.com",
+  "ig": "sodfatheryyc",
+  "src": "Episode https://www.youtube.com/watch?v=WJw5GjqHyVw (Next Up Podcast Ep. 3, 07.12.2026, 63:11). Instagram https://www.instagram.com/sodfatheryyc/ (named in the episode description). Phone 403-969-4913: truck door in https://www.instagram.com/p/Df0FqeUn10Q/ . Email: picker's row, not reopened. Crew footage: @sodfatheryyc",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта взята только из строки отбора: сайт закрыт проверкой Cloudflare, на странице её не видели, поэтому надёжнее Instagram. Телефон 403-969-4913 прочитан с двери его машины, WhatsApp на нём не проверен, поле пустое. Подкаст уже каждый день выкладывает вертикальные нарезки этого выпуска с простыми субтитрами, Джей их репостит; нашей истории в подписях нет, сами ролики не слушали. Фамилия в выпуске не названа. Слова «Does that seem» расшифровки читают по-разному. Кадры бригады взяты из его Instagram. Красные проверки: master (5 швов «внутри слова» по карте whisper, на исходнике там тишина; 8 неясных мест), onetext (подписи рисунка рядом с субтитром, 10 с), frame (край кадра 25.8–26.2), blocks (кадр в хуке 1.08 с), p1check (тон последней фразы +1.7 полутона, смена кадрирования на 92.87 исходника).",
+  "subject": "A clip from your episode «He Built an Empire with Only Sod»",
+  "text": "Hi Jay, I watched «He Built an Empire with Only Sod» and cut a clip from it: your first sod job at 15, and the single mom who could finally watch her kids play from the kitchen window. From 1:11, 47 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode, about the home builder you walked away from? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-howland-renovationsnow",
   "date": "2026-12-23",
   "lang": "en",
