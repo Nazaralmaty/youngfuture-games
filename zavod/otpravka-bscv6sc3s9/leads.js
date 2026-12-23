@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-wayneli-trainingday",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Wayne Li",
+  "sub": "Founder of Training Day (three gyms, Melbourne), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-wayneli-trainingday.jpg",
+  "reel": "https://www.instagram.com/reel/DhTciOzscrE/",
+  "clip": "Lockdown left his gyms with zero revenue and a million of expenses, he sold his house; later one quarter beat three years · from 13:26 · 60 s",
+  "episode": "https://waynezli.carrd.co/",
+  "wa": "",
+  "email": "info@trainingdayhc.com.au",
+  "ig": "waynezli",
+  "src": "Episode https://www.youtube.com/watch?v=VBlLuWE8T5E (Glen Taylor, 10.12.2026, 35:49). Instagram @waynezli: linked on his own page https://waynezli.carrd.co/ . Email: https://trainingdaygym.com.au/ . Photos of the first gym and of him: https://www.instagram.com/p/Db2jD6aGvcD/ . Gym floor: https://trainingdaygym.com.au/ . His lift: https://www.instagram.com/reel/DcQVKQUTaYc/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, не личная; личный контакт — Instagram. Распознавания разошлись, поставлено: «$750» (первое чтение whisper: 700), «a bigger scale club» (YouTube: the biggest), «Oh, you had subsidies» (whisper: Or), «two sites» (все слышат sides, по смыслу залы), «Keep in mind» (YouTube: Keeping); whisper слышит «Well,» на 0.13 с, в звуке его нет. Реплики ведущего «yeah / hm / right» и три вдоха заглушены тоном комнаты. Видео со штангой — его первые соревнования в 29 лет, не время после локдауна. «Two gyms», «Lockdown», «After reopening», «Founder, Training Day» — наши подписи; жена, держащая штангу, и коробка с растением — наш рисунок. Розовые губы — цветокор самого выпуска, мы не трогали. Гейты 31/34, красные: master (5 неясных участков речи, никто не слушал), onetext (подписи рисунка вместе с субтитром, форма 029), frame (в крупном плане штанга уходит за край, растянутых пикселей нет). Отдельно красный subcontrast (тёмный субтитр на бумаге).",
+  "subject": "A clip from your episode with Glen Taylor",
+  "text": "Hi Wayne, I watched your episode with Glen Taylor and cut a clip from it: you sold your house to pay the gyms' bills in lockdown, then made more in one quarter than in the past three years. From 13:26, 60 seconds, your words only.\n\nClip: {reel}\n\nWant one more, about the overdue text that brought back 100 grand? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-ashley-luxetribes",
   "date": "2026-12-23",
   "lang": "en",
