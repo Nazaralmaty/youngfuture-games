@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-chin-movietowne",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Derek Chin",
+  "sub": "Founder of MovieTowne · guest of The Corie Sheppard Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-chin-movietowne.jpg",
+  "reel": "https://www.instagram.com/reel/DhTgbnTtzo1/",
+  "clip": "Derek's three months in a cancer ward during COVID, and the lady with cancer he flew home · from 35:12 · 31 s",
+  "episode": "https://movietowne.com",
+  "wa": "",
+  "email": "",
+  "ig": "movietownetrinidad",
+  "src": "Episode https://www.youtube.com/watch?v=ruHREBKVPos, 23.11.2026, 1:13:11; role: the episode description. Instagram https://www.instagram.com/movietownetrinidad/ (linked on https://www.movietowne.com/). Read 23.12.2026.",
+  "check": "Инстаграм компании, личный и почта не найдены. В его комплексе есть казино (его слова, 42:50) и рестораны; в клипе этого нет, решать Елжану. Налоговый спор на TT$93M в прессе 2024 года. Клип про его рак и депрессию, тема личная; имя пациентки не названо. Фраза «they didn't have no plane to bring her» взята с 35:08 и стоит после «the lady was in the Bahamas», остальное по порядку. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. «She had cancer too» на рисунке — его слова о ней с 35:05.",
+  "subject": "A clip from your Corie Sheppard Podcast episode",
+  "text": "Hi Derek, I watched your episode of The Corie Sheppard Podcast and cut a clip from it: your three months in a cancer ward during COVID, and the lady you flew home from the Bahamas. From 35:12, 31 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-bansal-venusetfleur",
   "date": "2026-12-23",
   "lang": "en",
