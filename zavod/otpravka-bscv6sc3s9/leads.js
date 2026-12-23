@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-gonzalez-oasistires",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Jerry Gonzalez",
+  "sub": "Owner of Oasis Tires & Wheels (El Paso area, seven locations), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-gonzalez-oasistires.jpg",
+  "reel": "https://www.instagram.com/reel/DhS6RyIuV6l/",
+  "clip": "at 15 he could not name the price of a wheel, a customer cussed out his dad, so he learned the business · from 10:10 · 57 s",
+  "episode": "https://oasistires.com",
+  "wa": "",
+  "email": "contact@oasistires.com",
+  "ig": "uncle_jerryg",
+  "src": "Episode https://www.youtube.com/watch?v=mVNkAnz-OgY (Homelynq Podcast, 24.11.2026, 25:38). Email and phone: footer of https://oasistires.com . Personal site https://unclejerryg.com links to it. Photos of wheels and shops: https://oasistires.com . Instagram https://www.instagram.com/uncle_jerryg/ : picker's row, not reopened",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, не личная. Телефон с сайта (915) 300-0861, это не WhatsApp, поле пустое. Instagram @uncle_jerryg взят из строки отбора и заново не открыт. Фамилия: в названии выпуска Gonzales, на его сайте Gonzalez, мы пишем Gonzalez. Мат клиента из истории вырезан. Первая фраза повторена в середине клипа, фраза про семь точек взята с 6:13. Фото дисков и магазинов взяты с oasistires.com. Красные гейты: master (4 шва под вопросом 12.12, 24.78, 31.48, 44.52; «филлер» 44.14 внутри слова sizes; 5 неясных мест), tailmouth (неподвижная финальная карточка), onetext (подписи рисунка вместе с субтитром), blocks (подчёркивание на «cussed»).",
+  "subject": "A clip from your Homelynq Podcast episode",
+  "text": "Hi Jerry, I watched your Homelynq Podcast episode and cut a clip from it: you're 15, alone in your dad's shop, and a customer asks the price of a wheel you can't name. From 10:10, 57 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode, about the gas station? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-magomedov-homeplaza",
   "date": "2026-12-23",
   "lang": "ru",
