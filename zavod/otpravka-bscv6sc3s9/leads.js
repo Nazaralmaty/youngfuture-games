@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-barris-guardian",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Ben Barris",
+  "sub": "Owner of Guardian Recovery Services and Vanguard Power Jetting and Plumbing (Michigan), guest of The Dillon England Show",
+  "avatar": "",
+  "poster": "img/zs-gs-barris-guardian.jpg",
+  "reel": "https://www.instagram.com/reel/DhSdLgmgHvg/",
+  "clip": "a widow would not leave her burned house, insured for $160,000 when the rebuild cost about $200,000; his vendors helped, the house was rebuilt and he made no money on it · from 15:32 · 58 s",
+  "episode": "https://guardianrecoveryservices.com",
+  "wa": "",
+  "email": "guardian@guardianrecoveryservices.com",
+  "ig": "vanguardplumbing.powerjetting",
+  "src": "Episode https://www.youtube.com/watch?v=FDbZr7yQ36o («From Sleeping In His Car To A Michigan Business Mogul | Ben Barris», Dillon England, 2026-12-08, 53:15; name, both companies and the Instagram links are in the description). Email guardian@guardianrecoveryservices.com: https://guardianrecoveryservices.com/ (the company's address). Instagram https://www.instagram.com/vanguardplumbing.powerjetting (his plumbing company, linked in the episode description, last post 22.12); https://www.instagram.com/guardianrecoveryservices .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Послушать 5.65 с: вход сразу после вырезанного «uh», своей тишины там нет. Кусок про переговоры («I probably could negotiate … attachment to it») переставлен вперёд, до подрядчиков; первая фраза взята тизером с 16:13. Email общий, компании, личного не нашёл; Instagram тоже компании. Шоу 14.12 выложило свой Short с этой же историей: https://www.youtube.com/shorts/EuPHM130Fws , в нём нет, почему она не уезжала. Гейты красные: tailmouth 61.18 с (меряет лица на обложке в финальной карточке); onetext (подписи карандашом вместе с субтитром, форма 029); subcontrast один кадр 45.75 с; cut.py: 7 швов по карте слов (2.86, 9.10, 24.38, 31.20, 43.54, 47.14, 52.84) и 4 края, по энергии тишина перед каждым швом ≥ 0.11 с.",
+  "subject": "A clip from your episode of The Dillon England Show",
+  "text": "Hi Ben, I watched your episode of The Dillon England Show and cut a clip from it: the widow in the burned house who refused to leave, and why you rebuilt it for no profit. From 15:32, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-kadikova-kosmeta",
   "date": "2026-12-23",
   "lang": "ru",
