@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-reichenbach-nara",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Stephanie Reichenbach",
+  "sub": "Founder and CEO of Nara Hospitality Group (Dubai) · guest of Armaan Savjani",
+  "avatar": "",
+  "poster": "img/zs-gs-reichenbach-nara.jpg",
+  "reel": "https://www.instagram.com/reel/DhTK6z2Me29/",
+  "clip": "No more money, everybody says «don't open», and she hires more people and reopens her boat restaurant · from 48:10 · 53 s",
+  "episode": "https://www.nara.ae",
+  "wa": "971503361851",
+  "email": "marketing@nara.ae",
+  "ig": "sonara_camp",
+  "src": "Episode https://www.youtube.com/watch?v=0TwqhJtX0cw, 28.11.2026, 56:11. Name and role: https://www.nara.ae/. WhatsApp and email: https://www.nara.ae/contact-us/ (read 23.12.2026). Personal Instagram: https://www.instagram.com/stephanietoaldo/, named in the episode description. Photos and the boat film: https://www.nara.ae/our-story/, https://www.instagram.com/ladynaradubai/, https://www.instagram.com/sonara_camp/.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. WhatsApp и почта компании (линия частных мероприятий; маркетинг и пресса), личный только Instagram. Порядок в клипе не как в выпуске: открывает фраза с 49:22, дальше 48:10, 49:29, 49:53, 50:01; слова не менялись. Причина закрытия (война) в клип не вошла и в письме не названа. На последнем слове «risk» голос идёт вверх (+4,6 полутона), фраза может звучать незаконченной. В постах их ресторанов встречаются напитки, в клипе таких кадров нет.",
+  "subject": "A clip from your episode with Armaan Savjani",
+  "text": "Hi Stephanie, I watched your episode with Armaan Savjani and cut a clip from it: you had no more money, everybody told you not to open, and you hired more people and reopened Lady Nara. It's from around 48:10 and runs 53 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-zuccarini-gusto54",
   "date": "2026-12-23",
   "lang": "en",
