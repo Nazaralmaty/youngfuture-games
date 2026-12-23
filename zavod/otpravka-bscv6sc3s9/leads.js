@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-howland-renovationsnow",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Jason Howland",
+  "sub": "Co-founder of RenovationsNOW · guest of the Untrapped Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-howland-renovationsnow.jpg",
+  "reel": "https://www.instagram.com/reel/DhS0d_3BZeJ/",
+  "clip": "Jason was two years behind on rent, took two unpaid weeks of training and made $1,149 on his first lead · from 10:27 · 63 s",
+  "episode": "https://renovationsnow.com",
+  "wa": "+15866652504",
+  "email": "office@renovationsnow.com",
+  "ig": "actioncloser",
+  "src": "Episode https://www.youtube.com/watch?v=w5SPoN8glQM, 21.12.2026, 1:55:15; role: the episode description and https://renovationsnow.com/about-us. Email: the footer of https://renovationsnow.com. Instagram https://www.instagram.com/actioncloser/. Read 23.12.2026.",
+  "check": "Почта компании общая, не личная. Телефон 586-665-2504 с actioncloser.com, WhatsApp на номере не проверен. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Сумма $1,149, два года долга за аренду и последние $16 — с его слов.",
+  "subject": "A clip from your Untrapped Podcast episode",
+  "text": "Hi Jason, I watched your Untrapped Podcast episode and cut a clip from it: how you took two unpaid weeks of training and made $1,149 on your first lead. From 10:27, 63 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-starbuck-excavation",
   "date": "2026-12-23",
   "lang": "en",
