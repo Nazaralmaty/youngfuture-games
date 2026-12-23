@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-starbuck-excavation",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "James Starbuck",
+  "sub": "Owner of Starbuck Excavation / Starbuck Group (Melbourne, earthmoving), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-starbuck-excavation.jpg",
+  "reel": "https://www.instagram.com/reel/DhSylSXuA8L/",
+  "clip": "A free hole for a stranger who builds 200 houses a year, and who signed the cheque · from 39:41 · 58 s",
+  "episode": "https://linktr.ee/starbuckexcavation",
+  "wa": "",
+  "email": "admin@starbuckgroup.com.au",
+  "ig": "starbuckexcavation",
+  "src": "Episode https://www.youtube.com/watch?v=crj5UMolctk (Podcasting with Sherien, 25.11.2026, 55:37). Email, the company's general line: https://starbuckgroup.com.au/contact-us/ . His Instagram, linked in the episode description: https://www.instagram.com/starbuckexcavation/ . Excavator photo, 23.08.2014: https://www.instagram.com/p/DcN6tDpTvcm/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. cut.py: 4 предупреждения о швах (17.36, 36.18, 42.06, 50.26), по замеру громкости там 0.21–0.37 с тишины; на шве 26.59 между 0.10 и 0.06 с тишины крошечный щелчок. p1check красный на «120 120» (5.33): он говорит «120. And I hadn't done 120 grand», это две фразы. Распознавания разошлись в четырёх местах, поставлено: «120 grand's worth» (YouTube: «grand»), «I got done», «these guys», «I could see». Email общий, компании. Фото экскаватора из его Instagram, датировано 23.08.2014, не день истории; кто в кабине, не указано. «$120,000»: он говорит «I think it was 120», доллары австралийские. «less than that», «0 jobs», «The bill $0» — наши подписи по его словам. У него свой подкаст «Jimmy Talks Construction» с клипами примерно раз в неделю, монтажёр может уже быть. Гейты: красные master.py (4 шва и 4 неясных места: 4.82, 39.00, 39.97, 41.56), tailmouth (повтор кадров спрятан под финальной карточкой), onetext, frame, subcontrast (подписи рисунка и тёмный субтитр на бумаге, форма besbay 029), p1check. Ревью: FIX, три правки внесены, второго ревью не было.",
+  "subject": "A clip from your episode on Podcasting with Sherien",
+  "text": "Hi James, I watched your episode on Podcasting with Sherien and cut a clip from it: you dig a hole for a stranger for free, and he turns out to build 200 houses a year. From 39:41, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more, about payroll on Wednesday and no money on Monday? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-basters-ceh",
   "date": "2026-12-23",
   "lang": "ru",
