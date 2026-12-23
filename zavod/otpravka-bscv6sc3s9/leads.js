@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lewis-curlmix",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Kim Lewis",
+  "sub": "Co-founder and CEO of CurlMix (Chicago) · guest of Rich Lessons with Sevetri and Sheena",
+  "avatar": "",
+  "poster": "img/zs-gs-lewis-curlmix.jpg",
+  "reel": "https://www.instagram.com/reel/DhTQjtuh_LE/",
+  "clip": "Her investors told her to pull the campaign and she was advised to close; she went to her own customers instead · from 56:06 · 51 s",
+  "episode": "https://curlmix.com",
+  "wa": "",
+  "email": "kim@curlmix.com",
+  "ig": "kimlewisceo",
+  "src": "Episode https://www.youtube.com/watch?v=7HaBrJY-aVo, 15.12.2026, 57:14. Email and Instagram: bio of https://www.instagram.com/kimlewisceo/ (Graph API, read 23.12.2026: «BUILD with us kim@curlmix.com»). Photo of the customer investors: https://curlmix.com.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Послушать 20.1 и 23.7 с: там одинаковый носовой гул, похоже на «мм» ведущей. Порядок кусков не как в выпуске: 56:06 → 11:32–12:50 → 18:13–19:02 → 34:04 → 55:18, слова не менялись. Спорные слова в субтитрах: «take it down» (может быть «shut it down»), «Nah. Too late», «cut staff like by 20», «We had 40 people». Название кампании «Protect CurlMix» на рисунке взято из её био, в этом куске она его не произносит. На рисунке «100,000 in sales» без знака доллара: валюту она не называет. Компания ещё в середине разворота («It’s still hard and I’m not done», 55:26), поэтому не писать, что она спасена.",
+  "subject": "A clip from your Rich Lessons episode",
+  "text": "Hi Kim, I watched your episode of Rich Lessons and cut a clip from it: your investors wanted the campaign down, and you went to your customers anyway. From 56:06, 51 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-mashburn-factory",
   "date": "2026-12-23",
   "lang": "en",
