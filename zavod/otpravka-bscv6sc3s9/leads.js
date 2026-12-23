@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-fisher-jewelry",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Jennifer Fisher",
+  "sub": "Founder, Jennifer Fisher Jewelry (New York) · guest of Kale in My Teeth",
+  "avatar": "",
+  "poster": "img/zs-gs-fisher-jewelry.jpg",
+  "reel": "https://www.instagram.com/reel/DhTY10vu9fy/",
+  "clip": "She wants a heavy gold chain with her son's name, knocks on doors on 47th Street until someone makes it, and orders end up all over the bed · from 03:34 · 52 s",
+  "episode": "https://www.instagram.com/jenniferfisherjewelry/",
+  "wa": "",
+  "email": "k@maedyn.com",
+  "ig": "jenniferfisher",
+  "src": "Episode https://www.youtube.com/watch?v=gkWcl_k4zo4, 15.12.2026, 43:39. Instagram https://www.instagram.com/jenniferfisher/ is linked in the episode description. Email: bio of @jenniferfisher, read 23.12.2026. Family photo: her own post on @jenniferfisher. Pendant film: https://www.instagram.com/jenniferfisherjewelry/.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта k@maedyn.com принадлежит её медиа-бренду Maedyn; для партнёрств в том же профиле указан JF@envisionarymgmt.com. Читает ли она эти адреса сама, не проверено, WhatsApp не найден. Одна фраза переставлена в начало: «And I was told I would never have a child» (3:44), дальше порядок выпуска; слова не менялись. Фраза про суррогатное материнство вырезана. На «at the time» слышно «Right» ведущей. Семейное фото и съёмка подвески взяты из её постов. В клипе есть её рассказ о химиотерапии.",
+  "subject": "A clip from your Kale in My Teeth episode",
+  "text": "Hi Jennifer, I watched your episode of Kale in My Teeth and cut a clip from it: you knock on doors on 47th Street to get a necklace with Shane's name made, and later the orders cover your bed. It starts around 03:34 and runs 52 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-hield-naturalglow",
   "date": "2026-12-23",
   "lang": "en",
