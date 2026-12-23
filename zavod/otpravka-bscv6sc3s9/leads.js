@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-talbot-roofing",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Austin Talbot",
+  "sub": "CEO of Talbot Companies · guest of The Gold Coast Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-talbot-roofing.jpg",
+  "reel": "https://www.instagram.com/reel/DhS8MJ9AEa0/",
+  "clip": "Austin's first 18 months running the family company: the stealing secretary, 3 a.m. at the office, and coming back to his wife · from 45:55 · 49 s",
+  "episode": "https://www.talbotcompanies.com",
+  "wa": "",
+  "email": "info@talbotcompanies.com",
+  "ig": "talbotcompanies",
+  "src": "Episode https://www.youtube.com/watch?v=U6eauEBJJsk, 24.11.2026, 1:29:13; role: the episode description. Email: https://www.talbotcompanies.com/contact-us. Instagram https://www.instagram.com/talbotcompanies/ (linked on https://www.talbotcompanies.com). Read 23.12.2026.",
+  "check": "Почта общая, не личная. Инстаграм компании, личный не найден. WhatsApp на 561-658-1113 не проверен. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Кусок про старую работу взят с 53-й минуты, речь о тех же 18 месяцах. $200K на рисунке — его «a couple hundred grand».",
+  "subject": "A clip from your Gold Coast Podcast episode",
+  "text": "Hi Austin, I watched your Gold Coast Podcast episode and cut a clip from it: your first 18 months at Talbot, from the stolen cash to coming back home to your wife. From 45:55, 49 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-gonzalez-oasistires",
   "date": "2026-12-23",
   "lang": "en",
