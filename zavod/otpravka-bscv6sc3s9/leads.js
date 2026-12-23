@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bht_rzayev",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Рамиль Рзаев · Baku Holiday Travel",
+  "sub": "Основатель и CEO Baku Holiday Travel, туры из Баку, бронирование на bht.az; в личном Instagram 5 824 подписчика",
+  "avatar": "",
+  "poster": "img/ms-bht_rzayev.jpg",
+  "reel": "https://www.instagram.com/reel/DhTulmATjt7/",
+  "clip": "Само запрыгнуло · 42 с · моушн-ролик",
+  "episode": "https://www.bht.az",
+  "wa": "994992020204",
+  "email": "",
+  "ig": "ramilrzayev",
+  "src": [
+    "https://www.instagram.com/ramilrzayev/ (личный аккаунт, в био: Founder and CEO of Baku Holiday Travel)",
+    "https://www.bht.az/ru/ (WhatsApp 994992020204 — линия компании, не личный)",
+    "https://www.instagram.com/p/DgiTDwFAD0h/ (BHT Travel Wrapped 2026: мамино варенье, паспорт, шаги до моря, куда дальше, Таиланд)",
+    "https://www.instagram.com/p/DhN364QFa7n/ (багаж 23 кг)",
+    "https://report.az/en/amp/business/ramil-rzayev-our-goal-is-to-position-baku-holiday-travel-among-the-top-50-companies-globally-within-the-next-five-years (пакет за несколько минут: отель, перелёт, экскурсии)",
+    "https://info.bht.az/ru/o-nas (перелёты, отели, трансферы)",
+    "музыка: Play Keep Smiling, Ahjay Stelino, Mixkit Stock Music Free License"
+  ],
+  "check": "Сведение звука на слух никто не проверял: послушать остановку музыки на 16,9 с и её возврат на 35,9 с.\nПридуманы мама, сын, все их реплики, прыгающая банка, сорок шагов до моря, чай на пляже, манговое варенье и номера на брелоках. Настоящие, из их поста «Wrapped 2026»: мамино варенье как главный сувенир года, вопрос «где паспорт», вопрос о шагах до моря, «куда летим в следующий раз», Таиланд на первом месте. Двадцать три килограмма багажа взяты из их же тура.\nWhatsApp в заявке: линия компании с сайта, не личный номер Рамиля. Личный у него Instagram.\nСайт в ролике назван bht.az, логотип взят маленьким с их сайта.\nСлабые места: с 32-й по 35-ю секунду в кадре только закрытый чемодан; город за окном днём похож на приморский, но это не Баку.",
+  "subject": "Baku Holiday Travel: мамино варенье летит в Таиланд",
+  "text": "Рамиль, добрый день! Сделал короткий ролик про Baku Holiday Travel: мамино варенье само запрыгивает в чемодан и летит в Таиланд. Идея из вашего поста с итогами года, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: где паспорт, сколько шагов до моря, куда лететь без визы. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-akademiyamebeli_baibachenova",
   "date": "2026-12-22",
   "lang": "ru",
