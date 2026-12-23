@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-wogan-verve",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Niall Wogan",
+  "sub": "VERVE Fitness (Gold Coast, Australia), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-wogan-verve.jpg",
+  "reel": "https://www.instagram.com/reel/DhTFYtwBRuc/",
+  "clip": "his daughter's question about the website he built from a garage · from 25:32 · 45 s",
+  "episode": "https://www.instagram.com/verve_fitness/",
+  "wa": "",
+  "email": "team@vervefitness.com.au",
+  "ig": "niallwogan",
+  "src": "Episode https://www.youtube.com/watch?v=7prKSFrhu4Q (The Founders Fire, 02.12.2026, 55:59). Email: https://www.vervefitness.com.au/pages/contact-us . Instagram https://www.instagram.com/niallwogan/ . Warehouse footage https://www.instagram.com/reel/DdA-TqgvKlJ/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, не личная; личный Instagram надёжнее. WhatsApp не нашли. Он сам почти каждый день выкладывает нарезки этого выпуска (0–18 лайков, простые субтитры): 14.12 уже был вопрос дочери про сайт, 08.12 строка про $100 млн. Истории про гараж и ответа про лестницу в его подписях нет. Порядок фраз изменён: ответ «my thinking was» стоит после второго визита дочери, а $100 млн взяты из начала выпуска (2:31). Гараж был до Голд-Коста, $100 млн это продажи за всё время. Красные гейты: master (6 швов «внутри слова» по карте whisper, по замеру все в тишине; 4 неясных места 3.84, 7.68, 26.37, 43.49), source (исходник чуть мягкий по фокусу), frame (рисунок у края кадра при движении камеры, 4 места), p1check (повтор «Daddy, Daddy» — его слова). Склейки послушать.",
+  "subject": "A clip from your Founders Fire episode",
+  "text": "Hi Niall, I watched your Founders Fire episode and cut a clip from it: your daughter asking why VERVE looks like a big international company when you've got some dumbbells in the garage. From 25:32, 45 seconds, your words only.\n\nClip: {reel}\n\nWant one more, about the year it felt like a party? Free.",
+  "market": "en"
+},
+{
   "id": "ms-travaudoma_tegay",
   "date": "2026-12-22",
   "lang": "ru",
