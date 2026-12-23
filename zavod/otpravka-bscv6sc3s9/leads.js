@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-alfer-kbrown",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Melissa Alfer",
+  "sub": "Founder and CEO of K+Brown (K-beauty for melanin-rich skin), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-alfer-kbrown.jpg",
+  "reel": "https://www.instagram.com/reel/DhT0t98xCpt/",
+  "clip": "her daughter said she wasn't pretty because she was brown, and the brand that followed · from 8:24 · 55 s",
+  "episode": "https://k-brown.com",
+  "wa": "",
+  "email": "info@k-brown.com",
+  "ig": "kbrowngirly",
+  "src": "Episode https://www.youtube.com/watch?v=DgQ788QWV0Y (Naked Beauty Podcast, 07.12.2026, 45:21). Email, the company's general line: https://www.k-brown.com/legals/shipping-policy . Her own Instagram @kbrowngirly: linked in the episode description. Photos of the serum, the lab, the skin and Seoul: https://www.k-brown.com",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Клип собран из кусков 8:24–24:49 не по порядку. cut.py предупреждает о швах по поздней карте слов; замер тишины на стыках 0.12–0.38 с. p1check montage красный: смена камеры самого выпуска через 0.28 и 0.19 с после двух стыков, оба закрыты рисунком. «um» перед «When she said that to me» вырезано. «the only black kid»: whisper один раз потерял «black», в YouTube оно есть. «we look to» (запинка) слышит только YouTube, в субтитрах нет. На стыке «I thought maybe | I taught her things» пропущено «I internalized things and then». «I was always» обрывается под вопросом ведущей «In the entire school?». «Normandy, France» взято с 9:10, в клипе не звучит. Девочка нарисована, настоящего ребёнка в кадре нет. Фото (сыворотка, модель, лаборатория, Сеул) с k-brown.com. Email общий, компании; Instagram её личный. У бренда уже есть кто-то на контенте (1–3 поста в день). Шоу выложило рилс про 45 лабораторий 09.12, а историю дочери бренд давал каруселью 08.12. Раунд $865 000 не проверен, в тексты не вошёл. RED: master (10 швов по поздней карте слов, замер тишины 0.12–0.38 с; неясно 3.64, 14.76, 34.26, 39.46), onetext (10 отрезков, 31.6 с, подписи рисунка вместе с субтитром, форма 029). Ревью FIX внесено.",
+  "subject": "A clip from your Naked Beauty Podcast episode",
+  "text": "Hi Melissa, I watched your Naked Beauty Podcast episode and cut a clip from it: your daughter said she wasn't pretty because she was brown, and what you did about it. From 8:24, 55 seconds, only your words and Brooke's.\n\nClip: {reel}\n\nWant one more, about giving birth and feeling beautiful? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-mcdonald-lynott",
   "date": "2026-12-24",
   "lang": "en",
