@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-douglas-erroldouglas",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Errol Douglas MBE",
+  "sub": "guest of The Blowout Podcast · hairdresser, owner of Errol Douglas London",
+  "avatar": "",
+  "poster": "img/zs-gs-douglas-erroldouglas.jpg",
+  "reel": "https://www.instagram.com/reel/DhSZmN4RE6r/",
+  "clip": "Salons told him he was too tall and would last five minutes, then the Queen gave him more time than anybody else · from 34:11 and 23:43 · 44 s",
+  "episode": "https://www.erroldouglas.com",
+  "wa": "",
+  "email": "connect@erroldouglas.com",
+  "ig": "erroldouglashair",
+  "src": "Episode https://www.youtube.com/watch?v=U9kDbhANKLM (22.11.2026). Email and phone 020 7235 0110: https://www.erroldouglas.com, opened 23.12.2026. MBE 2008: he says it at 25:01 and 26:20, also https://en.wikipedia.org/wiki/Errol_Douglas. Instagram: https://www.instagram.com/erroldouglashair.",
+  "check": "Почта и телефон — линии салона, WhatsApp не найден. Клип собран из двух мест выпуска в порядке его жизни: отказы салонов (34:11–34:53), потом письмо, дворец и Королева (23:43–26:39); в выпуске это не один подряд идущий рассказ. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Гейт обрезки предупреждает о двух стыках, 3.36 и 17.06 с: по громкости слова там целы (на 3.36 вырезано лишнее «for») — послушай. Повторы «I, I» и «any, anybody» в звуке остались, в субтитрах по одному. Письмо идёт гостю, а не ведущим.",
+  "subject": "A clip from your Blowout Podcast episode",
+  "text": "Hi Errol, I watched your episode of The Blowout Podcast and cut a clip from it: the salons that said you were too tall, and the Queen who gave you more time than anybody else. Two parts, from 34:11 and 23:43, 44 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.\n\nElzhan",
+  "market": "en"
+},
+{
   "id": "ms-darmed_yeshmatova",
   "date": "2026-12-22",
   "lang": "ru",
