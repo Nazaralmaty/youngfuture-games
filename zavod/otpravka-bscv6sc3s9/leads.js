@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-davidson-sleek",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Jennifer Davidson",
+  "sub": "Founder and CEO of Sleek Events (London, events agency), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-davidson-sleek.jpg",
+  "reel": "https://www.instagram.com/reel/DhTShAfBZf4/",
+  "clip": "She parts ways with a £1,000,000 client who was rude to her team, and starts the year 47% down · from 17:09 · 68 s",
+  "episode": "https://www.sleekevents.co.uk",
+  "wa": "",
+  "email": "speaktosleek@sleekevents.com",
+  "ig": "sleekevents_",
+  "src": "Episode https://www.youtube.com/watch?v=9WRIyQd3WNQ (Business Leader, 01.12.2026, 46:39). Email, the company's general address, and Instagram: footer of https://www.sleekevents.co.uk . Team photo: https://www.instagram.com/p/DdZwdmgxMW9/ (17.09.2026)",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. cut.py: 1 предупреждение о шве (31.2, «through | another»), по замеру громкости там 0.2 с тишины. Два места прочитаны не так, как у YouTube: «two-year contract» (у YouTube «a tier contract») и «47% down» (у YouTube только «down»; whisper трижды услышал оба). Адрес общий, компании, личного не нашёл. Страница бренда 04.12 сама выложила нарезку этого выпуска: монтажёр может уже быть. Из ответа выпущены «extremely disrespectful», «huge», «for any agency to do, let alone an independent one», «And after that». Подписи на рисунке наши, по её словам: «Great job», «New energy», «Pitch again», «The client», «January», «December»; после минус 47% линия вверх без чисел, итог года она не называет. Фото команды из их Instagram, 17.09.2026, не день истории. Гейты: красные master (шов 31.2, 11 неясных мест, на слух не проверены), tailmouth (повтор кадров под финальной карточкой), onetext (подписи рисунка вместе с субтитром), shotlen (один план 0,93 с), subcontrast (тёмный субтитр на бумаге).",
+  "subject": "A clip from your episode with Business Leader",
+  "text": "Hi Jennifer, I watched your episode with Business Leader and cut a clip from it: you walk away from a one million pound client because of how they spoke to your team. From 17:09, 68 seconds, only words from the episode.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-lewis-curlmix",
   "date": "2026-12-23",
   "lang": "en",
