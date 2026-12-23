@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-white-drwills",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Liam White",
+  "sub": "Co-founder and CEO of Dr Will's · guest of The Unemployables",
+  "avatar": "",
+  "poster": "img/zs-gs-white-drwills.jpg",
+  "reel": "https://www.instagram.com/reel/DhTM2bOS2GA/",
+  "clip": "A miso tahini dressing Liam's team loved exploded over a customer's snooker table, and he paid to repair the room · from 45:29 · 49 s",
+  "episode": "https://dr-wills.com",
+  "wa": "",
+  "email": "info@dr-wills.com",
+  "ig": "doctor_wills",
+  "src": "Episode https://www.youtube.com/watch?v=FOEDxH-0XWk, 17.12.2026, 53:21; role: the episode description. Instagram https://www.instagram.com/liamckw/ (bio «Co-Founder @doctor_wills»). Email: the brand's own caption https://www.instagram.com/reel/DeuMo5GMAwr/ (20.10.2026). Read 23.12.2026.",
+  "check": "Почта общая, компании, для покупателей: взята из подписи к рилсу @doctor_wills от 20.10. Инстаграм личный, проверен. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Порядок двух фраз переставлен: фото и женщина на фоне стоят до конца письма.",
+  "subject": "A clip from your Unemployables episode",
+  "text": "Hi Liam, I watched your episode of The Unemployables and cut a clip from it: how your miso tahini dressing exploded over a customer's snooker table. From 45:29, 49 seconds of your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-reichenbach-nara",
   "date": "2026-12-23",
   "lang": "en",
