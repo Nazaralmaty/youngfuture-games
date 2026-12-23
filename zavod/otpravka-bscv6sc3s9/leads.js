@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-landeros-nexxelectric",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Emilio Landeros",
+  "sub": "founder of Nexx Electric (Orange County, California), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-landeros-nexxelectric.jpg",
+  "reel": "https://www.instagram.com/reel/DhSRJ8mTFaw/",
+  "clip": "his dad was worried about the new company, now he asks for another van · from 43:15 · 37 s",
+  "episode": "https://nexxelectricalservice.com",
+  "wa": "",
+  "email": "Hq@nexxelectricalservice.com",
+  "ig": "emiliooo_o",
+  "src": "Episode https://www.youtube.com/watch?v=vpYeVDb4o2g (The Carlos Reyes Show, 15.12.2026, 48:33). Email and phone: https://nexxelectricalservice.com . Instagram https://www.instagram.com/emiliooo_o/ and https://www.instagram.com/nexxelectric/ : episode description. Van and team photos: https://nexxelectricalservice.com",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт; на слух проверить 11.5, 25.0, 29.5 с. Email общий, компании, не личный. Телефон с сайта +1 562 371 1176, WhatsApp не проверен, поле пустое. «lineman» оба распознавания услышали как «alignment», поставлено по смыслу; «start the business» — whisper «don't start», YouTube без «don't». Есть ли сам Эмилио на фото команды — не проверено, подпись «The Nexx team». В кадре 5.6–7.6 с за ведущим жёлтый крест студии. Красные гейты: master (11.56 с — невнятно «what are you going to»; его собственные повторы «a, you know» 17.6 / 19.2 и «they don't know» 18.6 / 20.0), onetext (подписи рисунка рядом с субтитром, форма 029), frame (31.0 с — настоящая стена у края фото команды).",
+  "subject": "A clip from your episode on The Carlos Reyes Show",
+  "text": "Hi Emilio, I watched your episode on The Carlos Reyes Show and cut a clip from it: your dad was worried when you left a great career to start your own company, and now he wants another van. From 43:15, 37 seconds.\n\nClip: {reel}\n\nWant one more from this episode, about your mom? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-bowden-bridgenw",
   "date": "2026-12-23",
   "lang": "en",
