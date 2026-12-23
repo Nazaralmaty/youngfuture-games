@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-darmed_yeshmatova",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Айгуль Ешматова · Тата",
+  "sub": "основательница инклюзивной пекарни «Тата» и сети клиник Darmed (Астана), Instagram @dr_yeshmatova, 65 тыс. подписчиков",
+  "avatar": "",
+  "poster": "img/ms-darmed_yeshmatova.jpg",
+  "reel": "https://www.instagram.com/reel/DhSX8UVvcXW/",
+  "clip": "Гудит · 52 с · моушн-ролик",
+  "episode": "https://insta.darmedkz.com",
+  "wa": "77776745353",
+  "email": "",
+  "ig": "dr_yeshmatova",
+  "src": [
+    "https://www.instagram.com/dr_yeshmatova/ (личный аккаунт, в био @darmed.kz и @tata.bake.kz)",
+    "https://www.instagram.com/reel/DhH8QYrIO64/ (номер пекарни +7 777 674 53 53)",
+    "https://digitalbusiness.kz/2026-06-22/kazahstanka-vlozhila-100-mln-tenge-v-otkritie-inklyuzivnoy-pekarni-v-astane-rasskazivaem-zachem-ona-eto-sdelala/ (холодильник убрали из-за шума, 200 кв. м, картинки-подсказки, зарплата)",
+    "https://bes.media/news/pekarnya-dlya-lyudey-s-autizmom-otkrilas-v-astane-kak-strah-za-sina-stal-biznesom/ (сенсорная комната, зарплата как у всех)",
+    "https://digitalbusiness.kz/2026-11-18/inklyuziya-bez-zhalosti-i-donatov-mat-sina-s-autizmom-vlozhila-100-mln-v-pekarnyu-i-uzhe-otkrila-vtoruyu-tochku/ (вторая точка)"
+  ],
+  "check": "Оба грузчика, жена, вечер и все реплики придуманы, и холодильник никто грузчику домой не отдавал. Из её интервью: холодильник, который пришлось убрать из-за шума, картинки-подсказки, равная зарплата и тихая комната. Работников пекарни в кадре нет, только фартуки, коробки и карточки. WhatsApp +7 777 674 53 53 принадлежит пекарне, это не личный номер Айгуль. Микс никто не слушал ушами: проверь гул в начале и тишину после вилки, 14–16-я секунда.",
+  "subject": "Холодильник, который вынесли из пекарни «Тата», потому что он гудел",
+  "text": "Айгуль, добрый день! Сделал короткий моушн-ролик про пекарню «Тата»: два грузчика выносят холодильник, который мешал ребятам своим гулом. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: тесто с вечера, новогодний сет, островок в Mega Silk Way. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-planb_bisengaliev",
   "date": "2026-12-22",
   "lang": "ru",
