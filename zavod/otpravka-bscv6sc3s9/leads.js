@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-hamlin-betterblend",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Isaac Hamlin",
+  "sub": "Founder & CEO of Better Blend (smoothies and bowls, 20 locations, Florence, Kentucky), guest of The Necessary Entrepreneur",
+  "avatar": "",
+  "poster": "img/zs-gs-hamlin-betterblend.jpg",
+  "reel": "https://www.instagram.com/reel/DhSSzpNsmtz/",
+  "clip": "private equity offered millions, he asked himself at 90 and turned them down: he would give up every dollar for one more Sunday night at his parents' house · from 6:59 · 42 s",
+  "episode": "https://www.betterblend-smoothies-bowls.com",
+  "wa": "",
+  "email": "info@betterblendnutrition.com",
+  "ig": "isaac.hamlin",
+  "src": "Episode https://www.youtube.com/watch?v=fgy75AllEPM («The Necessary Entrepreneur», 2026-12-21, 77:23; name, role, 20 locations and the Instagram link are in the description). Email info@betterblendnutrition.com: https://www.betterblend-smoothies-bowls.com/about-shakes-bowls-near-me . Instagram https://www.instagram.com/isaac.hamlin/ (his own, linked in the episode description, 8,119 followers on 23.12). Photos in the clip are from his Instagram: https://www.instagram.com/p/DYvYioPGkjg/ (family), https://www.instagram.com/p/DA89E6MJVJt/ (Hebron), https://www.instagram.com/p/CuGH7uSA7wc/ (Mason).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email общий, компании, личного не нашёл; Instagram его личный, последний пост 22.09. Ведущий 22.12 выложил рилс из этого выпуска, не проверено, тот ли это кусок: https://www.instagram.com/reel/DhQ4nU_Be2P/ . Вырезано посередине: «And I thought about it for about a day», «And again, I always talk to future self», «And we are able to do that». Гейты красные: onetext (подписи карандашом вместе с субтитром, форма 029); zoomsmooth 8.53 с (наезд 11 % за 0.23 с); master.py: шов 22.54 с по карте слов и 7 протяжных гласных без доказательства (6.29, 8.60, 14.23, 15.04, 15.73, 22.10, 34.58), послушать.",
+  "subject": "A clip from your episode of The Necessary Entrepreneur",
+  "text": "Hi Isaac, I watched your episode of The Necessary Entrepreneur and cut a clip from it: private equity offers you millions, you ask 90-year-old Isaac, and you turn them down. From 6:59, 42 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-landeros-nexxelectric",
   "date": "2026-12-23",
   "lang": "en",
