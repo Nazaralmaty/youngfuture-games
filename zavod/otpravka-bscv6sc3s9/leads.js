@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-ashley-luxetribes",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Chidi Ashley",
+  "sub": "Founder of Luxe Tribes (hosted group trips) and Nuraya Collection (hotels in Marrakesh and Zanzibar), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-ashley-luxetribes.jpg",
+  "reel": "https://www.instagram.com/reel/DhTakvqtvEm/",
+  "clip": "The money is in the bank, then COVID: over $400,000 of refunds, and Tulum keeps the company alive · from 14:56 · 59 s",
+  "episode": "https://chidiashley.myflodesk.com/cas",
+  "wa": "",
+  "email": "sayhi@nurayacollection.com",
+  "ig": "chidiashley",
+  "src": "Episode https://www.youtube.com/watch?v=qNyFcEXrYHk (The Gulf Standard Time Podcast, 08.12.2026, 60:58). Email: https://www.nurayacollection.com/ . Instagram: https://www.instagram.com/chidiashley/ . Group photo: https://www.instagram.com/reel/DgpTh4vRsnR/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта: общая линия её гостиничной компании Nuraya Collection, не личный адрес. Ведущий уже выложил 17-секундный шортс про возвраты (qFpotyHi5JQ), у нас вся история целиком; не писать, что нарезок нет. Фото группы в кимоно из Instagram Luxe Tribes (07.12.2026), не из поездок того года. Она называет отменёнными только март и апрель; у мая и июня на рисунке знак вопроса, это наше. Вывеска «Closed?» тоже наша, по словам «wrap this one up». Из речи убраны повторы и куски между фразами (поездка в Индию, советы, короткий перелёт в Тулум). Кадр и звук сведены по времени 845 с, губы сошлись в двух окнах из трёх. Гейты: красные master.py (8 неясных участков голоса: 3.74, 12.16, 15.80, 27.86, 33.23, 33.51, 37.16, 54.74, доказательства нет, послушать), tailmouth (повтор кадров под финальной карточкой, на экране не виден), onetext (подписи рисунка вместе с субтитром), subcontrast (ищет белые буквы на бумаге). Остальные зелёные.",
+  "subject": "A clip from your Gulf Standard Time episode",
+  "text": "Hi Chidi, I watched your Gulf Standard Time episode and cut a clip from it: you tell your dad the money's in the bank, then COVID takes $400,000 back and Tulum saves the year. From 14:56, 59 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-fisher-jewelry",
   "date": "2026-12-23",
   "lang": "en",
