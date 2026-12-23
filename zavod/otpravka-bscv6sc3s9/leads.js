@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-zuccarini-gusto54",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Janet Zuccarini",
+  "sub": "Founder and CEO of Gusto 54 · guest of In Good Company with Jay McCauley",
+  "avatar": "",
+  "poster": "img/zs-gs-zuccarini-gusto54.jpg",
+  "reel": "https://www.instagram.com/reel/DhTJCc9hMRr/",
+  "clip": "Janet buys the corner of Yorkville and Bellair over market value while her friends call her crazy · from 16:01 to 18:08 · 64 s",
+  "episode": "https://www.instagram.com/gusto54restaurantgroup/",
+  "wa": "",
+  "email": "info@gusto54.com",
+  "ig": "janetzuccarini",
+  "src": "Episode https://www.youtube.com/watch?v=_k3HDQ7MxpU, 03.12.2026, 47:26; role: the episode description. Email info@gusto54.com (also press@gusto54.com): https://gusto54.com. Instagram https://www.instagram.com/janetzuccarini/ (bio: CEO & Founder @gusto54restaurantgroup). Photo of the house: https://www.instagram.com/p/Db8jJb1jvN4/. Read 23.12.2026.",
+  "check": "Почта общая, не личная. WhatsApp не найден. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Начало взято из более позднего места (17:50), дальше рассказ идёт с 16:01. Картинка сдвинута на 3 кадра под губы. «could afford»: субтитры YouTube читают «can», whisper «could». Лицо снято мягко (гейт source красный). Знаки $ на рисунке условные, сумм Джанет не называет.",
+  "subject": "A clip from your In Good Company episode",
+  "text": "Hi Janet, I watched your episode of In Good Company with Jay McCauley and cut a clip from it: how you bought the corner of Yorkville and Bellair while your friends called you crazy. From 16:01 to 18:08, 64 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-push30_gasimov",
   "date": "2026-12-22",
   "lang": "ru",
