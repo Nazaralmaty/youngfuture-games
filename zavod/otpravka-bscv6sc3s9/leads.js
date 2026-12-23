@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-bowden-bridgenw",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Daniel Bowden",
+  "sub": "guest of The Build Up Podcast (Federation of Master Builders) · director, Bridge Construction North West",
+  "avatar": "",
+  "poster": "img/zs-gs-bowden-bridgenw.jpg",
+  "reel": "https://www.instagram.com/reel/DhSPG0lBPq7/",
+  "clip": "He pays everyone, tells nobody, then says «I need some help, Dad» · from 3:26 · 42 s",
+  "episode": "http://www.bridgeconstructionnw.co.uk",
+  "wa": "447841409601",
+  "email": "info@bridgeconstructionnw.co.uk",
+  "ig": "bridgeconstructionnw",
+  "src": "Episode https://www.youtube.com/watch?v=u99qhBxMcUA (03.12.2026; RSS https://feeds.captivate.fm/the-build-up-podcast/ names him and his role). Email and phone: https://bridgeconstructionnw.co.uk/contact, 23.12.2026. Company: https://bridgeconstructionnw.co.uk/about.",
+  "check": "Почта и телефон — линии компании, WhatsApp на этом номере не проверен. Instagram @bridgeconstructionnw — страница компании, личного не нашёл. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Гейт обрезки предупреждает о стыке на 16.96 с (по карте слов стык внутри «business», по громкости там 0.28 с тишины) — послушай. Слова под вопросом: «I'm stuck», «with my dad» (YouTube слышит «me dad»), «It just stuck». Выпуск вышел у отраслевой федерации FMB, письмо идёт гостю, а не ей. Красные гейты: стык 16.96 с, «фокус» первых 2 с (на глаз резко), губы в хвосте (там неподвижная обложка), подписи рядом с субтитром.",
+  "subject": "A clip from your Build Up Podcast episode",
+  "text": "Hi Daniel, I watched your episode of The Build Up Podcast and cut a clip from it: the Christmas with no money, everyone else paid first, and the moment you asked your dad for help. From 3:26, 42 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.\n\nElzhan",
+  "market": "en"
+},
+{
   "id": "zs-gs-dhondt-pmspavers",
   "date": "2026-12-23",
   "lang": "en",
