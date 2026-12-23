@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-dhondt-pmspavers",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Steve DHondt",
+  "sub": "Founder of PMS Brick Pavers and Hardscape Direct · guest of the Untrapped Podcast with Keith Kalfas",
+  "avatar": "",
+  "poster": "img/zs-gs-dhondt-pmspavers.jpg",
+  "reel": "https://www.instagram.com/reel/DhSNXv3BkO8/",
+  "clip": "The factory owner in Alliance, Ohio, who was going bankrupt, and the day Steve bought all of his inventory · from 44:39 · 62 s",
+  "episode": "https://weretheguys.com",
+  "wa": "",
+  "email": "info@hardscapedirect.com",
+  "ig": "pms_weretheguys",
+  "src": "Episode https://www.youtube.com/watch?v=tvwuD-99poM, 03.12.2026, 80:07. Email: https://hardscapedirect.com/contact; owner: https://hardscapedirect.com/about; founder and CEO: https://weretheguys.com/about-us. Instagram pms_weretheguys is linked from https://weretheguys.com, he names it in the episode at 34:00 and 78:00. Read 23.12.2026.",
+  "check": "Почта и Instagram — компании, не личные. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Сумма $32,000, банкротство и сделка с Home Depot — с его слов, по источникам не проверено.",
+  "subject": "A clip from your episode with Keith Kalfas",
+  "text": "Hi Steve, I watched your episode with Keith Kalfas and cut a clip from it: the day you bought all of the inventory from the guy in Alliance, Ohio. From 44:39, 62 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-williams-mdwhomes",
   "date": "2026-12-23",
   "lang": "en",
