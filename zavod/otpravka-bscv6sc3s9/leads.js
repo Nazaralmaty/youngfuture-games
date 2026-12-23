@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-arredondo-pozitivf",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Dr. Francisco “Paco” Arredondo",
+  "sub": "Founder of Pozitivf Fertility (Texas) · guest of Fearlessly Fertile with Rosanne Austin",
+  "avatar": "",
+  "poster": "img/zs-gs-arredondo-pozitivf.jpg",
+  "reel": "https://www.instagram.com/reel/DhSEbAeTlml/",
+  "clip": "Why IVF costs $25,000 on average and how the cinder block that lost two thirds of its weight explains his $6,900 · from 11:54 · 59 s",
+  "episode": "https://pozitivf.com",
+  "wa": "",
+  "email": "",
+  "ig": "pozitivfertility",
+  "src": "Episode https://www.youtube.com/watch?v=MEIOd4MqC8Y, 03.12.2026, 44:15. Instagram pozitivfertility is linked from https://pozitivf.com/contact-us/ (read 23.12.2026); he is tied to the clinic by https://pozitivf.com/dr-francisco-arredondo.",
+  "check": "Контакт — Instagram клиники @pozitivfertility, а не его личный; почты и WhatsApp на сайте не нашли. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Порядок речи изменён: клип открывается с 11:54, дальше 05:53, 12:58–14:36 и 06:05, слова не менялись. 1860-е, 90 фунтов, 16 лет и средняя цена $25,000 — с его слов, по источникам не проверено.",
+  "subject": "A clip from your episode of Fearlessly Fertile",
+  "text": "Hi Dr. Arredondo, I watched your episode of Fearlessly Fertile and cut a clip from it: how the story of the cinder block explains your $6,900 IVF. From 11:54, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-avtomoda_zhumakhan",
   "date": "2026-12-22",
   "lang": "ru",
