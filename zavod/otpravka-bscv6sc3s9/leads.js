@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-bansal-venusetfleur",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Seema Bansal Chadha",
+  "sub": "Co-founder of Venus et Fleur · guest of Against All Odds with Yris Palmer",
+  "avatar": "",
+  "poster": "img/zs-gs-bansal-venusetfleur.jpg",
+  "reel": "https://www.instagram.com/reel/DhTefwlBWPy/",
+  "clip": "The Valentine's flowers that came wrong in 2015, the first samples in three weeks, and selling out a year later · from 6:47 · 58 s",
+  "episode": "https://www.venusetfleur.com",
+  "wa": "",
+  "email": "corporate@venusetfleur.com",
+  "ig": "seemabansalchadha",
+  "src": "Episode https://www.youtube.com/watch?v=3sK9LwGGHck, 15.12.2026, 30:58; role: the episode description. Email: https://www.venusetfleur.com/pages/contact-us («Business Inquiries»). Instagram https://www.instagram.com/seemabansalchadha/ (bio: co-founder @venusetfleur). Read 23.12.2026.",
+  "check": "Почта общая, не личная. WhatsApp не найден. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Конец клипа взят с 12–14-й минуты. Два фото коробок — из их Instagram. «21 DAYS», «0 LEFT», «FLORISTS» на рисунке — наши подписи к её «three weeks», «sold out», «research».",
+  "subject": "A clip from your Against All Odds episode",
+  "text": "Hi Seema, I watched your Against All Odds episode and cut a clip from it: the Valentine's flowers that came wrong, and how you two sold out a year later. From 6:47, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-wayneli-trainingday",
   "date": "2026-12-24",
   "lang": "en",
