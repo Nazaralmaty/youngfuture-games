@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-devita-mejeticks",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Rob DeVita",
+  "sub": "Founder & CEO of Mejeticks (IT advisory, Dallas), guest of Connecting the Journey",
+  "avatar": "",
+  "poster": "img/zs-gs-devita-mejeticks.jpg",
+  "reel": "https://www.instagram.com/reel/DhSk3ULy49z/",
+  "clip": "a customer of 25 years asked for help with phones, he thought phones were stupid, a friend talked him into it: 1,000 seats became 30,000 and a year later the deal closed · from 20:52 · 50 s",
+  "episode": "https://www.mejeticks.com",
+  "wa": "",
+  "email": "info@mejeticks.com",
+  "ig": "mejeticks",
+  "src": "Episode https://www.youtube.com/watch?v=pY7EZUP0vPs («Connecting the Journey», 2026-12-21, 47:42; name, role, 25 years and 30,000 seats are in the description). Role also https://theorg.com/org/mejeticks/org-chart/robert-devita . Instagram https://www.instagram.com/mejeticks/ (the company page, 361 followers, last post 22.12).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email info@mejeticks.com взят из подборки, сам не перечитан: сайт mejeticks.com отвечает 403. Instagram компании, личный Роба не нашёл. «The largest deal ever done in our industry by a trusted advisor» — его собственные слова, не проверено. Цитата клиента про подписанную сделку вырезана: должность в ней не разобрать. Гейты красные: onetext (подписи карандашом вместе с субтитром, форма 029); master.py: швы 6.94 и 8.36 с по карте слов и 4 участка без доказательства (30.58, 38.60, 39.05, 48.40), послушать; subcontrast: 1 кадр на бумаге, 30.75 с; tailmouth: 3 почти одинаковых кадра на финальной карточке, 54.36–54.63 с, лица там нет.",
+  "subject": "A clip from your episode of Connecting the Journey",
+  "text": "Hi Rob, I watched your episode of Connecting the Journey and cut a clip from it: a customer of 25 years asks for help with phones, you call phones stupid, and it turns into 30,000 seats. From 20:52, 50 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-zaran-fitkitchen",
   "date": "2026-12-23",
   "lang": "en",
