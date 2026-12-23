@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-baird-bared",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Anna Baird",
+  "sub": "Founder & CEO of Bared Footwear (Melbourne, seven stores), guest of Fascinated with Jacqui Felgate",
+  "avatar": "",
+  "poster": "img/zs-gs-baird-bared.jpg",
+  "reel": "https://www.instagram.com/reel/DhSmyfEBslQ/",
+  "clip": "they sold the house and lived on card debt, the manager resigned when the baby was four days old, today she is the COO · from 5:10 · 38 s",
+  "episode": "https://baredfootwear.com",
+  "wa": "",
+  "email": "info@baredfootwear.com",
+  "ig": "baredfootwear",
+  "src": "Episode https://www.youtube.com/watch?v=nR3quIp8Cv0 («Fascinated with Jacqui Felgate», 2026-12-01, 28:07; name and role). Email info@baredfootwear.com (company line): https://baredfootwear.com/website-security . Instagram https://www.instagram.com/baredfootwear/ (company page, linked on baredfootwear.com). Photos in the clip: store https://baredfootwear.com/us/our-service , team https://baredfootwear.com/us/careers-at-bared .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email и Instagram компании, личных не нашёл. Клип собран из двух мест: 5:10–7:40 и 18:03–18:09. Вырезано, что менеджер уходила на четыре года и потом вернулась. Послушать конец: «COO» (whisper слышит «cello», субтитры YouTube пишут «CFO», но CFO там муж Эндрю) и «five-day-old» в последней фразе. По поиску COO Bared — Alexandra McNab, но LinkedIn называет и Justin Frenzel; в клипе её имени нет. Гейты красные: master.py (шов 12.12 с по карте слов и 7 гласных без доказательства: 2.41, 6.54, 12.44, 14.18, 15.05, 19.63, 23.34, послушать); overlap 10.4–10.7 с (фигура уходит под бумагу за субтитром, на кадрах чисто); scrim (край той же бумаги); frame.smear (линии навеса у края кадра); onetext (подписи карандашом вместе с субтитром, форма 029).",
+  "subject": "A clip from your episode with Jacqui Felgate",
+  "text": "Hi Anna, I watched your episode with Jacqui Felgate and cut a clip from it: your manager resigned when your baby was days old, and now she's your COO. From 5:10, 38 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-devita-mejeticks",
   "date": "2026-12-23",
   "lang": "en",
