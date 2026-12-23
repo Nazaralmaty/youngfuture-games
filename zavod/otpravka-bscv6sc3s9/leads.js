@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-madison-jewelry",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Alexandra Madison",
+  "sub": "Founder of Shop Alexandra Madison (New York) · guest of It's Always Something with Davis Roe",
+  "avatar": "",
+  "poster": "img/zs-gs-madison-jewelry.jpg",
+  "reel": "https://www.instagram.com/reel/DhS-1uYu9n6/",
+  "clip": "A hundred orders in five minutes and no post to explain them; she writes to a customer and learns who wore her necklace · from 13:05 · 58 s",
+  "episode": "https://shopalexandramadison.com",
+  "wa": "",
+  "email": "shopalexandramadison@gmail.com",
+  "ig": "shopalexandramadison",
+  "src": "Episode https://www.youtube.com/watch?v=Jb2nIIm0YVo, 04.12.2026, 34:17. Email: https://shopalexandramadison.com/policies/privacy-policy and https://shopalexandramadison.com/policies/refund-policy (read 23.12.2026). Instagram: https://www.instagram.com/shopalexandramadison/, she names it herself at 33:35. Product photos: https://shopalexandramadison.com.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта магазина, а не личная; Instagram бренда, личный не найден. Куски идут по порядку выпуска: 13:05–14:52, 15:24, 15:59, слова не менялись. В клипе звучит вопрос ведущей на 39.5 с («Did you send it to her, or did she buy it?»), поэтому в письме нет «только ваши слова». Послушать: «What?» на 38.9 с (YouTube относит его к ведущей, но губы двигаются у Алекс) и тихое «Wow» ведущей на 38.3 с, его нет в субтитрах. Имя «Hannah Lizzy» взято только из субтитров YouTube. «Like 2 million» про просмотры она говорит примерно. На последнем слове «orders» голос идёт вверх (+5,3 полутона): фраза может звучать незаконченной.",
+  "subject": "A clip from your episode with Davis Roe",
+  "text": "Hi Alex, I watched your episode of It's Always Something and cut a clip from it: a hundred orders in five minutes, and you had to ask a customer where they came from. It starts at 13:05 and runs 58 seconds.\n\nClip: {reel}\n\nWant a couple more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-talbot-roofing",
   "date": "2026-12-23",
   "lang": "en",
