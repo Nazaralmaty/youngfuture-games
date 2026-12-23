@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mcdonald-lynott",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Lauren McDonald",
+  "sub": "Founder and director of LYNOTT Jewellery (Dublin), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-mcdonald-lynott.jpg",
+  "reel": "https://www.instagram.com/reel/DhTy44lyLU1/",
+  "clip": "One missed Shopify email took the online shop and the domain down, about three months of revenue were lost, now the shop is back on Shopify · from 23:59 · 38 s",
+  "episode": "https://lynott-jewellery.com",
+  "wa": "",
+  "email": "info@lynottjewellery.com",
+  "ig": "lynottjewellery",
+  "src": "Episode https://www.youtube.com/watch?v=iyefwnBHNdk (Fahey Media, 16.12.2026, 35:20). Founder, email and Instagram: the episode description. Instagram @lynottjewellery: brand account, 66 912 followers on 24.12. Counter footage: https://www.instagram.com/reel/DgvPyjOgI7U/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Первая фраза про три месяца выручки взята с 24:55 и поставлена в начало, остальное идёт с 23:59 по порядку. Почта общая, компании, взята из описания выпуска; Instagram тоже аккаунт бренда, личный не найден. YouTube пишет «Brine Thomas», в субтитре Brown Thomas. Подписи «One unread email», «Shop offline», «Locked out», «Jobs on a thread», «Starting over», «Open again» и конверт наши. Прилавки сняты в декабре 2026, не в год этой истории. На обложке выпуска опечатка авторов LYNNOTT. Сайт отвечает 403, адрес в нарисованной строке браузера взят из описания. Красные гейты: master (2 неясных места 10.12 и 30.68), tailmouth (неподвижная конечная карточка), onetext и subcontrast (форма листа). endface зелёный на грани.",
+  "subject": "A clip from your Innovate Fingal Podcast episode",
+  "text": "Hi Lauren, I watched your Innovate Fingal Podcast episode and cut a clip from it: the missed Shopify email that took your website offline, and how you got it back. From 23:59, 38 seconds, your words only.\n\nClip: {reel}\n\nWant one more, about answering customers as the warehouse team from your bedroom? Free.",
+  "market": "en"
+},
+{
   "id": "ms-teaday_kutberdiev",
   "date": "2026-12-22",
   "lang": "ru",
