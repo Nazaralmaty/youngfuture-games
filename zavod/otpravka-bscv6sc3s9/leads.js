@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lockwood-clothing",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Jacob Lockwood",
+  "sub": "Founder of Lockwood Clothing (UK) · guest of Screw It Just DO It with Alex Chisnall",
+  "avatar": "",
+  "poster": "img/zs-gs-lockwood-clothing.jpg",
+  "reel": "https://www.instagram.com/reel/DhSqlZ6PjA1/",
+  "clip": "He needs £30,000 by Thursday or his house deposit goes, and he rings a man he met two months earlier · from 7:12 · 51 s",
+  "episode": "https://linktr.ee/Lockwood.clothing",
+  "wa": "",
+  "email": "jacob@lockwoodsmocks.com",
+  "ig": "jacobalockwood",
+  "src": "Episode https://www.youtube.com/watch?v=sDSs9m_wkIY, 24.11.2026, 58:57. Instagram https://www.instagram.com/jacobalockwood (read 23.12.2026: bio «Founder @lockwood.clothing»), brand https://www.instagram.com/lockwood.clothing. Email: https://lockwoodsmocks.com/pages/contact (read 23.12.2026).",
+  "check": "Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Порядок речи изменён: последний кусок («record month after record month since he came in») стоит в выпуске на 8:22, раньше разговора с James; слова не менялись. Гейт p1check красный: перестановку он считает тизером. Гейт zoomsmooth красный на 45.23 с: на мастере №2 те же кадры он пропустил, посмотреть глазами, нет ли там рывка. Послушать швы на 31.51 и 50.42 с. Спорные слова в субтитрах: «and I’m going to lose», «of my life», «He’d not long come in and said», «if you’re getting». Почту прочитали на странице контактов один раз, страница не сохранена, повторный заход магазин не пустил. James Martin: фамилию называет ведущий, партнёр он по подписи самого Jacob. В выпуске Jacob говорит, что £30 тысяч закрыли два события, поэтому не писать ему, что деньги дал James. Сырой клип этой же истории из другого подкаста («Working On It») он выложил сам 09.11. Про кредит, наркотики, тюрьму и историю с грузовиком в переписке не упоминать.",
+  "subject": "A clip from your episode of Screw It Just DO It",
+  "text": "Hi Jacob, I watched your episode of Screw It Just DO It and cut a clip from it: the week you had to find 30 grand by Thursday or lose the house deposit. From 7:12, 51 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-dervishi-fortepespa",
   "date": "2026-12-23",
   "lang": "en",
