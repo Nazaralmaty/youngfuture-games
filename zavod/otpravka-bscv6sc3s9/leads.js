@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-shah-colabs",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Omar Shah",
+  "sub": "Co-founder and CEO of COLABS · guest of Inside Saudi",
+  "avatar": "",
+  "poster": "img/zs-gs-shah-colabs.jpg",
+  "reel": "https://www.instagram.com/reel/DhToZu3PAxY/",
+  "clip": "A clinic told Omar his biological age was 42 when he was 27, and he left investment banking and moved to Pakistan · from 36:55 · 52 s",
+  "episode": "http://www.colabs.work",
+  "wa": "966551154911",
+  "email": "hello@colabs.sa",
+  "ig": "colabs.sa",
+  "src": "Episode https://www.youtube.com/watch?v=7MgXztsatms, 25.11.2026, 75:31; role: the episode description. WhatsApp and email: https://colabs.sa/en; WhatsApp also in the bio of https://www.instagram.com/colabs.sa/. Read 23.12.2026.",
+  "check": "WhatsApp, почта и инстаграм принадлежат компании, личных нет: личный @omarshahcolabs молчит с июля. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. В клипе остались две короткие реплики ведущих: «And you were?» и «Oh my gosh». Шоу 29.11 само выложило рилс с вопросом «What if you die tomorrow?», наш начинается с другой фразы. Запасные моменты: 54:32, 52:45, 70:49.",
+  "subject": "A clip from your Inside Saudi episode",
+  "text": "Hi Omar, I watched your Inside Saudi episode and cut a clip from it: how a clinic in the Alps told you, at 27, that your body was 42, and what you answered when they asked what you want. From 36:55, 52 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-cherop-cherubet",
   "date": "2026-12-24",
   "lang": "en",
