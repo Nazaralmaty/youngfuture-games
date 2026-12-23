@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-hield-naturalglow",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Elsada Hield",
+  "sub": "Founder and CEO of Natural Glow Skincare and Laser (Nassau and Freeport, Bahamas), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-hield-naturalglow.jpg",
+  "reel": "https://www.instagram.com/reel/DhTWG4UudH8/",
+  "clip": "Salons say no to her cream; the money it brings earns no respect from her until a client comes back crying · from 07:14 · 60 s",
+  "episode": "https://linktr.ee/elsadahield",
+  "wa": "12428294569",
+  "email": "elsadahield@gmail.com",
+  "ig": "elsadahield",
+  "src": "Episode https://www.youtube.com/watch?v=vwjEHQ9NOCw (The Real EQ, 01.12.2026, 48:26). WhatsApp: https://linktr.ee/elsadahield . Email: https://naturalglow1466.setmore.com/ . Store clip and branches: https://www.instagram.com/elsadahield/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Два места заглушены тоном комнаты: «and» после «supported me» и неясный звук 0,12 с после «face». Ведущий уже выложил обе половины этой истории двумя отдельными шортсами (dAoKWL-Tw28 и rbgiP2ko4g0), у нас одна цельная история; не писать, что нарезок нет. WhatsApp: линия клиники, не личный номер. «Came out of school»: у YouTube «came home to school». «Brought honor» прочитано по whisper. На 14:57 она говорит, что начинала с осветляющих кожу средств, в клипе только «cream» и «soap». Подписи на рисунке наши, по её словам; число монет ничего не значит. Кадр магазина из её Instagram, не день истории. Гейты: красные master (3 неясных места 25.9, 28.5, 30.1 и 2 шума 16.9 и 57.0, похожи на «t» и «ch», на слух не проверены), tailmouth (повтор кадров под финальной карточкой), zoomsmooth (54,9 с, гейт видит рывок 4 %/кадр; камера там идёт плавно 1,03 → 1,12, в кадре движутся руки), onetext (подписи рисунка вместе с субтитром), subcontrast (тёмный субтитр на бумаге), p1check (60,07 с при норме 60).",
+  "subject": "A clip from your episode with The Real EQ",
+  "text": "Hi Elsada, I watched your episode with The Real EQ and cut a clip from it: salons say no to your cream, and then a girl comes back crying to thank you. From 07:14, 60 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-soliman-bergman",
   "date": "2026-12-23",
   "lang": "en",
