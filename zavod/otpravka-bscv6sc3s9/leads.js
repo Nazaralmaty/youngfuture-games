@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-zaran-fitkitchen",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Jason Zaran",
+  "sub": "Owner & founder of Fit Kitchen (healthy ready meals, Calgary), guest of Shed Talk Podcast with Kevin Halliday",
+  "avatar": "",
+  "poster": "img/zs-gs-zaran-fitkitchen.jpg",
+  "reel": "https://www.instagram.com/reel/DhSjLcWyBOA/",
+  "clip": "his phone with ten songs from ten people falls out mid-marathon, he runs the last 10K as if each of them is watching · from 51:04 · 59 s",
+  "episode": "https://fitkitchen.ca",
+  "wa": "",
+  "email": "eatfit@fitkitchen.ca",
+  "ig": "jzaran",
+  "src": "Episode https://www.youtube.com/watch?v=F8uLtk_5qvg (Shed Talk Podcast with Kevin Halliday, Ep. #128, 2026-11-26, 71:50; name and role are in the title and description). Email eatfit@fitkitchen.ca, the company's general line: https://fitkitchen.ca/about . Instagram https://www.instagram.com/jzaran/ : tagged as the founder in https://www.instagram.com/reel/DfGCnPxyUjz/ and https://www.instagram.com/p/DRQZ6bakgd_/ of @fitkitchencanada (14,390 followers on 23.12). Photo with the bib in the clip: https://www.instagram.com/p/DB44hMhSBrs/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Вдохи и филлеры НЕ ПРОВЕРЕНО, Scribe закрыт. Email общий, компании, личного не нашёл. Instagram jzaran через Graph API не открывается, подписчики (1 215) со слов скаута. Слово около 38-й с в субтитре исправлено на «old». Стык на 50-й с: «by thousands of people» и «that last 10K, where I dedicated something to everybody» в выпуске разделены тремя секундами, где он говорит про хороший темп; смысл тот же. Вырезано посередине: слова о смерти отца, «I finished with my mom and dad», «I just lost my phone», «you know». На рисунке он сам сказал только, что мама с папой последние; места жены (8 км) и детей (9 км) выбрал я. «And you're like» звучит дважды подряд (54-я и 57-я с), принял за живую речь: послушать. Гейты красные: master (3 шва по карте слов, 9 гласных без доказательства), tailmouth (неподвижная обложка в финале), onetext, frame, blocks (последняя фраза 1.40 с), subcontrast (тёмные субтитры на бумаге), p1check, staleframes (дрожание карандашных линий, кадры с прошлого рендера).",
+  "subject": "A clip from your Shed Talk episode, «When the Music Stopped»",
+  "text": "Hi Jason, I watched your Shed Talk episode and cut a clip from it: your phone drops mid-marathon, the ten songs are gone, and you run the last 10K for the ten people who picked them. From 51:04, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-burova-madina",
   "date": "2026-12-23",
   "lang": "ru",
