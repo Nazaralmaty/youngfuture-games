@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-pitchforth-southcliff",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Dr Ashkan Pitchforth",
+  "sub": "CEO of South Cliff Dental Group (UK, 20 practices) · guest of Contact Point Podcast with Dr Simon Chard",
+  "avatar": "",
+  "poster": "img/zs-gs-pitchforth-southcliff.jpg",
+  "reel": "https://www.instagram.com/reel/DhSe2kEhIO_/",
+  "clip": "How the group got from £18M of debt to zero: the NHS and the bank ask for £12M, everyone says no, and he reads the whole contract · from 52:20 · 52 s",
+  "episode": "http://www.southcliffdentalgroup.com",
+  "wa": "",
+  "email": "",
+  "ig": "ashkanpitchforth",
+  "src": "Episode https://www.youtube.com/watch?v=M4UzxWlTUw0, 21.12.2026, 110:38. Instagram https://www.instagram.com/ashkanpitchforth (read 23.12.2026: bio «CEO, Owner and Founder of South Cliff Dental Group», site southcliffdentalgroup.com). Role: https://southcliffdentalgroup.com/our-practices/meet-the-team.",
+  "check": "Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Порядок речи изменён: клип открывается с 52:20, внутрь вставлен кусок с 4:24 (телефон в часах), слова не менялись, мат вырезан. Гейт p1check красный: первый акт он считает тизером на 18 с. Швы тесные на 31.27 и 41.03 с (тишина 0.13 и 0.10 с), их стоит послушать. Спорные слова в субтитрах: «zero debt» (whisper слышит «zeroed it»), «it’s just game over» (на YouTube «it is»), «fully paid», «Ash» (на YouTube «actually»), «being 10». «Zero debt» — его цитата, но сам он говорит, что платежи NHS идут до января (62:12–62:29). Все суммы с его слов; подпись «EBITDA, £M a year» взята из его фразы на 62:29, в клип она не вошла. Личной почты нет, на сайте только hr@southcliffdentalgroup.com. Тяжёлые личные темы выпуска в клип и письмо не вошли, в переписке их не касаться.",
+  "subject": "A clip from your episode of Contact Point Podcast",
+  "text": "Hi Ashkan, I watched your episode of Contact Point Podcast and cut a clip from it: how the group went from £18 million of debt to zero. From 52:20, 52 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-barris-guardian",
   "date": "2026-12-23",
   "lang": "en",
