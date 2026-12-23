@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-ogbeh-yellowdoor",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Jade Ogbeh",
+  "sub": "Co-founder and CEO, Yellow Door Hotels (Abuja) · guest of Afropolitan",
+  "avatar": "",
+  "poster": "img/zs-gs-ogbeh-yellowdoor.jpg",
+  "reel": "https://www.instagram.com/reel/DhTqTXHsTwZ/",
+  "clip": "A guest books a room, sends a receipt and never shows up; a month later he tries it again, and this time a rooster on the phone gives him away · from 13:04 · 73 s",
+  "episode": "https://yellowdoorhotels.com",
+  "wa": "2347089999907",
+  "email": "hello@yellowdoorhotels.com",
+  "ig": "jade.ogbeh",
+  "src": "Episode https://www.youtube.com/watch?v=x_oVhPNqgRk, 09.12.2026, 1:25:48. Email and WhatsApp: https://yellowdoorhotels.com, read 24.12.2026. Instagram https://www.instagram.com/jade.ogbeh/, bio «Cofounder @yellowdoorhotels», read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта и WhatsApp общие, с сайта отеля: дойдёт ли письмо до неё самой, не проверено. Порядок фраз как в выпуске, слова не менялись, один вопрос («A customer?») звучит от ведущего подкаста. Название курьерской службы Glovo взято по смыслу: распознавание слышит «global». Подписи на листах («Who took it?», «Her staff?», «PAID», «On my way», «Flight delayed», «See you soon», «Where?», «Nearly there», «not an airport») написаны мной, это не цитаты. Валюту в этом куске она не называет: «naira» на листе моё, в других местах выпуска суммы в найрах. Красные гейты: master (8 швов «внутри слова» по карте распознавания, тишина на них от 0,11 с; 3 неясных места не прослушаны: 10.84, 24.35, 34.34; вдох на 30.0 с только приглушён), zoomsmooth (0.73 с, рука через кадр), onetext (подписи рисунка вместе с субтитром), montage. На первом мастере гейт назвал филлер на 44.10 с внутри «absolutely», на втором уже нет: это место стоит послушать.",
+  "subject": "A clip from your Afropolitan episode",
+  "text": "Hi Jade, I watched your Afropolitan episode and cut a clip from it: the guest who sent a receipt but no money, tried again a month later, and was given away by a rooster on the phone. It starts at 13:04 and runs 73 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-shah-colabs",
   "date": "2026-12-23",
   "lang": "en",
