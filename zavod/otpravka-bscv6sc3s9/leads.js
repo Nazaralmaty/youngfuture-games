@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mashburn-factory",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Bethanne Mashburn",
+  "sub": "Owner of The Factory (Gadsden, Alabama; trampoline park) and The Loren Group, guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-mashburn-factory.jpg",
+  "reel": "https://www.instagram.com/reel/DhTOtN6JrT6/",
+  "clip": "The abandoned house she turned into a paid club as a girl, and her grandfather's empty building that became The Factory · from 3:27 · 58 s",
+  "episode": "http://www.thefactorygadsden.com",
+  "wa": "",
+  "email": "beth@thelorengrp.com",
+  "ig": "thefactorygadsden",
+  "src": "Episode https://www.youtube.com/watch?v=Ou304ytvs6o (Founders | An Onyx Podcast, 21.12.2026, 46:50). Email: Iowa DOT DBE directory https://secure.iowadot.gov/DBE/Directory/Details/592 (read through the search result). The park's Instagram: https://www.instagram.com/thefactorygadsden/ . Facade photo, 07.09.2026: https://www.instagram.com/p/Dc_Rz8wl6I8/ . The building's story: https://gadsdenmessenger.com/the-factory-to-bring-the-bounce-to-etowah-county/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта прочитана только через результат поиска по каталогу Iowa DOT: сама страница и сайт компании автоматический запрос не пускают. Instagram — страница парка, не личная. Распознавания разошлись в трёх местах, поставлено: «10 and» (whisper на резе слышит только «10»), «but it was, it had gone» (whisper: «but it had gone»), «I remembered it. It kind of had». Дом и здание нарисованы на одной улице — это наш рисунок, она так не говорит. «We bought it back» — её слова; по газете 2014 года на аукционе здание купил её отец. Фото фасада и зала из Instagram парка. «Owner, The Factory» и заголовки на рисунке — наши подписи. Гейты 31/34, красные: master (12 неясных участков речи, никто не слушал), onetext (подписи рисунка вместе с субтитром, форма 029), frame (рисунок уходит за край, растянутых пикселей нет). Отдельно красный subcontrast (тёмный субтитр на бумаге).",
+  "subject": "A clip from your episode on the Founders podcast",
+  "text": "Hi Bethanne, I watched your episode on the Founders podcast and cut a clip from it: the abandoned house you turned into a paid club at 10, and the empty building that became The Factory. From 3:27, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more, about your first trip to New York in the steel business? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-white-drwills",
   "date": "2026-12-23",
   "lang": "en",
