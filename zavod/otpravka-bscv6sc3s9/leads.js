@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lake-highview",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Terry Lake",
+  "sub": "CEO of Highview Group (roofing, UK), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-lake-highview.jpg",
+  "reel": "https://www.instagram.com/reel/DhSsVTqxKFG/",
+  "clip": "he stepped back as MD so the company could be prepared for a sale and lost a friend · from 14:40 · 50 s",
+  "episode": "http://www.highviewltd.co.uk",
+  "wa": "",
+  "email": "info@highviewltd.co.uk",
+  "ig": "highview_group",
+  "src": "Episode https://www.youtube.com/watch?v=swqmdrthDeo (arlo amplified, The CEO's Chair Ep. 6, 08.12.2026, 51:47). Email and phone: https://highviewltd.co.uk/contact/ . Roof photos: https://highviewltd.co.uk . Instagram https://www.instagram.com/highview_group/ : picker's row, not reopened",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, не личная. Телефон с сайта 01268 751227, это не WhatsApp, поле пустое. Instagram @highview_group взят из строки отбора и заново не открыт, последний пост там 27.03.2024. Тема личная: Терри говорит о бывшем директоре и потерянной дружбе, имени в клипе нет. Фото двух крыш взяты с highviewltd.co.uk. «Yeah, of course» на 39.0 с говорит ведущая за кадром. Красные гейты: master (5 неясных мест: 15.1, 15.8, 23.4, 28.3, 35.1 с; шов на 45.7 с «lost | That’s» и звук на 45.5 с, по уровням это тишина и «t» в «lost», проверить на слух; там же 20.2 и 25.2 с, где заглушены вдохи), onetext (подписи рисунка рядом с субтитром, форма 029), blocks (подчёркивание на слове «mistake» в тизере).",
+  "subject": "A clip from your episode of The CEO's Chair",
+  "text": "Hi Terry, I watched your episode of The CEO's Chair and cut a clip from it: you step back as MD so the company can be prepared for a sale, and it costs you a friendship. From 14:40, 50 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode, about the forklift? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-lockwood-clothing",
   "date": "2026-12-23",
   "lang": "en",
