@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-williams-mdwhomes",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Mark D. Williams",
+  "sub": "Founder of Mark D. Williams Custom Homes (Minnesota), host of The Curious Builder · guest of Builder Straight Talk",
+  "avatar": "",
+  "poster": "img/zs-gs-williams-mdwhomes.jpg",
+  "reel": "https://www.instagram.com/reel/DhSLl0pBz2g/",
+  "clip": "He asked his dad for $30,000 at 28 and heard no; his dad walks him down to the worst case: Swedish pancakes · from 51:54 · 68 s",
+  "episode": "https://mdwilliamshomes.com",
+  "wa": "",
+  "email": "mark@mdwilliamshomes.com",
+  "ig": "markdwilliams_customhomes",
+  "src": "Episode https://www.youtube.com/watch?v=1UNGk8ayhj4, 08.12.2026, 71:45 (date and length: https://anchor.fm/s/10c7b46a4/podcast/rss). Email read 23.12.2026 on https://www.mdwilliamshomes.com/contact and https://www.curiousbuilder.com/; Instagram is linked from the same contact page.",
+  "check": "Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Порядок речи изменён: клип открывается с 51:54, дальше 49:17–49:48 и 50:38–51:16, слова не менялись. $30,000, возраст 28 лет и студенты в его доме — с его слов, по источникам не проверено.",
+  "subject": "A clip from your Builder Straight Talk episode",
+  "text": "Hi Mark, I watched your Builder Straight Talk episode and cut a clip from it: you ask your dad for $30,000, and he walks you down to the worst case, Swedish pancakes. From 51:54, 68 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-sedov-dobrograd",
   "date": "2026-12-23",
   "lang": "ru",
