@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-soliman-bergman",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Marie Soliman",
+  "sub": "founder of Bergman Design House (interiors, London), guest of the OLISE Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-soliman-bergman.jpg",
+  "reel": "https://www.instagram.com/reel/DhTUWPhNr-m/",
+  "clip": "she pushed her husband onto a leaving yacht and they got the client · from 31:22 · 33 s",
+  "episode": "https://www.bergmandesignhouse.com",
+  "wa": "",
+  "email": "info@bergmandesignhouse.com",
+  "ig": "mariesolimanberglund",
+  "src": "Episode https://www.youtube.com/watch?v=-fAaPEl_7yI (OLISE Magazine, 24.11.2026, 55:26). Email: https://bergmandesignhouse.com/ . Instagram https://www.instagram.com/mariesolimanberglund/ : linked in the episode description. Yacht photo M/Y Axios: https://bergmandesignhouse.com/projects/superyachts/axios",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, не личная. Телефон с сайта +44 20 8748 8635, это не WhatsApp, поле пустое. Instagram взят из описания выпуска и заново не открыт. Фразу «And then the Egyptian in you just came out» на 9.2 с говорит ведущий, под ней Мари говорит «health and safety», в субтитрах этого нет. Яхта M/Y Axios на 4.6 с — их проект с их сайта, не та яхта из истории, название подписано. RED (6): master — неясное место 0.13 с, атака первого «And»; source — фокус 11.75–13.0 с, лицо резкое, руки смазаны движением; onetext — подписи рисунка вместе с субтитром, 19.7 с; scrim — затемнение под заголовком 0–2.3 с с изломом, на глаз мягкая полоса; frame — рисунок яхты и причала доходит до края кадра; blocks — фото яхты 1.11 с при норме 1.5. Мастеров 3 из 3, правки ревью внесены.",
+  "subject": "A clip from your OLISE episode: the yacht in Dubai",
+  "text": "Hi Marie, I watched your OLISE episode and cut a clip from it: the yacht in Dubai is already moving, Albin hesitates, and you push him because the client you want is on it. From 31:22, 33 seconds, just the talk, no voice-over.\n\nClip: {reel}\n\nWant one more from this episode, about your first pitch? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-davidson-sleek",
   "date": "2026-12-23",
   "lang": "en",
