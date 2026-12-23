@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-dervishi-fortepespa",
+  "date": "2026-12-23",
+  "lang": "en",
+  "name": "Oltian Dervishi",
+  "sub": "CEO and co-founder of Forte Pespa (Dublin, prefabricated balconies), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-dervishi-fortepespa.jpg",
+  "reel": "https://www.instagram.com/reel/DhSowNsNscx/",
+  "clip": "€2.5M on the line, what his dad said, and the day he took the weight off him · from 6:08 · 46 s",
+  "episode": "https://www.fortepespa.ie",
+  "wa": "",
+  "email": "info@fortepespa.ie",
+  "ig": "fortepespa",
+  "src": "Episode https://www.youtube.com/watch?v=XkXmamYmzyo (I'm The Gaffer Podcast, 01.12.2026, 38:25). Email, the company's general line: https://www.fortepespa.ie/contact . Father and son founders, Erisbeg majority stake in December 2025: https://www.fortepespa.ie/about . Factory footage: https://www.instagram.com/fortepespa/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. cut.py: 3 предупреждения о швах (12.26, 20.42, 41.62), по замеру громкости там тишина. Email общий, компании, не личный; личного Instagram не нашлось, есть только @fortepespa. «say to Dad»: оба распознавания написали «say to that», поставлено по смыслу. «you had no contacts… you had no certainty»: whisper слышит «you / he had», YouTube нет. «what if you lose it»: whisper «we». Тихое «yeah, yeah» под 43.2–43.7, похоже, ведущего, в субтитры не вошло. «All in?» на 8.8 говорит ведущий за кадром. Подпись про Erisbeg взята с сайта компании, в клипе он этого не говорит. Кадры завода из Instagram компании, замедлены с достройкой кадров. RED: master (швы 12.26, 20.42, 41.62 по карте слов; филлер 8.80; неясно 31.42), onetext (10 мест, 30.4 с, форма 029), frame (4.2–7.5, стенки ямы у края), subcontrast (191 кадр, тёмный субтитр на бумаге).",
+  "subject": "A clip from your episode on I'm The Gaffer Podcast",
+  "text": "Hi Oltian, I watched your episode on I'm The Gaffer Podcast and cut a clip from it: you put €2.5 million on the line, told your dad you could both lose everything, and years later you took the weight off him. From 6:08, 46 seconds, your words.\n\nClip: {reel}\n\nWant one more, about your thesis and Dad's call? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-baird-bared",
   "date": "2026-12-23",
   "lang": "en",
