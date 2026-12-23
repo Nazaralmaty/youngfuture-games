@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-osullivan-gifts",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Lulu O’Sullivan",
+  "sub": "Founder of Gifts Direct (Dublin), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-osullivan-gifts.jpg",
+  "reel": "https://www.instagram.com/reel/DhTj9gjh2rr/",
+  "clip": "Microsoft put a million into a Christmas shop, she sold 12 hampers there, built her own site anyway and got stuck at 6 million · from 12:41 · 41 s",
+  "episode": "https://www.giftsdirect.com",
+  "wa": "",
+  "email": "info@giftsdirect.com",
+  "ig": "giftsdirect",
+  "src": "Episode https://www.youtube.com/watch?v=_xXt_cZJ2LQ (That Great Business Show Podcast, 10.12.2026, 33:19). Founder: https://www.giftsdirect.com/about-us . Email: https://www.giftsdirect.com/contact-us . Instagram @giftsdirect: brand account. Warehouse footage: reels of @giftsdirect and @theirishstore",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, не личная; Instagram тоже аккаунт бренда, личный не найден. Распознавания разошлись: YouTube слышит «you know, I don't know, 6», whisper четыре раза «you know, six million», в субтитре второе; хвост «or something» и дальше обрезан. «And then» перед Microsoft заглушено, рез внутри слитного звука на 0.12 с. Фраза «So, pop forward another couple of years» — голос ведущего. Подписи «Microsoft put in 1 million», «What I imagined», «Sold: 12», «My own website», «Stuck at 6 million» и «giftsdirect.com» в строке браузера наши. Кадры склада сняты сейчас, не в те годы. «The Irish Store» на финальной карточке — из описания выпуска и её слов на 16:05. Красные гейты мастера #2: master (3 неясных места: 7.89, 21.34, 34.97), tailmouth (улыбка на неподвижной обложке в конце), onetext и subcontrast (форма листа с подписями). Ревью: FIX, три правки внесены.",
+  "subject": "A clip from your That Great Business Show episode",
+  "text": "Hi Lulu, I watched your episode of That Great Business Show and cut a clip from it: Microsoft's Christmas shop, the 12 hampers you sold there, and why you built your own website anyway. From 12:41, 41 seconds.\n\nClip: {reel}\n\nWant one more, about the teddy franchise that never showed up in London? Free.",
+  "market": "en"
+},
+{
   "id": "ms-cerebra_zhussupov",
   "date": "2026-12-22",
   "lang": "ru",
