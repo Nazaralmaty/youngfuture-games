@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-woodgate-joyburst",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Brad Woodgate",
+  "sub": "Founder of Joyburst and No Sugar Company (Canada), guest of the podcast; the episode is on his own channel",
+  "avatar": "",
+  "poster": "img/zs-gs-woodgate-joyburst.jpg",
+  "reel": "https://www.instagram.com/reel/DhUeX_dhx-r/",
+  "clip": "he dares a Costco buyer: a rap video with Vanilla Ice for 10 stores, then 100 stores and six countries · from 7:50 · 63 s",
+  "episode": "https://joyburst.com/",
+  "wa": "",
+  "email": "",
+  "ig": "bradwoodgateofficial",
+  "src": "Episode https://www.youtube.com/watch?v=TRxdRRiwBVY («How a Vanilla Ice rap video got me into Costco | Brad Woodgate, Joyburst CEO», 2026-11-26, 25:31, his own channel). Instagram https://www.instagram.com/bradwoodgateofficial/ (Graph API 24.12, bio names both companies). LinkedIn https://www.linkedin.com/in/brad-woodgate-b30b8113/ (episode description). Sales: https://www.instagram.com/p/Dcv7NBwRXiU/ . Photos and the studio frame: https://www.instagram.com/p/DdXTj5XRCGW/ , https://www.instagram.com/p/DY94KdhR7P0/ , https://www.instagram.com/p/DZ6Pn80ttHs/ , https://www.instagram.com/p/DaDt0b6kSk5/ , https://www.instagram.com/p/DdbhqAWgZns/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: вопрос про певца (8:11) вынесен вперёд, обед (9:59) и сцена (11:17) стоят после спора с закупщиком (13:11–13:40). Мат вырезан, в том числе между «10» и «stores». Предпоследние слова: YouTube слышит «buying me», whisper то «buying me», то «behind me», в субтитре «buying me». Почты нет: joyburst.com отвечает 403, писать в Instagram. Фото и кадр из студии взяты из его Instagram и сняты в другие дни. Полка, контракт, склады, обед и карта нарисованы. Снято для чужого подкаста Pour Decisions, выпуск лежит на его канале; ведущих в кадре нет. Красное: master.py (пауза 0.56 с на 12.84–13.40, это затухание слова «in.», тишины там 0.34 с; два неясных участка на 10.94 и 11.45 внутри «Red Bull, you're dealing with») и onetext (подписи рисунка вместе с субтитром).",
+  "subject": "A clip from your Vanilla Ice and Costco episode",
+  "text": "Hi Brad, I watched your Vanilla Ice episode and cut a clip from it: you dare a Costco buyer to give you 10 stores for a rap video, and he does. From 7:50, 63 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-jones-coffee",
   "date": "2026-12-24",
   "lang": "en",
