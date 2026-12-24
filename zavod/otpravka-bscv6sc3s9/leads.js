@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-worldclassbishkek_kasymova",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Надира Касымова · World Class Bishkek",
+  "sub": "Основатель и генеральный директор World Class Bishkek; в личном Instagram 16 673 подписчика, у клуба 42 149",
+  "avatar": "",
+  "poster": "img/ms-worldclassbishkek_kasymova.jpg",
+  "reel": "https://www.instagram.com/reel/DhUB31pTvvR/",
+  "clip": "Мешок · 41 с · моушн-ролик",
+  "episode": "https://www.worldclass.kg",
+  "wa": "996777979777",
+  "email": "",
+  "ig": "nadirabegim_kasymova",
+  "src": [
+    "https://www.instagram.com/nadirabegim_kasymova/ (личный, в био «Founder: @worldclassbishkek»)",
+    "https://www.instagram.com/worldclassbishkek/ (клуб)",
+    "https://weproject.media/articles/detail/nadira-kasymova-o-razvitii-fitnes-industrii-v-kyrgyzstane-i-svoikh-zhiznennykh-printsipakh/ (интервью Надиры: идея пришла к окончанию строительства жилого комплекса)",
+    "https://www.worldclass.kg (2700 м², 9 лет, 10 000+ клиентов, будни с 07:00, номер клуба +996 777 979 777)",
+    "музыка: Need for Speed, Arulo, Mixkit Free License"
+  ],
+  "check": "Сведение звука на слух никто не проверял.\nПридуманы прораб, грузчик, весь их разговор, мешок, поле стульев и вид зала. Из интервью Надиры взято только то, что идея клуба пришла к концу стройки жилого комплекса. Что клуб задумали прямо в этом зале, придумано.\nС сайта взяты 2700 м², 9 лет, 10 000+ клиентов и будни с 07:00.\nНомер +996 777 979 777 общий, с сайта клуба. Есть ли на нём WhatsApp, не проверено. Лучше писать в личный Instagram.\nПроверка на неподвижные участки красная: 8 % при пределе 5 %. Её дают субтитры, без них картинка проходит.\nПосмотреть 24–28 с: камера вылетает в окно, стулья складываются в «9 лет» и «10 000».\nКроссовки в кадре: модель Shopify по лицензии CC BY 4.0, автор указан в CLAUDE.md ролика.",
+  "subject": "World Class Bishkek: мешок цемента, который потом поднимают за деньги",
+  "text": "Надира, добрый день! Сделал короткий ролик про World Class Bishkek: грузчик на стройке не верит, что за 50 кило будут платить, а потом сам приходит к вам в зал. Без съёмки, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: тренер и лестница без одышки, детский Кубок по плаванию, пять лет UFC GYM. Какую сделать следующей? Бесплатно.",
+  "market": "kg"
+},
+{
   "id": "ms-baira_abyshkaeva",
   "date": "2026-12-22",
   "lang": "ru",
