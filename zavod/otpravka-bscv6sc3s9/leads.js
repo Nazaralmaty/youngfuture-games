@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-walshe-studios",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Larry Walshe",
+  "sub": "Founder, Larry Walshe Studios (London) · guest of The Tastemakers Show",
+  "avatar": "",
+  "poster": "img/zs-gs-walshe-studios.jpg",
+  "reel": "https://www.instagram.com/reel/DhUa0iFMW4D/",
+  "clip": "At nine at night he agrees to a 72-hour project, then sees an invoice worth several of his annual salaries and retrains as a floral designer · from 10:37 · 52 s",
+  "episode": "https://www.larrywalshe.com",
+  "wa": "",
+  "email": "thestudio@larrywalshe.com",
+  "ig": "larrywalshe",
+  "src": "Episode https://www.youtube.com/watch?v=P5zM3rs57qY, 20.12.2026, 65:46. Email https://www.larrywalshe.com/contact-us, Instagram https://www.instagram.com/larrywalshe/ (linked from https://www.larrywalshe.com), photo of his work https://www.larrywalshe.com, read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Первая фраза переставлена вперёд: в выпуске она звучит около 11:30, история начинается с 10:37. Слово «fun» (около 21,6 с) он произносит почти шёпотом, я поднял громкость. Почта общая, студии, не личная. Выпуск прочитан до 40:26, дальше YouTube закрыл загрузку. Подписи и заголовки на листах мои, это не цитаты; фото работы взято с его сайта. Реплика ведущей «You're a floral designer» идёт под рисунком. RED: master, onetext, frame, blocks, montage, подробности в gates.txt.",
+  "subject": "A clip from your Tastemakers Show episode",
+  "text": "Hi Larry, I watched your Tastemakers Show episode and cut a clip from it: the nine o'clock phone call, the invoice worth several of your annual salaries, and the two weeks of leave that followed. It starts around 10:37 and runs 52 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-scott-ascot",
   "date": "2026-12-24",
   "lang": "en",
