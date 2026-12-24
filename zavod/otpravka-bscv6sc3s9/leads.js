@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-maclean-eatbalanced",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Donnie Maclean",
+  "sub": "Founder of Eat Balanced (nutritionally balanced pizza, Scotland), guest of Edinburgh Business Stories",
+  "avatar": "",
+  "poster": "img/zs-gs-maclean-eatbalanced.jpg",
+  "reel": "https://www.instagram.com/reel/DhUFgs6h8B3/",
+  "clip": "a pizza that made the BBC News before anyone could buy it, and the samples that closed Sainsbury's and Asda · from 7:10 · 58 s",
+  "episode": "https://eatbalanced.com",
+  "wa": "",
+  "email": "munching@eatbalanced.com",
+  "ig": "donnie.maclean",
+  "src": "Episode https://www.youtube.com/watch?v=WsEZ3urYprQ («Eat Balanced - Donnie Maclean | Edinburgh Business Stories Ep98», 2026-10-20, 46:40; name and role are in the description). Email munching@eatbalanced.com: https://www.eatbalanced.com/contact-us/ . Instagram https://www.instagram.com/donnie.maclean/ (found by the picker, not re-verified).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email общий, компании, личного не нашёл; Instagram взят из подбора и не перепроверен (Graph API не ответил). Шоу выложило из выпуска 4 рилса, этого момента среди их подписей нет, сами видео не открыты. Первая фраза склеена из двух его фраз (8:48 и 9:19), слово «interest» между ними вырезано. Полоса BBC в кадре нарисована, это не скриншот: заголовок взят с его слов. Гейты красные: onetext (подписи карандашом вместе с субтитром, форма 029); subcontrast 18.38 с, один кадр: тёмный субтитр на бумаге, гейт ищет белый.",
+  "subject": "A clip from your Edinburgh Business Stories episode",
+  "text": "Hi Donnie, I watched your episode of Edinburgh Business Stories and cut a clip from it: the balanced pizza is all over the news, nobody can buy it, and you take samples to Sainsbury's and Asda. From 7:10, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-happytime_mirzaakhmedova",
   "date": "2026-12-22",
   "lang": "ru",
