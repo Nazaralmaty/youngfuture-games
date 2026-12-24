@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-yacoub-glowbal",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Emad Yacoub",
+  "sub": "Founder and CEO, Glowbal Restaurant Group (Vancouver) · guest of Canadian Dream Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-yacoub-glowbal.jpg",
+  "reel": "https://www.instagram.com/reel/DhUNDG4zYgF/",
+  "clip": "Fired with 25 grand in his pocket, he opens a coffee shop, takes $415 on day one, gives free coffee on the street and keeps the cream at the far back; at the end there is a lineup every day · from 42:30 · 72 s",
+  "episode": "https://glowbalgroup.com",
+  "wa": "",
+  "email": "info@glowbalgroup.com",
+  "ig": "glowbalgroup",
+  "src": "Episode https://www.youtube.com/watch?v=J2vW53M7s-Y, 18.12.2026, 1:21:46. Email: https://www.glowbalgroup.com/contact, read 24.12.2026. Instagram https://www.instagram.com/emadglowbal/, bio «President of Glowbal Restaurant Group», tagged by the company in https://www.instagram.com/p/DORLg45EV2Z/.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта общая, с сайта компании: читает ли он её сам, не проверено; его личный Instagram открыт. Картинка сдвинута на 0,1 с, чтобы совпадала с губами: в самом выпуске она спешит. Порядок фраз как в выпуске, слова не менялись. Гейт p1check RED: последняя фраза «Lineup every day» заканчивается с повышением тона на 1,2 полутона при норме 1.",
+  "subject": "A clip from your Canadian Dream Podcast episode",
+  "text": "Hi Emad, I watched your Canadian Dream Podcast episode and cut a clip from it: you open a coffee shop with 25 grand, take in $415 on day one, and put the cream at the very back. It starts around 42:30 and runs 72 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-flanagan-nextlevelmarine",
   "date": "2026-12-24",
   "lang": "en",
