@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-kiefer-sage",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Erin Kiefer",
+  "sub": "President and majority owner of Kiefer Sage · guest of NWA Founders",
+  "avatar": "",
+  "poster": "img/zs-gs-kiefer-sage.jpg",
+  "reel": "https://www.instagram.com/reel/DhUnrqHhyS3/",
+  "clip": "Store managers laughed at her dad's shopping cart with a seat, he sold the first one after four months, and shoppers began writing that they drive 45 minutes to a store that has it · from 2:36 · 60 s",
+  "episode": "https://kiefersage.com",
+  "wa": "",
+  "email": "marketing@assembledproducts.com",
+  "ig": "kiefersageofficial",
+  "src": "Episode https://www.youtube.com/watch?v=ub2KUqa1iv4, 08.12.2026, 1:26:23. Email: https://martcart.com, read 24.12.2026. Instagram https://www.instagram.com/kiefersageofficial/ is linked on https://kiefersage.com.",
+  "check": "Почта и Instagram компании, не её личные: читает ли она их сама, не проверено. Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Порядок фраз изменён: строка из 3:32 про смех в магазинах стоит первой, слова не менялись. «Первая электротележка» её слова, сам факт я не проверял. Подписи на листах («Our house», «Grocery store», «Sold») мои, это не цитаты. Кадры с фото отца и жёлтой тележкой взяты из этого же выпуска, с экскурсии по заводу. Гейты RED: master (три склейки «внутри слова» по карте whisper, тишина там 0,15–0,39 с; ложный повтор в конце; место на 27,0 с никто не слушал) и onetext (подписи на листе вместе с субтитрами).",
+  "subject": "A clip from your NWA Founders episode",
+  "text": "Hi Erin, I watched your NWA Founders episode and cut a clip from it: managers laugh at your dad's cart, then shoppers write that they drive 45 minutes to find one. It starts around 2:36 and runs 60 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-seydoux-bigmamma",
   "date": "2026-12-24",
   "lang": "en",
