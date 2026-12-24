@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-jaffe-icecream",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Alec Jaffe",
+  "sub": "Founder & CEO of Alec's Ice Cream, guest of Shopify Masters",
+  "avatar": "",
+  "poster": "img/zs-gs-jaffe-icecream.jpg",
+  "reel": "https://www.instagram.com/reel/DhUkAKxPMem/",
+  "clip": "why he dropped organic dairy and got his margins back · from 33:12 · 61 s",
+  "episode": "https://linktr.ee/alecsicecream",
+  "wa": "",
+  "email": "partnerships@alecsicecream.com",
+  "ig": "alecsicecream",
+  "src": "Episode https://www.youtube.com/watch?v=h0Z9jm95qEY («How I Talk Founders Out of Owning Their Own Factory», 2026-12-01, 38:49; name and role are in the description). Email partnerships@alecsicecream.com: https://alecsicecream.com/pages/contact . Instagram https://www.instagram.com/alecsicecream/ : 51 205 followers, last post 22.12.2026 (Graph API 24.12), post about this episode https://www.instagram.com/p/Dgn-20ciO3Q/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Первая фраза клипа перенесена вперёд, в выпуске она на 35:16; сам рассказ идёт с 33:12 до 36:11. p1check красный: у пяти краёв есть переключения камер самого выпуска, в кадре они закрыты рисунком. Почта и Instagram компании, не личные: письмо обращено к Алеку. У шоу 22 700 подписчиков и свои Shorts почти каждый день: просмотрены 40 названий, этой темы среди них нет, сами видео не открыты. Кадры завода, магазина и стаканчика взяты из Instagram компании. Гейты: красные onetext (подписи рисунка вместе с субтитром, форма besbay 029) и staleframes (пиксели карандашного фильтра на краях линий, рисунок тот же).",
+  "subject": "A clip from your Shopify Masters episode",
+  "text": "Hi Alec, I watched your Shopify Masters episode and cut a clip from it: why you dropped organic dairy, and how prices came down while your margins grew. From 33:12, 61 seconds, your words and one question from the host.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-laakmann-vessev",
   "date": "2026-12-24",
   "lang": "en",
