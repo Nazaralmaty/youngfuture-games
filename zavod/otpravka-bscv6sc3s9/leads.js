@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-king-sweetbee",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Hollie King",
+  "sub": "Founder, Sweet Bee Organics (Frome, UK) · guest of Hot Girl Finance",
+  "avatar": "",
+  "poster": "img/zs-gs-king-sweetbee.jpg",
+  "reel": "https://www.instagram.com/reel/DhUVaE_hrPf/",
+  "clip": "She pulls all her stock out of the fulfillment center in peak season on a hunch, and two days later it goes out of business · from 24:51 · 36 s",
+  "episode": "https://www.sweetbeeorganics.co.uk",
+  "wa": "",
+  "email": "hello@sweetbeeorganics.com",
+  "ig": "everydaywithhollie",
+  "src": "Episode https://www.youtube.com/watch?v=NUdSfoDDxac, 09.12.2026, 63:03. Email https://www.sweetbeeorganics.co.uk/pages/contact-us. Instagram https://www.instagram.com/everydaywithhollie/, brand https://www.instagram.com/sweetbeeorganics/, read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Начало (фраза «My team, like, we can't», в выпуске 25:28) перенесено вперёд. «500-600 a day» взято из 26:24, там она отвечает на вопрос ведущей. Картинка сдвинута на 2 кадра, чтобы совпадала с губами. Подписи на листах («Not done», «Closed», «No stock», заголовки) написаны мной, это не цитаты. Конец фразы (33-36 с) записан тише, я поднял громкость. Почта общая, компании, личной не нашёл. Лист с фото: кадр из её рилса в Instagram. RED: master (2 неясных места, 13,67 и 34,23 с), source (съёмка выпуска мягкая), onetext, blocks (три фразы короче 1,5 с), подробности в gates.txt.",
+  "subject": "A clip from your Hot Girl Finance episode",
+  "text": "Hi Hollie, I watched your Hot Girl Finance episode and cut a clip from it: you pull all your stock out of the fulfillment center in Q4 on a hunch, and two days later they go out of business. It starts around 24:51 and runs 36 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-bandapanda_sadykakhunov",
   "date": "2026-12-22",
   "lang": "ru",
