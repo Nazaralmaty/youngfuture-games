@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-thomas-paragonstudio",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Ed Thomas",
+  "sub": "Founder, Paragon Studio and Gym Marine (UK) · guest of On The Bridge, Yachting International Radio",
+  "avatar": "",
+  "poster": "img/zs-gs-thomas-paragonstudio.jpg",
+  "reel": "https://www.instagram.com/reel/DhUSD9qO6TM/",
+  "clip": "He loses £35 on his first sale, then a yacht magazine asks for pictures of gyms he has not built yet · from 09:35 · 44 s",
+  "episode": "https://www.paragonstudio.co.uk",
+  "wa": "",
+  "email": "hello@paragonstudio.co.uk",
+  "ig": "discoverparagon",
+  "src": "Episode https://www.youtube.com/watch?v=tsEfRhfKHgc, 18.12.2026, 52:47. Email https://www.paragonstudio.co.uk/ (mailto on the page). Instagram https://www.instagram.com/discoverparagon/ (linked from the site), his own https://www.instagram.com/edwardthomas.ps/. Picture of the yacht gym in the clip: https://www.paragonstudio.co.uk/sectors/superyacht-gym-design/, 21455-SD-FWD-Paragon-Gym-Update-25-11-25-LR.jpg. All read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта и @discoverparagon принадлежат компании, письмо обращено к Эду; его личный Instagram @edwardthomas.ps (15 181 подписчик, последний пост 30.06.2026). WhatsApp не найден. Последняя фраза про 79 из 100 яхт взята с 19:52, в выпуске она звучит позже остальных; там же он добавляет «I think». Вырезан повтор «the wrong», после «about it» вставлено 0,12 с тишины той же комнаты. Картинка сдвинута на 1 кадр, чтобы совпадала с губами. Картинка зала на яхте взята с их сайта paragonstudio.co.uk (раздел superyacht), похоже, это 3D-визуализация, а не фото готового зала. Рисунки и заголовки на листах мои, это не цитаты. RED: blocks (склейка внутри его крупного плана на 6,46 с), onetext (подписи на листе вместе с субтитром, такая форма), montage (смена плана выпуска под рисунком, в клипе не видна), tail pitch (гейт считает, что тон последней фразы не падает). Подробности в gates.txt.",
+  "subject": "A clip from your On The Bridge episode",
+  "text": "Hi Ed, I watched your On The Bridge episode and cut a clip from it: you lose £35 on your first rowing machine, then Boat International asks for pictures of gyms you haven't built yet. It starts around 09:35 and runs 44 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-bakour-pathwater",
   "date": "2026-12-24",
   "lang": "en",
