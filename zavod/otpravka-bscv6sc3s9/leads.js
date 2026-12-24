@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-bakour-pathwater",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Shadi Bakour",
+  "sub": "Co-founder and CEO of PATH (PATHWATER), guest of the episode",
+  "avatar": "",
+  "poster": "img/zs-gs-bakour-pathwater.jpg",
+  "reel": "https://www.instagram.com/reel/DhUPjzDh_bt/",
+  "clip": "Family laughed at the bottle, one investor left, the other wanted a toy; a $3,500 purchase order got the $50,000 · from 17:43 · 68 s",
+  "episode": "https://drinkpath.com",
+  "wa": "",
+  "email": "",
+  "ig": "shadibakour",
+  "src": "Episode https://www.youtube.com/watch?v=QhCktJOycnU (Ken Rideout, 11.12.2026, 70:37); its description names Instagram @shadibakour. Second address: https://www.instagram.com/pathwater/ . Bottle: https://www.instagram.com/p/DfieKUHF5-a/ . Plastic: https://www.instagram.com/reel/DcCV-9wiFvt/ . Fridge wall: https://www.instagram.com/reel/DQcBzyLiSG7/ . His stage photo: https://www.instagram.com/reel/Dcet-uegKl8/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почты нет: сайт drinkpathwater.com отвечает 403, писать в Instagram @shadibakour, второй адрес @pathwater. Историю с заказом он сам рассказывал 28.08.2025 (https://www.instagram.com/reel/DN4LXlZj57E/), но без игрушки, Shark Tank и смеха семьи. Распознавания разошлись, поставлено: «this is horrible idea» (YouTube; whisper без is), «One of the guys», «because» (YouTube: cuz); его запинка «they, they took» оставлена. Реплики и смех ведущего заглушены тоном комнаты. Титр на лице «They all laughed at this» (пересказ его слов), подписи «First, the family», «One investor left», «NEVER PAID», «SALES», «vroom» и рисунок университета наши: какой это вуз, он не сказал. Кадр с пластиком — сток внутри его же поста. Фото на сцене он сам подписал «Me 11 years ago». RED: master (3 неясных места речи: 2.91, 14.84, 22.37, не прослушаны), onetext (подписи рисунка вместе с субтитром, форма 029).",
+  "subject": "A clip from your episode with Ken Rideout",
+  "text": "Hi Shadi, I watched your episode with Ken Rideout and cut a clip from it: one investor quit, the other was choosing between you and a toy, and a $3,500 order won him over. From 17:43, 68 seconds, your words only.\n\nClip: {reel}\n\nWant one more, about your co-founder's uninvited drive to LA? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-yacoub-glowbal",
   "date": "2026-12-24",
   "lang": "en",
