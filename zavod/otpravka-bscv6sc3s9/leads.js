@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-fehr-calvinscardiary",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Calvin Fehr",
+  "sub": "Car dealer, BINCA in Milton Keynes, YouTube channel Calvin's Car Diary · guest of Minted Minds",
+  "avatar": "",
+  "poster": "img/zs-gs-fehr-calvinscardiary.jpg",
+  "reel": "https://www.instagram.com/reel/DhUgXlQpS9R/",
+  "clip": "The yard, the house, two videos a week and a baby on the way: every plate is fine, the only thing struggling is him · from 9:20 · 51 s",
+  "episode": "https://www.instagram.com/binca.co.uk/",
+  "wa": "447535369743",
+  "email": "sales@binca.co.uk",
+  "ig": "calvinscardiary",
+  "src": "Episode https://www.youtube.com/watch?v=nJTrfLxjCd4, 14.12.2026, 66:58. WhatsApp and email: https://www.binca.co.uk/contact. Instagram: episode description. Yard photo: https://www.binca.co.uk. Read 24.12.2026.",
+  "check": "WhatsApp и почта принадлежат автосалону, не лично Кэлвину. У его собственного канала 386 тыс. подписчиков и своя команда по соцсетям, у шоу 17 тыс. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Шоу уже выложило Short на 20 с с фразой про зеркало (14:22–14:45), он пересекается с нашим хуком и сценой у зеркала. Фразы стоят не в порядке выпуска: первая взята с 14:39. Подписи на тарелках и заголовки листа наши. Последняя фраза заканчивается ровно или чуть вверх. Тема личная: стресс и тревога.",
+  "subject": "A clip from your Minted Minds episode",
+  "text": "Hi Calvin, I watched your Minted Minds episode and cut a clip from it: the yard, the house, two videos a week and a baby on the way, all at once. From 9:20, 51 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-woodgate-joyburst",
   "date": "2026-12-24",
   "lang": "en",
