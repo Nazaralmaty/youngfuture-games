@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-scott-ascot",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Andrew Scott",
+  "sub": "Founder and CEO of The Ascot Group (UK), guest of The Farah Shammas Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-scott-ascot.jpg",
+  "reel": "https://www.instagram.com/reel/DhUY7OwBLDt/",
+  "clip": "at 18 he asks his landlady for the big house next door at £200 a month, she laughs, then agrees; four rooms let bring more than his full-time job · from 7:39 · 65 s",
+  "episode": "https://www.andrewscott.bio",
+  "wa": "",
+  "email": "hello@andrewscott.co.uk",
+  "ig": "andrewscott.gb",
+  "src": "Episode https://www.youtube.com/watch?v=jh44iHs3bqI («The Farah Shammas Podcast», 2026-12-16, 42:12). Role and email hello@andrewscott.co.uk: https://www.andrewscott.bio/ and https://www.andrewscott.bio/contact (in the page's schema.org data). Instagram https://www.instagram.com/andrewscott.gb/ (his own, linked from his site, 1,315 followers on 24.12). Aerial photo: Benington, Hertfordshire, M J Richardson, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Benington_and_Burn%27s_Green_-_geograph.org.uk_-_4285169.jpg (credited in the frame).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email общий, с его личного сайта, не личный адрес. Её ответ «she laughed» вынесен в начало и в середине не повторяется. Вырезано: её условие (навещать её и пить с ней виски), пояснение про гараж-студию, как съехали жильцы, «no plan to it». Фото с воздуха: деревня Бенингтон в Хартфордшире, не место из истории (он называет только графство). RED: 5 швов по карте слов (3.76, 16.86, 26.08, 38.04, 55.08), по энергии в швах тишина; неясный гласный 58.92; субтитр «I'll be there.» 0.44 с; верх голоса −58.2 дБ (микрофон выпуска); onetext и subcontrast (форма 029).",
+  "subject": "A clip from your episode of The Farah Shammas Podcast",
+  "text": "Hi Andrew, I watched your episode of The Farah Shammas Podcast and cut a clip from it: at 18 you ask your landlady to rent you the big house next door for £200 a month, and she laughs. From 7:39, 65 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-pham-duckstache",
   "date": "2026-12-24",
   "lang": "en",
