@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lee-katiespizza",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Katie Lee",
+  "sub": "Founder of Katie's Pizza & Pasta (restaurants and frozen pizza, St. Louis), guest of Young and Profiting",
+  "avatar": "",
+  "poster": "img/zs-gs-lee-katiespizza.jpg",
+  "reel": "https://www.instagram.com/reel/DhT7XKRMqyd/",
+  "clip": "she hoped for a hundred Target doors, they asked for 1,800: half a million hand-made pizzas in 90 days in a small kitchen · from 35:56 · 59 s",
+  "episode": "https://www.instagram.com/katiespizzaandpasta/",
+  "wa": "",
+  "email": "",
+  "ig": "katiepizzalee",
+  "src": "Episode https://www.youtube.com/watch?v=J5t8jZIbhhU («Young and Profiting», 2026-12-10, 53:36; name and role are in the description). Instagram https://www.instagram.com/katiepizzalee/ (her own, 16K followers on 24.12; the bio of https://www.instagram.com/katiespizzaandpasta/ names it). Footage in the clip is from her brand's Instagram: https://www.instagram.com/p/DOgFnHYjd7o/ , https://www.instagram.com/p/DOiqiB9kfz1/ , https://www.instagram.com/p/DOlPqluEZXf/ , https://www.instagram.com/p/DOqY6MvEbrn/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почты нет: на katies.com и в описании выпуска не нашёл, контакт только Instagram, он её личный. В ролике она говорит про полмиллиона пицц за 90 дней, а в постах бренда за сентябрь 2025 почти 400 000 за 96 дней: слова её, я не правил. Кадры кухни и погрузки взяты из Instagram её бренда. Первая фраза ролика (тизер) стоит в выпуске позже, на 37:47. Гейты красные: onetext (подписи карандашом вместе с субтитром, форма 029); zoomsmooth 46.67 с (лицо уменьшается на 9 % за 0.83 с: она откидывается, камера при этом наезжает); master.py: 3 шва по карте слов (28.54, 49.64, 51.68), по энергии там тишина от 0.12 с; 5 неясных гласных (24.43, 27.72, 35.40, 43.64, 46.59) и 2 коротких шума после «make» и «truck» (1.15, 51.46), послушать.",
+  "subject": "A clip from your How We Profit episode",
+  "text": "Hi Katie, I watched your How We Profit episode and cut a clip from it: you hope Target gives you a hundred doors, they want 1,800, and your kitchen has 90 days to make half a million pizzas. From 35:56, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-lennox-nusara",
   "date": "2026-12-24",
   "lang": "en",
