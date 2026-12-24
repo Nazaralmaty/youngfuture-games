@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lennox-nusara",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Andy Lennox",
+  "sub": "Founder, Nusara and Fired Up Collective · guest of the Dodge Woodall Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-lennox-nusara.jpg",
+  "reel": "https://www.instagram.com/reel/DhT5iWHhDaW/",
+  "clip": "Twelve restaurants, out of his own company, and the lawyer's advice to build it again · from 21:10 · 44 s",
+  "episode": "https://linktr.ee/Andylennox",
+  "wa": "",
+  "email": "",
+  "ig": "andyjlennox",
+  "src": "Episode https://www.youtube.com/watch?v=VD3djMwew1w, 02.12.2026, 91:33. Instagram: https://linktr.ee/Andylennox. Restaurants: https://www.nusarathai.co.uk. Group: http://www.firedupcollective.co.uk. Read 24.12.2026.",
+  "check": "Контакт только Instagram (личный, указан в его linktree), почты и WhatsApp нет. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Первая фраза взята с 23:27, дальше рассказ с 21:10. Число 12 в клипе он не произносит, это наша подпись по описанию выпуска. Подписи «The advice», «His team», «About 30», «Court», «Then / 9 years later» тоже наши. Он говорит brought, в субтитрах bought. «Buying them back» расшифровки слышат по-разному. Фото вывески и блюда с nusarathai.co.uk. В его группе есть пабы: в клипе и письме их нет.",
+  "subject": "A clip from your Dodge Woodall episode",
+  "text": "Hi Andy, I watched your episode with Dodge Woodall and cut a clip from it: leaving your own company, and the advice to build it again. From 21:10, 44 seconds, your words only.\n\nClip: {reel}\n\nWant one more, about the train to London when the deal fell through? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-alfer-kbrown",
   "date": "2026-12-24",
   "lang": "en",
