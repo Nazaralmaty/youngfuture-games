@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-pham-duckstache",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Patrick Pham",
+  "sub": "Co-founder and head chef, Duckstache Hospitality (12 restaurants, Houston and Dubai) · guest of Chef's PSA",
+  "avatar": "",
+  "poster": "img/zs-gs-pham-duckstache.jpg",
+  "reel": "https://www.instagram.com/reel/DhUXFNMS6Fd/",
+  "clip": "His partner flies to Dubai for 48 hours and comes back with a restaurant he knew nothing about; it is now No. 15 in the region · from 20:41 · 41 s",
+  "episode": "https://www.duckstache.com",
+  "wa": "",
+  "email": "info@duckstache.com",
+  "ig": "patrick_t_pham",
+  "src": "Episode https://www.youtube.com/watch?v=s78z8aFHqqs, 04.12.2026, 59:22 (name and role in the description). Email https://www.duckstache.com/contact. Instagram https://www.instagram.com/patrick_t_pham/ (he names it himself at 58:20). Restaurant footage and Daniel Lee's photo: https://eatkokoro.xyz/ . No. 15: https://www.theworlds50best.com/mena/en/the-list/Kokoro.html (search result, page not opened). All read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта общая, компании, письмо обращено к Патрику; Instagram его личный. WhatsApp не найден. Последняя фраза «They won number 15» взята с 22:52, в выпуске она звучит позже остальных. № 15 в списке MENA's 50 Best Restaurants нашёл только через поиск, саму страницу не открывал. Кадры блюда и фасада и фото Дэниела взяты с eatkokoro.xyz; дубайский ли это фасад, не проверено, на плашке написано только «Kokoro hand roll bar». Блюдо в кадре: стоп-кадр из их видео с наездом. На обложке выпуска я закрыл чёрным строку «ONE DRUNKEN NIGHT.». Рисунки и надписи на листах мои, это не цитаты. Красные гейты: master.py (шов 2.04 с по карте слов внутри «business», по энергии там тишина; возможный филлер на 29.00 с; неясные места 11.94, 14.07, 34.47 с, послушать); source (прибор считает фокус мягким на 0–40.5 с, на кадрах лицо резкое); onetext (подписи карандашом вместе с субтитром, форма 029); frame (10.5–11.0 с, ровная стена у края фото Дэниела); montage (в источнике смена камеры на 36.1 с, она под листом).\nГубы с голосом я сверил только по кадрам, усы закрывают рот: НЕ ПРОВЕРЕНО, посмотреть глазами.",
+  "subject": "A clip from your Chef's PSA episode",
+  "text": "Hi Patrick, I watched your Chef's PSA episode and cut a clip from it: Daniel flies to Dubai for 48 hours, and that's how you learn you're opening a restaurant there. It starts at 20:41 and runs 41 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-king-sweetbee",
   "date": "2026-12-24",
   "lang": "en",
