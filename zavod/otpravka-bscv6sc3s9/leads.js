@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-green-glamping",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Derry Green",
+  "sub": "Founder, The Secret Garden Glamping · guest of Make The Difference Podcast (Brabners)",
+  "avatar": "",
+  "poster": "img/zs-gs-green-glamping.jpg",
+  "reel": "https://www.instagram.com/reel/DhT9VpUheE7/",
+  "clip": "A pod built for his kids in lockdown, one Airbnb listing at night, 150 bookings by the morning · from 2:42 · 57 s",
+  "episode": "https://secretglamping.com",
+  "wa": "",
+  "email": "enquiries@thesecretgardenglamping.uk",
+  "ig": "thesecretgardenglamping",
+  "src": "Episode https://www.youtube.com/watch?v=a0eU80WqJy4, 09.12.2026, 36:30. Role: https://secretglamping.com/our-story/. Email and Instagram: https://secretglamping.com/contact/. Read 24.12.2026.",
+  "check": "Почта общая, не личная. Instagram бренда, личный не найден. WhatsApp не найден. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Первая фраза взята с 4:32, дальше рассказ с 2:42. На сайте «за три дня, на два года», в клипе он говорит «на второй день, на два с половиной». Фото с его детьми — с открытой страницы secretglamping.com/our-story. Подписи «0 Money in», «My garden», «Listed», «Views» и сообщения в телефоне — наши. Из рассказа вырезано начало фразы «We had no support…». Слова «Skem» и «well» подтверждены не всеми расшифровками.",
+  "subject": "A clip from your Make The Difference episode",
+  "text": "Hi Derry, I watched your Make The Difference episode and cut a clip from it: the pod you built for your kids in lockdown, and the 150 bookings you woke up to. From 2:42, 57 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-lee-katiespizza",
   "date": "2026-12-24",
   "lang": "en",
