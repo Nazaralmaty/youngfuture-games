@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-seydoux-bigmamma",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Tigrane Seydoux",
+  "sub": "Co-founder, Big Mamma Group (37 restaurants) · guest of Served with Purpose (BeluWater)",
+  "avatar": "",
+  "poster": "img/zs-gs-seydoux-bigmamma.jpg",
+  "reel": "https://www.instagram.com/reel/DhUl0jGuJRU/",
+  "clip": "«I don't really care about my clients»: he tells a journalist he cares about his teams, and Enrico the runner is why · from 23:26, Enrico's story from 20:11 · 46 s",
+  "episode": "https://www.bigmammagroup.com",
+  "wa": "",
+  "email": "",
+  "ig": "bigmamma.uk",
+  "src": "Episode https://www.youtube.com/watch?v=qFR2flHPth4, 22.12.2026, 56 min. Instagram https://www.instagram.com/bigmamma.uk/ is printed in the footer of https://www.bigmammagroup.com, read 24.12.2026; 396,071 followers, last post 23.12 (Graph API 24.12). 37 restaurants (9:20, 23:01) and about 3,000 people (20:11) are his own words in the episode.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Instagram компании, не личный: кто читает Direct, неизвестно. Почта для прессы есть на https://www.bigmammagroup.com/contact, её видно только в браузере, я её не прочитал. История Энрико в выпуске звучит РАНЬШЕ (20:11) и вставлена внутрь ответа с 23:26: фразы целые, слова не менялись, порядок изменён. Имя журналистки «Josie» взято на слух, нигде не подтверждено. Подписи на листах («Your clients?», «The most important?», «She can’t believe it», «French: 0») написаны мной, это не цитаты. Шесть лиц под заголовком «Enrico’s team now»: сотрудники кухни Big Mamma UK из их рилса, работают ли они с Энрико, не проверено. Он говорит «long hairs», субтитр дословный. Нулевой кадр без субтитра, он появляется с первого. Гейт montage RED: переключения камеры выпуска закрыты рисунками.",
+  "subject": "A clip from your Served with Purpose episode",
+  "text": "Hi Tigrane, I watched your Served with Purpose episode and cut a clip from it: you tell a journalist you don't really care about your clients, and Enrico, who started as a runner, shows why. It starts around 23:26 and runs 46 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-jaffe-icecream",
   "date": "2026-12-24",
   "lang": "en",
