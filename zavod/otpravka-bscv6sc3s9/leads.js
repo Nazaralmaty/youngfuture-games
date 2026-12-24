@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-quinn-highlands",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Tony Quinn",
+  "sub": "Founder of VIP Petfoods, owner of Highlands Motorsport Park · guest of What I learned in business (James H Stewart)",
+  "avatar": "",
+  "poster": "img/zs-gs-quinn-highlands.jpg",
+  "reel": "https://www.instagram.com/reel/DhUHfgRAtMZ/",
+  "clip": "His mum phones: you would fix that, wouldn't you, Tony? How he took on Darrell Lea after the family and the bank put in nothing · from 59:18 · 62 s",
+  "episode": "https://www.highlands.co.nz",
+  "wa": "",
+  "email": "info@highlands.co.nz",
+  "ig": "tonyquinnfoundation",
+  "src": "Episode https://www.youtube.com/watch?v=1DQ8c-Pzog0, 09.12.2026, 89:22. Email: https://www.highlands.co.nz/contact-us. Instagram: https://www.highlands.co.nz/. Darrell Lea: https://en.wikipedia.org/wiki/Darrell_Lea. Shop photo: https://commons.wikimedia.org/wiki/File:(1)_King_and_George.JPG, CC BY 3.0. Read 24.12.2026.",
+  "check": "Почта общая, автодрома Highlands, не личная. Instagram тоже автодрома, личного не нашёл. WhatsApp не найден. Обрезку никто не слушал, филлеры НЕ ПРОВЕРЕНО. Первая фраза взята с 61:31, рассказ с 59:18, последняя фраза с 64:24. «Мама позвонила» звучит дважды, так задумано. Между фразами вырезаны мат и смех. «Шесть недель» и «$11M» — его слова, по Википедии на восстановление ушло около $30M. В названии выпуска есть грубое слово, поэтому на карточке стоит текст с обложки «How He Built a $1 Billion Pet Food Empire». Картинка в выпуске опережала звук на 0,08–0,10 с, сдвинута на два кадра. Подписи «Who fixes it?», «Needed $11M», «$0», «Empty», «News» — наши. Фото магазина: Sardaka, CC BY 3.0, автор указан в кадре.",
+  "subject": "A clip from your James Stewart podcast episode",
+  "text": "Hi Tony, I watched your episode with James Stewart and cut a clip from it: your mum phoning you about Darrell Lea after the family and the bank had put in nothing. From 59:18, 62 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-maclean-eatbalanced",
   "date": "2026-12-24",
   "lang": "en",
