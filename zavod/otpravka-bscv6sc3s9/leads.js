@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-jones-coffee",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Chuck Jones",
+  "sub": "Co-founder of Jones Coffee Roasters (Pasadena), guest of Menu EN",
+  "avatar": "",
+  "poster": "img/zs-gs-jones-coffee.jpg",
+  "reel": "https://www.instagram.com/reel/DhUch8Apl2o/",
+  "clip": "he thought somebody was stealing, the finance person found holes in the boat · from 49:39 · 40 s",
+  "episode": "https://www.jonescoffeeroasters.com",
+  "wa": "",
+  "email": "info@jonescoffee.com",
+  "ig": "jonescoffee",
+  "src": "Episode https://www.youtube.com/watch?v=tVc316MtlYM («The Cost of a Coffee Empire | Menu EN EP 12 ft. Chuck Jones of Jones Coffee Roasters», 2026-12-09, 57:31; name and role are in the description). Email info@jonescoffee.com: https://www.jonescoffeeroasters.com/pages/contact . Instagram https://www.instagram.com/jonescoffee/ : linked from the site, 10 320 followers, last post 22.12.2026 (Graph API 24.12). Company story: https://www.jonescoffeeroasters.com/pages/about-us .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. cut.py даёт 6 предупреждений по карте слов whisper, тишина на каждой склейке измерена: 0,14–0,34 с. Почта и Instagram компании, не личные: письмо обращено к Чаку. Шоу выложило из выпуска 6 Shorts, этого момента среди их названий нет, сами видео не открыты. У одной из кофеен есть винный бар: в сюжете и кадре только кофе. Два кадра взяты из Instagram кофейни (человек берёт пачку с полки, латте; кто этот человек, не проверено). Гейты красные: tailmouth (лица на обложке в финале, съёмки там нет), zoomsmooth 3,10 с (их ручная съёмка полки), onetext (подписи вместе с субтитром, форма 029), shotlen (один план 0,53 с на 1,67 с).",
+  "subject": "A clip from your Menu EN episode",
+  "text": "Hi Chuck, I watched your episode of Menu EN and cut a clip from it: you thought somebody was stealing from you, and the finance person found holes in the boat instead. From 49:39, 40 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-walshe-studios",
   "date": "2026-12-24",
   "lang": "en",
