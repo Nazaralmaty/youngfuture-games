@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-chua-joi",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Charlotte Chua",
+  "sub": "Founder, joi (Malaysia) · guest of Hello Mentor With Derek Toh",
+  "avatar": "",
+  "poster": "img/zs-gs-chua-joi.jpg",
+  "reel": "https://www.instagram.com/reel/DhUJbldy96m/",
+  "clip": "She has to let go someone who worked with them for 16 years and was like family, and says what she regrets · from 55:59 · 50 s",
+  "episode": "https://shopjoi.com",
+  "wa": "",
+  "email": "",
+  "ig": "charlottechua",
+  "src": "Episode https://www.youtube.com/watch?v=aJZBzkx6pug, 24.11.2026, 74:57. Instagram https://www.instagram.com/charlottechua/, brand https://www.instagram.com/joisocial/, read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО; около 6,9 с перед «my mom» возможно слитное «um». Почта и WhatsApp не найдены: сайт shopjoi.com отвечает 403, его страница контактов не прочитана, писать можно только в Instagram. Порядок фраз изменён: последняя фраза «I really regret for not doing it sooner» в выпуске звучит раньше. Картинка сдвинута на 2 кадра, чтобы совпадала с губами. Плечи у неё открыты, поэтому кадр обрезан ниже шеи. Подписи на листах («The goodbye», «Too late», «Here») написаны мной, это не цитаты. Тема личная: увольнение сотрудницы, имени в клипе нет. RED: montage (повтор «really really», так сказано в выпуске), master, onetext, tailmouth, подробности в gates.txt.",
+  "subject": "A clip from your Hello Mentor episode",
+  "text": "Hi Charlotte, I watched your Hello Mentor episode and cut a clip from it: your mom buys one extra fish for a colleague of 16 years, and then you have to let her go. It starts around 55:59 and runs 50 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-quinn-highlands",
   "date": "2026-12-24",
   "lang": "en",
