@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-laakmann-vessev",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Eric Laakmann",
+  "sub": "Co-founder and CEO, Vessev (electric hydrofoil boats, New Zealand) · guest of Ocean Scalers",
+  "avatar": "",
+  "poster": "img/zs-gs-laakmann-vessev.jpg",
+  "reel": "https://www.instagram.com/reel/DhUiNyKswZj/",
+  "clip": "Weeks of cash left, founders on zero salary, the team on 50%, and the boat has to fly; on day one it does · from 19:35 · 47 s",
+  "episode": "https://vessev.com",
+  "wa": "",
+  "email": "contact@vessev.com",
+  "ig": "vessev.marine",
+  "src": "Episode https://www.youtube.com/watch?v=ldMAtTfOg8U, 08.12.2026, 38:18 (name and role in the description). Email https://www.vessev.com/privacy-and-terms. Instagram https://www.instagram.com/vessev.marine/ (linked from vessev.com). Series A US$19M: https://www.instagram.com/p/DcP7jeMvIre/. Boat, team and workshop footage: vessev.com. All read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта общая, компании, письмо обращено к Эрику по имени; Instagram тоже компании, личного не нашёл. WhatsApp не найден. Первая фраза «We had weeks of cash runway left…» взята с 21:33 и поставлена в начало, в выпуске она звучит ближе к концу истории. Слово «runway» он проглатывает: в субтитре по той же фразе на 19:28. Кадры команды, мастерской и катера взяты с vessev.com; снято ли это в те самые месяцы, не проверено, на плашке у катера написано «The boat today». Рисунки и надписи на листах мои, это не цитаты. Красные гейты: master.py (первый звук на 0.12 с при норме 0.10; неясное место 38.08 с внутри слова «day», послушать); onetext (подписи карандашом вместе с субтитром, форма 029); blocks (четыре блока по 1.0–1.3 с и два по 3.6 и 4.6 с при норме 1.5–3.5; плашка с именем садится на первую фразу).",
+  "subject": "A clip from your Ocean Scalers episode",
+  "text": "Hi Eric, I watched your Ocean Scalers episode and cut a clip from it: weeks of cash left, you and Max on zero salary, and the first commercial boat has to fly. It starts at 19:35 and runs 47 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-fehr-calvinscardiary",
   "date": "2026-12-24",
   "lang": "en",
