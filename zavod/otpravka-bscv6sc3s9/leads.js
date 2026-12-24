@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-flanagan-nextlevelmarine",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Blake Flanagan",
+  "sub": "President of NXTLVL Marine (seven boat and powersports stores, Texas), guest of Landowner Insider",
+  "avatar": "",
+  "poster": "img/zs-gs-flanagan-nextlevelmarine.jpg",
+  "reel": "https://www.instagram.com/reel/DhULJORpb7W/",
+  "clip": "he mails birthday cards to every customer, even to one in jail, and that man says it was the only card he got · from 12:16 · 45 s",
+  "episode": "https://nxtlvlmarine.com",
+  "wa": "",
+  "email": "blake@nxtlvlmarine.com",
+  "ig": "nxtlvlmarine",
+  "src": "Episode https://www.youtube.com/watch?v=jiphrxw6xYY (The Mock Ranches Group, 2026-11-30, 48:16; name, role, seven stores and the jail card are in the description). Email: his own card on https://www.nxtlvlmarine.com/about-us/our-crew/ . Instagram https://www.instagram.com/nxtlvl_flan/ (his own, 48K followers on 24.12; he names it at 45:28). Footage in the clip is from it: https://www.instagram.com/reel/DfHrriftP7X/ , https://www.instagram.com/reel/DZtV_4DAP-O/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Клип собран из нескольких мест 12:16–14:46, первая фраза (тизер) стоит в выпуске на 12:48. На трёх стыках вставлено по 0,1 с тишины комнаты из этой же записи. Вопрос ведущего «Did he buy a rig?» оставлен. Кадры магазина и мастерской из его Instagram. «OF TOUCHING BASE» и «His mail in jail» на листе наши подписи, не его слова. RED: onetext (подписи карандашом вместе с субтитром, форма 029); subcontrast на листе (гейт ищет белый субтитр, а он тёмный на бумаге); master.py: шов 9.08 с по карте слов и два неясных звука 19.40 и 33.44 без доказательства",
+  "subject": "A clip from your Landowner Insider episode",
+  "text": "Hi Blake, I watched your Landowner Insider episode and cut a clip from it: the birthday card you mailed to a customer in jail, and what he told you when he got out. From 12:16, 45 seconds, no voice-over added.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-chua-joi",
   "date": "2026-12-24",
   "lang": "en",
