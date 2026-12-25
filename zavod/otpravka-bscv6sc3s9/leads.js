@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-reynolds-elate",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Melodie Reynolds",
+  "sub": "founder and CEO of Elate (refillable makeup, Victoria BC), guest of All Figured Out",
+  "avatar": "",
+  "poster": "img/zs-gs-reynolds-elate.jpg",
+  "reel": "https://www.instagram.com/reel/DhYttM3TJkj/",
+  "clip": "she says no to 10 million dollars, scales on her own money, the bottom falls out in 2022 and a million is gone · from 1:02:39 · 52 s",
+  "episode": "https://elatebeauty.com",
+  "wa": "",
+  "email": "",
+  "ig": "melodieelated",
+  "src": "Episode https://www.youtube.com/watch?v=fp9Yq4btud0 («Andrea Barr | Parenting podcast All Figured Out», 2026-12-03, 1:23:39; name and role are in the title, the description and on the thumbnail). Instagram https://www.instagram.com/melodieelated/ , linked in the episode description; she asks for DMs herself: https://www.instagram.com/reel/DfpuhEEKqej/ . Palette footage in the clip is from Elate's Instagram: https://www.instagram.com/reel/DdvCcHBKGPp/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почты и WhatsApp нет: elatebeauty.com закрыт для автоматических запросов, писать только в личный Instagram. Первая фраза ролика (тизер) стоит в выпуске позже, на 1:04:34; конец взят с 1:09:51. В ноябре она сама рассказывала историю бренда у себя: https://www.instagram.com/reel/Dfks2niyM7p/ . Ведущая видна только на обложке выпуска в последнем кадре. Мастер 3 из 3, красные гейты: onetext, zoomsmooth 9.77 (поворот головы во время наезда), tailmouth (обложка в финале), master.py (6 швов по карте слов, 6 неясных гласных), subcontrast, p1check.",
+  "subject": "A clip from your All Figured Out episode",
+  "text": "Hi Melodie, I watched your All Figured Out episode and cut a clip from it: the 10 million dollars you kept saying no to, 2022, and the ego check that cost a million. From 1:02:39, 52 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-adzick-addisonbay",
   "date": "2026-12-25",
   "lang": "en",
