@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-rakoma-cepatti",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Seipati Rakoma",
+  "sub": "Founder of Cepatti, leather shoes (Johannesburg), guest of Inside Growth",
+  "avatar": "",
+  "poster": "img/zs-gs-rakoma-cepatti.jpg",
+  "reel": "https://www.instagram.com/reel/DhXXZDMTz6U/",
+  "clip": "COVID shuts her Melville shop and the imports from China stop, so she buys machinery, finds cobblers and learns to make the shoes herself in a year and a half · from 10:53 · 56 s",
+  "episode": "https://www.cepatti.co.za",
+  "wa": "27825294865",
+  "email": "cepatti7@gmail.com",
+  "ig": "cepatti_shoes",
+  "src": "Episode https://www.youtube.com/watch?v=922D_Osn0us («She Couldn't Find Shoes That Fit—So She Built a Luxury Shoe Brand | Ep. 19», 2026-11-26, 30:23). Email: header of https://www.cepatti.co.za (mailto). WhatsApp: bio of https://www.instagram.com/cepatti_shoes/ (17,863 followers on 25.12). Photo of the shoes: https://www.instagram.com/p/Dbpx-BLDnhB/.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: первой стоит фраза с 16:20, конец с 28:06, остальное 10:53–17:40. Почта и WhatsApp общие, компании: письмо обращено к ней по имени. На сайте другой телефон, +27 62 798 2525. Instagram тоже бренда, личный не найден. «18 MONTHS» на листе — это её «a year and a half». Мастер #2 из 3, ревью FIX применён. Красные гейты: master (4 шва по карте слов 15.62, 17.68, 40.34, 46.92, тишина на стыках от 0.15 с; 4 неясных участка без проверки), zoomsmooth (1.97 и 55.20 с, 9 % за 0.20 с), onetext (10 отрезков, 26.9 с, форма 029), frame (розовая плетёная стена, 17.8 и 36.0 с), tailmouth (медленный ход финальной карточки 60.75–61.01), p1check (тизер 9.3 с).",
+  "subject": "A clip from your Inside Growth episode",
+  "text": "Hi Seipati, I watched your episode of Inside Growth and cut a clip from it: COVID shuts your shop in Melville, the imports stop, and you learn to make the shoes yourself. From 10:53 on, 56 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-agroservis_bisenov",
   "date": "2026-12-22",
   "lang": "ru",
