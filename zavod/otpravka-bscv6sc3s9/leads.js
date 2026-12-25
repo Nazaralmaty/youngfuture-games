@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lasposa_mavlyanova",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Юлдуз Мавлянова · La Sposa",
+  "sub": "основательница свадебного салона La Sposa и ателье (Ташкент), личный Instagram @yulduz_mav, 200 432 подписчика",
+  "avatar": "",
+  "poster": "img/ms-lasposa_mavlyanova.jpg",
+  "reel": "https://www.instagram.com/reel/DhXQCnuTmc6/",
+  "clip": "Пропускаю · 51 с · моушн-ролик",
+  "episode": "https://www.instagram.com/lasposa.uz/",
+  "wa": "998933887888",
+  "email": "",
+  "ig": "yulduz_mav",
+  "src": [
+    "https://www.instagram.com/yulduz_mav/ (личный аккаунт, в био: Owner of @lasposa.uz @lasposauz_atelier @larentauz)",
+    "https://weproject.media/articles/detail/zhenskoe-delo-yulduz-mavlyanova-o-tom-kak-v-24-goda-sozdala-uspeshnyy-biznes-bez-opyta-v-predprinima/ (14 платьев, деньги на коллекцию и ремонт, мебель из дома)",
+    "https://weproject.media/articles/detail/yulduz-mavlyanova-o-svoem-biznese-i-kak-vdokhnovlyaet-drugikh-devushek-v-uzbekistane/ (не нашла платье в Узбекистане, нашла во Флоренции)",
+    "https://www.instagram.com/lasposa.uz/ (био: «10K невест сказали “Да” за 15 лет»)",
+    "https://www.instagram.com/lasposauz_atelier/ (пошив на заказ, телефон +998 93 388 78 88)",
+    "https://www.instagram.com/reel/DhF5W1GRVNy/ (призыв на примерку)"
+  ],
+  "check": "Настоящее: Юлдуз рассказывала, что все деньги ушли на коллекцию и ремонт, начинали с 14 платьев, а салон обставляли мебелью из дома; своё платье она нашла во Флоренции; 10 тысяч невест за 15 лет стоит в шапке профиля; платья шьют на заказ. Придумано: таможня, инспектор с дочерью, водитель с дочерью и все их реплики. Юлдуз, её семью и невест никто не играет, видны только тень на шторе и подол. Платья нарисованы, это не модели салона. +998 93 388 78 88 — общий телефон ателье, есть ли на нём WhatsApp, не проверено; лучше писать в Instagram @yulduz_mav. Сведение ушами никто не слушал. Одна проверка красная (plan.values): две последние сцены обе на подъёме, поворота между ними нет.",
+  "subject": "La Sposa: таможенник насчитал 14 свадебных платьев без невесты, а потом привёл туда свою дочь",
+  "text": "Юлдуз, добрый день! Сделал короткий моушн-ролик про La Sposa: 14 платьев едут в пустой салон, где из мебели одно кресло из дома. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: платье на 720 часов, созвездия на фате, невеста Малика. Какую сделать следующей? Бесплатно.",
+  "market": "uz"
+},
+{
   "id": "ms-marinomadi_sypatayev",
   "date": "2026-12-22",
   "lang": "ru",
