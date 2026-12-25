@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-wizman-borekas",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Uzi Wizman",
+  "sub": "Founder of Borekas Sephardic Pastries (Los Angeles), guest of Menu EN",
+  "avatar": "",
+  "poster": "img/zs-gs-wizman-borekas.jpg",
+  "reel": "https://www.instagram.com/reel/DhW4v2MzhpM/",
+  "clip": "he empties the Costco egg fridge with two employees while the line stares; a case of 180 eggs was $150 at the peak and $50 at Costco; he goes through about 8,000 eggs a week · from 34:37 · 42 s",
+  "episode": "https://www.bo-re-kas.com/",
+  "wa": "",
+  "email": "",
+  "ig": "uzi_wizman",
+  "src": "Episode https://www.youtube.com/watch?v=W3hFKXsEfwc («The Proof Is in the Pastry | Menu EN EP 11», 2026-12-02, 46:38). Role, four locations, his Instagram: https://orders.co/blog/uzi-wizman-borekas-menu-en-episode-11/. Instagram https://www.instagram.com/uzi_wizman/, company https://www.instagram.com/bo.re.kas/ (36,399 followers on 25.12). Photos: Costco aisle, Curlyrnd, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Costco_aisle_in_N._Plainfield_28.png; Costco hall, EvanCarroll, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Costco.jpg (both credited in the frame); food: https://www.instagram.com/p/DaRtXRauZfX/, https://www.instagram.com/p/DdcfUYMhCeE/, https://www.instagram.com/p/DcRaKn3P0gy/.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email не найден, только Instagram: @uzi_wizman назван его аккаунтом в статье Orders.co, подписчиков я не перемерял; запасной @bo.re.kas. Порядок фраз изменён; фраза про jammy egg взята из 18:10 и стоит внутри истории с 34:37. «4 SHOPS» на листе из статьи, он говорит «in all of them». Форма кривой цены это эскиз: его цифры только $150 и $50. Фото Costco не из его магазина. Гейты красные: master.py: 3 шва по карте слов (1.28, 4.74, 24.48; по энергии там тишина) и 4 неясных места (24.06, 30.18, 35.26, 38.32), послушать; shotlen: один план 0.90 с (1.23–2.13); onetext (подписи рисунка вместе с субтитром, форма 029); p1check: повтор «very, very», смена камеры выпуска у трёх краёв под рисунком, конец вверх (он смеётся).",
+  "subject": "A clip from your episode of Menu EN",
+  "text": "Hi Uzi, I watched your episode of Menu EN and cut a clip from it: you clear out the egg fridge at Costco with two employees while everybody in line looks at you. From 34:37, 42 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-dildorakasimova_kasymova",
   "date": "2026-12-22",
   "lang": "ru",
