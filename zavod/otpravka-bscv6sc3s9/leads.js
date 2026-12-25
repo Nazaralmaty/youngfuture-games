@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-woodroffe-yo",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Simon Woodroffe",
+  "sub": "Founder of YO! Sushi and YOTEL (London), guest of the Real Founder show",
+  "avatar": "",
+  "poster": "img/zs-gs-woodroffe-yo.jpg",
+  "reel": "https://www.instagram.com/reel/DhYcXG2T5VR/",
+  "clip": "he sold most of YO! Sushi for 2 million quid, and the 1% of turnover he kept became an enormous amount of money · from 38:44 · 56 s",
+  "episode": "https://yo.co.uk",
+  "wa": "",
+  "email": "hello@yo.co.uk",
+  "ig": "yosimonwoodroffe",
+  "src": "Episode https://www.youtube.com/watch?v=Iz2QCHiD6SI («From Prison & Depression to Dragons’ Den | How Simon Woodroffe Built the £500m YO! Sushi Empire», 2026-11-24, 52:21, channel Real Business UK, show Real Founder). Instagram https://www.instagram.com/yosimonwoodroffe/ (linked from the episode description and yo.co.uk, Graph API 25.12: 49 964 followers). Email https://yo.co.uk/contact/ («please contact Nick Tardent»: his publicity contact, not Simon himself). Photos: https://yo.co.uk/yo-sushi/ , https://yo.co.uk/simons-biyo/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Склеены два места выпуска, 38:44–39:29 и 40:10–40:56, порядок не менялся; внутри вырезаны «and, um», «I think it was probably worth about seven or eight million», карточный домик, оговорка «two 10% shareholders, or». Разные чтения: «owned» или «own» (дважды), «So I say» или «So they say». Почту читает его контакт для прессы Nick Tardent: основной контакт Instagram. YO! Sushi давно не его: в тексте только founder. Высота стопок тарелок — образ, не сумма: он назвал только «2 million quid» и «enormous». 125 магазинов и 600 точек нарисованы по счёту. Фото с его сайта yo.co.uk, другие годы. Момент про Sony и Honda шоу уже выложило 02.12, поэтому взят другой; видео остальных двух рилсов шоу не смотрел, только подписи. Мастер 61,0 с. Красные гейты: master (2 протянутых «And» на 18,12 и 44,49 с, не вырезаны), onetext (подписи рисунка вместе с субтитром, форма besbay 029), frame (линии рисунка уходят за край кадра). Остальные зелёные; на слух нарезку никто не проверял",
+  "subject": "A clip from your Real Founder episode: the 1%",
+  "text": "Hi Simon, I watched your Real Founder episode and cut a clip from it: you sold most of YO! Sushi for 2 million quid, and the 1% of turnover you kept became an enormous amount of money. From 38:44 and 40:10, 56 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-kaliannan-catalinacrunch",
   "date": "2026-12-25",
   "lang": "en",
