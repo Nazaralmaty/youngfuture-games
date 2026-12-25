@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-leung-via",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Frank Leung",
+  "sub": "Founder and principal of via., guest of yesca media",
+  "avatar": "",
+  "poster": "img/zs-gs-leung-via.jpg",
+  "reel": "https://www.instagram.com/reel/DhXqvPmz9DS/",
+  "clip": "quitting at 39 and a half and the long table that filled in nine months · from 10:57 · 47 s",
+  "episode": "https://via-arc.com",
+  "wa": "",
+  "email": "info@via-arc.com",
+  "ig": "via.arc",
+  "src": "Episode https://www.youtube.com/watch?v=y10YnX1GfOw (2026-11-24, 58 min). Founder and principal, architecture and interiors, Hong Kong, since 2009, over 30 staff: https://via-arc.com/about/ . Email info@via-arc.com: https://via-arc.com/contact/ . Instagram https://www.instagram.com/via.arc/ (linked from the site): 7 032 followers, last post 23.12.2026 (Graph API 25.12). Clients: https://www.instagram.com/p/DhRuFk9Ed0w/ . Photo of the tables: https://www.instagram.com/p/DSj7fWzEakD/ . The show's own carousel on the 39 and a half story: https://www.instagram.com/p/DgPoUJ9lLSI/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта и Instagram общие, студии via.; личный аккаунт не найден (francesco911 однофамилец, ему не писать), WhatsApp не найден. Клип собран из пяти мест выпуска по порядку: 10:57, 15:56, 17:25, 18:15 и 18:33, 22:30. Вырезаны «эм», «I don't know», «38 and a half» и хвост «I have three of these fishes», поэтому «in this new office» стоит рядом с «I'm tripling». Число людей за столами он не называет, фигуры нарисованы нами. Шоу почти каждый день само режет клипы из своих выпусков; историю про 39 с половиной они ставили каруселью 27.11, клипом её в ленте не видно, стола в ленте нет. Фото столов взято из Instagram студии. RED: master, 1 неясный участок 43.08 с: по карте слов это конец «tripling», не прослушан; subcontrast вне общего списка: тёмный текст на бумаге, проверка ждёт белый, на кадрах с Фрэнком чисто.",
+  "subject": "A clip from your yesca media episode",
+  "text": "Hi Frank, I watched your yesca media episode and cut a clip from it: how you asked your wife about quitting at 39 and a half, and the long table you thought you could never fill. From 10:57, 47 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-chestnayariba_dmitrenko",
   "date": "2026-12-22",
   "lang": "ru",
