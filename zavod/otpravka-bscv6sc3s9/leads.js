@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-wright-risas",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Dr. Whitney Wright",
+  "sub": "Orthodontist, speaker and executive coach, author of Men Under Pressure, guest of The Cost of Success",
+  "avatar": "",
+  "poster": "img/zs-gs-wright-risas.jpg",
+  "reel": "https://www.instagram.com/reel/DhXT2tLzeP9/",
+  "clip": "after eight years away from patients he covers one shift, 85 people come, there is no panic attack, and he moves from «I can't do orthodontics» to «I choose not to» · from 1:16:08 · 73 s",
+  "episode": "https://linktr.ee/thewhitneywright",
+  "wa": "",
+  "email": "info@drwhitneywright.com",
+  "ig": "dr.whitneywright",
+  "src": "Episode https://www.youtube.com/watch?v=YKLP55V3_cA («The Cost of Success», 2026-12-20, 107:20; name, role and the Instagram link are in the description). Email info@drwhitneywright.com: https://www.drwhitneywright.com , https://www.drwhitneywright.com/contact , https://menunderpressure.com . Instagram https://www.instagram.com/dr.whitneywright/ (linked in the episode description, 902 followers, last post 23.12.2026).",
+  "check": "Рез не слушал человек (П1 не ждали, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email общий, с его личного сайта. Первые 13 секунд взяты из другого места выпуска: 43:26, 44:28 и 44:42. Кусок 39:36, где он падает на приёме, шоу уже выложило как Short, поэтому взят другой. Название его компании в ролике не звучит и не написано. Вырезано: операция дочери коллеги, диагноз (ПТСР), «a taste of my old drug». гейты 8/11; красные: master.py (2 шва по карте слов 39.86 и 42.00, филлер 20.70, 7 неясных мест), onetext 44.0 с, p1check тон хвоста +1.8",
+  "subject": "A clip from your episode of The Cost of Success",
+  "text": "Hi Whitney, I watched your episode of The Cost of Success and cut a clip from it: after eight years away you cover one shift, see 85 patients, and your psychiatrist asks if that was your last day. From 1:16:08, 73 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-clockster_ryskaliev",
   "date": "2026-12-22",
   "lang": "ru",
