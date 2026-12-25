@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-dildorakasimova_kasymova",
+  "date": "2026-12-22",
+  "lang": "ru",
+  "name": "Дилдора Касымова · Dildora Kasimova",
+  "sub": "Основатель и дизайнер бренда Dildora Kasimova (Ташкент); в личном Instagram 684 382 подписчика, у бренда 39 793",
+  "avatar": "",
+  "poster": "img/ms-dildorakasimova_kasymova.jpg",
+  "reel": "https://www.instagram.com/reel/DhW2yGhT0r7/",
+  "clip": "Сумка завяла · 49 с · моушн-ролик",
+  "episode": "https://www.dildorakasimova.com",
+  "wa": "998935546000",
+  "email": "",
+  "ig": "dildorakasimova",
+  "src": [
+    "https://www.instagram.com/dildorakasimova/ (личный, проверен 22.12.2026)",
+    "https://www.instagram.com/dildorakasimovaofficial/ (аккаунт бренда)",
+    "https://www.afisha.uz/ru/fashion/2022/07/27/kasimova (сумка с живыми цветами, женщина в санатории, цех на съёмной квартире)",
+    "https://weproject.media/articles/detail/kto-est-kto-dildora-kasymova/",
+    "https://www.dildorakasimova.com/product/141-chapan (около двух месяцев, вручную, бухарские мастера)",
+    "https://www.instagram.com/p/DgPDSE1iAse/ (жакет из денима с вышивкой PahtaGul)",
+    "https://www.dildorakasimova.com/branch (Нукус 31/3, 10:00–23:00; WhatsApp +998935546000 на сайте, линия бренда)",
+    "музыка: Lo-Fi 01, Lily J, Mixkit Stock Music Free License",
+    "3D-модели и фактуры: Poly Haven, CC0"
+  ],
+  "check": "Придуманы: оба голоса и все реплики, завядшие цветы, кухня с запиской, вторая встреча. По интервью afisha.uz правда: джинсовая сумка с натуральными цветами и бисером, женщина в санатории позвала работать к дизайнеру, работы выходили на подиум под чужим брендом, свой мини-цех на съёмной квартире.\nКуртка нарисована по образу Look 03 с вышивкой PahtaGul, это не точная копия. Чапан сделан из фото товара DKSS2201 с её сайта. Вывеска перерисована по логотипу.\nWhatsApp +998 93 554 60 00 — линия бренда с сайта, не личный номер. Личный Instagram: dildorakasimova.\nСведение на слух не проверено, только замерами.\nИмя: на Afisha и на её сайте «Дильдора», в WE Project «Дилдора», в письме «Дилдора».\nГолос говорит «Нукус, тридцать один», в субтитрах полный адрес 31/3. Табличка «Открыто 10:00–23:00» на окне взята с сайта, при качании на 46-й секунде касается правого края кадра.",
+  "subject": "Dildora Kasimova: сумка завяла, а куртка цветёт",
+  "text": "Дилдора, добрый день! Сделал короткий ролик про вашу джинсовую сумку с живыми цветами: она завяла, а вышитая куртка цветёт. Без съёмки, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: чапан из Бухары, Щелкунчик с пахтагулем, кольцо Mehrab. Какую сделать следующей? Бесплатно.",
+  "market": "uz"
+},
+{
   "id": "ms-kumpan_kumpan",
   "date": "2026-12-22",
   "lang": "ru",
