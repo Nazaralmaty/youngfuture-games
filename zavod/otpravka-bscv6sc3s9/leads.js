@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-schwartz-artoftea",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Steve Schwartz",
+  "sub": "Founder of Art of Tea, guest of Called & Crowned",
+  "avatar": "",
+  "poster": "img/zs-gs-schwartz-artoftea.jpg",
+  "reel": "https://www.instagram.com/reel/DhXGfJQTPEt/",
+  "clip": "the used Honda Civic, Las Vegas and the first tea sommelier · from 17:51 · 59 s",
+  "episode": "https://www.artoftea.com",
+  "wa": "",
+  "email": "",
+  "ig": "steveschwarx",
+  "src": "Episode https://www.youtube.com/watch?v=6nuCqN_-rX4 («Why This Founder Refuses to Work One Day a Week (And Built a Global Brand Anyway)», 2026-12-09, 83 min). Instagram https://www.instagram.com/steveschwarx/ : 963 followers, last post 17.12.2026 (Graph API 25.12), linked in the episode description. Company https://www.artoftea.com/ , https://www.instagram.com/artofteala/ : 76 919 followers.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт; на 29-й секунде осталось «uh», тишины вокруг него нет. Личной почты и WhatsApp не нашли, писать можно только в Instagram. Вырезаны казино, Caesar's Palace и ругательство. Фразу «I'll be there tomorrow» говорит ведущий, он изображает закупщика; последнее «Wow» тоже ведущих. Заголовок «The tea job that didn’t exist», надписи Tomorrow, Next time, часы, календарь, монитор и самолёт нарисованы нами. Кадры чайного поля и фабрики из Instagram @artofteala, вшитые слова на них закрашены. На обложке выпуска в конце затемнён нижний левый угол. RED: master (3 шва и 5 участков по карте слов whisper, тишина на этих швах измерена 0,12–0,25 с; повтор «I have some, I have some», он сам изображает заминку), onetext (2 места, 2,3 с, форма 029).",
+  "subject": "A clip from your Called & Crowned episode",
+  "text": "Hi Steve, I watched your Called & Crowned episode and cut a clip from it: you drive a used Honda Civic to Las Vegas with no meetings there, and end up building the first tea sommelier program. From 17:51, 59 seconds, no voice-over.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-trustme_dauletbaev",
   "date": "2026-12-22",
   "lang": "ru",
