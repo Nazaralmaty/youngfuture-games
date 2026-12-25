@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-jacobs-njrsteel",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Tyrone Jacobs",
+  "sub": "Managing director of NJR Steel, guest of Wholefull by Sean Davey",
+  "avatar": "",
+  "poster": "img/zs-gs-jacobs-njrsteel.jpg",
+  "reel": "https://www.instagram.com/reel/DhXyRFaTyos/",
+  "clip": "accused over 50 rand at 19, and the note in the wheel of her chair · from 4:21 · 44 s",
+  "episode": "http://www.njrsteel.com",
+  "wa": "",
+  "email": "",
+  "ig": "njrsteelgroup",
+  "src": "Episode https://www.youtube.com/watch?v=riCpvheYKl8 (2026-12-01, 50 min). NJR Steel, founded 1980, 26 branches: https://www.njrsteel.com/about-us . Instagram https://www.instagram.com/njrsteelgroup/ (its bio links njrsteel.com): 1 884 followers, last post 23.12.2026 (Graph API 25.12). Photo of the Johannesburg North branch: https://www.njrsteel.com . Show's Instagram: https://www.instagram.com/wholefull_podcast/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Гейт филлеров и вдохов не нашёл, на слух это не проверено, Scribe закрыт. Instagram общий, компании NJR Steel: письмо обращено к Тайрону, прочтёт его тот, кто ведёт страницу. Личный Instagram, почта и WhatsApp Тайрона не найдены; на сайте только адреса управляющих филиалами, туда не писать. Фраза «I'm 19 years old» переставлена из середины (5:30) в начало, дальше порядок выпуска. Вырезаны история бывшего начальника, ответ «calm down», слова о Боге, «thank God». На 0:11 он говорит «next time» или «next to», на слух не решено, в субтитре «next time». История случилась в другой фирме той же группы (Clydebank Steel), фото филиала NJR стоит под словами о доверии. Шоу 01.12 уже ставило свой клип из этого выпуска. КРАСНЫЕ ГЕЙТЫ: master — один неясный участок на 18.02 с, по карте слов это слово «times» во фразе «I counted that money three times», не вырезан и не прослушан; frame — «растянутый край» на 35.2–36.0 с: на крупном плане левый край кадра режет линии стола, растянутых пикселей там нет; subcontrast — гейт ждёт белый субтитр, на бумаге он тёмный.",
+  "subject": "A clip from your Wholefull episode",
+  "text": "Hi Tyrone, I watched your Wholefull episode with Sean Davey and cut a clip from it: the missing 50 rand, your refusal to pay it in, and the wheel of that chair. From 4:21, 44 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-brennan-eastgate",
   "date": "2026-12-25",
   "lang": "en",
