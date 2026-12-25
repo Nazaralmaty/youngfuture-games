@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-french-interiors",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Heather French",
+  "sub": "Principal, French & French Interiors (interior design, Santa Fe, US) · guest of design dialed",
+  "avatar": "",
+  "poster": "img/zs-gs-french-interiors.jpg",
+  "reel": "https://www.instagram.com/reel/DhXL82YzUuQ/",
+  "clip": "David fires her after six weeks, then brings her into the show house, and that room gets into HGTV · from 29:52 · 69 s",
+  "episode": "https://www.frenchandfrenchinteriors.com",
+  "wa": "",
+  "email": "hello@frenchandfrenchinteriors.com",
+  "ig": "frenchandfrenchinteriors",
+  "src": "Episode https://www.youtube.com/watch?v=TMgOnOGy734, design dialed, 04.12.2026, 105 min (names, studio and city in the description). Email https://www.frenchandfrenchinteriors.com (footer). Awards https://www.frenchandfrenchinteriors.com/press. Instagram https://www.instagram.com/frenchandfrenchinteriors/. Read 25.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта общая, студии, письмо обращено к Heather по имени. Instagram тоже студии, не личный, сам я его не перечитывал, взят из подбора лидов. WhatsApp не найден. Порядок кусков изменён: фраза про Дэвида (29:52) стоит первой, письмо дизайнерам (18:02) идёт до увольнения. В последней фразе вырезано одно «was» с невнятным звуком. Последнее слово «room» короткое, сразу за ним говорит ведущая. Рисунки и надписи на листах мои, это не цитаты; из комнаты настоящая только зелёная горка, она говорит о ней на 33:44. Красные гейты: onetext (15 мест, 34.8 с: надписи на листах и плашка имени стоят вместе с субтитром), master (первый звук на 0.12 с при норме 0.10). Повтор «to be around» оставлен вручную, это её слова.",
+  "subject": "A clip from your design dialed episode",
+  "text": "Hi Heather, I watched your design dialed episode and cut a clip from it: David fires you after six weeks, then brings you into the show house, and that room gets into HGTV. It starts at 29:52 and runs 69 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-land-donttelldad",
   "date": "2026-12-25",
   "lang": "en",
