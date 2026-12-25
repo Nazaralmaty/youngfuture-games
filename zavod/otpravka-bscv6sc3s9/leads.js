@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mccormick-bite",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Lindsay McCormick",
+  "sub": "Founder and CEO of Bite, guest of Foundr",
+  "avatar": "",
+  "poster": "img/zs-gs-mccormick-bite.jpg",
+  "reel": "https://www.instagram.com/reel/DhYYfgnT9_a/",
+  "clip": "hand pressing toothpaste tablets, a $200,000 week and the money-back email · from 02:29 · 56 s",
+  "episode": "https://trybite.com",
+  "wa": "",
+  "email": "hello@bitetoothpastebits.com",
+  "ig": "bite",
+  "src": "Episode https://www.youtube.com/watch?v=CEfWpZOM1_w (2026-12-24, 54 min). Founder and CEO of Bite, an eight-figure bootstrapped brand (episode description). Email hello@bitetoothpastebits.com: https://bitetoothpastebits.com/apps/help-center . Instagram https://www.instagram.com/bite/ : 164 835 followers, last post 25.12.2026 (Graph API 25.12). Personal https://www.instagram.com/heylindsaymc/ is linked in the episode description. Footage: https://www.instagram.com/tv/B_SZCUwH6bt/ , photo https://www.instagram.com/p/CC9aLXGn4jh/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта и Instagram bite общие, компании; почту прочитали через поиск, сам сайт автоматике не открывается; личный heylindsaymc указан в описании выпуска, но не проверен (API его не видит). WhatsApp не найден. Клип собран из восьми мест выпуска, порядок изменён: 02:29, 09:22, 09:47, затем 11:44, потом вопрос ведущего с 10:49, потом 13:04, 13:26, 13:43. Вырезаны «uh», «I don't know if you know», «and I said, and it was», повторы «I will» и «for us». «Ching» звучит три раза, автосубтитры YouTube пишут четыре. Число банок нарисовано нами, она называет только 200 000 долларов и «меньше 10». Видео и фото у пресса взяты из Instagram Bite. Красные гейты: master (4 шва по карте слов: 16.72, 17.80, 19.42, 35.24 с, тишина на них измерена, около 0.16–0.20 с; 9 неясных участков, не слушаны); p1check repeat («ching» три раза подряд, это её звук); subcontrast (тёмный субтитр на бумаге, гейт ждёт белый); cut.py: те же 4 шва.",
+  "subject": "A clip from your Foundr episode",
+  "text": "Hi Lindsay, I watched your Foundr episode and cut a clip from it: the salt grinder with a drill bit, the $200,000 week, and the email where you offered every customer their money back. From 02:29, 56 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-stannah-uplifts",
   "date": "2026-12-25",
   "lang": "en",
