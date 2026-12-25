@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-kaliannan-catalinacrunch",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Krishna Kaliannan",
+  "sub": "Founder of Catalina Crunch, guest of Foundr",
+  "avatar": "",
+  "poster": "img/zs-gs-kaliannan-catalinacrunch.jpg",
+  "reel": "https://www.instagram.com/reel/DhYaaBBTaYP/",
+  "clip": "A friend pays $7.99 for his home-made cereal, the oven gets too small, he works the night shift in a Brooklyn kitchen and puts a cot in the Indiana office; now over $200 million in sales · from 4:13 · 63 s",
+  "episode": "https://catalinacrunch.com",
+  "wa": "",
+  "email": "hi@catalinacrunch.com",
+  "ig": "catalinacrunch",
+  "src": "Episode https://www.youtube.com/watch?v=m087Zel4Rrk («I Couldn't Eat Cereal, So I Made My Own. Now It's a $200M Brand», 2026-11-19, 62:13). Email: https://us.catalinacrunch.com/policies/privacy-policy. Instagram: https://www.instagram.com/catalinacrunch/ (107,742 followers on 25.12). LinkedIn: https://www.linkedin.com/in/krishna-kaliannan-089b4a22 (episode description). Photo of the pouch: https://www.instagram.com/p/Dfp0Fw4pERK/.",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: первой стоит фраза с 12:47 про 200 миллионов, дальше 4:13–12:39 по порядку. Почта общая, компании: письмо обращено к нему по имени. Instagram тоже бренда, личный не найден. WhatsApp не найден, есть LinkedIn. Надпись «in sales» на листе взята из его фразы, в резе её нет. master (10 seams by the whisper word map: 8.16 11.88 19.80 22.72 24.28 34.52 and 4 more, measured silence at every join at least 0.11 s; 1 unclear stretch 55.74, a drawn-out «and», not cut; «the ground running» read again at 59.10–62.98, the voice track there is digital silence), onetext (10 stretches, subtitle beside the drawing's labels, the 029 form)",
+  "subject": "A clip from your Foundr episode",
+  "text": "Hi Krishna, I watched your Foundr episode and cut a clip from it: a friend sends you $7.99 for home-made cereal, and it ends with a cot in the front office. From 4:13 on, 63 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-mccormick-bite",
   "date": "2026-12-25",
   "lang": "en",
