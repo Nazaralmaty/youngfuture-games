@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-brennan-republicofwork",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Frank Brennan",
+  "sub": "Owner and CEO of Republic of Work (Cork, Ireland), guest of That Great Business Show",
+  "avatar": "",
+  "poster": "img/zs-gs-brennan-republicofwork.jpg",
+  "reel": "https://www.instagram.com/reel/DhX9bpZTLvm/",
+  "clip": "he comes in a suit to an innovation hub with no Wi-Fi, no desks and no team, takes the job on the spot and now owns it · from 14:31 · 57 s",
+  "episode": "https://www.republicofwork.com",
+  "wa": "",
+  "email": "ask@republicofwork.com",
+  "ig": "republicofwork",
+  "src": "Episode https://www.youtube.com/watch?v=kRP8Aj5QDo8 («He Came Home With 80p. Now He Owns Republic of Work | Frank Brennan», 2026-09-25, 35:36, That Great Business Show Podcast). Email https://www.republicofwork.com and its /contact page. Instagram https://www.instagram.com/republicofwork/ (Graph API 25.12, 5314 followers, last post 23.12.2026). Owner since January 2026, first employee: https://www.irishexaminer.com/business/companies/arid-41770172.html , https://www.thecork.ie/?p=80324 , https://www.instagram.com/p/DTK2J49joDe/ . Two frames of the building: https://www.instagram.com/reel/DPv8R9MiCPT/ .",
+  "check": "Рез не слушал человек (П1 не ждали, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, Instagram ведёт компания, а не он лично. Порядок фраз: хук 15:50 поставлен вперёд, дальше рассказ по ходу 14:31–16:29 с пропусками, последняя фраза «I own a co-working space…» взята с 21:35. Два кадра здания взяты из рилса компании. Мебель, люди и коробки нарисованы, это образ. В шортсах шоу этого момента нет. проверки: в сборке красные master, source, onetext, отдельно subcontrast, разбор в gates.txt; рецензия FIX, три правки внесены",
+  "subject": "A clip from your episode: the interview at 12 South Mall",
+  "text": "Hi Frank, I watched your That Great Business Show episode and cut a clip from it: your job interview at 12 South Mall, with borrowed Wi-Fi and 14 tons of IKEA on the way. From 14:31, 57 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-piercy-stripestare",
   "date": "2026-12-25",
   "lang": "en",
