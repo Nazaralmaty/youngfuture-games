@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-stannah-uplifts",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Sam Stannah",
+  "sub": "Founder of Uplifts (home lifts, UK) and board member of Stannah Group, sixth generation of the family; guest of Behind the Growth",
+  "avatar": "",
+  "poster": "img/zs-gs-stannah-uplifts.jpg",
+  "reel": "https://www.instagram.com/reel/DhYIywSTfxP/",
+  "clip": "customers sleep on the sofa for six years before they call; others hide the stairlift upstairs when guests come, and Sam wants them to show it off · from 34:09 · 59 s",
+  "episode": "https://www.stannahlifts.co.uk",
+  "wa": "",
+  "email": "welcome@uplifts.com",
+  "ig": "stannahlifts",
+  "src": "Episode https://www.youtube.com/watch?v=UUiEi8cdhlQ (channel «S&W UK», show «Behind the Growth», 2026-11-24, 43:09; host Laura Llewellyn). Role: https://www.uplifts.com/about-us/ . Email welcome@uplifts.com: https://www.uplifts.com/contact (general address of the company Sam founded). Instagram https://www.instagram.com/stannahlifts/ is the company page, linked from https://www.stannahlifts.co.uk ; second page https://www.instagram.com/upliftshomelifts/ linked from uplifts.com. Photos of the Stannah Joya chair: https://www.red-dot.org/magazine/designer-profile-stannah-group .",
+  "check": "Личной страницы и личной почты Сэма не нашёл: почта общая (Uplifts), Instagram компании. Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Порядок фраз изменён: начало с 34:09, дальше куски 13:16–15:08, финал с 14:40. Вырезаны оговорка «don't go up this» и повтор «we have». Ведущая в кадр не попала. RED: master (word-map seams 5.08 и 36.16 с, тишина в стыках 0.32 и 0.31 с; неясный участок 15.86 с, это «me»), onetext 19.3 с, frame, blocks 6.45 и 22.75 с.",
+  "subject": "A clip from your episode of Behind the Growth",
+  "text": "Hi Sam, I watched your episode of Behind the Growth and cut a clip from it: customers sleep on the sofa for six years, others hide the stairlift upstairs when guests come. From 34:09, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-ferron-vinterior",
   "date": "2026-12-25",
   "lang": "en",
