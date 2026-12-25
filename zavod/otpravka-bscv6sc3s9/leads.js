@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-land-donttelldad",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Daniel Land",
+  "sub": "Founder of Don't Tell Dad (London bakery and restaurant), guest of HUNGRY.",
+  "avatar": "",
+  "poster": "img/zs-gs-land-donttelldad.jpg",
+  "reel": "https://www.instagram.com/reel/DhXKILbTXsF/",
+  "clip": "opening night with the team down with a bug, his wife on the till · from 22:09 · 57 s",
+  "episode": "https://www.donttelldad.co.uk",
+  "wa": "",
+  "email": "hello@donttelldad.co.uk",
+  "ig": "donttelldad_qp",
+  "src": "Episode https://www.youtube.com/watch?v=Y8KlfLJ4cz8 («The Moving Story of London's Most Iconic Neighbourhood Bakery», 2026-12-22, 121:54; name and role are in the description). Email hello@donttelldad.co.uk: https://www.donttelldad.co.uk . Instagram https://www.instagram.com/donttelldad_qp/ : 39 623 followers, last post 24.12.2026 (Graph API 25.12).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи по гейту 0, на слух не проверено: одно «you know» гейт пропустил, его нашла расшифровка, и оно вырезано. Первая фраза клипа перенесена вперёд, в выпуске она на 24:19; сам рассказ идёт с 22:09 до 25:14. Почта и Instagram заведения, не личные: письмо обращено к Дэниелу. У шоу свои Shorts: прочитаны 37 названий, этой темы среди них нет, сами видео не открыты. Кадры двери, прилавка, кассы и булочки взяты из Instagram заведения.",
+  "subject": "A clip from your HUNGRY. episode",
+  "text": "Hi Daniel, I watched your HUNGRY. episode and cut a clip from it: opening night with two chefs left, your wife on the till the next morning, and you on the coffee machine. From 22:09, 57 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-aronson-likeminded",
   "date": "2026-12-25",
   "lang": "en",
