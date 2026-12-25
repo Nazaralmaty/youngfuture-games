@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-osinga-greenspoon",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Alex Osinga",
+  "sub": "CEO of Greenspoon (online groceries, Nairobi), guest of Financially Incorrect",
+  "avatar": "",
+  "poster": "img/zs-gs-osinga-greenspoon.jpg",
+  "reel": "https://www.instagram.com/reel/DhXsnySTecn/",
+  "clip": "a warehouse move in one night: nobody knows what is in stock, people sleep on empty boxes, 25 million shillings of loss turn out to be 100 · from 52:03 · 68 s",
+  "episode": "https://greenspoon.co.ke",
+  "wa": "254727444777",
+  "email": "shop@greenspoon.co.ke",
+  "ig": "greenspoonke",
+  "src": "Episode https://www.youtube.com/watch?v=sN2y38CCbVk («Financially Incorrect», 2026-12-22, 1:39:13; name and role are in the title, the description and on the thumbnail). WhatsApp and email: footer of https://greenspoon.co.ke , read 25.12. Instagram https://www.instagram.com/greenspoonke/ , linked from the same site. Pack footage in the clip is from that Instagram: https://www.instagram.com/reel/DaAKo3JKRPz/ , https://www.instagram.com/reel/DYwdWG7qfyO/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. WhatsApp, почта и Instagram общие, компании, а не его личные: письмо начинается с его имени. Магазин продаёт и алкоголь: в ролике и в кадре его нет. Первая фраза ролика (тизер) стоит в выпуске позже, на 53:55. Надпись «4 × the first guess» посчитана из его слов: 25 и 100 миллионов. Гейты красные: onetext (подписи карандашом вместе с субтитром, форма 029); master.py: 6 швов по карте слов (1.00, 20.56, 26.82, 38.76, 41.30, 49.60), по энергии там тишина от 0.10 с; послушать 32.62 (возможный филлер), 35.82, 44.16 и короткий шум 5.44; subcontrast принимает тёмный субтитр на бумаге за белый; p1check: повтор «hey, hey», это его цитата.",
+  "subject": "A clip from your Financially Incorrect episode",
+  "text": "Hi Alex, I watched your Financially Incorrect episode and cut a clip from it: the overnight warehouse move, the packer looking for chickens, and 25 million shillings that turned out to be 100. From 52:03, 68 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-leung-via",
   "date": "2026-12-25",
   "lang": "en",
