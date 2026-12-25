@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-pistana-group",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Tommy Pistana",
+  "sub": "Founder of The Pistana Group at Compass (Dallas–Fort Worth), guest of the Connecting the Journey show",
+  "avatar": "",
+  "poster": "img/zs-gs-pistana-group.jpg",
+  "reel": "https://www.instagram.com/reel/DhY59FwT54q/",
+  "clip": "he hung flyers on doors on Fridays, took a six-figure office job, walked out, and within a week a neighbor called with a listing · from 12:02 · 74 s",
+  "episode": "http://www.thepistanagroup.com/",
+  "wa": "",
+  "email": "tommy@thepistanagroup.com",
+  "ig": "tommypistana",
+  "src": "Episode https://www.youtube.com/watch?v=X6HBf4RwTbw («Rookie of the Year and Broke at Home: Why Tommy Pistana Walked Out on His Safety Net», 2026-12-07, 69:57, channel Connecting the Journey, host Gabe Abshire). Instagram https://www.instagram.com/tommypistana/ (Graph API 25.12: 3201 followers). Email https://thepistanagroup.com/ and https://thepistanagroup.com/about-us . Real shots: https://www.instagram.com/reel/DeaEgfwSdMu/ (1817 St. Philip, sold) and https://www.instagram.com/reel/DgsdMOLy-z7/ (2212 Carrick Drive, listing).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Начало взято тизером с 15:09, дальше 12:02–15:53 по порядку; внутри вырезано, среди прочего «two days later got a call for a listing» и «And I drove home». На стыке около 43 с один прогон whisper услышал лишнее «Me?», по энергии там тишина. Телефон (214) 801-9220 на сайте не назван WhatsApp, поэтому wa пустой. Дома в кадре: объекты его команды из его Instagram сегодня, не те, что в рассказе. Он уже выложил кусок 10:50–11:55 (https://www.instagram.com/reel/Dg82ZsZSaJA/), наш момент другой. Гейты мастера №3: красные master.py (5 неясных мест, 2 «вдоха» внутри слов), source (мягкий фокус: кроп из общего плана 1080p), onetext, frame.smear, shotlen (0.23 и 0.80 с), остальные зелёные.",
+  "subject": "A clip from your episode: you grabbed your bag",
+  "text": "Hi Tommy, I watched your Connecting the Journey episode and cut a clip from it: flyers on doors on Fridays, the corner office, the day you grabbed your bag and walked out, then the listing. From 12:02, 74 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-lauder-aerin",
   "date": "2026-12-25",
   "lang": "en",
