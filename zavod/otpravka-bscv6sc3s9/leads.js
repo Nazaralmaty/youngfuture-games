@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-katzmoses-tools",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Jonathan Katz-Moses",
+  "sub": "Founder, KM Tools (woodworking tools, US) · guest of Shopify Masters",
+  "avatar": "",
+  "poster": "img/zs-gs-katzmoses-tools.jpg",
+  "reel": "https://www.instagram.com/reel/DhWtidoT0D5/",
+  "clip": "The factory wants an $80,000 first order and he has less than nothing; a presale pays for it in a week · from 11:41 · 67 s",
+  "episode": "https://kmtools.com",
+  "wa": "",
+  "email": "support@kmtools.com",
+  "ig": "jkatzmoses",
+  "src": "Episode https://www.youtube.com/watch?v=ma3FYejDmnU, Shopify Masters, 15.12.2026, about 37 min (name, role, «$10 million a year» in the description). Email https://kmtools.com/pages/contact. Team and shop: https://kmtools.com/pages/about-kmtools. Instagram https://www.instagram.com/jkatzmoses/. Read 24.12.2026.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта общая, магазина, письмо обращено к Джонатану по имени. Instagram личный, но сам я его не перечитывал, взят из подбора лидов. WhatsApp не найден. Первая фраза про $80,000 взята с 12:38 и поставлена в начало. «Net 30» идёт сразу после вопроса, слова «they said» перед ним вырезаны. Рисунки и надписи на листах мои, это не цитаты; кадры товара взяты из самого выпуска. Красные гейты: onetext (подписи карандашом стоят вместе с субтитром, форма 029); blocks (два блока по 1.3–1.4 с и два по 3.6 с при норме 1.5–3.5; плашка с именем садится на первую фразу); p1check montage (родные склейки выпуска ближе 0.3 с к трём местам реза, на экране их закрывают лист и кадры товара).",
+  "subject": "A clip from your Shopify Masters episode",
+  "text": "Hi Jonathan, I watched your Shopify Masters episode and cut a clip from it: the factory wants $80,000 for a first order, and a presale of your stop block covers it in a week. It starts at 11:41 and runs 67 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-billz_khamdamov",
   "date": "2026-12-22",
   "lang": "ru",
