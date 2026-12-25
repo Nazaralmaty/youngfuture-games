@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-harper-justbee",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Joe Harper",
+  "sub": "Co-founder of Just Bee Honey (Manchester, about £14 million a year), guest of The Unemployables by FEBE",
+  "avatar": "",
+  "poster": "img/zs-gs-harper-justbee.jpg",
+  "reel": "https://www.instagram.com/reel/DhX_XabT9Ky/",
+  "clip": "COVID took 80% of the revenue, a lorry of drinks was turned round, and at home, ill, he saw the next product in his own kitchen · from 13:16 · 64 s",
+  "episode": "https://www.justbeehoney.co.uk",
+  "wa": "",
+  "email": "buzz@justbeehoney.co.uk",
+  "ig": "justbee.honey",
+  "src": "Episode https://www.youtube.com/watch?v=MPtNIR9w-Wc (FEBE Unemployables, 2026-11-17, 48:01). Email: https://www.justbeehoney.co.uk/policies/contact-information and https://www.justbeehoney.co.uk/policies/privacy-policy . Instagram https://www.instagram.com/justbee.honey/ (the brand's, linked from the site). Kitchen footage in the clip: the brand's reel https://www.instagram.com/reel/Dg4mw2RhKyp/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, а не личная; Instagram бренда, личный не нашёл. Первая фраза ролика (тизер) стоит в выпуске чуть позже начала куска, на 13:32. Писк на названиях магазинов стоит в самом выпуске, это не наш. Последняя фраза взята с 17:13. Красные гейты: onetext (16 участков, 45.9 с, подписи карандашом вместе с субтитром, форма 029); master.py (первый звук 0.14 с, 3 шва по карте слов на 14.00, 34.72, 56.68, 7 неясных гласных на 19.46, 24.80, 34.36, 40.21, 41.37, 50.74, 57.84); p1check (64.3 с при норме 60).",
+  "subject": "A clip from your Unemployables episode",
+  "text": "Hi Joe, I watched your Unemployables episode and cut a clip from it: the shops drop your drink, a lorry turns round, and you go out ill for ginger and lemon, asking why nobody sells it all in one. From 13:16, 64 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-brennan-republicofwork",
   "date": "2026-12-25",
   "lang": "en",
