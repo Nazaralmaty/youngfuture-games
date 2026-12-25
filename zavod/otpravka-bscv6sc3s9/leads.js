@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-piercy-stripestare",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Nicola Piercy",
+  "sub": "co-founder of Stripe & Stare, guest of Real Founder (Real Business UK)",
+  "avatar": "",
+  "poster": "img/zs-gs-piercy-stripestare.jpg",
+  "reel": "https://www.instagram.com/reel/DhX7kUkTfv7/",
+  "clip": "packing the first orders at 3:00 in the night in her co-founder's sitting room, a Black Friday over £50K, and the shop that called about Oprah · from 16:50 · 60 s",
+  "episode": "https://stripeandstare.com",
+  "wa": "",
+  "email": "hello@stripeandstare.com",
+  "ig": "stripeandstare",
+  "src": "Episode https://www.youtube.com/watch?v=VV25kO5O1RI (Real Founder S2E3, channel Real Business UK, 2026-12-22, 50:47; name is in the title, role in the description). Email: https://stripeandstare.com/pages/contact-us , read 25.12. Instagram https://www.instagram.com/stripeandstare/ , linked from the same site. Warehouse footage in the clip: https://www.instagram.com/reel/DgQTmZpij3U/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта и Instagram общие, бренда, а не её личные: письмо начинается с её имени. Бренд продаёт бельё: товара и моделей в ролике нет, только их склад. Ролик собран из трёх мест выпуска: 16:50, 8:46 и 48:49. Не проверено, выложил ли сам подкаст шортс с этим моментом. Гейты: 32 из 37 зелёные. Красные: frame 47.5–48.8 с, onetext 17 отрезков, master.py 4 шва по карте слов и 5 неясных мест, tailmouth (финальная карточка стоит неподвижно), subcontrast.",
+  "subject": "A clip from your Real Founder episode",
+  "text": "Hi Nicola, I watched your Real Founder episode and cut a clip from it: packing orders at 3:00 in Katie's sitting room, and later the shop that called about Oprah. From 16:50, 60 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-singh-novaluna",
   "date": "2026-12-25",
   "lang": "ru",
