@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-blake-longlane",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Louie Blake",
+  "sub": "Co-founder of Long Lane (alcohol-free members club and hotel, Midhurst, West Sussex), guest of What It Takes with Olly Fawcett",
+  "avatar": "",
+  "poster": "img/zs-gs-blake-longlane.jpg",
+  "reel": "https://www.instagram.com/reel/DhYeRCiTCsv/",
+  "clip": "the chef quit with every recipe in his head, the restaurant closed for six weeks, two chefs of 20 and 21 saved it · from 38:38 · 42 s",
+  "episode": "https://www.longlane.co.uk",
+  "wa": "",
+  "email": "membership@longlane.co.uk",
+  "ig": "loui_blake",
+  "src": "Episode https://www.youtube.com/watch?v=NofLxI-Mt1g («What It Takes with Olly Fawcett», 2026-12-14, 96:36; name, role and the Instagram link are in the description). Instagram https://www.instagram.com/loui_blake/ (his own, 61.9K followers on 25.12, last post 24.12). Email membership@longlane.co.uk: https://www.longlane.com/privacy-policy . Company: https://www.longlane.com/about .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта membership@longlane.co.uk это линия компании, а не его личная; Instagram личный. В выпуске и в профиле он Louie, в прессе пишут Loui. Первая фраза ролика (тизер про бухгалтера) стоит в выпуске позже, на 40:19. Подпись «Norwich» и «My first restaurant» взяты из его слов в другом месте выпуска (21:52, 35:03). Рисунки поваров, дома и блюд условные, фото ресторана нет. В названии выпуска на титре есть слово Nightclubs, название приведено дословно.Красные гейты: master (шов 4,28 с по карте слов, по звуку слово целое; неясные места 8,45 и 19,48, на 8,45 возможно «э-э»), source (фокус на 0–4, 7–13,5 и 31–32,5 с, на кадрах лицо резкое), staleframes (шум съёмки после правки куском), onetext (подписи вместе с субтитром, как в 029). Послушать 8,4–8,7 с.",
+  "subject": "A clip from your What It Takes episode",
+  "text": "Hi Louie, I watched your What It Takes episode and cut a clip from it: your chef quits with every recipe in his head, the restaurant closes for six weeks, and two chefs of 20 and 21 turn it around. From 38:38, 42 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-woodroffe-yo",
   "date": "2026-12-25",
   "lang": "en",
