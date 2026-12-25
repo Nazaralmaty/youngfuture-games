@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-ashford-exit",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "James Ashford",
+  "sub": "Founder of GoProposal, guest of Alchemy Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-ashford-exit.jpg",
+  "reel": "https://www.instagram.com/reel/DhYqNMLzo1e/",
+  "clip": "The day an eight-figure sum landed he took the kids to Five Guys and told them to share one refillable drink, then caught himself: an old version of him had kicked in · from 52:38 · 38 s",
+  "episode": "https://jamesashford.com/",
+  "wa": "",
+  "email": "james@jamesashford.com",
+  "ig": "thejamesashford",
+  "src": "Episode https://www.youtube.com/watch?v=TSdiAVfLKgA («James Ashford - The Eight-Figure Exit That Didn’t Feel Like Success», 2026-11-25, 77:12). Email: https://jamesashford.com/privacy-policy/. Instagram: https://www.instagram.com/thejamesashford/ (15,629 followers on 25.12). LinkedIn: https://www.linkedin.com/in/jamesashford/. Portrait: https://www.instagram.com/p/DfkmT_XDGI3/.",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО. Порядок фраз изменён: слова про версии себя, 4.2 и 2.6 (52:23–52:38) в выпуске стоят до истории с напитком, у нас после; «Version 2.6 kicks in» там сказано про другую покупку. На слух спорно: «caught myself, actually» (в одном прогоне whisper слышит ещё «I'm like»). Детей нарисовано двое, сколько их, в выпуске не сказано. У него уже много своих нарезок и своё шоу, возможно, есть монтажёр. WhatsApp не найден. Красные гейты: master (3 стыка по карте слов 1.28, 12.42, 27.60 и «вдох» 14.94), onetext (14.2 с субтитр вместе с подписью рисунка), subcontrast (18.62 и 22.62 с), p1check (тизер 22.8 с, «Version Version», смена камеры источника)",
+  "subject": "A clip from your Alchemy Podcast episode",
+  "text": "Hi James, I watched your Alchemy Podcast episode and cut a clip from it: eight figures land in the bank, and at Five Guys you tell the kids to share one refillable drink. From 52:38 on, 38 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-aikens-muse",
   "date": "2026-12-25",
   "lang": "en",
