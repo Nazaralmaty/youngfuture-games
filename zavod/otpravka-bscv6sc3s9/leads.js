@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-aikens-muse",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Tom Aikens",
+  "sub": "Chef patron, Muse by Tom Aikens (London) · guest of The Recipe",
+  "avatar": "",
+  "poster": "img/zs-gs-aikens-muse.jpg",
+  "reel": "https://www.instagram.com/reel/DhYoRsuTT4f/",
+  "clip": "A college teacher tells Tom he was only taken for being a twin; ten years later he has two Michelin stars and posts the teacher the clippings · from 22:25 · 51 s",
+  "episode": "https://www.tomaikens.co.uk",
+  "wa": "",
+  "email": "info@tomaikens.co.uk",
+  "ig": "tomaikens",
+  "src": "Episode https://www.youtube.com/watch?v=0LI_VbCkC5A, 27.11.2026, 44:26. Email: https://tomaikens.co.uk/contact/, read 25.12.2026. Instagram https://www.instagram.com/tomaikens/. Facts: https://tomaikens.co.uk/, https://musebytomaikens.co.uk/.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО. Почта общая, с его личного сайта: читает ли он её сам, не проверено. Есть вторая почта, grace@tomaikens.co.uk, это пресса и коммерция. Телефон с сайта +44 7921 335922, есть ли на нём WhatsApp, не проверено. Первая фраза стоит в выпуске на 24 секунды позже сцены с учителем, вопрос про 26 лет взят с 12:53, ответ про вырезки с 25:41; слова не менялись, два вопроса задаёт ведущий Тео Рэндалл. Коридор колледжа он упоминает сам в 26:04, но что там висит вырезка, придумал рисунок: в выпуске там висит его фото. Подписи на листах написаны мной, это не цитаты.",
+  "subject": "A clip from your episode of The Recipe",
+  "text": "Hi Tom, I watched your episode of The Recipe and cut a clip from it: a college teacher says you only got in because you’re a twin, and ten years later you post him the clippings about your two stars. It starts around 22:25 and runs 51 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-robsonkanu-turmeric",
   "date": "2026-12-25",
   "lang": "en",
