@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-britton-floura",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Jeni Britton",
+  "sub": "Founder of Floura, guest of Run Rate",
+  "avatar": "",
+  "poster": "img/zs-gs-britton-floura.jpg",
+  "reel": "https://www.instagram.com/reel/DhW-qjnzvwG/",
+  "clip": "the scone that taught her to always have salty caramel · from 14:21 · 53 s",
+  "episode": "https://www.instagram.com/flourafiber/",
+  "wa": "",
+  "email": "hello@floura.com",
+  "ig": "jeni",
+  "src": "Episode https://www.youtube.com/watch?v=mOdyl0unzrs («Jeni Britton Built a $150M Ice Cream Brand and Then Walked Away From It», 2026-12-11, 74 min). Founder of Floura: https://www.floura.com/pages/our-story . Email hello@floura.com: https://www.floura.com/policies/privacy-policy . Instagram https://www.instagram.com/jeni/ : 165 073 followers, last post 21.12.2026 (Graph API 24.12). Company Instagram https://www.instagram.com/flourafiber/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Последние слова клипа про каждого клиента и имя на вывеске стоят в выпуске на 18:42, примерно через три минуты после истории про булочку. В клипе осталось её «oh my God» на 25-й секунде: тишины вокруг нет, вырезать нельзя. Почта общая, компании Floura; Instagram личный, 165 тысяч подписчиков. У канала Run Rate 125 подписчиков и свои Shorts: прочитаны 41 название, про булочку среди них нет, сами видео не открыты. Подписи «MON / TUE / WED», «The same empty place», кекс и карта нарисованы нами. Кадры мороженого взяты из Instagram Jeni's (@jenisicecreams), это её прежняя компания. RED: master (3 шва и 4 участка по карте слов whisper, тишина на стыках измерена 0,2–0,44 с; вдох на 10,2 с), staleframes (5 из 21 кадра: отличаются края линий, рисунок тот же, причина не установлена), onetext (3 места, форма 029), p1check: тон в конце вверх на 3,7 полутона.",
+  "subject": "A clip from your Run Rate episode",
+  "text": "Hi Jeni, I watched your Run Rate episode and cut a clip from it: the coffee shop that ran out of your scone, and why your own shop had to have salty caramel every day. From 14:21, 53 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-borrelli-cuts",
   "date": "2026-12-25",
   "lang": "en",
