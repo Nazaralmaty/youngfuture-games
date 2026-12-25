@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-adzick-addisonbay",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Marguerite Adzick",
+  "sub": "Founder and CEO of Addison Bay (women's activewear, USA; four stores and wholesale), guest of The Planning Perspectives Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-adzick-addisonbay.jpg",
+  "reel": "https://www.instagram.com/reel/DhYr7BdTsCx/",
+  "clip": "her brother tore up her business plan, then around the ninth version slid a check across the table and became her first investor · from 04:41 · 44 s",
+  "episode": "https://www.addisonbay.com",
+  "wa": "",
+  "email": "",
+  "ig": "marghiwaltersadzick",
+  "src": "Episode https://www.youtube.com/watch?v=YnLo8x3ppRI (Bryn Mawr Trust, 2026-12-23, 28:42; host Kate Duffy). Instagram marghiwaltersadzick: link in the episode description, bio «Founder @addisonbay». Four stores and wholesale: her words, 26:55. Photos in the clip are from the brand's Instagram: https://www.instagram.com/p/DezEjw_lt0t/ , https://www.instagram.com/p/DfPf34dFvUq/ , https://www.instagram.com/p/Dc1h5qPCdra/ (Dallas store).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт; два «um» вырезаны (04:00, 05:01). Порядок фраз изменён: ролик открывает кусок с 04:41, затем 03:55, 01:54, 04:21, 05:01, 05:21. Почта не найдена: сайт закрыт проверкой на бота, в поиске только догадки; писать в Instagram. Ведущая в кадр не попала. 32/35 green; RED: master (4 seams by level, 4 unclear spots), staleframes, onetext",
+  "subject": "A clip from your Planning Perspectives episode",
+  "text": "Hi Marguerite, I watched your episode of The Planning Perspectives Podcast and cut a clip from it: your brother tears up the business plan, and around the ninth version he slides a check across the table. From 04:41, 44 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-ashford-exit",
   "date": "2026-12-25",
   "lang": "en",
