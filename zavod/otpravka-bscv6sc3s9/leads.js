@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-ferron-vinterior",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Sandrine Zhang Ferron",
+  "sub": "Founder and CEO of Vinterior (marketplace for vintage furniture, London), guest of Business Leader",
+  "avatar": "",
+  "poster": "img/zs-gs-ferron-vinterior.jpg",
+  "reel": "https://www.instagram.com/reel/DhYG3ZoTU0i/",
+  "clip": "three months to find one yellow armchair, then she quit finance and built the platform for it · from 2:33 to 16:51 · 60 s",
+  "episode": "https://www.vinterior.co",
+  "wa": "",
+  "email": "press@vinterior.co",
+  "ig": "vinterior",
+  "src": "Episode https://www.youtube.com/watch?v=c3XPuZfz9FM («Business Leader», 2026-12-15, 45:43; name and role are in the title). Instagram https://www.instagram.com/vinterior/ (company page, 547.6K followers on 25.12, last post 24.12). Email press@vinterior.co: https://vinterior.co/pages/ContactUs . The armchair: https://www.domino.com/design-inspiration/vinterior-founder-london-home-tour and https://vinterior-app.herokuapp.com/pages/about-us .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта и Instagram это линии компании, личных не найдено; страница контактов нам отвечает 403, почта прочитана через индекс поиска. Порядок фраз не как в выпуске: первой стоит фраза про кресло (3:07), конец взят с 13:24 и 16:29. Слово «eyes» сверено с прессой, автосубтитры пишут «size». Комната, кошка, дома и лавки нарисованы условно; фото кресла с их страницы About, мебель в каталоге из их Instagram, это не те 200 товаров первого дня. На 17,6 с слышно «um» («moved into, um, our current home»), вырезать без разрыва слова нельзя. RED: master (2 протянутых слога 25,18 и 46,64, 17 неясных мест), onetext (подписи рисунка вместе с субтитром).",
+  "subject": "A clip from your Business Leader episode",
+  "text": "Hi Sandrine, I watched your Business Leader episode and cut a clip from it: three months looking for one yellow armchair, then you quit finance and build the place to find it. Cut from 2:33 to 16:51, 60 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-harary-spinmaster",
   "date": "2026-12-25",
   "lang": "en",
