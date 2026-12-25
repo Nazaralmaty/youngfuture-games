@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-borrelli-cuts",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Steven Borrelli",
+  "sub": "Founder and CEO of CUTS Clothing (Los Angeles), guest of STUDIO SHOW PODCAST",
+  "avatar": "",
+  "poster": "img/zs-gs-borrelli-cuts.jpg",
+  "reel": "https://www.instagram.com/reel/DhW6u-uTGRE/",
+  "clip": "a CUTS container falls in the ocean in the middle of 165% tariffs, and he says what nobody can take from him · from 71:59 · 47 s",
+  "episode": "https://www.cutsclothing.com",
+  "wa": "",
+  "email": "info@cutsclothing.com",
+  "ig": "stevenborrelli",
+  "src": "Episode https://www.youtube.com/watch?v=_wMPvH7AkeQ («How CUTS Founder Turned Getting Fired Into a Clothing Empire», 2026-12-09, 77:29, STUDIO SHOW PODCAST). Instagram https://www.instagram.com/stevenborrelli/ (Graph API 25.12, bio «Founder + CEO @cuts»). Email https://www.cutsclothing.com/pages/contact (customer service line). Photos: https://www.instagram.com/reel/DgvJHjsszGz/ , https://www.instagram.com/p/DWFMU2IkoGc/ , https://www.instagram.com/reel/Deu3_UHRKiX/ , https://www.instagram.com/p/DdSBhPLlqfC/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: контейнер 71:59, пошлины 57:07, мысль о бизнесе 68:30, внутри пошлин фразы тоже переставлены. Разные чтения: «we were paying» (YouTube и один проход whisper) или «we're»; «times it 165%» или «times at»; «Flexport» слышит whisper, YouTube пишет «Flex worked». COG = себестоимость. Почта общая, служба поддержки магазина: основной контакт Instagram. Фото из Instagram его и бренда, сняты в другие дни. Корабль, граница, деньги, порт и дно нарисованы; CUTS на всех контейнерах в конце — образ. Ведущий публиковал 7 рилсов из этого выпуска, контейнера в них нет. Гейты: красные master (ложный шов «too» 32.60), source (резкость, глаза чёткие), tailmouth (губы 47.55), onetext (форма 029), subcontrast (2 кадра, тёмный субтитр на бумаге), shotlen (кадр 0.97 с).",
+  "subject": "A clip from your Studio Show episode: the container",
+  "text": "Hi Steven, I watched your Studio Show episode and cut a clip from it: a container falls in the ocean, you bet it's yours, and it is. From 71:59, 57:07 and 68:30, 47 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-wizman-borekas",
   "date": "2026-12-25",
   "lang": "en",
