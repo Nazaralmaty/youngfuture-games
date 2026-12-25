@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-harary-spinmaster",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Ronnen Harary",
+  "sub": "Co-founder and chairman of Spin Master, author of No Experience Necessary, guest of Foundr",
+  "avatar": "",
+  "poster": "img/zs-gs-harary-spinmaster.jpg",
+  "reel": "https://www.instagram.com/reel/DhYETWNTKFv/",
+  "clip": "he pitches Kmart for 30 minutes to the wrong buyer, finds the right one with seven rivals on her shelf, drops the price before he sits down and leaves with an order for 48,000 · from 9:26 · 75 s",
+  "episode": "https://www.spinmaster.com",
+  "wa": "",
+  "email": "info@ronnenharary.ca",
+  "ig": "ronnen.harary",
+  "src": "Episode https://www.youtube.com/watch?v=uT4YfBn2ZYo («Foundr», 2026-12-10, 59:53; name and role are in the description). Email info@ronnenharary.ca: https://www.ronnenharary.com/ . Instagram https://www.instagram.com/ronnen.harary/ (5453 followers, last post 24.12.2026; the handle in the episode description is dead).",
+  "check": "Рез не слушал человек (П1 не ждали, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Email общий, с его личного сайта. Тизер шоу (Short gaxihZDUWZ4) содержит однострочные куски этой истории, целиком она как Short не выложена. Имя закупщицы Adrienne Zacks сверено с его Substack. Фото Earth Buddy взяты из его Substack, фото штаб-квартиры Kmart с Wikimedia (CC BY-SA 4.0, подпись в кадре). Вырезаны повтор питча на 15 минут, обед с Аароном и лобби. гейты: красные master.py (5 швов по карте слов при тишине 0,23–0,39 с, неясное место 13.98 — протяжное «And», 3 «вдоха» 7.94, 20.62, 33.81), onetext 47 с, tailmouth: 3 повторных кадра на финальной карточке 74,49–74,59, subcontrast меряет только белые буквы, p1check: длина 70 с и склейка камеры выпуска под рисунком",
+  "subject": "A clip from your Foundr episode: the Kmart pitch",
+  "text": "Hi Ronnen, I watched your Foundr episode and cut a clip from it: you pitch Kmart for 30 minutes to the wrong buyer, then find Adrienne Zacks with seven competitors on her shelf and drop your price before you sit down. From 9:26, 75 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-harper-justbee",
   "date": "2026-12-25",
   "lang": "en",
