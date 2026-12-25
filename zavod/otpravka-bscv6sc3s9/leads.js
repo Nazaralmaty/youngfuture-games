@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-aronson-likeminded",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Ryan Aronson",
+  "sub": "Founder of LikeMinded, guest of Frequency Formula Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-aronson-likeminded.jpg",
+  "reel": "https://www.instagram.com/reel/DhXIUIDzLNC/",
+  "clip": "the solo rescue on the beach and the space he built · from 21:56 · 63 s",
+  "episode": "https://likemindedstudios.com",
+  "wa": "",
+  "email": "reception@likemindedstudios.com",
+  "ig": "likeminded.studios",
+  "src": "Episode https://www.youtube.com/watch?v=7OFoUR7ohV4 (2026-11-24, 75 min). Founder of LikeMinded, sauna and cold plunge, 116 Washington Blvd, Venice, CA: https://likemindedstudios.com . Email reception@likemindedstudios.com: same page. Company Instagram https://www.instagram.com/likeminded.studios/ : 16 514 followers, last post 24.12.2026 (Graph API 25.12); the handle is printed in the episode description.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. В кадре история о спасении трёхлетнего мальчика; ребёнок не нарисован, и клип сам говорит, что мальчик выжил и его отпустили из больницы. Первая фраза «I pulled this boy out of the water» стоит в выпуске на 22:40, после неё история идёт с 21:56. Связка с LikeMinded взята с 27:28 и 28:24, вопрос ведущей с 27:28 слышен за кадром; её «yeah» остался под словами «calm down». Почта и Instagram общие, компании LikeMinded. Instagram у них ведёт ведущая этого подкаста, Alexa Valentine (он говорит это в выпуске), то есть свой человек на соцсетях уже есть. Личный аккаунт ryanhunteraronson встретился в подписи к посту, что он его, не проверено. У канала 140 подписчиков. Пляж, вышка, волны, дом и люди нарисованы нами; фото вывески и ванн взяты с сайта likemindedstudios.com. RED: master, 4 неясных участка 5.56, 17.12, 38.35, 48.90 с (не прослушаны, на 38.35 перед «and» может быть «э») и «вдох» 20.53 с, по замеру это «ch» в «beach»; tailmouth, лица на обложке выпуска в финальной карточке; onetext 0.1–2.2 с, заголовок и субтитр; frame smear, линии моря уходят за край кадра; subcontrast, тёмный текст на бумаге.",
+  "subject": "A clip from your Frequency Formula episode",
+  "text": "Hi Ryan, I watched your Frequency Formula episode and cut a clip from it: the boy you pulled out of the water, alone on that beach, and why LikeMinded is a place full of people. From 21:56, 63 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-schwartz-artoftea",
   "date": "2026-12-25",
   "lang": "en",
