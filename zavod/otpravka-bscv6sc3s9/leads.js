@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-jones-tayloralexandra",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Taylor Jones",
+  "sub": "Founder of Taylor Alexandra (custom suits for women, Australia; fittings in Sydney, Melbourne, Brisbane, LA, New York, London), guest of Top of Mind Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-jones-tayloralexandra.jpg",
+  "reel": "https://www.instagram.com/reel/DhX3nIPTkrL/",
+  "clip": "her boss said womenswear was too hard and had no market; she booked a hotel room, opened a booking link, six $100 deposits covered the night, and she quit her job · from 19:42 · 57 s",
+  "episode": "https://linktr.ee/thetayloralexandra",
+  "wa": "61420311198",
+  "email": "contact@thetayloralexandra.com",
+  "ig": "taylor.a.jones",
+  "src": "Episode https://www.youtube.com/watch?v=laJqrFam_rA («Top of Mind Podcast», 2026-12-22, 33:10; host Hayley Westoby). Email contact@thetayloralexandra.com and WhatsApp +61 420 311 198: https://linktr.ee/thetayloralexandra . Second email taylorajones@me.com: bio of https://www.instagram.com/taylor.a.jones/ (her own account, 401,460 followers on 25.12). Photos in the clip are from her and her brand's Instagram: https://www.instagram.com/p/Dg8SyujE7Qk/ (London, the rail), https://www.instagram.com/p/DQq6pnWEQYU/ (grey suit in the street), https://www.instagram.com/p/DamCyPUD8HG/ (cream suit), https://www.instagram.com/p/DLMtj00xEXT/ (orange suit), https://www.instagram.com/p/DLPPOOAivoj/ (Pitti Uomo, adjusting a jacket).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: кусок про депозиты (с 21:39) стоит до финала с 20:16. Вырезано: повтор «there's a», второе «Booked a hotel room», «which is where I work out of», реплика ведущей «Sure». В титрах «didn't even have a business structure» по субтитрам YouTube, whisper слышит «don't». Ведущая в кадр не попала. Гейты: красные master (4 шва по карте слов, тишина на стыках 0.14–0.26 с; 2 неясных места 7.88 и 50.90 с), zoomsmooth 12.50 с, onetext (подписи рисунка вместе с субтитром).",
+  "subject": "A clip from your episode of Top of Mind Podcast",
+  "text": "Hi Taylor, I watched your episode of Top of Mind Podcast and cut a clip from it: your boss says there's no market for womenswear, and six bookings at $100 pay for your first hotel room. From 19:42, 57 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-jacobs-njrsteel",
   "date": "2026-12-25",
   "lang": "en",
