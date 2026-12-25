@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-robsonkanu-turmeric",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Thomas Hal Robson-Kanu",
+  "sub": "Founder and CEO, The Turmeric Co. · guest of The Bottleneck Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-robsonkanu-turmeric.jpg",
+  "reel": "https://www.instagram.com/reel/DhYmU3SzA51/",
+  "clip": "A surgeon says no professional football, a father turns the kitchen yellow, 400 appearances follow · from 3:56 · 60 s",
+  "episode": "https://theturmeric.co/",
+  "wa": "",
+  "email": "",
+  "ig": "robsonkanu",
+  "src": "Episode https://www.youtube.com/watch?v=DpioMMt7syo, 29.11.2026, 1:14:36. Instagram https://www.instagram.com/robsonkanu/: 71 995 followers, last post 22.12.2026, bio names The Turmeric Co. (Graph API 25.12). Brand https://www.instagram.com/theturmericco/: 71 121, last post 17.12.2026. No email: theturmeric.co answers 403, help centre has only a form https://the-turmeric-co.gorgias.help/en-US/how-do-i-contact-customer-services-1874626 . Photo: https://commons.wikimedia.org/wiki/File:AUT_vs._WAL_2016-10-06_(192).jpg , Steindy, CC BY-SA 3.0. Turmeric shot: https://www.instagram.com/reel/DcN197EsNrB/",
+  "check": "Рез никто не слушал (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почты и WhatsApp нет, только личный Instagram. Порядок фраз изменён в одном месте: кухня и жёлтые пальцы (8:08–8:15) стоят перед «That was the start of a journey» (7:35). Вырезаны «as a 15 year old», «I was adamant», «everything the surgeon said came to fruition»; осталась маленькая запинка «to, to work». Подписи на листах мои, это не цитаты; возраст 15 назван в выпуске, в клипе его нет. @robsonkanu каждый день сам публикует нарезки и куски этой истории уже ставил 03.12, 11.12 и 15.12; у нас вся история целиком и в рисунке. Про пользу напитка в клипе и письме ничего нет. Кадр с куркумой взят из Instagram бренда, фото матча с Wikimedia, автор указан в подписи. RED: master (3 шва «внутри слова» по сдвинутой карте слов, по замеру тишина на каждом шве от 0.11 с; повтор фразы после 59 с whisper слышит в музыке, на дорожке голоса его нет; 7 протяжных звуков 13.32, 13.57, 15.56, 18.21, 18.62, 23.99, 48.38 не прослушаны), tailmouth (лица на обложке выпуска), onetext (шапка листа вместе с субтитром), subcontrast (тёмный субтитр на бумаге). На фразе «don't even go through the surgery» стоит общий план: крупного в выпуске нет.",
+  "subject": "A clip from your Bottleneck Podcast episode",
+  "text": "Hi Thomas, I watched your Bottleneck Podcast episode and cut a clip from it: the surgeon tells you to pick another career, your dad turns the kitchen yellow, and you go on to play 400 games. It starts at 3:56 and runs 60 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-demchuk-kardanbalans",
   "date": "2026-12-25",
   "lang": "ru",
