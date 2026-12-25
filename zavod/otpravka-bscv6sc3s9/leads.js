@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-brennan-eastgate",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "David Brennan",
+  "sub": "Founder and CEO of Eastgate Engineering (Ireland), guest of The Hidden Hustle Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-brennan-eastgate.jpg",
+  "reel": "https://www.instagram.com/reel/DhXwWt2TAUe/",
+  "clip": "Vicky Phelan has little time left, is asked to sign a non-disclosure agreement and refuses to protect other women · from 46:36 · 66 s",
+  "episode": "https://eastgateengineering.com",
+  "wa": "",
+  "email": "info@eastgateengineering.com",
+  "ig": "vickyslegacy",
+  "src": "Episode https://www.youtube.com/watch?v=X98_vYs9p4E («EE39 - David Brennan - EY International Entrepreneur of The Year», 2026-12-14, 72:02, The Hidden Hustle Podcast). Email https://eastgateengineering.com/contact-us/ . Instagram https://www.instagram.com/vickyslegacy/ (Graph API 25.12, programme he runs with his daughter, 55:49). Photos: https://www.instagram.com/p/DWZhoIUiSQ6/ , https://www.instagram.com/p/DUbTV2wgqIv/ , https://www.instagram.com/p/DbRF1SZiCZv/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Тема личная: Вики Фелан умерла в 2022, текст письма спокойный, перед отправкой перечитать. Порядок фраз: хук 48:49 поставлен вперёд, дальше по ходу рассказа, в середине убраны лаборатория, служба здравоохранения и повтор фразы. Почта общая компании; Instagram ведёт программа памяти Вики, а не он лично. Три фото из Instagram программы, сняты в другие дни; на групповом фото люди группы 221plus, среди них есть мужчины. Соглашение, лестница, календарь и фигуры нарисованы; шесть дней и шесть женщин — образ, не цифра из выпуска. В шортсах шоу этого момента нет (прочитаны названия). Версия 2 по FIX.md. Субтитры сверены с сухим голосом (whisper): «was time and her children», «Had very limited time left»; «want you» оставлено, «wanted you» не слышно ни разу. Тема стоит с кадра 0 до 2,4 с на свитере: над волосами в исходном кропе нет места. После последнего кадра с лицом сразу финальная карточка. По рецензии у нарисованных мужчин и мальчика убрана лишняя линия между ног, адвокат на 29–33 с виден целиком; повторно рецензент не смотрел. Гейты: 31 строка зелёная, красные четыре. master: неясные места 25.38 («were brought») и 45.41 («because») и пять коротких шумов после слов agreement и act, похоже на конечное t, послушать. source: камера мягкая, крупный кроп из 4K. onetext: подписи и тема в начале идут вместе с субтитром. staleframes: 5 проб из 22, похоже на дрожание края карандашных линий при повторном рендере: старая версия сегодня отличается от своих же кадров на столько же.",
+  "subject": "A clip from your Hidden Hustle episode: Vicky Phelan",
+  "text": "Hi David, I watched your Hidden Hustle episode and cut a clip from it: the day Vicky Phelan was asked to sign a non-disclosure agreement, and why she refused. From 46:36, 66 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-zharov-vin",
   "date": "2026-12-25",
   "lang": "ru",
