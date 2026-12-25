@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-fettaev-anastasiya",
+  "date": "2026-12-25",
+  "lang": "ru",
+  "name": "Ленур Феттаев",
+  "sub": "основатель цветочной сети «Анастасия» (Самарканд, Ташкент), гость Yard Business Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-fettaev-anastasiya.jpg",
+  "reel": "https://www.instagram.com/reel/DhYf8mOzii5/",
+  "clip": "сломал 50 тюльпанов на видео и отправил букеты десяти хейтерам · с 35:35 · 65 с",
+  "episode": "https://t.me/aktual_composition",
+  "wa": "",
+  "email": "",
+  "ig": "fettayevlenur",
+  "src": "Выпуск https://www.youtube.com/watch?v=OCpgDoJyngY («БИЗНЕС-БАЙКИ#7: клиент ОТКАЗАЛСЯ ПЛАТИТЬ! Опоздал с букетами на 2 ЧАСА!Возвращала репутацию 4 месяца», 09.12.2026, 53:56, канал «Yard Business Podcast - Бизнес в Узбекистане»). Instagram https://www.instagram.com/fettayevlenur/ (Graph API 25.12: 1 537 подписчиков, в шапке «Основатель @anastasiya_samflowers»). Магазин https://www.instagram.com/anastasiya_samflowers/ (73 472). Кадры с тюльпанами из их рилса https://www.instagram.com/reel/DVd_N_rCNBn/ (04.03.2026, 1 771 071 просмотр), кадр на «60 000» (02.03.2026, снимал khalikovphoto) и цвет из https://www.instagram.com/reel/DVYkA7ECKxP/ .",
+  "check": "Рез не слушан (П1 mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: в начале тизер из середины рассказа, фразы между кусками вырезаны. «Доставили им» услышано не точно: YouTube пишет «доставили им», whisper «доставили». Подпись «Анастасия» на записке нарисована, текст записки он пересказывает голосом. Люди, вазы, холодильник и график нарисованы, видео с тюльпанами их собственное, подпись рилса закрыта плашкой. В описании выпуска он «сооснователь», в шапке Instagram «Основатель». WhatsApp и email не найдены, есть колл-центр +998557074000 (WhatsApp не указан). Обложка выпуска обрезана снизу. QA fast 32/34; RED: master (49.74; 26.60, 52.34, 59.22 внутри слов), onetext (029 form), subcontrast (тёмные буквы на бумаге)",
+  "subject": "Клип с вами из Yard Business Podcast",
+  "text": "Ленур, здравствуйте. Посмотрел ваш выпуск в Yard Business Podcast и сделал из него клип: вы ломаете на видео 50 тюльпанов, а потом отправляете свежие букеты десяти людям, которые вас за это ругали.\n\nКлип: {reel}\n\nПрислать ещё один? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-blake-longlane",
   "date": "2026-12-25",
   "lang": "en",
