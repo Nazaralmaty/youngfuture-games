@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lauder-aerin",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Aerin Lauder",
+  "sub": "Founder of AERIN, Style, Luxury and Legacy Director of Estée Lauder, guest of The Beauty Desk",
+  "avatar": "",
+  "poster": "img/zs-gs-lauder-aerin.jpg",
+  "reel": "https://www.instagram.com/reel/DhYvtb7zCpO/",
+  "clip": "A teacher calls to ask what her little boy wears every day, he smells so good: Aerin sprayed her own perfume in her hair and hugged him before school · from 18:50 · 38 s",
+  "episode": "https://www.aerin.com",
+  "wa": "",
+  "email": "",
+  "ig": "aerin",
+  "src": "Episode https://www.youtube.com/watch?v=UYi5vDYuveA («How My Family Decided What You Look Like | Aerin Lauder on Estée Lauder», 2026-11-25, 30:57, The Sunday Times Style, 222,000 subscribers). Role: the episode description. Instagram: https://www.instagram.com/aerin/ (Graph API 25.12: 466,952 followers, last post 24.12, bio «Founder & Creative Director, AERIN»). Company PR line: https://www.businesswire.com/news/home/20250913048158/en.",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО. Личной почты нет, только Instagram @aerin: 467 тыс. подписчиков, аккаунт скорее всего ведёт команда, шанс ответа низкий. Есть линия пресс-службы Estée Lauder: Tara Connaughton, tconnaug@estee.com (Business Wire, сентябрь 2025, могла устареть), это компания, а не она. В клипе остались две короткие реплики ведущей («The only boy that smells good», «Oh, I know that»): вокруг них нет тишины. Имя сына в выпуске и у нас не звучит. Флакон снят в том же выпуске, на 6:04, к этой фразе его поставил я. WhatsApp не найден. RED: master (2 неясных участка 0.15 и 26.06, 1 «вдох» 32.16–32.24), whoshown (26.2–27.2: говорит ведущая, в кадре рука Aerin с флаконом), p1check (нет тизера, смена камеры в исходнике под рисунком).",
+  "subject": "A clip from your Beauty Desk episode",
+  "text": "Hi Aerin, I watched your Beauty Desk episode and cut a clip from it: the teacher calls to ask what your son wears, because he smells so good. From 18:50, 38 seconds, your story in your own words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-reynolds-elate",
   "date": "2026-12-25",
   "lang": "en",
