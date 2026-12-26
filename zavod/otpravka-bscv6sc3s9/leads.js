@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-chamalidy_chamalidy",
+  "date": "2026-12-23",
+  "lang": "ru",
+  "name": "Янис Чамалиди · IANIS CHAMALIDY",
+  "sub": "Основатель и дизайнер модного дома IANIS CHAMALIDY (Санкт-Петербург); в личном Instagram 4 108 подписчиков, у дома 36 332",
+  "avatar": "",
+  "poster": "img/ms-chamalidy_chamalidy.jpg",
+  "reel": "https://www.instagram.com/reel/Dha9cjqzmn9/",
+  "clip": "Два номерка · 45 с · моушн-ролик",
+  "episode": "http://t.me/ianischamalidy",
+  "wa": "",
+  "email": "",
+  "ig": "ianis_chamalidy",
+  "src": [
+    "https://www.instagram.com/ianis_chamalidy/ (личный, проверен 23.12.2026, шапку прочитать не удалось)",
+    "https://www.instagram.com/ianischamalidy/ (модный дом)",
+    "https://snob.ru/style/v-rossii-net-vkusa-avangardnyi-dizainer-ianis-chamalidi-o-dvustoronnei-odezhde-iaponskoi-mudrosti-i-kontse-sveta/ (свой дом в 21 год, трижды банкрот, слова мамы, нет изнанки, вещи на хранении в Эрмитаже)",
+    "https://ianischamalidy.com/about (носить лицевой и изнаночной стороной)",
+    "https://ianischamalidy.com/history (дом открыт в 1997 году)",
+    "https://ianischamalidy.com/catalog/680156133543-palto-zhenskoe-double-look (пальто из ролика)",
+    "https://www.instagram.com/p/DhQcrpClWfW/ (адрес бутика: Большой пр. П. С., 55/6)",
+    "музыка: Classical 3, Jonny S., Mixkit Stock Music Free License, https://assets.mixkit.co/music/710/710.mp3"
+  ],
+  "check": "Послушать микс целиком: голоса, музыку и звуки ухом никто не проверял. Ударение в фамилии поставлено «ЧамалИди», это моя догадка, живой записи с именем я не слышал. Придумано: гардеробщица, новенький, все их реплики, гардероб, номерки, куртка. Правда из интервью Яниса на snob.ru: дом в 21 год, трижды банкрот, вопрос мамы, вещи на хранении в Эрмитаже, у одежды нет изнанки. Какие именно вещи лежат в Эрмитаже, нигде не сказано, поэтому в витрине закрытый чехол. Пальто нарисовано по фотографиям Double-Look с их сайта, это не точная копия. Личного вотсапа не нашёл, пишем в личный Instagram.",
+  "subject": "IANIS CHAMALIDY: на одно пальто вешают два номерка, потому что изнанки у него нет",
+  "text": "Янис, добрый день! Сделал короткий ролик про IANIS CHAMALIDY: гардеробщица вешает на одно пальто два номерка, потому что изнанки у него нет. Без съёмки, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: чемодан из трёх двусторонних вещей, кольцо по изгибу пальца, чёрные бабочки. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-pinskiyco_pinskiy",
   "date": "2026-12-23",
   "lang": "ru",
