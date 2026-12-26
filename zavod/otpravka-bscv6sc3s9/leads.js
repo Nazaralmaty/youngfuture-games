@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-fishmanpower_knysh",
+  "date": "2026-12-23",
+  "lang": "ru",
+  "name": "Сергей Кныш · Fishman Power",
+  "sub": "Основатель завода копчёной рыбы Fishman Power в посёлке Подсвилье, Беларусь; в личном Instagram 3 556 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-fishmanpower_knysh.jpg",
+  "reel": "https://www.instagram.com/reel/DhZ2fKAT-wB/",
+  "clip": "Банкомат пуст · 44 с · моушн-ролик",
+  "episode": "https://knysh.ru.com",
+  "wa": "",
+  "email": "",
+  "ig": "sergeyknysh",
+  "src": [
+    "https://www.instagram.com/sergeyknysh/ (личный, в шапке указан knysh.ru.com, проверен 23.12.2026)",
+    "https://probusiness.io/experience/12512-yaskazal-myvernem-zavodu-zhizn-inaymem-200-sotrudnikov-azal-vzorvalsya-otsmekha-predprinimatel-spolnogo-nulya-postroil-odin-iz-krupneyshikh-rybnykh-zavodov-v-belarusi.html (интервью 27.02.2025: обещание 200 человек, смех в зале, ни полов, ни крыши, две фуры каждый день, в банкоматах не хватало наличных на зарплаты, 300+ сотрудников)",
+    "https://knysh.ru.com (завод в Подсвилье, кнопка «Хочу в команду», проверен 23.12.2026)",
+    "музыка: Mixkit Stock Music Free License, https://assets.mixkit.co/music/51/51.mp3",
+    "смех и грузовик: Mixkit Sound Effects Free License, https://mixkit.co/free-sound-effects/laugh/ и https://mixkit.co/free-sound-effects/truck/"
+  ],
+  "check": "Придуманы инкассатор, бабушка, все реплики, купюра с запахом рыбы, чемодан с биркой, объявление на стене, очередь у банкомата и третья фура с деньгами. Из интервью Кныша взяты: обещание двухсот человек через полгода, хохот зала, завод без крыши и пола, две фуры рыбы в день и нехватка наличных в местных банкоматах (это было один раз, на отдельном этапе). «300+ сотрудников» пишет редакция «Про бизнес» в феврале 2025 года, свежее цифры нет. Логотип и фото продукции не нашлись: название набрано обычным шрифтом, вид рыбы не назван. WhatsApp не найден, пишем в личный Instagram. В готовом миксе распознавание речи услышало все реплики, но на слух микс и ударение в «Фишман Пауэр» никто не проверял.",
+  "subject": "Fishman Power: банкомат в посёлке опустел, потому что заработал завод, над которым смеялись",
+  "text": "Сергей, добрый день! Сделал короткий ролик про Fishman Power: банкомат в посёлке пуст, потому что завод, над которым смеялись, выдал зарплату. Без съёмки, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: летающая машина, Абиджан, книга «Сделан в Орске». Какую сделать следующей? Бесплатно.",
+  "market": "ru"
+},
+{
   "id": "ms-sarqyt_masalimova",
   "date": "2026-12-23",
   "lang": "ru",
