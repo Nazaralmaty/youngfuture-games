@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-sharp-physio",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Joe Sharp",
+  "sub": "Physiotherapist, owner of Sharp Physiotherapy (three clinics, England), guest of the Alchemy Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-sharp-physio.jpg",
+  "reel": "https://www.instagram.com/reel/DhZLErrTqCb/",
+  "clip": "Zero miles in the tank, a rejected card, 40 quid from one old patient, a room too small for the bed, then a full diary · from 34:50 · 60 s",
+  "episode": "https://joesharp.com",
+  "wa": "",
+  "email": "joe@joesharp.com",
+  "ig": "thejoesharp",
+  "src": "Episode https://www.youtube.com/watch?v=TgFpS7W8A2A («Joe Sharp - From Nothing in the Bank to Building Three Clinics», 2026-12-01, 1:08:35, Alchemy Podcast). Email: https://joesharp.com/about-joe/ . Instagram: https://www.instagram.com/thejoesharp/ (his own, linked in the episode description). Clinics: https://www.sharpphysiotherapy.co.uk . Clinic footage in the clip: https://www.instagram.com/reel/Dg7htZkB7Ft/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Первая фраза ролика (тизер) стоит в выпуске на 36:14, начало истории на 34:55. WhatsApp не найден, есть телефон с сайта. На 57-й секунде кадр кабинета из рилса его же клиники. RED: onetext (15 stretches, 33.9 s, form 029), blocks (длины рисунков), master.py (2 шва по карте слов, 3 неясных места, конец слова months как вдох, длина plate.json), subcontrast (тёмный субтитр на бумаге), p1check (yeah, yeah)",
+  "subject": "A clip from your Alchemy Podcast episode",
+  "text": "Hi Joe, I watched your Alchemy Podcast episode and cut a clip from it: the car on zero miles, the card rejected at the clinic, then one old patient, 40 quid and a tiny rented room. From 34:50, 60 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-inwhite_dontsova",
   "date": "2026-12-23",
   "lang": "ru",
