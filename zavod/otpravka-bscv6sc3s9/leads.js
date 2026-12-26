@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-morris-drdiamond",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Layla Morris",
+  "sub": "Co-founder of Dr. Diamond (jewellery cleaning pen, Australia), guest of Top of Mind Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-morris-drdiamond.jpg",
+  "reel": "https://www.instagram.com/reel/DhZP0pVz0cT/",
+  "clip": "She hands her pen to a famous guest in a restaurant, shows her face for the first time in a TikTok, and quits her job on the Monday · from 36:18 · 52 s",
+  "episode": "https://drdiamond.com.au",
+  "wa": "",
+  "email": "layla@drdiamond.com.au",
+  "ig": "layla_georgia",
+  "src": "Episode https://www.youtube.com/watch?v=Vdwa6Lhn2is («How Dr Diamond went viral with no email list, no founder facing content and no launch plan!», 2026-09-29, 43:52, Top of Mind Podcast, 365 subscribers). Email and role: bio of https://www.instagram.com/layla_georgia/ (Graph API 26.12: 6,000 followers). Company: https://www.instagram.com/drdiamonnd/ , https://drdiamond.com.au . Pen footage in the clip: https://www.instagram.com/reel/DeOtAKQo9-w/ , https://www.instagram.com/reel/DfLN2BAzKoI/ .",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО на слух. Порядок изменён: первая фраза стоит в выпуске на 37:49, фраза «It was a really special moment… overnight» (37:09) переставлена после «saw my face» (38:03). Два оборванных «but» в концах фраз и два вдоха заглушены. Спорное слово: «gave ’em my pen». Первая реплика ведущей («you put a post up saying») без субтитра, там стоит подпись источника. Три реплики ведущей слышны, её в кадре нет. Имя Hailey Bieber называет ведущая; гостья за столиком нарисована без сходства и без имени. Кадры с ручкой взяты из Instagram Dr. Diamond, источник подписан в кадре. WhatsApp не найден. RED: master (2 шва 29.62 и 40.20 по меткам whisper, по уровню там тишина; 4 неясных участка 10.24, 25.10, 29.64, 41.67), source (исходник мягкий по всей длине), tailmouth (смеётся после «No.»), blocks (скрытый элемент 39.66), p1check (смена камеры 45.77).",
+  "subject": "A clip from your Top of Mind episode",
+  "text": "Hi Layla, I watched your Top of Mind episode and cut a clip from it: the pen in the restaurant, the first time anyone saw your face, and quitting on the Monday. From 36:18, 52 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-grosso-doms",
   "date": "2026-12-26",
   "lang": "en",
