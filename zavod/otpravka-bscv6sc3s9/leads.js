@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-veneroni-unclejoeys",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Joe Veneroni",
+  "sub": "Owner and baker of Uncle Joey's Rainbow Explosion (rainbow cookies, Farmingdale NY), guest of Staying Hungry Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-veneroni-unclejoeys.jpg",
+  "reel": "https://www.instagram.com/reel/DhZeReFz-w1/",
+  "clip": "he fell out with his employer and planned never to be a baker again, then cookies from his house brought lines of cars down the block · from 6:23 · 58 s",
+  "episode": "https://www.unclejoeysrainbowexplosion.com",
+  "wa": "",
+  "email": "",
+  "ig": "uncle_joeys_rainbow_explosion",
+  "src": "Episode https://www.youtube.com/watch?v=_bdJS7mEBMA («Staying Hungry Podcast», 2026-11-30, 54:42). Instagram https://www.instagram.com/uncle_joeys_rainbow_explosion/ (his bakery's page, 34.6K followers on 26.12, linked in the episode description and on the site; the bio asks for DMs). Photos in the clip are from the bakery's Instagram: https://www.instagram.com/p/DhVy5tTDdwi/ , https://www.instagram.com/p/DeormY5DQl6/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО, Scribe закрыт. Контакт — страница пекарни, личной не искал дальше; почты нет: на сайте и в описании выпуска не нашёл. Телефон 516-586-3983 принадлежит магазину, WhatsApp не проверен. Первая фраза ролика (тизер) стоит в выпуске позже, около 8:20. Две реплики в ролике говорит ведущий. Гейты красные: onetext (подписи карандашом вместе с субтитром, форма 029); zoomsmooth 37.97 и 49.73 с (камера наезжает, пока он двигает головой); frame 36.0–36.8 с (рисунок уходит за край); tailmouth (лица на обложке выпуска в финале); master.py: шов 23.36 по карте слов, 2 неясных звука 20.38 и 49.29, послушать.",
+  "subject": "A clip from your Staying Hungry episode",
+  "text": "Hi Joe, I watched your Staying Hungry episode and cut a clip from it: you planned never to be a baker again, then cookies from your house brought a line of cars down the block. From 6:23, 58 seconds, no voice-over added.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-tubatay_safin",
   "date": "2026-12-23",
   "lang": "ru",
