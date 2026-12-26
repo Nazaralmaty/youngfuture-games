@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-grosso-doms",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Vinny Grosso",
+  "sub": "Co-owner of Dom's Deli and Dom's Famous Chicken Fingers (Long Island, New York), guest of Staying Hungry Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-grosso-doms.jpg",
+  "reel": "https://www.instagram.com/reel/DhZNHj2T2J-/",
+  "clip": "he gives a kid free chicken fingers; the kid's dad is a hedge fund manager and gives him seven jobs; he never advertised · from 17:20 · 38 s",
+  "episode": "https://domsfamouschickenfingers.com",
+  "wa": "",
+  "email": "",
+  "ig": "domsfamouschickenfingers",
+  "src": "Episode https://www.youtube.com/watch?v=ijS_hCw9dYw («From a Small Family Deli to a Chicken Finger Empire | Vinny Grosso | Dom's Deli», 2026-10-26, 59:07). Restaurant and owner: https://longisland.news12.com/doms-famous-chicken-fingers-opens-its-doors-in-plainview , https://patch.com/new-york/plainview/doms-famous-chicken-fingers-arrives-plainview-soft-opening . (Patch: co-owners Dominick Grosso and son Vincent). Instagram https://www.instagram.com/domsfamouschickenfingers/ (13,029 followers on 26.12), deli https://www.instagram.com/domsdelinhp/ (20,011). Footage in the clip: https://www.instagram.com/reel/DgvAfA7Bj5K/ , https://www.instagram.com/reel/DhS6c4YiPEs/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почты нет: оба его сайта закрыты Cloudflare. Instagram это страница ресторана, личной не нашёл; запасной @domsdelinhp. Фразы стоят в порядке выпуска, вырезано только «right, then like» после «I give it to him». Слово в «this thing was that» слышно плохо: YouTube слышит that, whisper there. Кадры с пальчиками и прилавком из Instagram кулинарии и ресторана. Гейты красные: master 17.35 с (артикль «a» в «he's a hedge», послушать), zoomsmooth 7.73 с (отъезд 12 % за 0.07 с, рука проходит перед лицом), onetext 25.1 с (подписи рисунка вместе с субтитром). На 14–17 с продавца и вывеску срезает левый край.",
+  "subject": "A clip from your Staying Hungry episode",
+  "text": "Hi Vinny, I watched your Staying Hungry episode and cut a clip from it: you give a kid free chicken fingers, and his dad turns out to be a hedge fund manager with seven jobs for you. From 17:20, 34 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-sharp-physio",
   "date": "2026-12-26",
   "lang": "en",
