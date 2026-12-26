@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-krygina_krygina",
+  "date": "2026-12-23",
+  "lang": "ru",
+  "name": "Елена Крыгина · Krygina Cosmetics",
+  "sub": "Визажист, основатель Krygina Cosmetics (Москва); в личном Instagram 526 810 подписчиков, у компании 116 210. WhatsApp с сайта — линия компании, не личный",
+  "avatar": "",
+  "poster": "img/ms-krygina_krygina.jpg",
+  "reel": "https://www.instagram.com/reel/DhaeLQ4zsgG/",
+  "clip": "Кусок заката · 42 с · моушн-ролик",
+  "episode": "https://krygina.com",
+  "wa": "74951504060",
+  "email": "",
+  "ig": "elenakrygina",
+  "src": [
+    "https://www.instagram.com/elenakrygina/ (личный, проверен 23.12.2026, последний пост 22.12.2026, в шапке @krygina.cosmetics и почта t.kutina@krygina.com)",
+    "https://www.instagram.com/krygina.cosmetics/ (компания, последний пост 22.12.2026)",
+    "https://moskvichka.ru/article/objects/svetlaya-golova-elena-krygina-o-tom-kak-u-nee-poluchilos-sozdat-konkrit (интервью: сметана, трава под солнцем, фото закатов, большая косметичка, 21 оттенок)",
+    "https://vc.ru/id1623713/702055-vkladyvaite-v-produkt-a-ne-v-lichnyi-brend-elena-krygina-v-podkaste-osnovateli (3,5 года разработки, 25 миллионов рублей инвестиций)",
+    "https://krygina.com/kremovyy-pigment-concrete/ (каталог: 21 оттенок, 4,5 мл, вид тюбика; WhatsApp компании на сайте)",
+    "музыка: Music and Life, Michael Ramir C., Mixkit Stock Music Free License, https://assets.mixkit.co/music/852/852.mp3"
+  ],
+  "check": "Сцена придумана: оба голоса, все реплики, поднос с заказом, бланк с галочками, потёкшая проба, образцы, мазки на фото и на траве. Из её интервью взяты сметана, трава под солнцем, фото закатов, большая косметичка, 3,5 года и 25 миллионов рублей инвестиций.\nТюбик собран по фото с её сайта, этикетка вырезана оттуда же. Цвет ободков у части из 21 оттенка подобран по названию, на фото их не было.\nФото заката наше, не её.\nWhatsApp 74951504060 с сайта: линия компании, не личный номер Елены. Можно написать и на t.kutina@krygina.com, почта стоит в шапке её Instagram.\nМузыка та же, что в ролике alinino_kocharli из этой партии: свободных треков Mixkit не осталось.\nМузыку и сведение никто не слушал ухом, только замеры.",
+  "subject": "Krygina Cosmetics: конкрит заказали сметаной, травой и куском заката, на это ушло 3,5 года",
+  "text": "Елена, добрый день! Сделал короткий ролик про конкрит: технологу приносят сметану, траву и фото заката и просят всё в один тюбик. Без съёмки, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: чёрный на глаза и губы, Cian за одну ночь, паспорт под Новый год. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-800degrees_arzangulyan",
   "date": "2026-12-23",
   "lang": "ru",
