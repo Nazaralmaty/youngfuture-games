@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-antonovych_svitlana",
+  "date": "2026-12-23",
+  "lang": "ru",
+  "name": "Светлана Антонович · Antonovych Home",
+  "sub": "дизайнер, Antonovych Design и салон Antonovych Home (Астана), личный Instagram @antonovych.svitlana, 30 593 подписчика; компания @antonovych.home.official, 38 727",
+  "avatar": "",
+  "poster": "img/ms-antonovych_svitlana.jpg",
+  "reel": "https://www.instagram.com/reel/Dhc3CWtTOJ7/",
+  "clip": "Красная лента · 52 с · моушн-ролик",
+  "episode": "https://solomia-home.ae",
+  "wa": "77715252070",
+  "email": "",
+  "ig": "antonovych.svitlana",
+  "src": [
+    "https://www.instagram.com/antonovych.svitlana/ (личный аккаунт, в био её компании)",
+    "https://wa.me/77715252070 (линия компании, ссылка из био @antonovych.home.official, не личный номер)",
+    "https://wa.me/77081100124 (линия компании, с сайта https://www.antonovych-home.kz)",
+    "https://inbusiness.kz/ru/news/dostupno-ne-kazhdomu-kto-sozdaet-interery-millioneram-kazahstana (интервью Светланы: шоу-рум поделён на классику и современное; с каждой фабрики выбирают по предмету и комбинируют)",
+    "https://forbes.kz/articles/magiya_kazahstana_kak_ukrainskie_dizayneryi_sozdayut_proektyi_po_vsemu_miru (осторожно работают с камнем и мрамором, город живёт круглый год)",
+    "https://www.antonovych-home.kz (1 000 м², более 40 фабрик, запись на персональную экскурсию, Астана, ул. Амман, 10)"
+  ],
+  "check": "Настоящее: салон поделили на классику и современное, вещи берут по одной с разных фабрик и соединяют (её интервью, примерно 2020–2021 год, сейчас салон может выглядеть иначе), адрес и экскурсия с сайта. Придумано: муж и жена, все реплики, квартира, лента, трон, мрамор, кот и вид салона внутри; витрина и вывеска нарисованы, логотип с их сайта. WhatsApp — линия компании, личного номера нет; лично писать в Instagram @antonovych.svitlana. Музыку и сведение ушами никто не слушал. Красные проверки: пик звука мастера −1.2 dBTP вместо −1.3 (в копии для публикации −1.5) и четыре почти одинаковых кадра на 49-й секунде.",
+  "subject": "Antonovych Home: пара делит гостиную красной лентой, а комнату собирает по одной вещи; трон достаётся коту",
+  "text": "Светлана, добрый день! Сделал короткий моушн-ролик про Antonovych Home: пара делит гостиную красной лентой, как вы поделили салон. Без съёмки, по открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: мрамор в Астане, сорок фабрик, ткани и паркет. Какую сделать следующей? Бесплатно.",
+  "market": "kz"
+},
+{
   "id": "ms-ladygin_ladygin",
   "date": "2026-12-23",
   "lang": "ru",
