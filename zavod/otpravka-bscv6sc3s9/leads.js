@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-aziz-prestige",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Joseph Aziz",
+  "sub": "Owner of Prestige Property Group Montclair (Montclair, New Jersey, USA), guest of Heri Calcano Marte",
+  "avatar": "",
+  "poster": "img/zs-gs-aziz-prestige.jpg",
+  "reel": "https://www.instagram.com/reel/Dhhli_xPe3r/",
+  "clip": "an inspector takes a hammer to the main beam of the first house he sold, so he gets an inspection license himself · from 7:44 · 52 s",
+  "episode": "https://josephazizrealestate.net",
+  "wa": "",
+  "email": "josephazizrealestate@icloud.com",
+  "ig": "joseph_aziz_real_estate",
+  "src": "Episode https://www.youtube.com/watch?v=RkoFPQprO2I (channel Heri Calcano Marte, 2026-12-12, 33:59). Email: https://josephazizrealestate.net and https://collective.luxurypresence.com/agents/joseph-aziz (read 2026-12-29); phone +1 201 708-5067 is on the site. Instagram https://www.instagram.com/joseph_aziz_real_estate/ is linked on the second page.",
+  "check": "Рез человеком не слушан (mp3 в партия_2026-12-16_zavod/П1/). Порядок фраз переставлен: молоток (7:44) открывает ролик, первый год (6:59) идёт после. Одно ругательство, слитные со словами «and uh», смех и реплика ведущего после «paid» заглушены. Филлеры и вдохи по Scribe НЕ ПРОВЕРЕНО. WhatsApp на его номере не проверен, дата последнего поста в Instagram не проверена. Рецензент PASS. Гейты 30 из 34; красные: master (3 шва по меткам whisper, свой замер 0.12-0.35 с тишины; повторы его фраз; 3 неясных гласных 27.35, 28.92, 31.26), onetext, blocks; wordtime не проверен. p1check: последняя фраза идёт вверх на 2.1 полутона.",
+  "subject": "A clip from your episode with Heri Calcano Marte",
+  "text": "Hi Joseph, I watched your episode with Heri Calcano Marte and cut a clip from it: an inspector hammers the main beam of the first house you sold, so you go and get an inspection license yourself. Around 7:44, 52 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-belisario-revivedresidential",
   "date": "2026-12-29",
   "lang": "en",
