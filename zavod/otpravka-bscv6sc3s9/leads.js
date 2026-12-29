@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-litkovska_litkovska",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Lilia Litkovska · LITKOVSKA",
+  "sub": "Основатель и креативный директор марки LITKOVSKA: женская одежда, Киев и Париж, в расписании Paris Fashion Week с 2017 года, больше 60 магазинов в 20 странах. Личный Instagram @li_litkovska, 29 431 подписчик; марка @litkovska_official, 126 010.",
+  "avatar": "",
+  "poster": "img/ms-litkovska_litkovska.jpg",
+  "reel": "https://www.instagram.com/reel/DhjLBNJO6uy/",
+  "clip": "No wrong side · 49 s · motion reel",
+  "episode": "https://litkovska.com",
+  "wa": "",
+  "email": "",
+  "ig": "li_litkovska",
+  "src": [
+    "https://litkovska.com/pages/about : белая лента поверх этикетки, девиз «There is no wrong side», больше 60 магазинов в 20 странах, семья была против",
+    "https://forbes.ua/business/zvorotniy-bik-odyagu-liliya-litkovska-pobuduvala-modniy-brend-shcho-prodaetsya-u-magazinakh-frantsii-ssha-ta-yaponii-yak-vona-peretvoryue-remeslo-u-globalniy-biznes-26072025-31469 : прадед, дед и дядя были портными",
+    "https://forbes.ua/business/na-odnomu-podiumi-z-chanel-dior-miu-miu-feshn-brend-litkovska-mae-ponad-60-riteyleriv-u-20-krainakh-i-regulyarno-prezentue-kolektsii-na-paris-fashion-week-yakiy-retsept-pidkorennya-svitu-04072026-40154 : пришла с распечатанным портфолио в Федерацию высокой моды и постучала в дверь",
+    "https://hypebae.com/2026/4/litkovska-designer-interview-ukraine : в официальном расписании Paris Fashion Week с 2017 года",
+    "Контакт: https://www.instagram.com/li_litkovska/ ; линия компании +380 99 054 60 74 и +380 50 814 91 07, hello@litkovska.com, customer@litkovska.com — https://litkovska.com",
+    "Музыка: Sleepy Cat, Alejandro Magaña, Mixkit Stock Music Free License (https://assets.mixkit.co/music/135/135.mp3); пол: Poly Haven, CC0"
+  ],
+  "check": "Портной, покупательница, мастерская, внучка с её жакетом и весь разговор придуманы. Как лента выглядит на вещи, нарисовали сами: фотографии не нашли, есть только описание на сайте. Дверь федерации и подиум тоже наши, это не съёмка показа. Голос, музыку и баланс звука ушами никто не слушал. Послушайте фамилию Litkovska и слово Kyiv. Писать в личный Instagram Лилии. WhatsApp не нашёл, телефоны на сайте — линия компании. Слово sewed на 20-й секунде («She sewed anyway») распознавание речи дважды услышало как sold, субтитр верный; платно не переозвучивали. КРАСНЫЙ гейт static: 10.2 % при норме 5 %, крупные планы этикетки и ярлык в конце двигаются медленно; гейт движения партии (movecurve) зелёный, мёртвых пауз 0 с.",
+  "subject": "Старый портной хочет спороть белую ленту с этикетки: думает, что её пришили по ошибке. Покупательница объясняет, зачем марка закрывает своё имя, и в конце он пришивает такую же ленту на жакет внучки.",
+  "text": "Hi Lilia! I made a short motion reel about LITKOVSKA: an old tailor wants to rip the white strip off your label, until a customer tells him why it is there. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the ARTISANAL looms, SCHOOLL, the Zip Bag. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-emka_arutyunov",
   "date": "2026-12-25",
   "lang": "ru",
