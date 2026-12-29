@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-tchobanian_azatmard",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Garen Tchobanian · AZAT MARD",
+  "sub": "Основатель марки одежды AZAT MARD (Лос-Анджелес и Ереван); личный Instagram @garentchobanian, 10 907 подписчиков; компания @azatmard, 149 854.",
+  "avatar": "",
+  "poster": "img/ms-tchobanian_azatmard.jpg",
+  "reel": "https://www.instagram.com/reel/DhiajTasyOJ/",
+  "clip": "Free, man · 40 s · motion reel",
+  "episode": "https://azatmardofficial.com",
+  "wa": "",
+  "email": "",
+  "ig": "garentchobanian",
+  "src": [
+    "https://azat.tv/en/azat-mard-brand-armenian: имя марки значит «свободный человек» по-армянски",
+    "https://azatmardofficial.com/pages/copy-of-azat-mard-unveils-minas-x-narek-collaboration-in-yerevan: в Лос-Анджелесе всё распродано за шесть недель",
+    "https://azatmardofficial.com/pages/azat-mard-introduces-flagship-store-in-yerevan: свой магазин в Ереване, Dalma Garden Mall",
+    "https://azatmardofficial.com/pages/about-us: марка основана в 2018 году, основатель Garen Tchobanian",
+    "https://azatmardofficial.com/products/les-gens-washed-black-with-yellow-hoodie-1: худи, по фотографиям которого собрана модель",
+    "https://www.instagram.com/azatmard/: доставка по всему миру",
+    "Контакт: https://www.instagram.com/garentchobanian/ (в профиле указаны @AZATMARD и сайт марки)",
+    "Музыка: Lo-Fi 03, Lily J, Mixkit Stock Music Free License, https://assets.mixkit.co/music/765/765.mp3"
+  ],
+  "check": "Сцена придумана целиком: офицер, путешественник, стол, разговор, декларация, чек, посадочный талон, табличка с фамилией, экраны телефонов и вешалка на них. Худи собрано в 3D по фотографиям магазина, вид нашивки на капюшоне приблизительный. С девятой секунды наклейки FREE и MAN закрывают на спине строку LES GENS. Фраза про шесть недель взята с сайта марки и относится к продажам в одном универмаге Лос-Анджелеса; его название в ролике не звучит. Голоса, музыку и баланс звука ушами никто не слушал. Сюда писать в Instagram: WhatsApp на сайте не нашёл.\nДве проверки красные. Static: 5,9 % неподвижных участков при норме 5 %, больше всего в первую секунду и на медленных наездах. Shotlen: фонарик дважды мигает на 11-й секунде, и проверка видит в этом три плана короче секунды; камера там не режется. С шестой по девятую секунду субтитр лежит поверх шапки декларации. Слово «Azat!» на 29-й секунде распознавание один раз услышало как «Huzzah»: послушайте его. Доставку по миру марка обещает в профиле Instagram.",
+  "subject": "Путешественник везёт шесть худи и в графе «цена» пишет FREE: телефон перевёл бирку как «free, man». Офицер объясняет, что это имя марки, Azat Mard, по-армянски «свободный человек». Откуда он знает армянский, видно на его табличке: Azatyan.",
+  "text": "Hi Garen! I made a short motion reel about AZAT MARD: a customs officer has to explain that “free man” is your name, not the price. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Heritage T-shirt, the Yerevan Edition mosaic, Escape to Dilijan. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-ingorokva_tbilisi",
   "date": "2026-12-24",
   "lang": "en",
