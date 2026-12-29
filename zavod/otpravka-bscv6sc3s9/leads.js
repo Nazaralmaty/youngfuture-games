@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-montilio-montilios",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "George Montilio",
+  "sub": "Owner of Montilio's Baking Company, guest of Wicked Business Boston",
+  "avatar": "",
+  "poster": "img/zs-gs-montilio-montilios.jpg",
+  "reel": "https://www.instagram.com/reel/DhhVyIShFMA/",
+  "clip": "The Queen cuts his cake at City Hall and wants it on her yacht that night; the plank is two feet wide, the cake four, so a shipyard crane swings it on board · from 10:24 (cut from 10:16–10:55) · 38 s",
+  "episode": "https://montilios.com",
+  "wa": "",
+  "email": "weddingcakes@montilios.com",
+  "ig": "montilios",
+  "src": "Episode https://www.youtube.com/watch?v=fTeyObnr6wI («Episode 18 - George Montilio - Owner, Montilio's Baking Company», 2026-12-08, 39:43). Email: https://montilios.com/contact-us/. Instagram: https://www.instagram.com/montilios/ (12,885 followers). Photos: https://www.instagram.com/p/CbiO_p7Lt15/ (b/w print, the Queen cuts the cake).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО. Порядок фраз изменён: в выпуске сначала заказ торта (10:16), потом разрезание и просьба королевы (10:24); у нас наоборот. Убраны оговорки «the gang», «on what, on cables», «out to the». На слух спорно: «I'd really like to have», «we get it to the boat», «there were typical big, huge cranes». Почта общая, магазина, личной не нашёл. WhatsApp не найден. Фото сняты из Instagram пекарни, маленькие, растянуты. Гейты: красные master (карта слов видит шов 20.00 с внутри «and», тишины там 0.21 с), onetext (подписи рисунка вместе с субтитром), p1check (первый кусок 7.3 с). На 33.5 с обложка выпуска около 0.4 с лежит поверх крана.",
+  "subject": "The Queen's cake and the crane: a clip from your episode",
+  "text": "Hi George, I watched your Wicked Business Boston episode and cut a clip from it: the Queen wants your cake on her yacht, the plank is two feet wide, the cake is four, so a shipyard crane swings it on board. From 10:24, 38 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-shi_rysbaeva",
   "date": "2026-12-24",
   "lang": "ru",
