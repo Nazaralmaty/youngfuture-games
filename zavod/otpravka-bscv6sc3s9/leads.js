@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mcgowan-15aesthetics",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Shauna McGowan",
+  "sub": "Founder of 15Aesthetics (aesthetics clinics and training, UK and Houston), guest of The Sit Down",
+  "avatar": "",
+  "poster": "img/zs-gs-mcgowan-15aesthetics.jpg",
+  "reel": "https://www.instagram.com/reel/DhhhwAtsj_y/",
+  "clip": "A text about her boyfriend on day one of the training, a friend who tells her to finish it, six people on her first shift · from 23:16 · 63 s",
+  "episode": "https://15aesthetics.com",
+  "wa": "",
+  "email": "info@15aesthetics.com",
+  "ig": "15aesthetics",
+  "src": "Episode https://www.youtube.com/watch?v=ww37UVS2d1c («I Started With 6 Clients. Now I Got A Clinic In Houston | Shauna McGown 15Aesthetics Owner», 2026-12-27, 1:48:20, The Content Hub Studios, 23 subscribers). Email: https://15aesthetics.com (page source, 29.12). Instagram from the episode description: https://www.instagram.com/15aesthetics (pool: 18,075 followers, last post 03.12; Graph API gave 403 on 29.12, not re-checked).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО на слух. Порядок изменён: первая смена (11:50–12:24) стоит после курса (23:16–25:13), в выпуске наоборот. Внутри фраз вырезаны: повтор «whilst I was on the», одно «like», «What day,», «so I was just in the hotel», «even if you know you’re not gonna do anything with it», «I got like a bit overambitious and I booked six people in one day», «And I was just thinking, oh my God, what have I done? But» (в выпуске это про клиентку с отёкшей губой). Спорные слова: «you’ve already paid» (whisper «you’re»), «the next day» (YouTube «the next stage»), «I was like crying» (YouTube «I started crying»). Две реплики ведущей слышны, её в кадре нет. В названии выпуска фамилия с опечаткой (McGown), на последнем кадре название обрезано до «|», имя верное; в подписи к посту название полное, как на YouTube. Почта общая с сайта. WhatsApp не проверен (на сайте +1 830 208 4478). Гейты: 33 зелёных из 38, красные master, source, staleframes, tailmouth (разбор в gates.txt), wordtime не проверен. Ревью: FIX внесён.",
+  "subject": "A clip from your episode of The Sit Down",
+  "text": "Hi Shauna, I watched your episode of The Sit Down and cut a clip from it: the text you got on day one of the training in Manchester, and the six people you treated right after it. From 23:16, 63 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-maksimov-tattransavto",
   "date": "2026-12-29",
   "lang": "ru",
