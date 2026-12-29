@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-jamieson-hypha",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Neil Jamieson",
+  "sub": "Founder and CEO of Hypha, guest of The Founders Fire",
+  "avatar": "",
+  "poster": "img/zs-gs-jamieson-hypha.jpg",
+  "reel": "https://www.instagram.com/reel/DhjOZnShLyr/",
+  "clip": "he quits a corporation, it sues him for three years, friends in Dubai pass the hat, now it spends $5 million a year with him · from 18:35 · 59 s",
+  "episode": "https://hypha.world",
+  "wa": "",
+  "email": "info@hypha.world",
+  "ig": "hyphasolutions",
+  "src": "Episode https://www.youtube.com/watch?v=HNhuxipEFtI («He Signed the Starlink Deal. Then Had to Find $15 Million», 2026-10-21, 52:57). Email: https://www.hypha.world/au/contact/ . Role: https://agenda.iwceexpo.com/speaker/jamieson-neil.62780 . Instagram https://www.instagram.com/hyphasolutions/ (68 followers, last post 21.12). Photo in the clip: https://www.instagram.com/p/DedjBCLCQ7R/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНО: гейт филлеров не нашёл, но назвал 7 неясных мест (0:00, 0:02, 0:07, 0:12, 0:15, 0:18, 0:41), доказательства нет. Почта общая, компании: страница контактов видна через поиск, сайт на прямой запрос дал 403, сам её не открывал. Инстаграм тоже компании, 68 подписчиков; личный не доказан. Из истории вырезаны «in Southampton» и «in UK, different leadership now», чтобы бывшего работодателя нельзя было узнать; смысл тот же. Тема судебная: если он захочет, снять. ",
+  "subject": "A clip from your Founders Fire episode",
+  "text": "Hi Neil, I watched your Founders Fire episode and cut a clip from it: you quit, they sue you for three years, your friends in Dubai pass the hat, and now that same company pays you $5 million a year. From 18:35, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-yberg-laugauf",
   "date": "2026-12-30",
   "lang": "en",
