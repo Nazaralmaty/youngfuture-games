@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mealteam-chris",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Chris Flemming",
+  "sub": "Co-founder of The Meal Team (London), guest of Unscripted Bears by ProductivityBears",
+  "avatar": "",
+  "poster": "img/zs-gs-mealteam-chris.jpg",
+  "reel": "https://www.instagram.com/reel/DhhN5-9hfFb/",
+  "clip": "two friends put £50 each, cook 40 meals in mum's kitchen, go from 4 clients to 30 and ask at 2 a.m. if the bag of cash is legit · from 5:14 · 50 s",
+  "episode": "https://themealteam.com/",
+  "wa": "",
+  "email": "themealteampowerpacks@gmail.com",
+  "ig": "themealteam",
+  "src": "Episode https://www.youtube.com/watch?v=c8Zd3Wo7SA0 («From £50 To Selling 550 Meals A Day | Unscripted Bears Episode 3», 2026-11-29, 52:55). Name and role: https://themealteam.com/about/ . Email: https://themealteam.com/haf/ . Instagram https://www.instagram.com/themealteam/ (4,778 followers on 26.12). Footage in the clip: https://www.instagram.com/reel/DhQu7yZKIOK/ , https://www.instagram.com/reel/DfFvawXxjGr/ , https://www.instagram.com/reel/DdyNwnTR_Op/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, с их сайта; личный Instagram не читается. Ту же историю про 2 часа ночи и сумку денег они сами выложили 17.10: https://www.instagram.com/reel/DeltDnTxGFt/ (другая запись). Субтитрованные ролики они ставят почти каждый день. Начало «So me and myself» и слово «man» whisper слышит слабо, взято по YouTube. Первые 10 секунд ролика взяты с 8:35, дальше порядок выпуска. Красными остались: master.py (5 швов по меткам whisper, по уровню там тишина 0.32–0.35 с; 7 неясных мест), onetext (подписи рисунка вместе с субтитром), p1check (тизер 10.2 с). Ревью Opus: PASS.",
+  "subject": "A clip from your Unscripted Bears episode",
+  "text": "Hi Chris, I watched your Unscripted Bears episode and cut a clip from it: the night at 2 a.m. when you and Nathaniel looked at a bag of cash and asked how it could be legit. From 5:14, 50 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-frambini_smirnov",
   "date": "2026-12-24",
   "lang": "ru",
