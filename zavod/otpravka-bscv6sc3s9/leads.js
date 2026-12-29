@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-tolesh-sharh",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Yeldar Tolesh",
+  "sub": "Founder of SHARH (marketplace for buying and selling businesses, UAE) and a venture studio in Dubai; guest of Dubai Founders Reality",
+  "avatar": "",
+  "poster": "img/zs-gs-tolesh-sharh.jpg",
+  "reel": "https://www.instagram.com/reel/DhhxmSlMrmS/",
+  "clip": "he came to Dubai with a wife eight months pregnant and 5,000 borrowed dirham, the money ran out in a month, then the first real estate deal · from 24:12 · 59 s",
+  "episode": "https://www.instagram.com/sharh.ae/",
+  "wa": "971501079699",
+  "email": "",
+  "ig": "yeldar_tolesh",
+  "src": "Episode https://www.youtube.com/watch?v=IygBwa4t4s4 (channel «Dubai Founders Reality», 2026-12-28, 38:02). WhatsApp +971 50 107 9699: https://sharh.ae , https://www.sharh.ae/contact and the episode description. Instagram: https://www.instagram.com/yeldar_tolesh/ (personal), https://www.instagram.com/sharh.ae/ (company). Photos in the clip are from the episode.",
+  "check": "WhatsApp это линия компании SHARH, личный ли номер Елдара, не проверено; Instagram личный. Почту не нашёл. Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/), вздохи и «эм» НЕ ПРОВЕРЕНО. Порядок фраз его, последняя фраза взята с 29:42. Вырезаны дата приезда, пара уточнений и повторы слов; слово перед «travel agency» (слышно «her») тоже вырезано. Гейты master (слово «to» на 30.86), source, tailmouth, onetext красные.",
+  "subject": "A clip from your episode of Dubai Founders Reality",
+  "text": "Hi Yeldar, I watched your Dubai Founders Reality episode and cut a clip from it: you land in Dubai with a wife eight months pregnant and 5,000 borrowed dirham, and it runs out before the first deal. From 24:12, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-browandbeauty_urazova",
   "date": "2026-12-24",
   "lang": "ru",
