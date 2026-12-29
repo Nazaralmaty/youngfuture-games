@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-cummings-boltgoat",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Ceri Cummings",
+  "sub": "Founder of BOLT Fitness, co-founder of GOAT, guest of The Founders Fire",
+  "avatar": "",
+  "poster": "img/zs-gs-cummings-boltgoat.jpg",
+  "reel": "https://www.instagram.com/reel/DhjSkxhBDdH/",
+  "clip": "He had no money, a landlord called and offered him a gym with no rent and no salary, and the first member he signed up was that landlord, his business partner · from 13:31 · 40 s",
+  "episode": "https://www.boltfitness.com.au",
+  "wa": "",
+  "email": "info@boltfitness.com.au",
+  "ig": "bolt_fitness_perth",
+  "src": "Episode https://www.youtube.com/watch?v=cs9rEoGETsM («He Built It by Going All In. Then He Had to Let Go - With Ceri Cummings», 2026-09-23, 47:58). Personal Instagram: https://www.instagram.com/ceri_cummings/ (2,697 followers, last post 28.12). Company Instagram: https://www.instagram.com/bolt_fitness_perth/. Email: https://www.boltfitness.com.au. Photos in the clip: https://www.instagram.com/p/BLlaQcvAWau/ (15.10.2016), https://www.instagram.com/p/BMJo_sagLYx/ (29.10.2016).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО. Порядок изменён: первая фраза взята с 14:03, последняя («if you don't take risks in life…») с 14:07 и стоит после развязки, говорит её тот же партнёр. Вырезаны: машина в залог под кредит, два ругательства. Фамилия: на сайте, в Instagram и в описании Cummings, на обложке выпуска Cummins, обложка стоит в конце клипа как есть. Внешность арендодателя в рисунке придумана. «Nah» или «no» на 13:39: YouTube слышит nah, whisper no, в субтитре no. Кто читает info@, неизвестно; телефон с сайта +61 447 615 000 на WhatsApp не проверен. Мастер №2 из 3. Красные гейты: master (7 швов по меткам whisper, по уровню там 0,13–0,36 с тишины; 2 неясных места 12.81 и 36.58), source (мягкий исходник), onetext (подписи рисунка вместе с субтитром), shotlen (склейка на лице на 0.80), subcontrast (1 кадр, ложное). Правка ревью внесена: заголовок хука.",
+  "subject": "A clip from your Founders Fire episode",
+  "text": "Hi Ceri, I watched your Founders Fire episode and cut a clip from it: you have no money, a landlord calls and offers no rent and no salary, and he ends up being the first person you sign up. From 13:31, 40 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-hamilton-bonded",
   "date": "2026-12-30",
   "lang": "en",
