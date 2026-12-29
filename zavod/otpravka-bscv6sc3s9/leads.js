@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-allaboutvibe_lee",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Oleg Lee · All About Vibe",
+  "sub": "Основатель All About Vibe, подушки по фото в форме питомца или человека (пригород Чикаго); личный Instagram @thatpillowguy, 350 676 подписчиков; компания @allaboutvibe, 185 434.",
+  "avatar": "",
+  "poster": "img/ms-allaboutvibe_lee.jpg",
+  "reel": "https://www.instagram.com/reel/Dhi1m9Rt9ND/",
+  "clip": "Hasn't blinked · 53 s · motion reel",
+  "episode": "https://www.allaboutvibe.com",
+  "wa": "",
+  "email": "",
+  "ig": "thatpillowguy",
+  "src": [
+    "https://www.under30ceo.com/custom-pillow-company-rise/ : отец сшил подушку после потери питомца, первая была квадратной, потом её вырезали по контуру собаки; 20 000 продаж за два дня; шили в гараже",
+    "https://www.instagram.com/p/DhRJ3C3jsMs/ : всё началось с отца и собаки, по которой скучал сын",
+    "https://www.allaboutvibe.com : подушки по фото, сделано в Чикаго",
+    "Контакт: https://www.instagram.com/thatpillowguy/ (в профиле «Founder of @allaboutvibe»)",
+    "Музыка: Spirit in the Woods, Alejandro Magaña (A. M.), Mixkit Stock Music Free License, https://assets.mixkit.co/music/139/139.mp3"
+  ],
+  "check": "Придуманы почтальон, хозяйка, улица, фургон, пёс Дюк, одиннадцать укусов и весь разговор. Порода собаки Олега неизвестна: в гараже показан обычный спаниель. Все собаки на подушках сделаны нами, это не фото клиентов. Коробка с логотипом собрана нами, настоящую упаковку я не видел.\nГолоса, музыку и баланс звука ушами никто не слушал. Послушайте «Look around» на 29,8 с: распознавание целого ролика потеряло слово «Look», на отдельном отрезке услышало его. «It came out» звучит два раза подряд намеренно, это вопрос и ответ разных голосов; в проверке повтор отмечен как нарочный.\nВсе проверки зелёные, но неподвижных участков 4,9 % при норме 5 %. Слабые места: на белом борту фургона рядом с тенью собаки видна бледная вторая тень, на потолке кабины в конце три ярких блика. Субтитра на адресе сайта нет, адрес напечатан на коробке.\nПисать в Instagram: WhatsApp на сайте не нашёл.",
+  "subject": "Почтальон не заходит на крыльцо: собака девять минут не моргает. Это подушка. Хозяйка рассказывает, как отец сшил Олегу подушку в память о собаке, сначала квадратную, потом вырезанную по ушам. В конце почтальон возит в кабине подушку со своим Дюком.",
+  "text": "Hi Oleg! I made a short motion reel about All About Vibe: a mailman won't cross a porch because the dog hasn't blinked in nine minutes. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the mockup generator, the fiber opener, the 60-foot pillow. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-katerinakvit_kvit",
   "date": "2026-12-25",
   "lang": "en",
