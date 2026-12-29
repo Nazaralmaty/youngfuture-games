@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-machandmach_macharashvili",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Nina Macharashvili · MACH & MACH",
+  "sub": "сооснователь и креативный директор MACH & MACH, обувь, Тбилиси и Милан; Instagram @nina.mach, 7 242 подписчика (у бренда @machandmach 764 483)",
+  "avatar": "",
+  "poster": "img/ms-machandmach_macharashvili.jpg",
+  "reel": "https://www.instagram.com/reel/DhiOBKfutBq/",
+  "clip": "Two Bows · 45 с · моушн-ролик на английском",
+  "episode": "https://machandmach.com",
+  "wa": "",
+  "email": "",
+  "ig": "nina.mach",
+  "src": [
+    "https://sheerluxe.com/fashion/shoes/brand-spotlight-mach-mach (their words: launched in 2012 in Tbilisi, the Double Bow shown in Paris in 2020, «The bow is a double, like us two sisters. Moreover, a bow is always something that holds elements together»)",
+    "https://sg.finance.yahoo.com/news/mach-mach-ceo-pop-ups-172358591.html (2020, the double bow went viral online)",
+    "https://machandmach.com/pages/craftsmanship (each crystal set by hand, the hub in Parabiago)",
+    "https://www.nssgclub.com/en/fashion/38130/mach-mach-interview-founders-shoes-brand (Nina in Georgia, Gvantsa in Italy)",
+    "https://www.wmagazine.com/story/tbilisi-georgia-new-fashion-designers (one sister studied fashion, the other medicine)",
+    "https://machandmach.com/pages/about (Tbilisi and Milan)",
+    "https://www.instagram.com/nina.mach/ (contact, her personal page)",
+    "Music: «Groovy Jazz», Francisco Alvear, Mixkit 646 (Mixkit Stock Music Free License)",
+    "Textures: Poly Haven (CC0); Gray's Anatomy, plate 268 (public domain, Wikimedia); photos on the phone are the brand's own product photos"
+  ],
+  "check": "Придумано нами: ночная мастерская, старый сапожник, хозяйка туфли, все их реплики и пара, которую носит сестра.\nИз источников: два банта это две сестры, бант держит элементы вместе (их слова в SheerLuxe), Париж 2020, кристаллы ставят вручную, Нина в Тбилиси, Гванца в Милане (интервью nss G-Club).\nКто из сестёр учился на врача, источники спорят: W Magazine пишет про Гванцу, Emirates Woman про Нину. В ролике и письме имени при медицине нет.\nТуфля сделана по фото модели Double Bow, мелкие детали могут отличаться. Надпись PARIS 2020 на телефоне стоит над каталожным фото той же модели, это не кадр с показа.\nСведение никто не слушал ушами. Послушай, как звучат Gvantsa и Mach, и реплику на 25-й секунде: в субтитре «Then I'm cutting», распознавание слышит «And I'm cutting».\nКрасная проверка, порог не трогали: story.hook ищет число в первой фразе только по-русски и не видит английское Two. Ещё subcontrast отметил два кадра (20,9 и 21,4 с), на глаз субтитр там читается.\nСлабое место: на 23–27-й секунде субтитр лежит поверх петли банта.\nЛичный WhatsApp не нашёл, почта info@machandmach.com общая. Писать в Instagram @nina.mach.\nФинальная плашка на русском, хотя ролик и письмо на английском.",
+  "subject": "MACH & MACH: сапожник хочет срезать второй бант, а это сестра",
+  "text": "Hi Nina! I made a short motion film about MACH & MACH: a cobbler wants to cut one bow off your shoe and hears «Which sister?». No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: two girls with magazines, one crystal's day in Parabiago, Diamond of Elizabeth. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-cultt_zosimenko",
   "date": "2026-12-24",
   "lang": "ru",
