@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-seery-puddings",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Brian Seery",
+  "sub": "Seerys Bakery, Co. Carlow, guest of Carlow Connects Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-seery-puddings.jpg",
+  "reel": "https://www.instagram.com/reel/DhhEvcrPKkv/",
+  "clip": "turned away at the Burj Al Arab, then his name on the guest list · from 70:48 · 46 s",
+  "episode": "https://www.seerys.ie/",
+  "wa": "",
+  "email": "cakes@seerys.ie",
+  "ig": "seerysbakery",
+  "src": "Episode https://www.youtube.com/watch?v=dDlSeO-T5KY (2026-12-24, 79 min). Seerys Bakery, «Ireland's largest manufacturer of Christmas puddings», cakes@seerys.ie, +353 59 9142461: https://www.seerys.ie/ . Instagram https://www.instagram.com/seerysbakery/ : 734 followers, last post 22.12.2026 (Graph API 26.12). Hotel photo: Wikimedia Commons, «UAE (79) ساحل دبی.jpg», نادر مظلومی, CC BY-SA 4.0. Pudding photo: their Instagram.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНЫ: p1check по словам чисто, Scribe закрыт. Почта и Instagram общие, компании: письмо обращено к Брайану, прочтёт его тот, кто их ведёт. Личный Instagram и WhatsApp не найдены, на сайте городской телефон. Шоу само режет клипы и 25.12 уже выложило один из этого выпуска. Вырезаны слова ведущего, одежда гостя выставки, рассказ о генеральном менеджере и счёте. В исходнике «we had a leisure day», ролик начинается с «a leisure day». Фото отеля под лицензией CC BY-SA 4.0, автор указан в src. Должность на карточке взята из слов ведущего в начале выпуска, на сайте её нет. Заглушен шум после «thought» (12.45 с): модель речи сочла его вдохом, на слух не проверено. Красные проверки: staleframes (дрожание карандашной линии), source (фокус; глаза на кадрах резкие), tailmouth (неподвижное фото на постере).",
+  "subject": "A clip from your Carlow Connects episode",
+  "text": "Hi Brian, I watched your Carlow Connects episode and cut a clip from it: the clipboard at the Burj Al Arab, the man who had eaten Christmas pudding in Ireland, and your name on the list. From 70:48, 46 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-deciantis-caramia",
   "date": "2026-12-29",
   "lang": "en",
