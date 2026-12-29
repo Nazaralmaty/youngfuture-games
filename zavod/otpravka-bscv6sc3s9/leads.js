@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ingorokva_tbilisi",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Tamuna Ingorokva · INGOROKVA",
+  "sub": "Основатель и креативный директор марки INGOROKVA: жакеты, пальто, платья. Тбилиси, Грузия, с 2002 года; личный Instagram @ingorokvatamuna, 21 562 подписчика; марка @_ingorokva_, 28 841.",
+  "avatar": "",
+  "poster": "img/ms-ingorokva_tbilisi.jpg",
+  "reel": "https://www.instagram.com/reel/DhiY2xAsrgV/",
+  "clip": "A second one · 53 s · motion reel",
+  "episode": "http://www.ingorokva.com/",
+  "wa": "",
+  "email": "",
+  "ig": "ingorokvatamuna",
+  "src": [
+    "https://eu4georgia.eu/major-georgian-fashion-brand-expands-online-market/ : семья врачей, учёба в Париже, возвращение в Тбилиси, первая коллекция 2002 года, покупатели до сих пор носят платья из неё",
+    "https://www.atinati.com/news/60000bb0f2482b0038972019 : «Get one, take good care of it… at least a decade»",
+    "https://ingorokva.com/about-us-2/ : вещи шьют руками",
+    "https://ingorokva.com/product/basicing-bl-06/ : жакет, по фотографиям которого собрана модель",
+    "Контакт: https://www.instagram.com/ingorokvatamuna/ , в шапке профиля есть личная почта; линия компании +995 32 2912872 и +995 577 159955 — https://ingorokva.com/contact",
+    "Музыка: Kidding Around, Ahjay Stelino, Mixkit Stock Music Free License (https://assets.mixkit.co/music/867/867.mp3); пол и дерево: Poly Haven, CC0"
+  ],
+  "check": "Кабинет, врач, покупательница и весь их разговор придуманы. Рецепт с фразой «Designer's orders: don't buy too many» тоже наша шутка, но сама мысль взята у бренда: «не покупайте много наших жакетов, возьмите один, он прослужит не меньше десяти лет» (atinati.com, послание к 2021 году). Там в тексте пропущено «not», я прочитал фразу по смыслу. Платья 2002 года нарисованы нами: фотографий первой коллекции не нашёл. О них Тамуна говорит сама, а что они висят у врача в приёмной, придумано. Что родные ждали её на медицинском, сказано в интервью eu4georgia.eu. Жакет собран по фотографиям товара BasicING-BL/06, на рентгене он же. Голос, музыку и баланс звука ушами никто не слушал. Фамилию распознавание речи пишет как «ingarokva»: послушайте её на 11-й и 50-й секундах. Писать в личный Instagram Тамуны. WhatsApp не нашёл, телефоны на сайте — линия компании. Длина 53 с, дольше желаемых 30–40. Послушайте первую секунду: «Say my jacket is dying» программа распознавания слышит как «See, my jacket». На 40–42-й секундах музыка нарочно замолкает вокруг слова «Nothing», проверка считает это провалом. На 32-й секунде проверка контраста поймала один кадр, где субтитр как раз гаснет.",
+  "subject": "Покупательница просит у врача справку, что жакет умирает: нужен повод купить второй. Врач находит жакет здоровым, выписывает один на десять лет и сам уходит за таким же.",
+  "text": "Hi Tamuna! I made a short motion reel about INGOROKVA: a customer asks a doctor to say her jacket is dying, so she can buy a second one. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Georgia leather jacket, the plant-dyed silk, the long grey coat. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-eliava_0711",
   "date": "2026-12-24",
   "lang": "en",
