@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mccann-clevelandfn",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Ryan McCann",
+  "sub": "Director of First National Cleveland (Redlands, Brisbane, Australia), guest of Get Keen",
+  "avatar": "",
+  "poster": "img/zs-gs-mccann-clevelandfn.jpg",
+  "reel": "https://www.instagram.com/reel/DhhctfZA_og/",
+  "clip": "he asked his dad for a salary instead of commission, earned $565,000 and got a $9,000 bonus · from 18:03 · 49 s",
+  "episode": "https://clevelandfn.com.au/staff/ryan-mccann/",
+  "wa": "",
+  "email": "sales@clevelandfn.com.au",
+  "ig": "ryan_mccann_fn",
+  "src": "Episode https://www.youtube.com/watch?v=d4jCPzYEojQ (channel Daniel Lee, show Get Keen, 2026-12-08, 46:31). Email: https://clevelandfn.com.au/contact/ and his own page https://clevelandfn.com.au/team/ryan-mccann/ (Director, «over $116 Million in personal sales figures last year», read 2026-12-29); his mobile +61 418 788 687 is on the same page. Instagram https://www.instagram.com/ryan_mccann_fn/ is linked in the episode description.",
+  "check": "Рез человеком не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, отдела продаж агентства, личной не нашёл; WhatsApp на его мобильном не проверен. Instagram 29.12 через API не прочитан (лимит запросов), 2433 подписчика и дата поста 29.12 взяты из подбора лида. Филлеры и вдохи по Scribe НЕ ПРОВЕРЕНО. Слово «yourself» он глотает («back ya’s…»), субтитр по смыслу и по титру самого выпуска. Порядок фраз переставлен: сумма и премия (19:10) стоят раньше разговора с отцом (18:03). 34 из 38 зелёные; красные: master (шов 36.60 по штампу whisper, уровень −70.5 дБ; «ch» в March 17.13 принято за вдох), onetext (надпись на блоке вместе с субтитром), subcontrast (тёмный субтитр на светлой бумаге), p1check montage",
+  "subject": "A clip from your Get Keen episode",
+  "text": "Hi Ryan, I watched your Get Keen episode and cut a clip from it: you earn $565,000, your dad pays you a $9,000 bonus, and you get the best lesson he could have taught you. From 18:03, 49 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-alexander-cornucopia",
   "date": "2026-12-29",
   "lang": "en",
