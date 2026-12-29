@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-guzema_guzema",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Valeriya Guzema · GUZEMA Fine Jewelry",
+  "sub": "основатель и дизайнер GUZEMA, украшения из золота, Киев, Львов, Нью-Йорк; Instagram @valeriya_guzema, 108 974 подписчика, у @guzema_jewelry 25 016",
+  "avatar": "",
+  "poster": "img/ms-guzema_guzema.jpg",
+  "reel": "https://www.instagram.com/reel/Dhi81kBBVyp/",
+  "clip": "She'll Never Fill It · 59 с · моушн-ролик на английском",
+  "episode": "https://guzema.ua",
+  "wa": "",
+  "email": "",
+  "ig": "valeriya_guzema",
+  "src": [
+    "https://fakty.com.ua/ua/videos/zubni-protezy-didusya-ta-500-istoriya-uspihu-valeriyi-guzemy/ (journalist; needed $2,000, had $500; grandfather's gold teeth from grandmother's box paid for the first collection; the flat was robbed before anyone saw it; saved again, modelled and delivered herself; «Italy or France?»)",
+    "https://forbes.ua/business/iak-ne-vtratiti-dnk-brendu-pri-masstabuvanni-valeriia-guzema-pro-standarti-deleguvannia-i-silu-personalnogo-servisu-06102026-42716 (over 150 people; first shop abroad)",
+    "https://guzema.ua (112 Wooster St, New York; logo)",
+    "https://guzema.ua/kabluchka-4-kulky-zhovte-zoloto/ (ring with four balls, first collection)",
+    "https://guzema.ua/kabluchka-2-klyushky-zhovte-zoloto/ (ring with two discs)",
+    "https://guzema.ua/kolye-transformer-serdenko-na-lantsyuzhku-zhovte-zoloto/ (heart on a chain)",
+    "https://www.instagram.com/valeriya_guzema/ (contact, her personal page, last post 19.12.2026)",
+    "Music: «Golden Freezer», Diego Nava, https://assets.mixkit.co/music/505/505.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: скупщик золота, подруга-курьер, все их реплики, весы, спор про шкатулку, шкатулка, которая уезжает в Нью-Йорк, и просьба скупщика взять его на работу. Саму Валерию в кадре не показываем и не озвучиваем.\nИз источников: журналистика, нужны были $2 000, а было $500, дедушкины золотые зубы из бабушкиной шкатулки, кража первой коллекции до показа, сама снималась и развозила заказы, вопрос «Италия или Франция?», больше 150 человек, магазин на 112 Wooster Street. Зубы дали деньги на коллекцию, в украшения их не переплавляли: в кадре они остаются у скупщика.\nСведение никто не слушал ушами. Послушай, как звучит фамилия Guzema и первые слова в «Then sell me the box too».\nЛичный WhatsApp не нашёл, писать в Instagram @valeriya_guzema. Линии магазинов: +380 99 386 69 09, +380 63 938 99 23.\nПроверки все зелёные. Войны, обстрелов и тёмных окон в ролике нет.\nСлабые места: украшения нарисованы по фото с guzema.ua, это не точные копии; буквы на витрине GUZEMA на секунду уходят за край, пока камера едет вдоль украшений; ролик длинный, 59 секунд.\nФинальная плашка на русском, хотя ролик и письмо на английском.",
+  "subject": "GUZEMA: скупщик золота говорит, что бабушкину шкатулку ей не наполнить, а в конце сам просится на работу",
+  "text": "Hi Valeriya! I made a short motion film about GUZEMA: an old gold buyer bets you'll never fill grandma's box, then asks you for a job. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the heart that moves, the ring studio, the Petit collection. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-n1sport_surkin",
   "date": "2026-12-24",
   "lang": "ru",
