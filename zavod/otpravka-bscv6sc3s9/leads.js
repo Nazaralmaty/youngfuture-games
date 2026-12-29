@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mounsey-yourlocaltradesman",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Ben Mounsey",
+  "sub": "Founder of Your Local Tradesman (Adelaide, Australia; plumbing, electrical, heating and cooling), guest of The Founders Fire",
+  "avatar": "",
+  "poster": "img/zs-gs-mounsey-yourlocaltradesman.jpg",
+  "reel": "https://www.instagram.com/reel/DhhSCzyhfmo/",
+  "clip": "a panic attack at the wheel on a day when nothing happened, the call to his dad, two hours with the support line, then the six things he was carrying · from 21:59 · 48 s",
+  "episode": "https://yourlocaltradesman.com.au/",
+  "wa": "",
+  "email": "",
+  "ig": "benmounsey",
+  "src": "Episode https://www.youtube.com/watch?v=guWIzczp2-c («Ben Mounsey on the Growth No One Sees Behind the Success», 2026-12-16, 61:17), channel The Founders Fire (132 subscribers on 29.12). His Instagram https://www.instagram.com/benmounsey/ (1249 followers, last post 21.12, read by the picker from the embed on 29.12). Company https://www.instagram.com/yourlocaltradesman/ (719 followers, last post 28.12.2026). LinkedIn from the episode description https://www.linkedin.com/in/benmounsey/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Тема личная, паническая атака: текст письма спокойный, без похвал. Порядок изменён один раз: причины, которые он в выпуске называет до приступа (21:31–21:52), стоят в конце. Из шести вещей названы три, личное (семья) намеренно вырезано, на рисунке остальные коробки без подписи. Личный Instagram нашёл скаут; в описании выпуска указан LinkedIn, а не этот профиль, Graph API его не читает. Почты нет, телефон 1300 958 958 общий, компании. Гейты 33 из 38. Красные: master.py (2 шва по меткам whisper 17.72 и 29.50, тишина там 0.14 и 0.22 с; 3 неясных участка 25.86, 33.21, 40.69), source (мягкий исходник), onetext, subcontrast (1 кадр рисунка), p1check без флага.",
+  "subject": "A clip from your Founders Fire episode",
+  "text": "Hi Ben, I cut a clip from your Founders Fire episode: the panic attack at the wheel, the call to your dad, two hours with the support line, and the six things behind it. 48 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-malyuga-ivolga",
   "date": "2026-12-29",
   "lang": "ru",
