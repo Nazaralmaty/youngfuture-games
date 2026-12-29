@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-smith-smartfix",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Kane Tyler Smith",
+  "sub": "Founder of Smartfix Electrical & Air Conditioning (Perth, Australia), guest of The RABBOTT Hole Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-smith-smartfix.jpg",
+  "reel": "https://www.instagram.com/reel/Dhg5fYdBlOz/",
+  "clip": "he sells the big building and leases it back, cannot afford the rent, finds a new tenant and still pays the difference · from 35:23 · 58 s",
+  "episode": "https://teamsmartfix.com.au/",
+  "wa": "",
+  "email": "hello@teamsmartfix.com.au",
+  "ig": "kanetylersmith_",
+  "src": "Episode https://www.youtube.com/watch?v=y-EBYbLX5p8 («EP - Kane Tyler Smith I Starting from A Garage To A 30 Million Dollar Trade Business», 2026-12-17, 71:25). Channel https://www.youtube.com/channel/UCAB8w6bfG44vQyoQkoLJw0w (4,380 subscribers). Email read on https://teamsmartfix.com.au/ . His Instagram https://www.instagram.com/kanetylersmith_/ (571 followers on 26.12), company https://www.instagram.com/teamsmartfix/ (2,481). Photos in the clip: https://www.instagram.com/p/DPnrGI-iN5L/ , https://www.instagram.com/p/DWNwMdpEdTu/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. У него уже ежедневно выходят клипы его собственного подкаста, значит монтажёр есть; скаут его всё равно одобрил. Почта общая, компании; личный канал это Instagram. Фразы стоят в порядке выпуска, вырезаны продажа другу, платежи за машину и строка с матом. Высота части арендатора на рисунке условная, сумм он не называет. Фото команды снято в марте 2026, позже истории. Гейты красные на всех трёх мастерах: master.py, onetext, frame. Послушать 53 с: гейт слышит «I have to» дважды, whisper в двух окнах из трёх читает один раз. ",
+  "subject": "A clip from your RABBOTT Hole episode",
+  "text": "Hi Kane, I watched your RABBOTT Hole episode and cut a clip from it: you sell the building, lease it back, and you are still paying the difference in rent. From 35:23, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-sydyk_dauletov",
   "date": "2026-12-24",
   "lang": "ru",
