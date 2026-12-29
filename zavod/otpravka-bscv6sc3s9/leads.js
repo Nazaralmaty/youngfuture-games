@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-janberidze_rooms",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Nata Janberidze · Rooms Studio",
+  "sub": "сооснователь студии интерьеров и мебели Rooms Studio, Тбилиси; Instagram @natajanberidze, 6 186 подписчиков, у @rooms_studio_ 52 946",
+  "avatar": "",
+  "poster": "img/ms-janberidze_rooms.jpg",
+  "reel": "https://www.instagram.com/reel/DhiEUw2pJy-/",
+  "clip": "Which Room? · 54 с · моушн-ролик на английском",
+  "episode": "https://www.instagram.com/rooms_studio_/",
+  "wa": "",
+  "email": "",
+  "ig": "natajanberidze",
+  "src": [
+    "https://wmagazine.com/story/rooms-tbilisi-georgia-design (the name «Just like the Doors», chair with horns, table atop a staircase leading to nowhere, «invisible» mirrored piece)",
+    "https://hospitalitydesign.com/people/nata-janberidze-and-keti-toloraia/96584 (the owners named the hotel brand in honor of the studio; quote taken by the scout, the page answers 403)",
+    "https://www.wmagazine.com/life/rooms-studio-georgia-furniture-interview (interiors of the eponymous Rooms Hotels)",
+    "https://www.archdaily.com/537219/hotel-kazbeg-rooms (the hotel under the mountain, interiors by ROOMS)",
+    "https://roomsstudio.net/object/ (Invisible Tables 2014, Taurus Chair 2016, Staircase Table 2016: photos and sizes)",
+    "https://roomsstudio.net/contact/ (3 D. Toradze Dead End, Tbilisi; company line +995 591 461 515)",
+    "https://www.instagram.com/natajanberidze/ (contact, her personal page)",
+    "Music: «Love», Michael Ramir C., https://assets.mixkit.co/music/787/787.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: два грузчика, недостроенный дом, деревня за окном, бирки на мебели, чай и все реплики.\nПравда из источников: имя студии «как группа The Doors» (W Magazine), стул с рогами, стол на лестнице в никуда, адрес 3 D. Toradze Dead End.\nФразу, что владельцы назвали отель в честь студии, взял скаут из Hospitality Design; мне эта страница не открылась (403). W Magazine пишет только, что отели носят то же имя.\nW Magazine говорит о зеркальном кресле, его фото на сайте нет, поэтому в ролике их зеркальный стол Invisible Table.\nМебель и отель нарисованы по фото, не точные копии. Логотипа отеля и лиц основательниц в кадре нет.\nСведение никто не слушал ушами. Послушай фамилии Janberidze, Toloraia и слово Toradze.\nWhatsApp её личного нет, только линия студии +995 591 461 515. Писать в Instagram и @natajanberidze, и @rooms_studio_.\nФинальная плашка на русском, хотя ролик и письмо на английском.\nКрасные проверки, порог не трогали: plan.values (смена знака по сценам; финал снова в минус, потому что стол опять пропал), plan.see_core (в реплике 6 в кадре бирка, она и есть предмет фильма), story.hook (в первой реплике нет числа), story.plain (реплики 17 и 21 длиннее 14 слов). Остальные зелёные.\nСлабые места: отель крупно не показан, он виден целиком на среднем плане; комната тёмная, посмотри на телефоне.",
+  "subject": "Rooms Studio: два грузчика ищут, в какую комнату нести мебель, а «Rooms» на бирке оказалось именем мастерской",
+  "text": "Hi Nata! I made a short motion film about Rooms Studio: two movers hunt for the right room because the label only says «Rooms». No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the stone bus stop bench, the horned bull, the wax stool. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-alma_marat",
   "date": "2026-12-24",
   "lang": "ru",
