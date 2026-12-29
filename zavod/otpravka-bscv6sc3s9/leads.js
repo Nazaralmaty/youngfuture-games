@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-katerinakvit_kvit",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Катерина Квит · KATERINA KVIT",
+  "sub": "основатель и креативный директор KATERINA KVIT, женская одежда и свой трикотаж; Instagram @katerinakvit_personal, 13 074 подписчика, у @katerinakvit 44 873",
+  "avatar": "",
+  "poster": "img/ms-katerinakvit_kvit.jpg",
+  "reel": "https://www.instagram.com/reel/Dhiz5_KhtgU/",
+  "clip": "Second Hand · 33 с · моушн-ролик на английском",
+  "episode": "https://www.katerinakvit.com",
+  "wa": "",
+  "email": "",
+  "ig": "katerinakvit_personal",
+  "src": [
+    "https://forbes.ua/business/shkira-trikotazh-i-kharakter-yak-kompaniya-katerina-kvit-zrosla-za-rik-utrichi-i-stala-brendom-shcho-kupuyut-v-italii-ta-avstrii-19122025-34730 (BrandVoice, 19.12.2025: свитер с отстёгивающимися рукавичками, своя трикотажная фабрика, 23 часа в сутки в две смены)",
+    "https://www.katerinakvit.com/product/grey-milk-sweater-with-gloves/ (фото свитера с перчатками)",
+    "https://www.instagram.com/katerinakvit_personal/ (контакт, личная страница, в описании founder and creative director)",
+    "Music: «Winter Wind», Diego Nava, https://assets.mixkit.co/music/502/502.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: химчистка, приёмщица и клиент, все реплики, «последний час, когда руки отдыхают» и потерянная перчатка.\nПравда из источников: свитер с отстёгивающимися рукавичками, своя трикотажная фабрика, 23 часа в сутки (Forbes BrandVoice). На их сайте тот же серый свитер описан как «integrated gloves», то есть перчатки там могут не сниматься. В фильме они на кнопках, кнопки нарисованы нами.\nВещи в кадре сделаны из их фото с сайта, перчатки вылеплены заново по фото.\nСведение никто не слушал ушами. Послушай «Her own factory» на 16-й секунде и последнюю фразу «We don't do second-hand»: на целом миксе whisper дважды услышал «Our own» и «way you don't», на отдельных кусках того же микса слышит верно.\nПоследняя плашка на русском, хотя ролик и письмо на английском.\nЛичного WhatsApp нет, на сайте только телефон шоурума. Писать в Instagram.\nКрасная проверка, порог не трогали: plan.see_core на первой реплике. Она приняла латунный звонок на стойке за телефонный. Остальные зелёные.\nСлабые места: сцена на фабрике (15–23 с) светлее остальных, чёрного в ней почти нет. На 23-й секунде резкая переброска камеры, в копии для Instagram там чуть заметны квадраты.",
+  "subject": "KATERINA KVIT: химчистка не берёт свитер, потому что у него есть руки",
+  "text": "Hi Kateryna! I made a short motion film about KATERINA KVIT: a dry cleaner won't take your sweater because it has hands. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the fringe skirt, the skirt with gloves, the yarn trench. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-shik_shik",
   "date": "2026-12-25",
   "lang": "ru",
