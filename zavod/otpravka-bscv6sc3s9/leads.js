@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-alexander-cornucopia",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Drew Alexander",
+  "sub": "Owner of Cornucopia Natural Foods, guest of Staying Hungry Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-alexander-cornucopia.jpg",
+  "reel": "https://www.instagram.com/reel/DhhbEH_hdMa/",
+  "clip": "He took a dishwashing job because he was broke, worked every area of the store, and years later the owner asked him who would buy it · from 2:48 · 51 s",
+  "episode": "https://www.cornucopiafoods.com",
+  "wa": "",
+  "email": "",
+  "ig": "cornucopiafoods",
+  "src": "Episode https://www.youtube.com/watch?v=odi51GSL2MQ («He Started as the Dishwasher. Now He Owns the Store | Drew Alexander | Cornucopia Natural Foods», 2026-12-28, 66:19). Instagram: https://www.instagram.com/cornucopiafoods/ (8,916 followers, last post 07.12). Site: https://cornucopiafoods.com/. Change of ownership: https://www.instagram.com/p/C1zVtVqOozY/. Drew on camera: https://www.instagram.com/reel/DVGuou3kXVH/. Old shopfront: https://www.instagram.com/p/DTp-MI8laZN/.",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО. Контакт — страница магазина, не личная: он сам на ней снимается, но кто читает сообщения, неизвестно; почты и WhatsApp не нашёл. Последние две фразы взяты с 53:29 и стоят после развязки. На стыке выпало «in»: в клипе «worked every area». Вырезано, что в момент вопроса он уже не работал в магазине, а консультировал. В проходе по магазину губы говорят другое (его рилс из Instagram). Кто на фото рядом с ним, взято из подписи к их посту. Красные гейты: master (9 протяжных гласных без доказательства, что это не «ээ»), onetext (субтитр вместе с надписью в рисунке), frame (доски стены приняты за растянутый край).",
+  "subject": "A clip from your Staying Hungry episode",
+  "text": "Hi Drew, I watched your Staying Hungry episode and cut a clip from it: you take a dishwashing job because you're broke, and years later the owner asks you who would buy the store. From 2:48, 51 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-suter-steffans",
   "date": "2026-12-29",
   "lang": "en",
