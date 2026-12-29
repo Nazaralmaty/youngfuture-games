@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-belisario-revivedresidential",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Lou Belisario",
+  "sub": "Founding partner of Revived Residential (real estate brokerage, Brooklyn), co-host of Making Waves Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-belisario-revivedresidential.jpg",
+  "reel": "https://www.instagram.com/reel/Dhhjzu9BrlU/",
+  "clip": "a $3,000 tax bill, his wife argues with the IRS agent, two weeks later an audit; he fears $100,000 and the letter asks for $10,000 · from 07:23 · 43 s",
+  "episode": "https://revivedresidential.com",
+  "wa": "",
+  "email": "lou@revivedresi.com",
+  "ig": "loubel23",
+  "src": "Episode https://www.youtube.com/watch?v=3GC1KFQQwbE («I Ain't Leaving: Taxes, Audits and Owning a Business in NYC | Making Waves Ep. 2», 2026-12-26, 36:53), channel Making Waves Podcast (4 subscribers on 29.12). Email read on https://revivedresidential.com/team on 29.12. Instagram https://www.instagram.com/loubel23 (74 593 followers, last post 28.12.2026, Graph API 29.12). Company https://www.instagram.com/revivedresidential , phone +1 929 379 3750 is shared.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Канал новый: 4 подписчика, зато у Лу 74 593 в Instagram, свои ролики он выкладывает часто. История про его жену и налоговую: слова про её характер и мат вырезаны, момент с 50 000 не вошёл, потому что там говорят хором. Второй ведущий Джон Эфрати делает контент (Big Wave Content), он может оказаться их монтажёром. Гейты 33/38, красные: master.py (5 неясных участков), source (мягкий исходник), onetext, subcontrast, zoomsmooth (похоже на ошибку замера). Подробно в gates.txt.",
+  "subject": "A clip from Making Waves episode 2",
+  "text": "Hi Lou, I cut a clip from episode 2 of Making Waves: the $3,000 bill, the phone call with the IRS agent, the audit, and what they asked for in the end. 43 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-mcgowan-15aesthetics",
   "date": "2026-12-29",
   "lang": "en",
