@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-keburia_tbilisi",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "George Keburia · KEBURIA",
+  "sub": "Основатель и дизайнер марки KEBURIA: одежда и тёмные очки. Тбилиси, Грузия; Instagram @georgekeburia, 95 529 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-keburia_tbilisi.jpg",
+  "reel": "https://www.instagram.com/reel/DhiP28NBlWz/",
+  "clip": "They don't suit me · 48 s · motion reel",
+  "episode": "https://www.georgekeburia.com",
+  "wa": "",
+  "email": "",
+  "ig": "georgekeburia",
+  "src": [
+    "https://georgekeburia.com/about: самоучка, вещи шьют в Тбилиси, марка с 2015 года",
+    "https://i-d.co/?p=164740: рисовал в конце тетрадей, услышал о конкурсе, сделал всю коллекцию руками и выиграл",
+    "https://metalmagazine.eu/en/post/keburia: переделывал образы из маминых каталогов, фирменные пуговицы",
+    "https://www.teethmag.net/interview-george-keburia/: 2010 год, первая капсула для местного конкурса",
+    "https://www.yahoo.com/news/meet-designer-behind-matrix-style-tiny-sunglasses-see-everywhere-175607235.html: диплом по бизнесу, маленькие очки вышли раньше, чем у больших домов",
+    "https://www.dazeddigital.com/fashion/article/38595/1/meet-george-keburia-georgian-designer-behind-the-tiny-sunglasses-worn-by-rihanna: покупатели говорят, что очки им не идут, и всё равно берут (сама статья не открылась, цитата из поисковой выдачи)",
+    "https://georgekeburia.com/product/382 и /380: очки, по фотографиям которых собраны модели",
+    "Контакт: https://www.instagram.com/georgekeburia/; линия компании +995 555707050, info@keburiaofficial.com — https://georgekeburia.com/contact"
+  ],
+  "check": "Сцена, двое друзей и их реплики придуманы. На фразе «The designer hears that a lot. People still buy them» держится весь ролик: это слова самого Кебурии журналу Dazed, но статья у меня не открылась, цитату я видел только в поисковой выдаче. Пиджак — наш рисунок: фото конкурсной капсулы 2010 года не нашёл. Маленькие белые очки нарисованы по мелкому снимку товара. Голос, музыку и баланс звука ушами никто не слушал. Распознавание речи пишет фамилию как «Kabouria»: послушайте её на 10-й и 45-й секундах. Реплику «Well?» переозвучил один раз, первый дубль слышался как «You will?». Сюда писать в Instagram: личного WhatsApp нет, номер на сайте — линия компании. Длина 48 с, дольше желаемых 30–40. Красных проверок нет.",
+  "subject": "Подруга меряет узкие очки: «мне совсем не идут, беру». Друг смеётся, слушает историю дизайнера, меряет сам, говорит то же самое и тоже берёт.",
+  "text": "Hi George! I made a short motion reel about KEBURIA: two friends say your sunglasses don't suit them at all, and both still buy a pair. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: your buttons, the coral jacket, the Passion Fruit pair. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-machandmach_macharashvili",
   "date": "2026-12-24",
   "lang": "en",
