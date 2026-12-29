@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-quine-quineandco",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Taylor Quine",
+  "sub": "Founder of Quine & Co (real estate, Palmerston North, New Zealand), guest of Agent Academy",
+  "avatar": "",
+  "poster": "img/zs-gs-quine-quineandco.jpg",
+  "reel": "https://www.instagram.com/reel/DhhnUfwhvJE/",
+  "clip": "six months without selling a house, the ute sold for ten thousand dollars, the goal of 40 houses and over a hundred now · from 02:50 · 52 s",
+  "episode": "https://quineandco.nz",
+  "wa": "",
+  "email": "taylor@quineandco.nz",
+  "ig": "quineandco_",
+  "src": "Episode https://www.youtube.com/watch?v=N-V4o7Ciywc («EP57: Six Months In, He Hadn't Sold a House | Taylor Quine», 2026-12-04, 24:42), channel Agent Academy (99 subscribers on 29.12), host Mitch Logan. Email and phone: https://quineandco.nz/team/ (read 29.12). Instagram https://www.instagram.com/quineandco_/ (2058 followers, last post 24.12.2026). Footage in the clip: https://www.instagram.com/p/Dg_29S5zNs0/ , https://www.instagram.com/p/DgboSGcTour/ , https://www.instagram.com/p/DfbF2JpT140/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок изменён: ответ «zero sales» стоит первым, фраза про миллионы сделок после него, продажа машины (в выпуске 03:10, раньше кофе) стоит после кофе; цель 40 домов взята с 08:27. Одна реплика ведущего Mitch Logan осталась в ролике. «hundy» = сто, киви-сленг, в субтитре оставлено как сказано, на листе «100+»; период (в год) он в этой фразе не называет. Телефон 027 727 2137 с сайта, WhatsApp на нём не проверен. Instagram quineandco_ — страница агентства, не личная. RED: master (3 неясных места: 12.20, 31.89, 47.45), onetext (19.5 с), shotlen (план 0.97 с на 45.43), subcontrast (1 кадр на 22.38, на глаз читается).",
+  "subject": "A clip from your Agent Academy episode",
+  "text": "Hi Taylor, I cut a clip from your Agent Academy episode: six months without a sale, the ute you sold for ten thousand dollars, the goal of 40 houses and the number now. 52 seconds, only what you and Mitch said.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-aziz-prestige",
   "date": "2026-12-29",
   "lang": "en",
