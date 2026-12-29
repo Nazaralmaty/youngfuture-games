@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-mbfwtbilisi_tchkonia",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Sofia Tchkonia · Mercedes-Benz Fashion Week Tbilisi",
+  "sub": "Основательница недели моды в Тбилиси и фонда BeNext, в прошлом кинокритик. Тбилиси, Грузия; Instagram @sofiatchkonia, 50 477 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-mbfwtbilisi_tchkonia.jpg",
+  "reel": "https://www.instagram.com/reel/Dhie2vYh1MV/",
+  "clip": "That chair is for Paris · 45 s · motion reel",
+  "episode": "http://www.sofiatchkonia.com/",
+  "wa": "",
+  "email": "",
+  "ig": "sofiatchkonia",
+  "src": [
+    "https://www.papermag.com/tbilisi-fashion-week: её слова — была кинокритиком, дизайнеров не пускали визы, Mercedes-Benz дал имя, деньги были только на ней, вещи начали продаваться по миру",
+    "https://monocle.com/fashion/tbilisi-fashion-week-creative-community-the-factory/: байеры и редакторы стали приезжать, пауза с 2022 года, решение вернуться в 2026, Factory — бывший цех Coca-Cola",
+    "https://www.vogue.cz/clanek/vogue-cs-in-english/vogue-leaders/sofia-tchkonia-supporting-talent-is-an-important-part-of-tbilisi-fashion-week: первая неделя в 2015 году, здание бывшей фабрики Coca-Cola",
+    "https://fashionunited.uk/news/fashion/mercedes-benz-fashion-week-tbilisi-returns-as-a-laboratory-of-identity-heritage-and-resistance/2026051388048: вернулась 7–10 мая 2026 года, Factory Tbilisi",
+    "https://www.instagram.com/p/DfZYsdHgsXV/: фото витражной двери, по нему нарисована наша",
+    "Контакт: https://www.instagram.com/sofiatchkonia/; на sofiatchkonia.com и mbfashionweektbilisi.com только форма обратной связи"
+  ],
+  "check": "Придумано: билетёрша, электрик, стул с карточкой PARIS, пыль, карточка TBILISI и все реплики. Факты под ними из интервью и статей, ссылки в src. Зал, дверь, проектор и вывеска нарисованы нами, дверь по фото из её поста. На вывеске их логотип без звезды. Длину паузы источники называют по-разному, три или четыре года, поэтому в ролике «for years». Послушай 10.5 с: фамилию распознавание слышит как «Chinconas». И 6.5 с: «Visas» слышит как «V says». Голос, музыку и сведение на слух никто не проверял. Ролик идёт 45 с, дольше желаемых 30–40. Возражение звучит на 4.1 с, ориентир 4.0. Слабые места: на 24-й секунде камера около полсекунды идёт мимо пустой стены, гости в дверях показаны плоскими силуэтами. WhatsApp не нашёл, писать в Instagram.",
+  "subject": "Ночью в бывшем цехе Coca-Cola электрик хочет сесть на стул, а он занят: на карточке написано PARIS. Пока готовят показ, ему рассказывают, как кинокритик позвала мир в Тбилиси. Дверь открывают, гости приходят, и на соседнем стуле лежит карточка TBILISI.",
+  "text": "Hi Sofia! I made a short motion reel about Fashion Week Tbilisi: an empty front-row chair saved for Paris, in an old Coca-Cola factory. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: your stained-glass door, the shoelace dresses, the Borchalo weavers. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-bakerist_mukushev",
   "date": "2026-12-24",
   "lang": "ru",
