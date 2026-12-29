@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-yberg-laugauf",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Axel Yberg",
+  "sub": "Founder of lAUg AUf (clothing shop and makers lab, Northport, NY), guest of Long Island Legends",
+  "avatar": "",
+  "poster": "img/zs-gs-yberg-laugauf.jpg",
+  "reel": "https://www.instagram.com/reel/DhjMtLuB458/",
+  "clip": "the 2013 gallery that almost buried his family, a sleepless night, and his six-year-old son's post-it note that is now the shop's number one graphic · from 39:10 · 44 s",
+  "episode": "https://www.laugauf.com",
+  "wa": "",
+  "email": "axel@laugauf.com",
+  "ig": "laug.auf",
+  "src": "Episode https://www.youtube.com/watch?v=IhHBEPpHWao («Designing Your Future: Axel Yberg», 2026-12-03, 93:04), channel Long Island Legends (128 subscribers on 29.12). Email from https://laugauf.com/pages/contact . Company Instagram https://www.instagram.com/laug.auf/ (4046 followers, last post 28.12.2026). Real pictures in the clip: https://laugauf.com product «i-can-tern-into-eneething» (front, back print), Instagram reel https://www.instagram.com/reel/DfSqxJ4xQPY/ (makers lab).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Instagram laug.auf принадлежит магазину, личного профиля не нашли; почта именная, писать лучше на неё. Картинка сдвинута на 0,2 с против выпуска: в исходнике губы опережают звук. В кадре их фото футболки с запиской и их видео из мастерской. КРАСНЫЕ ГЕЙТЫ: шов на 23,4 с (say|my) гейт считает резом внутри слова; 6,2 с внутри «financially» неясный участок; два наезда камеры резче нормы (14,6 и 22,8 с); надпись вместе с субтитром 3,2–6,5 с и финальная карточка; subcontrast на бумаге. Послушать 6 с и 23 с перед отправкой.",
+  "subject": "A clip from your Long Island Legends episode",
+  "text": "Hi Axel, I cut a clip from your Long Island Legends episode: the gallery in 2013, three in the morning in the kitchen, and the post-it note your son left. 44 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-litkovska_litkovska",
   "date": "2026-12-25",
   "lang": "en",
