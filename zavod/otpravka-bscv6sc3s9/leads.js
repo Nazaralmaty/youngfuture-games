@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-instytutum_bobok",
+  "date": "2026-12-25",
+  "lang": "ru",
+  "name": "Наталия Бобок · INSTYTUTUM",
+  "sub": "Врач, основатель и CEO украинской марки ухода INSTYTUTUM, 42 305 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-instytutum_bobok.jpg",
+  "reel": "https://www.instagram.com/reel/DhimdTJJBig/",
+  "clip": "Крем не открывайте · 43 с · моушн-ролик",
+  "episode": "https://www.instagram.com/instytutum/",
+  "wa": "",
+  "email": "",
+  "ig": "dr.bobok",
+  "src": [
+    "https://www.instagram.com/dr.bobok/ (личный аккаунт, 42 305 подписчиков, последний пост 13.12.2026, проверен 25.12.2026)",
+    "https://forbes.ua/business/na-politsi-z-chanel-i-dior-ukrainskiy-brend-instytutum-zmagaetsya-za-mistse-na-rinku-lyuksovoi-kosmetiki-na-shcho-stavit-zasnovnitsya-nataliya-bobok-14082026-41073 (первая попытка 2014 года провалилась, сменили команду и формулы, главным каналом стали косметологи, 1 млрд грн выручки в 2025-м, врач, кандидат медицинских наук)",
+    "https://mena.entrepreneur.com/leadership/the-100-dr-natalia-bobok-founder-instytutum/501534 (врач, PhD)",
+    "https://instytutum.com/en/ (баночка, крышка, сменный блок SuperBiotic)",
+    "https://www.instagram.com/instytutum/ (аккаунт марки, 34 030 подписчиков; в шапке бесплатный подбор ухода в директе)",
+    "музыка: «Sicilian Cafe», Eugenio Mininni, https://assets.mixkit.co/music/600/600.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Послушать микс целиком: голоса, музыку и звуки ухом никто не проверял. Наталия и марка пишут по-украински и по-английски, а ролик и письмо на русском: решить, отправлять ли так. WhatsApp не нашёл, только директ; +380732617789 на сайте — обычный телефон компании. Придумано: продавец и собеседница со всеми репликами, весы, золотая крышка «ИМЯ», пустые золотые баночки, слова, что косметологи крышку сразу снимают. Миллиард гривен — выручка всей марки за 2025 год по Forbes.ua, не одного крема. Другие марки в ролике не названы и не показаны. Проверка сценария без красного, но в отчёте спор набрал 2 пункта из 4 (женский голос мало возражает).",
+  "subject": "INSTYTUTUM: крем, который проигрывал крышке, пока его не открыли косметологи",
+  "text": "Наталия, добрый день! Сделал короткий ролик про INSTYTUTUM: ваш крем на весах против золотой крышки. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё темы: сменный блок, холод Cryoshot, Hydrafusion в цвете года. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-chornomorka_kopylova",
   "date": "2026-12-25",
   "lang": "ru",
