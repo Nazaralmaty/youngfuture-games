@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-loo-tealive",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Bryan Loo",
+  "sub": "Founder of Tealive (Loob Holding), guest of Mr Money TV",
+  "avatar": "",
+  "poster": "img/zs-gs-loo-tealive.jpg",
+  "reel": "https://www.instagram.com/reel/Dhg9u2TPGEs/",
+  "clip": "the deal in Taiwan, the earthquake and dad's excuse · from 14:48 · 57 s",
+  "episode": "http://www.loob.com.my",
+  "wa": "",
+  "email": "info@loob.com.my",
+  "ig": "bryan_loob",
+  "src": "Episode https://www.youtube.com/watch?v=MhNxl47-zdo (2026-12-01, 56:35, 49 394 views). Personal Instagram https://www.instagram.com/bryan_loob/ : 104 239 followers, bio «Founder @ Tealive | Loob Holding», last post 23.12.2026. Email info@loob.com.my on https://www.loob.com.my and https://www.loob.com.my/contact-us (general company line). Storefront photos: https://www.instagram.com/tealiveasia/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух не проверены, Scribe закрыт. Первая фраза взята с 17:22 и стоит в начале, дальше порядок выпуска. Название выпуска на концовке дословное, в нём есть слово Chatime; сам клип этого бренда и спора не касается, бренд из Тайваня в клипе не назван. Почта общая, компании; личный канал Instagram. Красные гейты: камера выпуска мягкая по фокусу; возможный филлер на 38,26 с после «room»; на 39,6 с штрихи тряски 0,4 с ложатся на лампу.",
+  "subject": "A clip from your Mr Money TV episode",
+  "text": "Hi Bryan, I watched your Mr Money TV episode and cut a clip from it: Taiwan, the agreement on the table, the earthquake, and your dad coming out of the toilet. From 14:48, 57 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-pachamama_narzi",
   "date": "2026-12-24",
   "lang": "en",
