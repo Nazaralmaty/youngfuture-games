@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-shehab-amyshehab",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Amy Shehab",
+  "sub": "founder of AMYSHEHAB (bags, dresses, jewelry), guest of The Complex Style Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-shehab-amyshehab.jpg",
+  "reel": "https://www.instagram.com/reel/DhhXeCFzaPj/",
+  "clip": "the dress sat in inventory until Bella Hadid wore it · from 8:07 · 50 s",
+  "episode": "http://www.amyshehab.com/",
+  "wa": "",
+  "email": "info@amyshehab.com",
+  "ig": "amyshehab",
+  "src": "Episode https://www.youtube.com/watch?v=XcOg_vVmHWg (2026-12-11, 42 min, 16 177 views on 29.12). Site https://www.amyshehab.com/ . Email info@amyshehab.com: https://www.amyshehab.com/policies/contact-information . Instagram https://www.instagram.com/amyshehab/ : 159 964 followers, last post 27.12.2026; https://www.instagram.com/amyshehab_official/ : 109 943 followers, last post 21.12.2026 (Graph API 29.12). Bella Hadid photo: the slide «Bella Hadid in Amy Shehab Dress» in the episode itself, 7:37.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНЫ: p1check по словам чисто, Scribe закрыт. Почта общая, компании: письмо обращено к Эми, прочесть его может сотрудник. WhatsApp не найден. Порядок речи изменён: фраза ведущей про Беллу Хадид (7:34) стоит перед «She wore it», чтобы имя прозвучало; фраза «just because I was very confident» сдвинута к началу. Вырезано «damn». Фото Беллы Хадид взято со слайда самого выпуска, логотипы спонсоров за ней закрыты ровным фоном, сама она не изменена. Обложка выпуска в конце не показана: на ней открытые плечи и глубокий вырез, стоит кадр Эми из выпуска. Красные проверки: master (2 шва 18.30 и 33.54 с: по меткам whisper «внутри слова», по замеру там 0.10 и 0.14 с тишины; 37.46 с назван филлером, по спектру и whisper это слог «everywhere»; 3 неясных места 11.15, 17.97, 33.15 с), tailmouth (движение губ найдено на неподвижном фото финальной карточки). Человек эти места не слушал.",
+  "subject": "A clip from your Complex Style Podcast episode",
+  "text": "Hi Amy, I watched your Complex Style Podcast episode and cut a clip from it: the dresses sitting in inventory, the talk with your husband, the phone buzzing one morning, then Bella Hadid. From 8:07, 50 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-montilio-montilios",
   "date": "2026-12-29",
   "lang": "en",
