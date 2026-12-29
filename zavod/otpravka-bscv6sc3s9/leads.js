@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kokito_grigolishvili",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Marika Grigolishvili · Kokito",
+  "sub": "основатель Kokito, деревянные развивающие игрушки, Тбилиси; Instagram @marikagrigolishvili, 640 подписчиков, у @kokitostoys 7 565",
+  "avatar": "",
+  "poster": "img/ms-kokito_grigolishvili.jpg",
+  "reel": "https://www.instagram.com/reel/DhiwNyCOeuG/",
+  "clip": "Out of Tables · 53 с · моушн-ролик на английском",
+  "episode": "https://www.instagram.com/kokitostoys/",
+  "wa": "",
+  "email": "",
+  "ig": "marikagrigolishvili",
+  "src": [
+    "https://georgiatoday.ge/kokito-wooden-toys-from-a-family-workshop-to-european-classrooms/ (founder; family furniture factory, 25+ years; Germany and France; full-container orders; clamping by hand, pneumatic clamp carrier, UV printer; first large order)",
+    "https://cbw.ge/business/a-family-business-of-wooden-toys-kokito",
+    "https://www.instagram.com/p/DfMMxl3CCSL/ (the hen with the egg)",
+    "https://www.instagram.com/p/DeUtTZwIcFy/ , https://www.instagram.com/p/DhPiohqCENN/ (bear with a cub, «mother and child»)",
+    "https://www.instagram.com/reel/Dg_-TllIGY-/ (the round sign in their workshop)",
+    "https://www.instagram.com/marikagrigolishvili/ (contact, her personal page, joint posts with the brand 03 and 12.12.2026)",
+    "Music: «Banjo Man in Africa», Michael Ramir C., https://assets.mixkit.co/music/822/822.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: два столяра, стол с выпиленной курицей, все реплики, звонок из Франции и то, что в заказе именно курицы.\nПравда из источников: семейная мебельная фабрика с 25 годами опыта, детские сады и магазины Германии и Франции, заказы контейнерами, ручная сборка щитов, пневмозажим и УФ-принтер, первый большой заказ.\nИгрушки нарисованы по фото Kokito, это не точные копии. Утёнок на оранжевых колёсах сделан по их белому утёнку. Вывеска снята с их кадра, одна буква дорисована: в кадре она была обрезана.\nСведение никто не слушал ушами. Послушай первую реплику, слово «hen»: на отдельном дубле whisper слышал «hand», на готовом миксе слышит «hen». Послушай и «Kokito, Tbilisi!».\nПоследняя плашка на русском, хотя ролик и письмо на английском.\nЛичного WhatsApp нет, писать в Instagram.\nКрасные проверки, порог не трогали: plan.see (реплики 9 и 19: описание кадра в плане не повторяет слова реплики, хотя курица в контейнере и пила в кадре есть) и story.hook (правило не сказано к третьей реплике). Остальные зелёные.\nСлабое место: в контейнере на 19–21 с курица небольшая, посмотри на телефоне.",
+  "subject": "Kokito: столяр злится, что из его стола выпилили курицу, а в конце сам просит пилу",
+  "text": "Hi Marika! I made a short motion film about Kokito: a carpenter finds a hen sawn out of his table and ends up asking for the saw. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the ants on wheels, the car that is a puzzle, the New Year set. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-passochantal_minamova",
   "date": "2026-12-25",
   "lang": "ru",
