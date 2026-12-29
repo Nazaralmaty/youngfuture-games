@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-eliava_0711",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Nino Eliava · 0711 Tbilisi",
+  "sub": "Сооснователь и креативный директор марки 0711 Tbilisi и онлайн-бутика MORE is LOVE: вязаные шапки, сумки из бусин. Тбилиси, Грузия; Instagram @ninoeliava, 83 112 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-eliava_0711.jpg",
+  "reel": "https://www.instagram.com/reel/DhiWzeuBMx2/",
+  "clip": "IIL0 · 50 s · motion reel",
+  "episode": "https://www.moreislove.com",
+  "wa": "",
+  "email": "",
+  "ig": "ninoeliava",
+  "src": [
+    "https://fashionunited.com/companies/0711: основали Нино Элиава и Ана Мокиа, 0711 — их любимые цифры, вяжут пожилые мастерицы, ремесло передаётся в семье",
+    "https://www.metromodels.com/en/news/9707-nino-eliava-we-opened-an-online-store-to-put-fashion-in-georgia: 0711 начиналась как тизер онлайн-магазина, около 40 магазинов (интервью без даты)",
+    "https://www.mbfashionweektbilisi.com/designers/0711: начинали с вязаных шапок",
+    "https://www.moreislove.com/pages/about-us: онлайн-бутик MORE is LOVE, студия в Тбилиси",
+    "https://www.instagram.com/p/Dg7w2ZzjY0J/: сумку Tebea собирают вручную, бусина за бусиной",
+    "https://www.moreislove.com/products/ivory-baby-blue-tebea-top-handle-bag: сумка, по фотографиям которой собрана модель",
+    "Контакт: https://www.instagram.com/ninoeliava/; WhatsApp компании, служба заботы +995 571 78 88 87 — https://www.moreislove.com/pages/contact-us"
+  ],
+  "check": "Бюро находок, приёмщик, женщина, чемодан, замок и бирка придуманы. Шапки, спицы и страница на ноутбуке — наш рисунок, не их товар и не их сайт; сумка собрана по фотографиям товара, бусины у неё и в жизни гранёные. Голос, музыку и баланс звука ушами никто не слушал. «About forty stores» взято из интервью без даты, поэтому в ролике прошедшее время. Писать в Instagram: личного WhatsApp нет, номер на сайте — линия компании. Длина 50 с, дольше желаемых 30–40. Отчёт по спору в сценарии 2 из 4: голоса меняются 2.6 раза за 10 с при норме 2.8, возражение на 4.1 с при норме 4.0. Красных проверок нет.",
+  "subject": "Бюро находок, чемодан с кодовым замком и одна попытка. На бирке IIL0; по сумке из бусин женщина узнаёт марку и её историю. Бирку переворачивают: это 0711, любимые цифры основательниц.",
+  "text": "Hi Nino! I made a short motion reel about 0711: a locked case in a lost-property office, a tag that says IIL0, and your beaded bag inside. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the wooden Jodie bag, Leslie and the spilled coffee, Elly in Paris. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-culeva_zoerowyn",
   "date": "2026-12-24",
   "lang": "en",
