@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-hamilton-bonded",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Mindy Hamilton",
+  "sub": "owner of Bonded (permanent jewelry) and Hamilton Hat Lounge, Las Vegas, guest of The Collective Mic",
+  "avatar": "",
+  "poster": "img/zs-gs-hamilton-bonded.jpg",
+  "reel": "https://www.instagram.com/reel/DhjQumzhrme/",
+  "clip": "her last savings: an attorney or Bonded · from 11:17 · 45 s",
+  "episode": "https://www.hamilton-hats.com",
+  "wa": "",
+  "email": "HamiltonHatLounge@gmail.com",
+  "ig": "hamiltonhatlounge",
+  "src": "Episode https://www.youtube.com/watch?v=ajHry4sgwuM (14.12.2026, 35 min). Email: https://www.hamilton-hats.com (the site is named as hers in the episode description). Instagram https://www.instagram.com/hamiltonhatlounge/ (linked from the same site; 17 385 followers in the page embed 29.12.2026) and https://www.instagram.com/bonded.lasvegas/ (12 181 followers, last post 15.12.2026, Graph API 29.12.2026). Wrist shots: https://www.instagram.com/reel/DfC0qDMx4iW/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНЫ: Scribe закрыт. Почта общая, шляпного магазина. WhatsApp не найден. Порядок речи изменён: фраза про адвоката стоит первой. В выпуске «do I stay or do I go» сказано о её браке: слова остались, на листе показан только выбор, куда идут сбережения; про потерю работы мужем вырезано. Кадры рук взяты из рилса @bonded.lasvegas. Graph API не открыл @hamiltonhatlounge, число подписчиков со страницы. RED: master (шов 26.62 «внутри слова» по разметке whisper, по уровню там тишина 0.4 с; 5 неясных мест 5.24 7.65 16.48 17.86 34.10, не слушаны), endface (финальная карточка с обложкой выпуска, лица на ней мелкие), zoomsmooth 11.90 (это её кивок, не камера), onetext (подписи рисунка вместе с субтитром, форма 029), staleframes (карандашный шум 0.1 % пикселей между рендерами).",
+  "subject": "A clip from your episode «Buy the Whole Table»",
+  "text": "Hi Mindy, I watched «Buy the Whole Table» and cut a clip from it: you could have spent the last of your savings on an attorney and put them into Bonded instead. From 11:17, 45 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-jamieson-hypha",
   "date": "2026-12-30",
   "lang": "en",
