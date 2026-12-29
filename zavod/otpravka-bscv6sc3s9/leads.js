@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-suter-steffans",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Wes Suter",
+  "sub": "Runs Steffans Jewellers (Market Harborough), guest of Behind Harborough Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-suter-steffans.jpg",
+  "reel": "https://www.instagram.com/reel/DhhZPnLsmy7/",
+  "clip": "six men in ski masks rob the shop, he runs after them with the hammer, the lady who called the police becomes his wife · from 23:28 · 50 s",
+  "episode": "https://steffans.co.uk",
+  "wa": "",
+  "email": "online@steffans.co.uk",
+  "ig": "steffansjewellers",
+  "src": "Episode https://www.youtube.com/watch?v=60AY3pIGcwo («50 years of sparkle | Meet the man behind Steffans Jewellers», 2026-12-16, 50:21). Surname and email: https://steffans.co.uk/pages/about-us . Instagram https://www.instagram.com/steffansjewellers/ (8,000 followers, last post 24.12). Photo in the clip: https://www.instagram.com/p/DgPrxMZIhbM/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, с их сайта; личного Instagram не нашлось. На обложке выпуска фамилия SUTTER, на их сайте Suter: взяли Suter. Ограбление было в магазине в Нортгемптоне, фото в конце снято у нынешнего магазина и подписано. Две фразы (номер машины, «не поймали») переставлены вперёд, смысл тот же. Гейты 29 из 35, красные: master.py (первый звук 0.12 с при норме 0.10, повтор «the police»: он цитирует свой крик), zoomsmooth 31.87 с, tailmouth и endface (финальная карточка), onetext (надписи рисунка вместе с субтитром), frame (линии рисунка у края). Ревью: FIX, три правки внесены, второго ревью не было.",
+  "subject": "A clip from your Behind Harborough episode",
+  "text": "Hi Wes, I watched your Behind Harborough episode and cut a clip from it: six men in ski masks rob the shop, you run after them with the hammer, and the lady who called the police becomes your wife. From 23:28, 50 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-shehab-amyshehab",
   "date": "2026-12-29",
   "lang": "en",
