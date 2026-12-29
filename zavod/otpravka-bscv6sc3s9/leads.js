@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-mariefresh_kandziuba",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Марина Кандзюба · Marie Fresh Cosmetics",
+  "sub": "основатель и владелица украинской марки косметики, 4 398 подписчиков, у марки 100 603",
+  "avatar": "",
+  "poster": "img/ms-mariefresh_kandziuba.jpg",
+  "reel": "https://www.instagram.com/reel/Dhi3XORhbRw/",
+  "clip": "Only She Uses That Spoon · 50 с · моушн-ролик на английском",
+  "episode": "https://mariefreshcosmetics.com",
+  "wa": "",
+  "email": "",
+  "ig": "marina.kandziuba",
+  "src": [
+    "https://www.instagram.com/marina.kandziuba/ (contact: her bio names @marie_freshcosmetics, the company's bio names her back, last post 16.12.2026)",
+    "https://forbes.ua/business/krasiviy-biznes-yak-brendu-marie-fresh-cosmetics-vdalos-zrosti-vdesyatero-za-sim-rokiv-i-pochati-evropeysku-ekspansiyu-intervyu-iz-zasnovnitseyu-marinoyu-kandzyuboyu-26012024-18659 (kitchen oil of 2016 still in the range, mixer for 18 000 UAH from her husband as the only outside money, 40 m², two cooks, 600 m² plant; article of 26.01.2024)",
+    "https://www.instagram.com/p/Dg5UBbFCDlx/ (the two bottles)",
+    "https://mariefreshcosmetics.com/en/consultation (free online consultation, opened 25.12.2026)",
+    "Music: «Secret Garden», Eugenio Mininni, Mixkit 595 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Сведение никто не слушал ушами, только whisper и замеры громкости.\nПридумано нами: оба голоса и все реплики, ложка с бирками, фартуки, пачка денег с кольцом и карточкой «SINCE THEN: 0», бутылочка «Face oil No. 1», и то, что старая мешалка до сих пор стоит в цехе.\nИз статьи Forbes.ua (рекламный раздел BrandVoice, 26.01.2024): масло 2016 года с домашней кухни до сих пор в линейке, мешалка за 18 000 грн на деньги мужа, других денег извне не было, 40 м², две помощницы, цех 600 м². Цифрам почти два года, свежее не нашлось.\nЗелёная и коралловая бутылки нарисованы по их фото из Instagram. На полках в цехе условные бутылки в цветах марки.\nWhatsApp не найден, писать в Instagram.\nФинальная плашка на русском, хотя ролик и письмо на английском.\nКрасных проверок нет.\nСлабые места: первую секунду движение спокойное; в проезде на 26-й секунде листы ORDER закрывают почти весь кадр.",
+  "subject": "Marie Fresh Cosmetics: ложка, которую основатель никому не давала",
+  "text": "Hi Marina! I made a short motion film about Marie Fresh Cosmetics: one spoon nobody else may touch, until two cooks arrive. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the two oil-to-milk cleansers, the peeling mask, your 500+ formulas. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-allaboutvibe_lee",
   "date": "2026-12-25",
   "lang": "en",
