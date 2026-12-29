@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-culeva_zoerowyn",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Corina Culeva · Zoe Rowyn Bridal",
+  "sub": "Основатель и дизайнер свадебной марки Zoe Rowyn: шьют в Кахуле, Молдова, шоурум в Копенгагене. Instagram @corinaculeva, 20 441 подписчик; у марки @zoerowynbridal 13 253.",
+  "avatar": "",
+  "poster": "img/ms-culeva_zoerowyn.jpg",
+  "reel": "https://www.instagram.com/reel/DhiVFRTvooU/",
+  "clip": "Ninety centimetres · 46 s · motion reel",
+  "episode": "http://www.zoerowyn.com/",
+  "wa": "",
+  "email": "",
+  "ig": "corinaculeva",
+  "src": [
+    "https://moldova.un.org/en/299354-dress-brand-founded-cahul-beloved-brides-across-europe-usa-and-australia: невеста Корина не нашла платье и нарисовала своё, мастерская в Кахуле, итальянский шёлк, сотни платьев в год, Ирландия, Германия, Австралия, New York Bridal Fashion Week 2023",
+    "https://zoerowyn.com/pages/our-story: марка с 2019 года, «When Corina couldn't find it, she designed her own»",
+    "https://zoerowyn.com/: шьют по меркам, бесплатная консультация с дизайнером",
+    "https://zoerowyn.com/pages/faq: упаковка — коробка и шёлковая бумага",
+    "https://zoerowyn.com/products/bianca: платье, по фото которого собрана модель",
+    "Контакт: https://www.instagram.com/corinaculeva/; линия компании +45 53 57 51 04, +373 78 77 30 74, hello@zoerowyn.com — подвал zoerowyn.com"
+  ],
+  "check": "Придуманы: порог, курьер, невеста, сестра, её записка и пышное платье (без марки). Платья, коробка, мастерская и двери — наш рисунок в 3D; платье Bianca собрано по фото товара. Как выглядит их настоящая коробка, мы не знаем: на сайте сказано только про коробку и шёлковую бумагу. Голос, музыку и баланс звука ушами никто не слушал. Название Rowyn озвучено как «Rowan»: послушайте на 16-й секунде. Распознавание речи не расслышало «Who» на 28-й секунде и «Read» на 36-й, послушайте оба места. Спор двух голосов набрал 2 из 4 (отчёт, не гейт): возражение приходит только на 5-й секунде. Первые 2,5 секунды спокойнее эталона. Последние три секунды почти неподвижны: гейт прошёл с запасом 0,4 %. Личного WhatsApp не нашёл, писать в Instagram. Длина 46 с, дольше желаемых 30–40. Красных проверок нет.",
+  "subject": "Свадебное платье шириной два метра не проходит в дверь девяносто сантиметров. Свадьба завтра. У порога стоит вторая, плоская коробка: в ней платье Zoe Rowyn, которое сестра заказала, измерив дверь.",
+  "text": "Hi Corina! I made a short motion reel about Zoe Rowyn: a two-metre wedding dress gets stuck at a ninety-centimetre door, and yours goes straight through. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: Meghan's pockets, one bride at a time, no ten guests. Which one next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-superpet_tsympov",
   "date": "2026-12-24",
   "lang": "ru",
