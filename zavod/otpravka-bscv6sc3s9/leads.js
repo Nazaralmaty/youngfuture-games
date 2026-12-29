@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-pachamama_narzi",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Bek Narzi · Pachamama Group",
+  "sub": "совладелец Pachamama Group (Lagana, Soraya), Лондон; Instagram @bek_narzi, 23 642 подписчика, у @laganalondon 32 746",
+  "avatar": "",
+  "poster": "img/ms-pachamama_narzi.jpg",
+  "reel": "https://www.instagram.com/reel/Dhg7gUjRXze/",
+  "clip": "Table Nine · 54 с · моушн-ролик на английском",
+  "episode": "https://www.pachamamagroup.com",
+  "wa": "",
+  "email": "",
+  "ig": "bek_narzi",
+  "src": [
+    "https://www.instagram.com/p/Ddw2YJXozj1/ (his own post: 29 years, 7 restaurants, zero diplomas in cooking, couldn't afford Le Cordon Bleu)",
+    "https://www.pachamamagroup.com/restaurants (Lagana: paper covers guests sketch on, blistered flatbreads, fish, courgettes, soft serve)",
+    "https://www.pachamamagroup.com/about (childlike wonder)",
+    "https://www.lagana.london/menu (menu, 19 Willow Street)",
+    "https://www.instagram.com/laganalondon/ (bio: crayons for the table)",
+    "https://www.diffordsguide.com/people/12791/bar-owner/bar-entrepreneur-bek-narzi (started out washing dishes)",
+    "https://www.instagram.com/bek_narzi/ (contact, his personal page)",
+    "Music: «I Love You Grandma», Michael Ramir C., https://assets.mixkit.co/music/804/804.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: сломанный принтер, официантка и гость, все их реплики, игра «нарисуй заказ, и кухня приготовит именно это», стол номер девять. На странице группы написано только, что гости рисуют на бумажных скатертях между блюдами.\nФильм про Lagana в Шордиче, она работает. Pachamama и Chicama закрыты, поэтому их в ролике нет.\nИз его поста 26.09.2026: семь ресторанов, ни одного диплома повара, на Le Cordon Bleu не было денег. Мытьё посуды взято из Difford's Guide.\nБек совладелец, группу основал с братом и мамой; в ролике сказано «this is his place».\nСведение никто не слушал ушами. Голоса британские, синтезированные, послушай фамилию Narzi и слово Lagana.\nWhatsApp не нашёл, есть только линия компании: +44 20 7935 9393, pr@pachamamagroup.com. Писать ему в Instagram @bek_narzi.\nКрасные проверки, порог не трогали: plan.see (сверяет английские реплики с русским планом слово в слово), story.hook (в первой реплике нет числа цифрой) и story.order (поворот про диплом стоит раньше решения). Остальные зелёные.\nСлабые места: на 36–39 с стол почти пустой, гость думает; когда тарелка накрывает принтер, кончик зелёного мелка торчит.\nФинальная плашка на русском, хотя ролик и письмо на английском.",
+  "subject": "Lagana: гость рисует ужин мелком на скатерти, и кухня подаёт ровно то, что он нарисовал",
+  "text": "Hi Bek! I made a short motion film about Lagana: a guest who can't draw has to crayon his dinner on the tablecloth. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas for you: the crooked soft serve, courgette tempura, from dishes to Soraya. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-smith-smartfix",
   "date": "2026-12-29",
   "lang": "en",
