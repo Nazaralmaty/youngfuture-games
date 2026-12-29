@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-akhalkatsishvili_tbilisi",
+  "date": "2026-12-24",
+  "lang": "en",
+  "name": "Aleksandre Akhalkatsishvili · Akhalkatsishvili",
+  "sub": "дизайнер и основатель одноимённой марки одежды, Тбилиси, 86 448 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-akhalkatsishvili_tbilisi.jpg",
+  "reel": "https://www.instagram.com/reel/DhiKHG4MYJa/",
+  "clip": "She Was Here First · 46 с · моушн-ролик на английском",
+  "episode": "http://www.akhalkatsishvili.com/",
+  "wa": "",
+  "email": "",
+  "ig": "aleksandreakhalkatsishvili",
+  "src": [
+    "https://www.instagram.com/aleksandreakhalkatsishvili/ (contact: the person and the label share one account, last post 10.12.2026, checked 24.12.2026)",
+    "https://www.atinati.com/news/5fb259cce73b630038195726 (seamstresses in the front row, mother's factory, sewing under the school desk, dolls exhibition at 13, puppet theatre in Gurjaani; article of 20.11.2020)",
+    "https://www.modaoperandi.com/editorial/aleksandre-akhalkatsishvili-tbilisi-fashion-week-interview (600 people at one show, May 2019)",
+    "https://metalmagazine.eu/en/post/aleksandre-akhalkatsishvili (the surname is hard to pronounce, the designer's own words)",
+    "https://akhalkatsishvili.com/about/ and the shop (jackets, photos, logo)",
+    "https://www.mbfashionweektbilisi.com/designers/aleksandre-akhalkatsishvili/ (own label since 2018)",
+    "Music: «Cat Walk», Arulo, Mixkit 371 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Сведение никто не слушал ушами. Послушай, как звучит фамилия Akhalkatsishvili.\nПридумано нами: оба голоса и все их реплики, кукла на стуле в первом ряду, кукла в сегодняшнем пиджаке на первой выставке, ткань на куклах, красная нить, пиджаки на стульях вместо швей.\nИз источников: швеи сидят в первом ряду в вещах марки (статья 2020 года), шитьё под партой, выставка кукол в 13 лет, куклы для театра в Гурджаани.\n«GUESTS TONIGHT 600» взято с одного показа в мае 2019 года.\n«Textile factory» прочли так сами: в статье atinati.com напечатано «tight factory», похоже на опечатку.\nЛичного телефона нет, писать в Instagram: у дизайнера и марки один аккаунт.\nФинальная плашка на русском, хотя ролик и письмо на английском.\nКрасная проверка одна, порог не трогали: static 5,1 % при пределе 5 % (часть кадра стоит дольше нормы, в основном под субтитрами). Остальные зелёные.\nСлабые места: в первые 2,5 секунды камера движется спокойно; фамилия звучит один раз, на 33-й секунде.",
+  "subject": "Akhalkatsishvili: на показе в первом ряду сидят швеи, а одно место заняла кукла",
+  "text": "Hi Aleksandre! I made a short motion film about Akhalkatsishvili: a doll takes a seamstress's seat in the front row. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the double-zip jacket, the trench that turns into a cape, the blazer with its own tie. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-shaabdiev_archiquad",
   "date": "2026-12-24",
   "lang": "ru",
