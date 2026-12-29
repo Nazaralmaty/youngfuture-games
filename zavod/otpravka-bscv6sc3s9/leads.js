@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-deciantis-caramia",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Sergio DeCiantis",
+  "sub": "Owner of Cara Mia, Park Place and Spoons ice cream (Long Island, USA), co-owner of Swirl Freeze, guest of Staying Hungry Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-deciantis-caramia.jpg",
+  "reel": "https://www.instagram.com/reel/DhhC6ynMjoX/",
+  "clip": "the maker of his ice cream machines was being sold, he told its owner to call him if the deal fell through, and ended up buying the company · from 36:47 · 35 s",
+  "episode": "https://www.caramiarestaurant.com",
+  "wa": "",
+  "email": "spoonsicecream@gmail.com",
+  "ig": "caramiarestaurant",
+  "src": "Episode https://www.youtube.com/watch?v=8ZJgsKIybkU (Staying Hungry Podcast, 2026-12-14, 66:36). Instagram caramiarestaurant: his family restaurant, 20,899 followers on 2026-12-26, last post 2026-12-25. Email: the shop's own hiring post https://www.instagram.com/p/Dfu8OPfMCf7/ . The episode description also links @sergio_deci. Clips of the machine are from the shop's Instagram @spoons.",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, магазина Spoons, личной не нашёл; Instagram ресторана, не личный (личный из описания @sergio_deci не проверен). Филлеры и вдохи по Scribe НЕ ПРОВЕРЕНО; один «um» вырезан (38:49). Мат после «call me» вырезан, разговор с алкоголем тоже. Гейты 33/36, красные: master (филлер 28.16 с, слитый с «dollars», и неясное место 26.56 с, никто не слушал), staleframes (финальная карточка, сдвиг текста на доли пикселя), onetext (подписи рисунка рядом с субтитром). Перед стыком 10.04 с тишины 0.08 с вместо 0.10.",
+  "subject": "A clip from your Staying Hungry episode",
+  "text": "Hi Sergio, I watched your Staying Hungry episode and cut a clip from it: Swirl Freeze writes that the company is being sold, you tell Ken to call you if the deal falls through, and you end up buying it. From 36:47, 35 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-klopoukh-shapki",
   "date": "2026-12-29",
   "lang": "ru",
