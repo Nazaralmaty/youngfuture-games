@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ordo_walsh",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Barty Walsh · Ordo",
+  "sub": "Основатель и CEO Ordo (электрические зубные щётки, Манчестер): 345 подписчиков у него, 27 174 у @ordolife",
+  "avatar": "",
+  "poster": "img/ms-ordo_walsh.jpg",
+  "reel": "https://www.instagram.com/reel/DhljwmzB5xM/",
+  "clip": "Is it in the book? · 45 s · motion reel",
+  "episode": "https://www.ordolife.com",
+  "wa": "",
+  "email": "",
+  "ig": "bartywalsh",
+  "src": [
+    "https://www.aol.com/finance/fast-growing-oral-care-disruptor-040000187.html",
+    "https://www.ldc.co.uk/top-50/barty-walsh/",
+    "https://www.ordolife.com/pages/about-us",
+    "https://www.ordolife.com",
+    "https://www.instagram.com/bartywalsh/"
+  ],
+  "check": "Придуманы: администратор, охранник и все их реплики, чертёж щётки, запись в книге посетителей, женщина с расчёской. Из источников: совет стоматолога, непонятный выбор в магазине, семь лет накоплений архитектором, выдуманная встреча в Boots и вопрос, свободен ли закупщик, «на это ушли годы», 6 000 магазинов в США (это сеть CVS, в фильме она не названа). Порядок событий сжат: семь лет накоплений и визит в Boots стоят рядом. Boots написан обычным шрифтом, без логотипа. Слабое: на 32,7–33,2 и 35,3 с субтитр ложится на вывеску BOOTS (её уже прочли раньше); слово BUYER на 0,6–1,2 с перекрыто щёткой, на 5–7 и 15–17 с обрезано краем кадра; нижняя часть кадра с книгой пустая и тёмная; первые 2,5 с спокойнее остального фильма (3,4 против 9). Красных гейтов нет, в отчёте: возражение на 4,1 с вместо 4,0, событий 63 в минуту при ориентире 120. Микс ушами не слушан.",
+  "subject": "A toothbrush waits at reception with a made-up meeting and ends up in six thousand stores",
+  "text": "Hi Barty! I made a short motion reel about Ordo: a toothbrush waits at reception with a meeting nobody booked. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: eight colours, brush heads as soap dishes, the 3D-printed handle. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-touchland_lisbona",
   "date": "2026-12-26",
   "lang": "en",
