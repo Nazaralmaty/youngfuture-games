@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-potionstudio_elwanni",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Азиза Эль Ванни · The Potion Studio",
+  "sub": "основательница и креативный директор The Potion Studio, уход за волосами, Лос-Анджелес и Амстердам; Instagram @azizaelwanni, 6 727 подписчиков, у @thepotionstudio 15 925",
+  "avatar": "",
+  "poster": "img/ms-potionstudio_elwanni.jpg",
+  "reel": "https://www.instagram.com/reel/DhkxD2hM_5M/",
+  "clip": "No Mayonnaise · 45 с · моушн-ролик на английском",
+  "episode": "https://thepotionstudio.com",
+  "wa": "",
+  "email": "",
+  "ig": "azizaelwanni",
+  "src": [
+    "https://www.instagram.com/azizaelwanni/ (личный аккаунт, прочитан 25.12.2026: «founder + creative director @thepotionstudio», последний свой пост 21.12.2026; WhatsApp не найден)",
+    "https://www.instagram.com/p/Dgc8WpGCua-/ (майонез на кухне, детство в Суринаме, мамины рецепты для волос)",
+    "https://insideretail.com.au/business/how-the-potion-studio-founder-took-hair-care-from-the-kitchen-sink-to-500-stores-202612 (11.12.2026: уход для волос с мамой на кухне в 12 лет, оливковое масло и манго в составах, работа в недвижимости, этикетки вручную в квартире, Nordstrom, Ulta, 461 магазин)",
+    "https://voyagela.com/?p=738122 (друзья и семья просили «potions» себе)",
+    "https://thepotionstudio.com (Monoi Mango Moisturizer: для волос, бороды и тела; фото флакона; «Find your potion»)",
+    "Музыка: «Jazz 2», Francisco Alvear, https://assets.mixkit.co/music/638/638.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: закусочная, повар, гость и все реплики, талон 462 и табло, ложка, записки FRIENDS / FAMILY / ME TOO, баночка POTION, вид кухни и квартиры, папка OFFICE, красный телефон, торт, табличка BACK SOON, улица витрин. Оливковое масло и манго она называет в составах сегодня; что они ушли с той же детской кухни, наша шутка. Девочка только со спины, без лица. 461: это магазины Ulta из статьи 11.12.2026. Этикетка флакона набрана заново по их фото. WhatsApp нет, писать в директ. Гейты зелёные. Слабое: движение на 15–23 с 8,1 при планке 8,4, событий 68 в минуту при ориентире 120, отчёт гейта сценария ставит спору 2 из 4. Реплика 12 урезана до «Who’d sell that?»: в дубле «Stuck on by hand» звучало нечётко. Сведение на слух никто не проверял.",
+  "subject": "A short motion film about The Potion Studio",
+  "text": "Hi Aziza! I made a short motion film about The Potion Studio: a man wants mayo on his sandwich, but a girl in Suriname put it all in her hair. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the suitcases and the poodle, the satin bonnet or the orange pouch. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-450group_riabchun",
   "date": "2026-12-25",
   "lang": "en",
