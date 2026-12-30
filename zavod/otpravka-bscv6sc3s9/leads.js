@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-papas-kazzibeach",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Peter Papas",
+  "sub": "founder of Kazzi Beach Greek, Sydney, guest of Stories Unlocked Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-papas-kazzibeach.jpg",
+  "reel": "https://www.instagram.com/reel/Dhj7hD8p1zw/",
+  "clip": "«How about we just buy you?» · from 51:43 · 48 s",
+  "episode": "https://kazzibeachgreek.com.au",
+  "wa": "",
+  "email": "bondi@kazzibeachgreek.com.au",
+  "ig": "kazzibeachgreek",
+  "src": "Episode https://www.youtube.com/watch?v=z5xvfm7xTK8 (06.11.2026, 1:45:02). Email: https://kazzibeachgreek.com.au/ (contact, booking and functions pages). Instagram https://www.instagram.com/kazzibeachgreek/ (13 756 followers, last post 29.12.2026), Graph API 30.12.2026",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНЫ: Scribe закрыт. Почта и Instagram общие, компании: личных контактов Peter не нашёл. WhatsApp не найден. Порядок речи изменён: предложение председателя стоит первым, рассказ о компании идёт после. Из ответа вырезана оговорка: Peter сам не помнит, чьи это были слова, его или Michael. Председатель и партнёр нарисованы условно. Красные гейты: master (4 «обрыва» по грубой карте слов whisper: на каждом стыке намерено ≥ 0.10 с тишины; 4 неясных участка 14.18, 19.82, 20.08, 27.59 с на концах слов rumbling, staff, SunGard: послушать), onetext (подписи рисунка вместе с субтитром, форма besbay), subcontrast (ищет белые буквы, а на бумаге субтитр тёмный), staleframes (после починки 0–2.3 с, дрожь карандаша). Логотип RØDE на стойке микрофона закрашен под субтитром.",
+  "subject": "A clip from your Stories Unlocked episode",
+  "text": "Hi Peter, I watched «From Corporate Success to Building Kazzi Beach Greek» and cut a clip from it: the Texan chairman offers to buy you on the spot, and you hide behind a board you didn't have. From 51:43, 48 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-poelle_lyshak",
   "date": "2026-12-25",
   "lang": "en",
