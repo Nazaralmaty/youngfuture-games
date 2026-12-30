@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rheal_ali",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Charlotte Ali · Rheal",
+  "sub": "сооснователь Rheal, порошки из суперфудов, Великобритания; Instagram @__charlotteali, 1 756 подписчиков, у бренда @rhealsuperfoods 294 846",
+  "avatar": "",
+  "poster": "img/ms-rheal_ali.jpg",
+  "reel": "https://www.instagram.com/reel/DhkTPTJM0d4/",
+  "clip": "Change for £50,000 · 48 с · моушн-ролик на английском",
+  "episode": "https://www.rhealsuperfoods.com",
+  "wa": "",
+  "email": "",
+  "ig": "__charlotteali",
+  "src": [
+    "https://www.ldc.co.uk/top-50/sean-and-charlotte-ali/ (просили £50,000 за 5 %, согласились все пять инвесторов, первая компания с полной суммой от всех пяти, потом вышли из сделки; £1m через краудфандинг и частных инвесторов)",
+    "https://businesscloud.co.uk/founders/charlotte-sean-ali-rheal/ (начинали студентами; «In the last three years the company has generated £50m+ in sales»; от сделки отказались)",
+    "https://theindustry.beauty/the-interview-how-rheals-founder-created-a-modern-wellness-brand-rooted-in-lived-experience/ (Шарлотта была первым покупателем и «guinea pig»; Clean Greens среди первых продуктов)",
+    "https://www.rhealsuperfoods.com (вид тубы Clean Greens по фото с сайта, цвета бренда)",
+    "https://www.instagram.com/__charlotteali/ (контакт: её личная страница, в био Co-Founder @rhealsuperfoods, последний свой пост 19.11.2026)",
+    "Музыка: Mixkit 859, https://assets.mixkit.co/music/859/859.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придуманы курьер, уборщица, чемодан, все реплики, зелёный след, стаканы с номерами, улица с окнами и зал с пятью креслами. «That room had never seen it» опирается на LDC: первая компания, которой все пять инвесторов дали полную сумму. Телешоу в фильме и письме не названо.\nСведение никто не слушал ушами. Послушай имя Rheal на 17-й секунде (распознавание слышит «real») и последнюю фразу «One, please. Got change» (слышит «One place got changed»); субтитры верные.\nНачало спокойнее остального: движение кадра 0–15 с 3,9 против 6,0–6,8 дальше, слабее всего 7,5–10 с, где пять чемоданов уже стоят.\nНа 33–36 с субтитр лежит на окнах с тубами, читается, но фон пёстрый.\nКрасных проверок нет. Проверка контраста субтитров кадров не нашла, поэтому смотрел их глазами в ширину телефона. После третьего мастера заменена только звуковая дорожка.\nНа тубе не показана строка про иммунитет, которая есть на настоящей упаковке.\nWhatsApp не нашёл, писать в Instagram.",
+  "subject": "Rheal: a courier can't give £50,000 away",
+  "text": "Hi Charlotte! I made a short motion film about Rheal: a courier runs after you with the £50,000 you turned down. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the salad bar with your product's name, makers who smell of Clean Greens, a tube from Tesco. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-domio_danilova",
   "date": "2026-12-25",
   "lang": "en",
