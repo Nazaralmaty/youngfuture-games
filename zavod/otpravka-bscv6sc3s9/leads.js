@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-chatbooks_quigley",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Vanessa Quigley · Chatbooks",
+  "sub": "сооснователь Chatbooks, печатные фотокниги из телефона, США; Instagram @vanessaquigley, 10 871 подписчик, у бренда @chatbooks 1 068 503",
+  "avatar": "",
+  "poster": "img/ms-chatbooks_quigley.jpg",
+  "reel": "https://www.instagram.com/reel/Dhlea3EPZv2/",
+  "clip": "One Kid Short · 48 с · моушн-ролик на английском",
+  "episode": "https://chatbooks.com",
+  "wa": "",
+  "email": "",
+  "ig": "vanessaquigley",
+  "src": [
+    "https://www.createcultivate.com/blog/vanessa-quigley-co-founder-chatbooks-interview (семеро детей, младший плакал в кровати над альбомом от воспитательницы, «Mama, I never want to grow up!»)",
+    "https://canvasrebel.com/?p=1842636 (у старших были красивые скрапбуки, фото застряли в телефоне, спустилась к мужу и попросила способ печатать, прототип через неделю)",
+    "https://www.ksl.com/article/46254748/utah-startup-is-growing-faster-than-you-can-say-chatbooks (ни одного напечатанного фото младшего, полмиллиона книг за первый год)",
+    "https://chatbooks.com (25 million books printed so far)",
+    "https://www.instagram.com/vanessaquigley/ (контакт: личная страница, последний пост 21.12.2026)",
+    "Музыка: Mixkit 1063 «Fun at the Farm», https://assets.mixkit.co/music/1063/1063.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придуманы два грузчика и все их реплики, стеллаж, латунные номера, сапожки, мишка, тапки, обложка и рисунок в альбоме, «9,214 photos», лист переезда, фамилии других семей и вид седьмой книги (цвет и логотип их настоящие). Скрапбуков ровно шесть только у нас: в интервью сказано «у всех старших».\nФакты взяты из её интервью и с сайта: семеро детей, альбом от воспитательницы, слова мальчика, ни одного напечатанного фото, просьба к мужу, 500 000 книг за первый год, 25 миллионов сейчас. Через неделю у них был прототип, в ролике его показывает седьмая книга.\nСведение никто не слушал ушами. Послушай имя Vanessa Quigley на 27-й секунде: распознавание на полном миксе эту фразу пропустило, на отдельном отрезке прочло верно.\nRED static 6.4 % при лимите 5 %: на кадрах без субтитров около 4.4 %, самые спокойные места 1–6 с.\nRED subcontrast, два кадра (37.00 и 37.12 с): посмотрел глазами, «Why?» читается.\nВ ig.mp4 на 28-й секунде тапки в движении чуть мягче, чем в reel.mp4.\nWhatsApp не нашёл, писать в Instagram.",
+  "subject": "Chatbooks: a shelf that is one kid short",
+  "text": "Hi Vanessa! I made a short motion film about Chatbooks: two movers can't lift a shelf that is one kid short. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Real Mom video, a storybook for a niece, the daughter with too few Chatbooks. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-hexclad_winer",
   "date": "2026-12-26",
   "lang": "en",
