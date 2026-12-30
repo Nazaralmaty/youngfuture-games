@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-maisondesabre_sabre",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Omar Sabré · Maison de Sabré",
+  "sub": "основатель и креативный директор Maison de Sabré (Сидней и Токио, кожаные сумки); Instagram @omarsabre, 7 923 подписчика",
+  "avatar": "",
+  "poster": "img/ms-maisondesabre_sabre.jpg",
+  "reel": "https://www.instagram.com/reel/DhlCdZrh3p4/",
+  "clip": "Three Millimetres · 49 с · моушн-ролик на английском",
+  "episode": "https://maisondesabre.com",
+  "wa": "",
+  "email": "",
+  "ig": "omarsabre",
+  "src": [
+    "https://insideretail.com.au/business/maison-de-sabre-co-founders-discuss-their-journey-from-dentistry-to-designer-goods-202601 (три миллиметра до нерва, доля миллиметра, фамилия на изделиях, отец потерял бизнес, учёба брата из сбережений Омара)",
+    "https://www.forbes.com.au/life/lifestyle/inside-maison-de-sabres-50m-pivot/ (первый товар: кожаный чехол для телефона, больше миллиона изделий за пять лет, стоматология отложена)",
+    "https://www.forbes.com.au/life/style/put-the-maison-de-sabre-luxe-leather-goods-stamp-on-your-personal-brand/",
+    "https://maisondesabre.com/pages/our-story (2017, логотип, фото сумок)",
+    "https://www.instagram.com/maisondesabre/ (Токио, Париж)",
+    "https://www.instagram.com/omarsabre/ (контакт, личная страница, последний пост 09.12.2026)",
+    "Music: «Happy Spring», Diego Nava, Mixkit track 535, https://assets.mixkit.co/music/535/535.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдуманы: кабинет, пациент, медсестра и все их реплики, лавка FAMILY BUSINESS (чем занимался отец, в источниках не названо), доска записи, цвет чехла. Сумка Mini Palais сделана по фото с их сайта. В нашем списке клиентов компании нет. Сведение проверено приборами, ухом не слушал никто: послушай «Sabré» в четвёртой реплике и паузу музыки на штампе (около 32-й секунды).",
+  "subject": "Maison de Sabré: three millimetres",
+  "text": "Hi Omar! I made a short motion film about Maison de Sabré: a patient finds a red Mini Palais in his dentist's chair. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the Gemstone bag, the 4 am dispatch, the charms. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-gepur_sadovska",
   "date": "2026-12-25",
   "lang": "en",
