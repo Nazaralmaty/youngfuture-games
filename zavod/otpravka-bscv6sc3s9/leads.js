@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-tachejian-laidrey",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Gacia Tachejian",
+  "sub": "Founder of Laidrey Coffee Roasters (three shops in Los Angeles County, a fourth opening), guest of Menu EN",
+  "avatar": "",
+  "poster": "img/zs-gs-tachejian-laidrey.jpg",
+  "reel": "https://www.instagram.com/reel/Dhj-9PmhYTZ/",
+  "clip": "the door that said no restaurants, a year of construction and rent, and the coffee cart in the newspaper stand that made about $70,000 in eight months · from 21:04 · 52 s",
+  "episode": "https://www.laidrey.com",
+  "wa": "",
+  "email": "info@laidrey.com",
+  "ig": "laidreycoffeeroasters",
+  "src": "Episode https://www.youtube.com/watch?v=9WC2nlhMh2A («A Latte to Lose | Menu EN EP 18 ft. Laidrey Coffee Roasters», 2026-12-30, 40:41), channel Menu EN (36 subscribers on 30.12). Email from https://www.laidrey.com (mailto). Company Instagram https://www.instagram.com/laidreycoffeeroasters/ (13067 followers, last post 2026-12-29, linked from laidrey.com). Fourth shop: https://www.instagram.com/reel/DbJJ2ZUuVlk/ . Real pictures in the clip: https://www.instagram.com/p/CSSONtph8yw/ (she pushes the cart), https://www.instagram.com/p/CSuds3YhG-5/ (construction), reels CShTlebgyGG, CRUsYDOhua7, CS2En3ygmFQ (cart and masks, 2021).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта info@ и Instagram принадлежат компании, личных контактов Gacia не нашли. Реплику «And it took you a whole year to open that» говорит ведущая. Красные гейты: master — 3 неясных тянутых гласных внутри слов (33.07, 38.02, 40.09 с), резать нельзя без слова; onetext — 18.5 с вывеска в рисунке вместе с субтитром; subcontrast — 1 кадр 6.25 с, глазами читается.",
+  "subject": "A clip from your Menu EN episode",
+  "text": "Hi Gacia, I cut a clip from your Menu EN episode: the sign that said no restaurants, a year of construction, and the coffee cart you put in the newspaper stand. 52 seconds, with your 2021 cart in it.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-stingray_kukhlenko",
   "date": "2026-12-25",
   "lang": "en",
