@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-faina_yakusha",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Victoria Yakusha · FAINA",
+  "sub": "дизайнер и основательница бренда мебели FAINA, галерея в Майами; Instagram @victoriayakusha, 9 840 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-faina_yakusha.jpg",
+  "reel": "https://www.instagram.com/reel/DhkVBNqsZVh/",
+  "clip": "The Fingerprints Stay · 57 с · моушн-ролик на английском",
+  "episode": "https://victoriayakusha.com",
+  "wa": "",
+  "email": "",
+  "ig": "victoriayakusha",
+  "src": [
+    "http://web.archive.org/web/20250911122116/https://victoriayakusha.com/products/ztista-chair (chair ZTISTA, $3,550.00 on 11.09.2025; hand-sculpted; clay, hay and recycled materials; steel frame; valkuvannya; colour hatka; 480 × 500 × 820 mm, drawing and photos)",
+    "https://victoriayakusha.com/pages/ztista (the artisans' fingerprints remain visible, an intentional reflection of the human touch)",
+    "https://designwanted.com/faina-ukrainian-design/ (the frame is covered by hand with recycled paper, linen, clay, wood chips and straw)",
+    "https://interiordesign.net/designwire/10-questions-with-designer-victoria-yakusha/ (the technique finished the walls of houses; increasingly rare)",
+    "https://www.instagram.com/p/DJwnyv2teEZ/ (hatka means a house)",
+    "https://victoriayakusha.com/pages/contact (gallery in Miami, by appointment; company line +32 485 26 98 42, not personal, so wa is empty)",
+    "https://www.instagram.com/victoriayakusha/ (contact: her own page, bio names FAINA, last post 15.12.2026)",
+    "Music: Mixkit 1076 «Smile», https://assets.mixkit.co/music/1076/1076.mp3 (Mixkit Stock Music Free License)",
+    "Textures: Poly Haven painted_plaster_wall, concrete_floor_worn_001 (CC0), https://polyhaven.com"
+  ],
+  "check": "Придумано нами: уборщица, охранник, все их реплики, её бабушка и пластиковые панели, отпечаток ладони на окне, посетитель в девять утра, жёлтая перчатка, вид галереи, окна и дома.\nПравда с их сайта и из интервью: кресло ZTISTA стоит $3,550.00 на странице от 11.09.2025 (копия в веб-архиве, живую цену не перепроверили), отпечатки мастеров оставляют видимыми намеренно, внутри стальной каркас, сверху бумага, глина и солома, цвет называется hatka, приём похож на валькование, которым отделывали стены домов.\nКресло сделано по их чертежу и фото (480 × 500 × 820 мм), это наша модель, не съёмка. Рисунок отпечатков крупнее и темнее, чем в жизни.\nСведение никто не слушал ушами. Послушай имена: FAINA (строка 4), Victoria Yakusha (строка 12), Hatka (строка 15), распознавание слышит их с ошибками.\nWhatsApp пустой: личного номера нет, на сайте только линия компании +32 485 26 98 42. Писать в Instagram.\nКрасная проверка, порог не трогали: plan.see_core. Срабатывает на буквы «чат» в слове «перчатка» из описания кадра, в самом кадре видно стул и отпечатки.\nСлабые места: бабушкин дом и ладонь на стекле простые по форме, на 53-й секунде пролёт к окну быстрый, около секунды отпечаток смазан. Чёрные полосы сверху и снизу заданы жанром.",
+  "subject": "FAINA: a cleaner is told not to wipe a chair",
+  "text": "Hi Victoria! I made a short motion film about FAINA: a night cleaner wants to wipe the fingerprints off a ZTISTA chair. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the TOPTUN chair, the SONIAH lamp, a material made to return to nature. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-rheal_ali",
   "date": "2026-12-25",
   "lang": "en",
