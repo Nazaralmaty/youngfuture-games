@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-ortiz-luxzen",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Francisco Ortiz",
+  "sub": "Owner of Luxzen (Miami, Puerto Rico), guest of Stack & Scale Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-ortiz-luxzen.jpg",
+  "reel": "https://www.instagram.com/reel/DhjiDCjMV8P/",
+  "clip": "he takes the money for a watch, there is a waiting list, three months later it turns up in New York for $5,000 less · from 4:54 · 62 s",
+  "episode": "https://www.instagram.com/luxzenmiami/",
+  "wa": "17873095344",
+  "email": "info@theluxzen.com",
+  "ig": "ortizmedinaf35",
+  "src": "Episode https://www.youtube.com/watch?v=g-Cflip542Q («From the Pittsburgh Pirates to Miami Jeweler: How Social Media 10x'd His Business | Ep. 17», 2026-11-29, 24:57). Email and WhatsApp: https://theluxzen.com/pages/contact . Instagram: https://www.instagram.com/ortizmedinaf35/ (21 780 followers, last post 29.12) and https://www.instagram.com/luxzenmiami/ (61 077); both handles stand in the episode description. Two shots in the clip come from these accounts and are credited in the frame.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНО. WhatsApp и почта общие, линия магазина Luxzen, не личные; личный только Instagram @ortizmedinaf35. Он говорит с акцентом: «gave me» и «until receiving» в субтитрах прочитаны по расшифровке, на слух не сверены. В эпизоде есть розыгрыш часов (22:28) и шампанское (8:51): в ролик и в текст не взяты. На настоящих часах в кадре 0:44 видна марка на циферблате. Гейты: master.py красный (6 неясных мест 8.73 13.82 16.06 19.15 39.89 43.07 без доказательства, что это не филлеры), остальное в gates.txt. Ревью PASS.",
+  "subject": "A clip from your Stack & Scale episode",
+  "text": "Hi Francisco, I watched your Stack & Scale episode and cut a clip from it: you take a customer's money for a watch, nobody has it for three months, then it turns up in New York for $5,000 less. From 4:54, 62 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-mannion-momentrix",
   "date": "2026-12-30",
   "lang": "en",
