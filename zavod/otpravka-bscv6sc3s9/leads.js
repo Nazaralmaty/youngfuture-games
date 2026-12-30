@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-dive-hrcartel",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Tim Dive",
+  "sub": "founder of The HR Cartel (HR consultancy, Gold Coast and Brisbane), guest of Founders Fire",
+  "avatar": "",
+  "poster": "img/zs-gs-dive-hrcartel.jpg",
+  "reel": "https://www.instagram.com/reel/DhjcSj1NGXw/",
+  "clip": "the tan that was dirt and the bunk his mate's parents put in · from 30:11 · 44 s",
+  "episode": "https://www.hrcartel.com",
+  "wa": "",
+  "email": "",
+  "ig": "the_hr_cartel",
+  "src": "Episode https://www.youtube.com/watch?v=E8fVM8rqQkY (2026-10-28, 66 min, The Founders Fire, 132 subscribers). Site https://www.hrcartel.com/ : links to https://www.instagram.com/the_hr_cartel/ (437 followers, last post 12.12.2026, checked 29.12). Team of five, two offices: https://www.hrcartel.com/contact .",
+  "check": "Рез не слушан (П1 не ждали, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНЫ: p1check по словам чисто, Scribe закрыт. Контакт — страница компании, личной страницы Тима не нашёл; почты на сайте нет, телефон 07 5651 0066 городской, не WhatsApp. Порядок речи изменён: рассказ о салфетке (30:31) стоит первым, фраза о лучшем друге взята с 25:25, слова «I'm certain his parents…» и про двухъярусную кровать (30:11) идут в конце. Вырезаны «uh» перед «that she wiped me» и «um» ведущего. В звуке остался повтор «at his, at his house», в субтитре он один раз. Тема личная, бедное детство: он сам рассказал её в выпуске. RED: source (метрика фокуса 0–39 с, съёмка тёмная, лицо резкое на глаз), frame legible.soft 19.8–20.2 с, p1 tail pitch +1.0 полутона при норме 1.0.",
+  "subject": "A clip from your Founders Fire episode",
+  "text": "Hi Tim, I watched your Founders Fire episode and cut a clip from it: the tan that came off on a wipe at your mate's kitchen table, then the double bunks his parents put in so you could stay. From 30:11, 44 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-rollins-gy6",
   "date": "2026-12-30",
   "lang": "en",
