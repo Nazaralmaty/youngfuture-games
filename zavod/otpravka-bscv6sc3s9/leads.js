@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sistersaroma_burkovska",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Дарина Бурковська · Sister's Aroma",
+  "sub": "сооснователь Sister's Aroma, уходовая косметика и ароматы для дома, Киев; Instagram @odaro4ka__, 67 550 подписчиков, у @sistersaroma.ua 256 317",
+  "avatar": "",
+  "poster": "img/ms-sistersaroma_burkovska.jpg",
+  "reel": "https://www.instagram.com/reel/DhkIA0dur5u/",
+  "clip": "Seat Belt · 54 с · моушн-ролик на английском",
+  "episode": "https://sistersaroma.com",
+  "wa": "",
+  "email": "",
+  "ig": "odaro4ka__",
+  "src": [
+    "https://forbes.ua/business/aromat-groshey-ukrainskiy-virobnik-kosmetiki-sisters-aroma-ne-postupaetsya-yakistyu-svitovim-a-ekspansiyu-naroshchue-shalenimi-tempami-iz-chogo-pochinali-sestri-zasnovnitsi-burkovski-ta-chomu-navchili-10062024-21608 (минимальный заказ $50 000, $6000 сбережений, обещание раскрутить бизнес, больше $500 000 за 2018-2021)",
+    "https://sistersaroma.com/about/ (больше 35 стран)",
+    "https://uk.wikipedia.org/wiki/Sisters_Aroma (Киев)",
+    "https://sistersaroma.com/aromaty-dlya-domu/home-cotton-cotton/ (фото флакона)",
+    "https://sistersaroma.com/contacts/ (почта)",
+    "https://www.instagram.com/odaro4ka__/ (контакт, личная страница, последний пост 27.11.2026)",
+    "Music: Mixkit track 1029, Funky Martian, Michael Ramir C., https://assets.mixkit.co/music/1029/1029.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: водитель, охранник, грузовик, шлагбаум с табличкой, флакон под ремнём, все реплики. Сестёр в кадре нет, их голосов тоже.\nИз источников: минимальный заказ на заводе в Стамбуле $50 000, у сестёр было $6000 своих сбережений, менеджеров уговорили обещанием раскрутить бизнес, за 2018-2021 заказали там больше чем на $500 000 (Forbes Ukraine), больше 35 стран (сайт компании).\nForbes пишет, что у сестёр было всего $6000; что заказ стоил ровно столько, наш вывод.\nЧто первым заказом был именно COTTON COTTON, источники не говорят: флакон взят с сегодняшнего сайта. Завод в ролике не назван.\nСвои посты лид пишет по-украински, письмо и ролик на английском. WhatsApp не нашёл, писать в Instagram @odaro4ka__. Второй адрес: сестра Юлия, @juliya.burkovskaya.\nСведение никто не слушал ушами. Послушай, как звучат Kyiv и Sister's Aroma.\nВойны, политики и копий чужих ароматов в ролике нет.\nГейт noir красный по одному пункту: реплика «To who?» без слов от четырёх букв, проверить её нечем. Остальные гейты зелёные.",
+  "subject": "Sister's Aroma: a $6,000 order rides up front in a seat belt",
+  "text": "Hi Darina! I made a short motion film about Sister's Aroma: your first $6,000 order rides up front in a seat belt, and three years later the trailer is full. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the hair clips, NO DRAMA, the HEY, SISTER! club. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-shemax_shelest",
   "date": "2026-12-25",
   "lang": "en",
