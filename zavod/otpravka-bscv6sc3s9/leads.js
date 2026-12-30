@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mannion-momentrix",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Matty Mannion",
+  "sub": "Founder of Momentrix (Gold Coast, Australia; construction rendering, property development, an AI product), guest of The Founders Fire",
+  "avatar": "",
+  "poster": "img/zs-gs-mannion-momentrix.jpg",
+  "reel": "https://www.instagram.com/reel/DhjgL_UOjhh/",
+  "clip": "a company with 38 staff gone when two cheques never came, the second loss to a developer, $2 Domino's on his wife's childcare wage, back up again · from 38:19 · 46 s",
+  "episode": "https://momentrix.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "mattymannion_x_momentrix",
+  "src": "Episode https://www.youtube.com/watch?v=BEwiTOWgxbM («He Built a 38-Person Business. Then Lost Everything. Twice. With Matty Mannion», 2026-11-18, 64:09), channel The Founders Fire https://www.youtube.com/channel/UCpQb0VLi9yOnQDA4E0AlHhw (132 subscribers on 29.12). His Instagram https://www.instagram.com/mattymannion_x_momentrix/ is linked from his company site https://momentrix.com.au/ (read 29.12). The site also prints the phone +61 447 339 755.",
+  "check": "Рез не слушан человеком (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок изменён: фраза про пикап и 20 долларов (38:19) вынесена в начало, строка «Come from nothing» (43:49) стоит в конце. Перед суммой вырезано «uh, I'd say»: в выпуске он говорит «примерно 2000 долларов». Вопрос «Again?» задаёт ведущий. Instagram взят с сайта Momentrix, профиль открыть не удалось, дата последнего поста не видна. Телефон с сайта, WhatsApp на нём не проверен, поэтому поле пустое. Почты нет. Гейты мастера №2: 28 из 35 зелёные, красные названы в READY.",
+  "subject": "A clip from your Founders Fire episode",
+  "text": "Hi Matty, I cut a clip from your Founders Fire episode: 38 staff, the cheques that never came, back to zero twice, $2 Domino's on Thursdays, and why it doesn't bother you now. 46 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-ferzli-integritymasonry",
   "date": "2026-12-30",
   "lang": "en",
