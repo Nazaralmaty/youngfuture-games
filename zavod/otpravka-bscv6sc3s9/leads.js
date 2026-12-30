@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-haircutexpress_pohodina",
+  "date": "2026-12-25",
+  "lang": "ru",
+  "name": "Ирина Погодина · Haircut Express",
+  "sub": "основатель сети парикмахерских Haircut Express, 200+ салонов в Польше, Украине и Чехии; Instagram @i.pohodina, 34 692 подписчика",
+  "avatar": "",
+  "poster": "img/ms-haircutexpress_pohodina.jpg",
+  "reel": "https://www.instagram.com/reel/DhkLyMrtQfz/",
+  "clip": "Выносим очередь · 39 с · моушн-ролик",
+  "episode": "https://haircutexpress.eu",
+  "wa": "",
+  "email": "",
+  "ig": "i.pohodina",
+  "src": [
+    "https://forbes.ua/company/vid-luganska-do-ispanii-yak-pobuduvati-mizhnarodnu-merezhu-nedorogikh-perukaren-biznes-istoriya-forbes-next250-kompanii-ekspres-strizhka-20062023-14293 (людям нужна быстрая хорошая стрижка; терминал вместо администратора; в Польше любят порядок)",
+    "https://haircutexpress.eu/en/franchise/ (200+ салонов, три страны, без администратора и кассира, 30–50 м²)",
+    "https://haircutexpress.eu/cennik/ (80, 100 и 70 злотых, семь дней, без записи)",
+    "https://haircutexpress.eu/salon/warszawa-chmielna-34/ (витрина с ценами, «20–30 minut»; вид фасада, автомата и шезлонгов по фото с сайта)",
+    "https://www.instagram.com/i.pohodina/ (контакт: её личная страница, посты про франшизу HAIRCUTEXPRESS)",
+    "Телефоны на сайте (+48 22 122 15 51, +48 575 975 793): линии компании, поэтому wa пустой",
+    "Музыка: mixkit 1140, https://assets.mixkit.co/music/1140/1140.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдуманы грузчик, клиент, пять стульев и весь диалог; шезлонги у салона настоящие, но зачем они стоят, в источниках не сказано. Звук ушами не проверен, только замерами. «Без стульев» на 19-й секунде звучит глухо, ближе к «пистульев», субтитр верный. Красная проверка одна: noir story.intrigue_late (вопрос про стул у двери начинается на 77 % фильма, норма 80 %). Список приёмов в direction.json дополнен шестым (тележка везёт камеру через все места), без него проверка новизны была красной. Нижняя четверть кадра в первых сценах: пустой пол под субтитрами.",
+  "subject": "Haircut Express: из парикмахерской выносят очередь вместе с клиентом",
+  "text": "Ирина, добрый день! Сделал короткий моушн-ролик про Haircut Express: из парикмахерской выносят очередь, а клиент не встаёт со стула. Без съёмки, по вашим открытым материалам, никто не заказывал.\nПосмотрите: {reel}\nЕсть ещё три темы: автомат оплаты, полчаса на стрижку, салон по франшизе. Какую сделать следующей? Бесплатно.",
+  "market": "cis"
+},
+{
   "id": "ms-tatarbunar_cooper",
   "date": "2026-12-25",
   "lang": "en",
