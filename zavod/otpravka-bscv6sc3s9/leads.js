@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-hexclad_winer",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Danny Winer · HexClad",
+  "sub": "сооснователь и CEO HexClad, американский бренд посуды; Instagram @danny_winer, 1 957 подписчиков, у @hexclad 637 968",
+  "avatar": "",
+  "poster": "img/ms-hexclad_winer.jpg",
+  "reel": "https://www.instagram.com/reel/Dhlcdk8sq5l/",
+  "clip": "Not Your Grandma's · 58 с · моушн-ролик на английском",
+  "episode": "https://hexclad.com",
+  "wa": "",
+  "email": "",
+  "ig": "danny_winer",
+  "src": [
+    "https://www.cnbc.com/2023/09/06/hexclad-ceo-how-i-survived-financial-terror-to-build-my-startup.html (CNBC, 06.09.2023: прежняя компания с соковыжималками закрылась, 90 % сбережений, подъёмы в 4 утра, посуду паковали во дворах, встреча из вежливости, фраза «We aren't your grandma's cookware», $5,000 за день, слёзы в машине)",
+    "https://www.shopify.com/blog/hexclad-cookware-success-story (Shopify: «When a 52-year-old takes a risk, people go, 'What a dummy!'»)",
+    "https://hexclad.com/ (логотип, фото сковороды 12 дюймов, темы следующих роликов)",
+    "https://www.instagram.com/danny_winer/ (личная страница)",
+    "https://www.instagram.com/hexclad/ (фото коробок и посуды)",
+    "Music: «Bob» — Michael Ramir C., https://assets.mixkit.co/music/824/824.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: курьер и бабушка, все их реплики, наклейка на коробке, четверо внуков, пять сковород, стол в магазине, кресло закупщика, дворники в машине.\nПравда из интервью CNBC 2023 года: прежняя компания с соковыжималками закрылась, Дэнни вложил 90 % сбережений, инвесторы смеялись, посуду паковали во дворах, он просыпался в 4 утра, на встречу с сетью его позвали из вежливости, фразу «We aren't your grandma's cookware» он сказал там, за день продали на $5,000, потом он плакал в машине. «What a dummy!» он сам сказал Shopify, у нас это реплика курьера.\nУ бренда был второй основатель, Cole Mecray, он тоже паковал посуду. В фильме его нет. Название сети и известный шеф тоже не названы.\nСведение никто не слушал ушами. WhatsApp не нашли, писать в Instagram.\nПроверить ухом: реплику «Bet he slept great» распознаватель слышит как «Bad he slept great».\nСсылки на товары взяты с их сайта, прямой заход 26.12 сайт отбил (429): открыть перед отправкой.\nВсе гейты зелёные. Слабое место: на 9-й и 27-й секундах камера быстро переезжает, кадр на полсекунды смазан.",
+  "subject": "HexClad: a courier refuses to hand a grandmother her pan",
+  "text": "Hi Danny! I made a short motion film about HexClad: a courier won't give a grandmother her pan because of the label on the box. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the 13-inch griddle, the 14-inch wok, the HexMill grinder. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-seedsprout_kovic",
   "date": "2026-12-26",
   "lang": "en",
