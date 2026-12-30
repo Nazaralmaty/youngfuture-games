@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-tatarbunar_cooper",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Алекс Купер · Tatar Bunar",
+  "sub": "основатель ресторанов Tatar Bunar (Лондон, Одесса) · Instagram 41 552",
+  "avatar": "",
+  "poster": "img/ms-tatarbunar_cooper.jpg",
+  "reel": "https://www.instagram.com/reel/DhkJthUJOdz/",
+  "clip": "«Not for Swap» · 39 с · моушн-ролик на английском",
+  "episode": "https://www.instagram.com/tatar.bunar.odesa/",
+  "wa": "",
+  "email": "",
+  "ig": "alexcooperua",
+  "src": [
+    "контакт: https://www.instagram.com/alexcooperua/ (основатель, в шапке его рестораны)",
+    "детство, обмен яблок на картофель, отец, ферма, бургеры: https://www.yahoo.com/news/no-electricity-no-water-no-130000266.html",
+    "$20 000 от бургерной франшизы и первый ресторан: https://forbes.ua/company/restoranniy-biznes-na-99-nespravzhniy-aleks-kuper-pro-rozbudovu-svoei-kompanii-nevdachi-z-formatami-zakladiv-ta-khoroshe-partnerstvo-intervyu-25042025-29151",
+    "адрес, логотип, Time Out, фото в рамке: https://www.tatarbunar.co.uk",
+    "семейные фото на стенах: https://www.wallpaper.com/travel/restaurants/tatar-bunar-london-review",
+    "музыка: Mixkit 1099 «If I Could Then I Would», Michael Ramir C., Mixkit Stock Music Free License"
+  ],
+  "check": "Елжан, микс проверен замером и распознаванием речи, ухом его никто не слушал\nназвание «Tatar Bunar» голос произносит как «та-та-бу-на»: послушай на 16-й секунде, в субтитрах и на вывеске написано верно\nпридуманы: лавка, весы, оба голоса и все реплики, таблички, лоза, нож; ни один ресторан или человек их не говорил\n«swapped» про бургеры, $20 000 и ресторан — наша метафора; по Forbes первый ресторан открыт на первые $20 000 от франшизы\nфото с арбузами на стене — кадр с их сайта, обрезан без лиц\nфакт про поставки с фермы датирован февралём 2025, The Telegraph\nWhatsApp не найден, пишем в Instagram",
+  "subject": "Tatar Bunar: that one is not for swap",
+  "text": "Hi Alex! I made a short motion film about Tatar Bunar: a village scale and the one watermelon you never swapped. Public materials only, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the 48-hour ox cheek varenyky, the hands behind your ceramics, uzvar as sorbet. Which one next? It’s free.",
+  "market": "en"
+},
+{
   "id": "ms-sistersaroma_burkovska",
   "date": "2026-12-25",
   "lang": "en",
