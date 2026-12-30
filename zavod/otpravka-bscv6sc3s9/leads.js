@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-livetinted_mutyala",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Deepica Mutyala · Live Tinted",
+  "sub": "основательница Live Tinted, декоративная косметика для любого оттенка кожи, Лос-Анджелес, продаётся в Ulta; Instagram @deepica, 487 571 подписчик, у @livetinted 283 899",
+  "avatar": "",
+  "poster": "img/ms-livetinted_mutyala.jpg",
+  "reel": "https://www.instagram.com/reel/DhlTE68vinE/",
+  "clip": "The Zoo Wants a Panda · 46 с · моушн-ролик на английском",
+  "episode": "https://www.livetinted.com",
+  "wa": "",
+  "email": "",
+  "ig": "deepica",
+  "src": [
+    "https://www.instagram.com/deepica/ (личный аккаунт, прочитан 26.12.2026: «Founder @livetinted», последний пост 25.12.2026; WhatsApp не найден)",
+    "https://www.instagram.com/livetinted/ (283 899 подписчиков, @ultabeauty в шапке)",
+    "https://news.mccombs.utexas.edu/?p=14415 (красная помада под глазами, 11 миллионов просмотров; ждала ссоры с родителями, отец дал чек, она его порвала, «investing in a businesswoman that I believe in»)",
+    "https://review.firstround.com/live-tinteds-path-to-product-market-fit-how-to-build-a-loyal-and-passionate-community-before-you-even-have-a-brand/ (сняла на телефон, помада против тёмных кругов, ушла с работы после вирусного видео, Huestick для глаз, губ и щёк, «every shade in between»)",
+    "https://www.instagram.com/p/DhN9Vi7mj1C/ (вид медных тюбиков и логотипа)",
+    "Музыка: «Swing is the Answer», https://assets.mixkit.co/music/526/526.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: панда, продавщица, все реплики, магазин и полка, коробка MY DESK, вид чека и слова на нём (суммы нет), картинка на экране телефона, оттенки девяти стиков, зоопарк и плакат MISSING. Просмотры: 11 миллионов по McCombs, в First Round 10 миллионов. Медный стик смоделирован по фото компании, логотип набран заново. Лица основательницы нет. WhatsApp нет, писать в директ. КРАСНЫЙ гейт static: 5,7 % при пороге 5 %, часть неподвижных клеток приходится на сами субтитры, остальное на сцену с чеком и зоопарк. Слабые места: движения меньше, чем в эталоне 253 (7,4 · 5,6 · 6,1 против 8,2 · 8,4 · 6,3); телефон в лапе у правого края в зоопарке виден не весь. Сведение на слух никто не проверял: слова сверены whisper по итоговому миксу, громкость и пики измерены.",
+  "subject": "A short motion film about Live Tinted",
+  "text": "Hi Deepica! I made a short motion film about Live Tinted: a panda hides its dark circles with your red lipstick trick, and then the zoo doesn't recognize it. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Huestick awards, the copper eye masks or the organza tote. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-divone_lavrov",
   "date": "2026-12-26",
   "lang": "ru",
