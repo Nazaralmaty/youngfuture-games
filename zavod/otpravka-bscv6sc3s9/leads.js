@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-efi_liski",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Igor Liski · EFI Group",
+  "sub": "основатель и председатель EFI Group, владелец проекта восстановления дворца в Роздоле (Львовская область), 3 063 подписчика",
+  "avatar": "",
+  "poster": "img/ms-efi_liski.jpg",
+  "reel": "https://www.instagram.com/reel/DhlIE87BriQ/",
+  "clip": "Then why did you stop digging? · 53 s · motion reel",
+  "episode": "https://efi-group.com",
+  "wa": "",
+  "email": "",
+  "ig": "liski_igor",
+  "src": [
+    "contact: https://www.instagram.com/liski_igor/ (page route 25.12.2026: name Igor Liski, 3 063 followers, last post 21.12.2026)",
+    "tie to the palace: https://huxley.media/en/there-s-nothing-more-pragmatic-than-a-miracle-ihor-lisky-on-ukrainian-palaces-and-symbolic-capital/",
+    "plan, €15 M, investors, 2030, finance director: https://forbes.ua/lifestyle/dlia-bagatyox-ce-zdavalosia-duristiu-zasnovnik-efi-group-igor-liski-rozbudovuje-gotelno-restorannii-kompleks-za-eur15-mln-u-300-litnyomu-palaci-na-lvivshhini-iaki-sansi-na-uspix-01102026-42557",
+    "auction, 20 002 000 and 13 320 000 UAH: https://zaxid.net/fond_derzhmayna_zminiv_pokuptsya_palatsu_zhevuskih_lyantskoronskih_u_rozdoli_n1567653",
+    "16th-century castle under the palace, hall over the old walls: https://zaxid.net/palats_u_rozdoli_vlasniki_pamyatki_prezentuvali_proyekt_revitalizatsiyi_foto_n1646734",
+    "treasury and sand: https://zaxid.net/u_rozdoli_pid_avariynoyu_radyanskoyu_sporudoyu_viyavili_muri_palatsovoyi_skarbnitsi_n1591361",
+    "music: Secret Garden — Eugenio Mininni, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: клерк с бланком, землекоп, все их реплики, сам бланк и надписи на нём, таблички торгов, раскоп, вид сокровищницы, сундук и блеск в песке, проход от дворца прямо в сокровищницу. Красный контур отеля и зала нарисовал я, это не их проект; подписан словом PLAN. Факты под этим из статей, ссылки в src. Срок в источниках разный: Forbes пишет про 2030 год для отеля, Zaxid про 2032 для всего комплекса; в ролике «надеется открыть к 2030». 13 320 000 грн заплатила компания Лиски, а на табличке стоит I. LISKI. Дворец взят с фотографий из прессы, разрешения на них нет. Строка про взбучку от финансового директора взята из его слов в Forbes, но звучит дерзко, посмотри 22–26 с. Его посты я сам не читал: аккаунт не открылся, контакт проверен раньше по странице. Сайт efi-group.com сейчас пустая заглушка, в ролике его нет. Голос, музыку и сведение на слух никто не проверял: «My form says» распознаётся как «my forms has», «hole» как «hall». Гейт контраста субтитров красный (14 замеров на 5.6–6.0, 8.8–9.6 и 40.5 с): почти везде он принял белую бумагу бланка за буквы, сами субтитры на тёмной подложке, глазами читаются. Слабые места: ролик 53 с, дольше желаемых 30–40; событий в кадре около 50 в минуту при ориентире 120–150; на 10–12 и 42–43 с большое тёмное отверстие в стене; много крупных планов бланка.",
+  "subject": "Rozdil Palace: one form, one box for the year, and every answer spoils it",
+  "text": "Hi Igor! I made a short motion reel about Rozdil Palace: a clerk needs one year for a form, and the digger keeps finding something older. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the old trees in the park, your honey, the forty volunteers. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-rito_abramova",
   "date": "2026-12-26",
   "lang": "en",
