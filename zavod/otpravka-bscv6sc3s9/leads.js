@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-richter-ladino",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Berty Richter",
+  "sub": "Chef of Ladino (San Antonio), guest of 86'd Table Talk by Chef Jason Dady",
+  "avatar": "",
+  "poster": "img/zs-gs-richter-ladino.jpg",
+  "reel": "https://www.instagram.com/reel/Dhj3_cHBmkp/",
+  "clip": "His mom is in hospital and nobody else knows how to make her fish, so he cooks it; the texts say Ladino won restaurant of the year, and he tears up on the phone · from 39:46 (cut from 39:46–41:07) · 52 s",
+  "episode": "https://ladinosatx.com",
+  "wa": "",
+  "email": "info@ladinosatx.com",
+  "ig": "ladinorestaurants",
+  "src": "Episode https://www.youtube.com/watch?v=mwIdWppn0w8 («A 86'd Table Talk by Chef Jason Dady | Chef Berty Richter of Ladino | Episode 8», 2026-12-21, 47:49). Email and phone: https://ladinosatx.com. Instagram: https://www.instagram.com/ladinorestaurants/ (13,666 followers, last post 27.12.2026). Award: https://www.instagram.com/p/DIUVY9XSFOw/. Patio photo: https://www.instagram.com/p/DgKzUhuEeEN/. Kitchen team: https://www.instagram.com/reel/DIM0c0HRS-F/.",
+  "check": "Почта и Instagram принадлежат ресторану, не лично Берти: личный аккаунт не подтверждён. Телефон ресторана 210-325-6007. Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО. Первая фраза «I broke down in tears» вынесена вперёд, в выпуске она на 40:31. Вырезаны праздник, страна и название издания, которое он вспоминает неточно. Плашка награды взята из поста Ladino, ряд значков с бокалом убран. На груди у него кулон со звездой Давида, он виден на крупных планах. master (3 unclear 4.15, 26.00, 34.88; breath 24.58, likely the k of «like»), tailmouth (47.76, faces on the end-card thumbnail, no take there), onetext 10 stretches 31.9 s (029 form), frame smear 30.2-31.5 (floor line, looked at)",
+  "subject": "A clip from your episode: your mom's fish",
+  "text": "Hi Berty, I watched your episode with Jason Dady and cut a clip from it: you are cooking your mom's fish while she is in hospital, and the texts say Ladino won restaurant of the year. From 39:46, 52 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-sisters_bishko",
   "date": "2026-12-25",
   "lang": "en",
