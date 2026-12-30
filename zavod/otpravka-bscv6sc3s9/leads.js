@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-yakush_yakush",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Маша Якуш · YaKUSH",
+  "sub": "основательница и дизайнер бренда гутного стекла Yakush Living, Киев; Instagram @masha_yakush, 1 560 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-yakush_yakush.jpg",
+  "reel": "https://www.instagram.com/reel/DhkYjmJugt8/",
+  "clip": "Broken Before You · 48 с · моушн-ролик на английском",
+  "episode": "https://yakush.shop/",
+  "wa": "",
+  "email": "",
+  "ig": "masha_yakush",
+  "src": [
+    "https://yakush.world/pages/who-we-are (founded by Masha Yakush in 2017; restaurant tableware is «banal and uninspiring»; broken glass from factories that no longer function is remelted; free blowing, wooden bars, tongs)",
+    "https://yakush.world/collections/pitchers (Botanist, $132.00)",
+    "https://yakush.world/products/botanist (вид кувшина по фото)",
+    "https://www.homofaber.com/en/artisans/homofaber-yu0cbi (свободное выдувание, ручная работа)",
+    "https://www.instagram.com/masha_yakush/ (контакт: её личная страница, в био @yakush_living)",
+    "Телефон +380 50 8888 545 в подвале yakush.shop: линия компании, отметки WhatsApp нет, поэтому wa пустой",
+    "Музыка: mixkit 506, https://assets.mixkit.co/music/506/506.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Вымысел: ресторан, официант, мойщица, банка, хозяин и все реплики; слова о заводе и переплавке битого стекла со страницы бренда. Кувшин Botanist нарисован по фото с сайта, два других кувшина в середине и последний придуманы. RED: story.dispute 2 из 4 (мойщица отвечает на 4,9 с и утверждением, а не вопросом); hold 39,8–42,8 с, этикетка на банке стоит 3,0 с, пока на ней дописываются строки. Слабые места: оранжевый пузырь держится около 6 с, на быстрых пролётах в ig.mp4 видны лёгкие квадраты. Голоса и микс никто не слушал ухом, речь проверена только расшифровкой.",
+  "subject": "YaKUSH: a waiter drops the $132 pitcher",
+  "text": "Hi Masha! I made a short motion film about YaKUSH: a waiter drops the $132 pitcher and learns it was made of broken glass. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Popsicle set, Japanese Winter, one breath and wooden bars. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-scampdude_tutchener",
   "date": "2026-12-25",
   "lang": "en",
