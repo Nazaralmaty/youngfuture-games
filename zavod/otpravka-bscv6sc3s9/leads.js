@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-babyboo_conditsis",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Argylica Conditsis · Babyboo",
+  "sub": "основательница и CEO Babyboo (Сидней, вечерние платья); Instagram @argylica, 48 135 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-babyboo_conditsis.jpg",
+  "reel": "https://www.instagram.com/reel/DhktlUhsRWn/",
+  "clip": "Pumpkin Hour · 55 с · моушн-ролик на английском",
+  "episode": "https://www.babyboofashion.com",
+  "wa": "",
+  "email": "",
+  "ig": "argylica",
+  "src": [
+    "https://greekcitytimes.com/2023/04/21/greek-australian-woman-turned-1000-from-her-pizza-job-into-a-60million-fashion-empire-that-started-from-her-bedroom/ (через web.archive.org: $1,000 с работы в пиццерии, 17 лет, спальня в доме родителей, туфли на каблуке, часы на пару, сотни заказов, брат предложил одежду)",
+    "https://insideretail.com.au/business/how-did-babyboos-founder-keep-control-while-scaling-globally-202606 (145+ стран, сама утверждает каждую вещь, «десять женщин в одном платье»)",
+    "https://www.babyboofashion.com (логотип, упаковка, праздничная съёмка)",
+    "https://www.instagram.com/babyboofashion/ (названия и цвета платьев)",
+    "https://www.instagram.com/argylica/ (контакт, личная страница, последний пост 24.12.2026)",
+    "Music: «Cold Day», Diego Nava, Mixkit track 504, https://assets.mixkit.co/music/504/504.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: дворец, лакей и голос на лестнице, все реплики, тыквы, кристаллы на туфле (как выглядели первые пары, нигде не опубликовано), вторая туфля в коробке, «ORDER 001». Из источников: 17 лет, $1,000 с работы в пиццерии, спальня в доме родителей, часы на одну пару и сотни заказов, идея брата добавить одежду, 145+ стран, её подпись на каждой вещи, «не хочу десять женщин в одном платье». Сеть пиццерий не названа. Ухом не слушал никто: сведение и то, как звучит имя Argylica Conditsis (распознавание слышит «Argelica Conditsis»). Строку на 2.4 с «Who does it fit?» распознавание то слышит целиком, то теряет «Who», субтитр её дублирует. Красные гейты, оставлены как есть: frame: flight на 20.1–20.4 с — лестница с сотнями туфель шире кадра и заходит под субтитр, так задумано; joints: 4 кадра «копий» на 8.29 и 23.3–23.4 с — быстрый пролёт мимо ступеней и циферблата, жёстких склеек 0, больше сэмплов смаза цифру почти не изменило; noir plan.see: строки 7 и 19, в плане они описаны по-русски другими словами, предмет в кадре есть; noir story.hook: гейт ищет число цифрой или по-русски, а у нас «ten minutes». dispute: skip — оценка до озвучки давала 2 из 4, на готовой озвучке 3 из 4; возражение звучит на 4.6 с вместо 4.0. Слабее остального: вешалки и часы в зале (36–41 с) проще по картинке, чем лестница. Мастеров потрачено 2 из 3.",
+  "subject": "Babyboo: the shoe that outlived midnight",
+  "text": "Hi Argylica! I made a short motion film about Babyboo: midnight strikes, the magic runs out, and the shoe you made by hand stays a shoe. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the gold gown, the bridal box, your final sign-off. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-uca_martynovska",
   "date": "2026-12-25",
   "lang": "en",
