@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rhone_checketts",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Nate Checketts · Rhone",
+  "sub": "сооснователь Rhone, мужская спортивная одежда, США; Instagram @natechecketts, 7 519 подписчиков, у бренда @rhone 201 639",
+  "avatar": "",
+  "poster": "img/ms-rhone_checketts.jpg",
+  "reel": "https://www.instagram.com/reel/Dhk6p29NAyk/",
+  "clip": "Not That One · 48 с · моушн-ролик на английском",
+  "episode": "https://www.rhone.com",
+  "wa": "",
+  "email": "",
+  "ig": "natechecketts",
+  "src": [
+    "https://www.shopify.com/blog/rhone-launched-to-80k-in-sales-no-advertising (карточки с адресом сайта раздавали всем, сестра сказала, что рубашка после стирки пахнет, около $80 000 за первые два месяца без рекламы)",
+    "https://www.bizplan.com/library/expert-advice/interview-nate-checketts-part-1 (работали над Rhone в поезде до Нью-Йорка, пожар на кухне партнёра за неделю до запуска, не спал до четырёх и шёл на работу, «We don't have to do this», ипотеки)",
+    "https://athletechnews.com/rhone-ceo-says-brand-is-doubling-down-on-in-person-shopping-events/ (22 магазина в США, июль 2026)",
+    "https://web.archive.org/web/20150107081053/http://rhoneapparel.com/ (старый адрес сайта и вид бренда)",
+    "https://www.instagram.com/natechecketts/ (контакт: его личная страница, в био Co-Founder @rhone, последний пост 30.11.2026)",
+    "Музыка: Mixkit 808 «I'm Hungry!», https://assets.mixkit.co/music/808/808.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придуманы кондуктор, пассажир, все их реплики, старое пальто, вид карточки, чемоданы, два дома, магазин со ставнями и бельё на верёвке. Факты про карточки, сестру, поезд, пожар, четыре утра, $80 000 и 22 магазина взяты из его интервью и прессы, ссылки в src. Адрес rhoneapparel.com старый, в конце карточка переворачивается на rhone.com.\n«Not one» про рекламу опирается на Shopify: первые два месяца без рекламы. К сегодняшнему дню это не относится.\nСведение никто не слушал ушами. Послушай имя Checketts на 7–9 с и последнюю реплику «Not that one».\nRED static 8.3 % при лимите 5 %: без строк субтитров 4.5 %.\nRED subcontrast, три кадра (42.75, 47.5, 47.75 с): посмотрел глазами, субтитр читается, на 47.75 его нет вообще; похоже, проверка цепляет блики подставки карточки.\nВ ig.mp4 в тёмном туннеле на 33–35 с видны слабые квадраты сжатия, в reel.mp4 их нет.\nWhatsApp не нашёл, писать в Instagram.",
+  "subject": "Rhone: a conductor won't take your card",
+  "text": "Hi Nate! I made a short motion film about Rhone: a conductor turns down one of your first cards. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the Bloomingdale's window for Mom, the hidden red teddy bear, golf balls from the lake. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-manezh_diachenko",
   "date": "2026-12-25",
   "lang": "en",
