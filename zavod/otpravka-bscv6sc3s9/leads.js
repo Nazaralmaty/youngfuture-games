@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-manezh_diachenko",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Марина Дяченко · MANEZH",
+  "sub": "основатель MANEZH, производитель солнцезащитных систем, Черкассы; Instagram @marinamanezh_style, 3 278 подписчиков, у @manezh.ua 8 837",
+  "avatar": "",
+  "poster": "img/ms-manezh_diachenko.jpg",
+  "reel": "https://www.instagram.com/reel/Dhk4weNtHfD/",
+  "clip": "Table Four · 53 с · моушн-ролик на английском",
+  "episode": "http://manezh.ua",
+  "wa": "",
+  "email": "",
+  "ig": "marinamanezh_style",
+  "src": [
+    "https://forbes.ua/business/yaponska-kontseptsiya-kaizen-dopomogla-marini-dyachenko-virostiti-naybilshogo-v-ukraini-virobnika-sontsezakhisnikh-sistem-shcho-vona-dlya-tsogo-zrobila-01062021-1699 (Forbes Украина, 02.06.2021: каблуки, шпалы и коробки, проводники поездов, $30 000 долга и $2 000 на станок, два года выплат, виза с четвёртой попытки, выставка в Штутгарте, своё производство)",
+    "https://web.archive.org/web/2024/https://manezh.ua/en/about/ (экспорт: США, Франция, Швейцария, Испания; архив от 13.08.2024)",
+    "https://www.instagram.com/p/Df-bH9fkSYL/ (крыша M-Ocean Line: поворотные ламели, свет в каждой третьей)",
+    "https://www.instagram.com/marinamanezh_style/ (контакт, личная страница, в описании «засновник @manezh.ua»)",
+    "https://www.instagram.com/p/DhLxbcCDQXu/ (телефон +380 50 313 70 39 в её посте от 20.12.2026)",
+    "Chair model: Poly Haven, Painted Wooden Chair 01 (CC0)",
+    "Music: «Spanish Heart», https://assets.mixkit.co/music/974/974.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: кафе, официант, гостья, все их реплики, прыгающий стол № 4, дерево в кадке, табличка CHIUSO AGOSTO, силуэт женщины и проводника в виде теней, вид ворот STUTTGART, ящик с трафаретом и штампом SPAIN.\nПравда из Forbes Украина (02.06.2021): бежала на каблуках по шпалам с коробками комплектующих для жалюзи, товар передавали через проводников, $30 000 долга и ещё $2 000 на подержанный станок, с кредиторами рассчитались за два года, визу открыли с четвёртой попытки в 2006 году, выставка солнцезащитных систем в Штутгарте, итальянцы в августе в отпуске, потом своё производство. Испания есть в списке экспорта на их сайте (архив 13.08.2024).\nКрыша в кадре сделана по их посту про M-Ocean Line: поворотные ламели, свет в каждой третьей. Это наша 3D-модель, не их объект.\nВ посте её виза и своё производство разделены годами, в ролике идут подряд.\nСведение никто не слушал ушами. Послушай слово «Manezh» на 43-й секунде: распознавание слышит его как «manege».\nМарина пишет в Instagram по-украински, поэтому ролик, письмо и последняя плашка на английском.\nТелефон +380 50 313 70 39 из её же поста от 20.12.2026, WhatsApp на нём не подтверждён, поэтому поле пустое. Писать в Instagram.\nСайт manezh.ua сегодня отдаёт пустую страницу, факты с него взяты из веб-архива. Адрес manezh.ua стоит на последней карточке ролика.\nКрасная проверка одна: static 7,0 % при норме 5 %. Камера всё время в движении, но гладкая стена в верхней половине кадра местами почти не меняется, сильнее всего на последней карточке (52-я секунда).\nСлабые места: на 21–24-й секунде лист дерева подходит к знаку $ в сумме $30,000; в сжатой копии на быстром подъёме камеры (40-я секунда) стена слегка пятнит, в reel.mp4 этого нет.",
+  "subject": "MANEZH: the café table that runs after the shade",
+  "text": "Hi Marina! I made a short motion film about MANEZH: a café table runs after the shade until your roof covers the whole terrace. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the roof that shuts in the rain, the blinds assembler, the surgeon film. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-creativenature_ponan",
   "date": "2026-12-25",
   "lang": "en",
