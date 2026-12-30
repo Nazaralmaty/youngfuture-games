@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-barre3_lincoln",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Sadie Lincoln · barre3",
+  "sub": "сооснователь и CEO barre3, сеть фитнес-студий, Портленд, США; личный Instagram @sadielincoln, 24 495 подписчиков; у компании @barre3 208 844",
+  "avatar": "",
+  "poster": "img/ms-barre3_lincoln.jpg",
+  "reel": "https://www.instagram.com/reel/Dhkh7l1xh9F/",
+  "clip": "Jacket 15 · 48 с · моушн-ролик на английском",
+  "episode": "https://barre3.com",
+  "wa": "",
+  "email": "",
+  "ig": "sadielincoln",
+  "src": [
+    "https://www.marieclaire.com/career-advice/a28243947/sadie-lincoln-barre-3/ (её рассказ от первого лица: таблица, которую Крис неделями носил в кармане, продать дом и год не работать; «lonely and unhappy»; деньги от продажи дома ушли в компанию; первое занятие 11.08.2008 в 17:45, «I think 15 people showed up and paid»)",
+    "https://www.instagram.com/barre3/ (bio: 200+ studios, прочитано 25.12.2026)",
+    "https://www.instagram.com/p/DawNSIyGV2k/ (её пост 14.07.2026: сеть перешла отметку в 200 студий)",
+    "https://www.instagram.com/sadielincoln/ (контакт, личная страница, последний пост 23.12.2026)",
+    "Music: Ahead of Time, Michael Ramir C., https://assets.mixkit.co/music/842/842.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдумано: химчистка, оба работника и все их реплики, пиджак и его номер 15, бумажный домик, табличка FOR SALE, календарь, тапки, кроссовки, бирки PAID, стена маленьких студий. Факты из её рассказа в Marie Claire и из Instagram barre3. «Fifteen or so» = её «I think 15 people». Послушать: в реплике 6 диктор говорит «a view», распознавание слышит «a few», в субтитрах view; произношение «barre3»; сведение на слух не проверено, только по замерам. WhatsApp не найден, только личный Instagram. КРАСНЫЕ гейты: frame (на быстрых пролётах камеры, 0,04–0,5 с, предмет выходит за край кадра или заходит под субтитр; самое заметное на 42,3–42,6 с, студия под строкой «over 200 studios») и joints (4 кадра на 12-й секунде, при наезде на домик, могут двоиться). Гейт subcontrast кремовые субтитры не видит, мой замер: медиана 8,2:1, ниже 4,5 только отдельные кадры на смене реплик.",
+  "subject": "barre3: jacket 15 and the sheet in its pocket",
+  "text": "Hi Sadie! I made a short motion film about barre3: a girl at the dry cleaner's finds a paper house in the pocket of jacket 15. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the stolen core ball, the play lounge babies, grandmothers next to granddaughters. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-solmar_kostetska",
   "date": "2026-12-25",
   "lang": "en",
