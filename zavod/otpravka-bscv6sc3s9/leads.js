@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-unico_tomchyshyn",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Nataliia Tomchyshyn · Unico",
+  "sub": "Сооснователь и CEO Unico, украинская марка декоративной косметики. Личный Instagram @natalia.tomchyshyn, марка @unico.ukraine (103,7 тыс. подписчиков).",
+  "avatar": "",
+  "poster": "img/ms-unico_tomchyshyn.jpg",
+  "reel": "https://www.instagram.com/reel/DhkeFhCtpGp/",
+  "clip": "Not matte · 50 s · motion reel",
+  "episode": "https://unicoukraine.com",
+  "wa": "",
+  "email": "",
+  "ig": "natalia.tomchyshyn",
+  "src": [
+    "https://kosht.media/yak-zapustyty-kosmetychnyy-brend-z-1000-dosvid-zasnovnyts-unico/ : глиттер попал в матовую пудру, выбросить расточительно, списать дорого, партия до 10 кг, клубничный аромат, новая упаковка, тренд на розовую пудру, TikTok, распродана за два месяца; старт около $1000, первые 200 штук; коричневая тушь",
+    "https://unicoukraine.com/en/pages/pro-nas : мультитаскер вместо помады, румян и теней",
+    "Контакт: https://www.instagram.com/natalia.tomchyshyn/ ; линия компании +380739858935, info@unicoukraine.com",
+    "Музыка: Shark Thank, Arulo, Mixkit Stock Music Free License; дерево, бетон, стена: Poly Haven, CC0"
+  ],
+  "check": "Сцена и диалог придуманы: говорят комок матовой пудры и блёстка, людей в кадре нет, слов Наталии нет. «All ten kilos» в реплике: в статье «до 10 кг». Пудра в ролике розовая с самого начала, в статье исходный цвет не назван. Придуманы бак, флакон с ароматом, ценник «?», коробка SOLD, календарь и лента в телефоне. Продаётся ли эта пудра сейчас, не проверено, поэтому в конце только unicoukraine.com. Телефон +380739858935 принадлежит компании, поэтому wa пустой. Микс на слух не проверен, только замерами. Слабое: на 14–15 с и 31–33 с этикетка MATTE и комок частично уходят за край кадра, на 13 и 20 с движущаяся надпись на миг проходит под субтитром, в телефоне простая картинка. Все гейты зелёные; хук-прогноз 3 пункта из 5 (спокойный старт, текста в первом кадре больше 8 %).",
+  "subject": "Unico: glitter falls into the matte powder",
+  "text": "Hi Nataliia! I made a short motion reel about Unico: glitter falls into the matte powder, and the batch still sells out in two months. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the brown mascara, one jar for three products, the first 200 jars. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-vean_ganzha",
   "date": "2026-12-25",
   "lang": "en",
