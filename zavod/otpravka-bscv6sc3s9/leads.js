@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-ferzli-integritymasonry",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Tessa Ferzli",
+  "sub": "co-owner of Integrity Masonry, Ottawa, guest of Careers Under Construction",
+  "avatar": "",
+  "poster": "img/zs-gs-ferzli-integritymasonry.jpg",
+  "reel": "https://www.instagram.com/reel/DhjegHDhkDG/",
+  "clip": "her dad, $13 an hour and a house at 23 · from 13:47 · 46 s",
+  "episode": "https://www.integritymasonry.ca",
+  "wa": "",
+  "email": "admin@integritymasonry.ca",
+  "ig": "tattedbrickie",
+  "src": "Episode https://www.youtube.com/watch?v=IeYem6ubHs0 (27.10.2026, 49 min). Email: https://www.integritymasonry.ca (site and /contact). Instagram https://www.instagram.com/tattedbrickie/ (2 970 followers, last post 18.12.2026) and https://www.instagram.com/integritymasonry.ca/ (995 followers, last post 29.12.2026), Graph API 30.12.2026. Site footage: https://www.instagram.com/reel/DO3TWspDrfZ/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНЫ: Scribe закрыт. Почта общая, компании. WhatsApp не найден. Порядок речи изменён: фраза про отца стоит первой, фрагменты взяты с 13:47 по 22:45. 6.7 с говорит ведущий, его показывает только рисунок. Отец нарисован условно. Кадры со стройки взяты из её рилса @tattedbrickie. Красные гейты: master (3 шва внутри слова по разметке whisper, по уровню там 0.12-0.20 с тишины; 3 неясных места 9.14, 10.94, 24.76 и вдох 1.95 на слух не проверены), staleframes (13 из 23 кадров сняты до последней правки spec, рисунок и слова те же), zoomsmooth 31.13 (она сама наклоняется), onetext (подписи листа вместе с субтитром). Полный мастер №3 не пустила загрузка мака, переснят только кусок 27.3-29.4 с.",
+  "subject": "A clip from your episode «Youngest Female Red Seal Mason»",
+  "text": "Hi Tessa, I watched «Canada’s Youngest Female Red Seal Mason» and cut a clip from it: your dad said the trades would never make you money, then you bought a house at 23. From 13:47, 46 seconds, your words and a few from the host.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-dive-hrcartel",
   "date": "2026-12-30",
   "lang": "en",
