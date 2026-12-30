@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-stimma_paraska",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Sergii Paraska · STIMMA",
+  "sub": "Сооснователь украинской марки женской одежды STIMMA: четыре фабрики и сеть магазинов, Forbes Next 250. Instagram @sergii_paraska, 38 782 подписчика; у марки @stimma_official 180 305.",
+  "avatar": "",
+  "poster": "img/ms-stimma_paraska.jpg",
+  "reel": "https://www.instagram.com/reel/DhlNPh6Po_B/",
+  "clip": "Ten customers · 48 s · motion reel",
+  "episode": "https://www.stimma.com.ua",
+  "wa": "",
+  "email": "",
+  "ig": "sergii_paraska",
+  "src": [
+    "https://www.youtube.com/watch?v=CVxdFMYX3kE: датчик на входе считает каждого вошедшего, коляски и детей не считает; конверсия 6–15 %, «100 зашло, в среднем купило 10»; примерочная это место, где решают; следующий размер приносят стилисты; одна вещь в чеке, значит «работают охранники»; 35 магазинов (слова ведущего, март 2026)",
+    "https://forbes.ua/profile/stimma-1691: владельцы Сергій Параска и Сюзанна Петегерич; с 2010 года, от термобелья в Хмельницком до четырёх фабрик",
+    "https://stimma.ua/pro-nas/: марка с 2010 года, адрес, общий телефон",
+    "Контакт: https://www.instagram.com/sergii_paraska/, последний свой пост 25.12.2026; WhatsApp нигде не указан",
+    "Музыка: «Gimme that Groove!», Michael Ramir C., Mixkit, Stock Music Free License, https://assets.mixkit.co/music/872/872.mp3"
+  ],
+  "check": "Микс и голоса не слушал человек: послушать имя Sergii Paraska на 16-й секунде и 30-й, whisper слышит «Sarhi». Выдумано: муж, жена, продавец-консультант, табло VISITORS / BUYERS над дверью, «an hour», летящее пальто, картинка мастерской 2010 года, бейдж STYLIST / GUARD и все реплики. В интервью ведущий говорит, что сам зашёл около 20 раз; в ролике десять, чтобы один покупатель был «одним из десяти». 35 магазинов взяты из слов ведущего (март 2026, автосубтитры), могли измениться. Пальто на вешалках: их собственные снимки с сайта; логотип набран похожим шрифтом, оригинала нет. Слабое место: муж без лица и почти весь ролик в одной позе, фабрики в кадре мелкие; на 23,5 с тёмных участков 9 % при норме 8 %.",
+  "subject": "STIMMA: the husband your door counted ten times",
+  "text": "Hi Sergii! I made a short motion reel about STIMMA: a bored husband walks through your door ten times and ruins the visitor count. No filming, only open materials, nobody ordered it.\nWatch: {reel}\nThree more ideas: a collection that sells out, Ironman and business, the shop you closed. Which one next? Free.",
+  "market": "cis"
+},
+{
   "id": "ms-madisonreed_errett",
   "date": "2026-12-26",
   "lang": "en",
