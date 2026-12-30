@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-touchland_lisbona",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Andrea Lisbona · Touchland",
+  "sub": "Андреа Лисбона, основательница Touchland (плоские цветные антисептики, США), 20 242 подписчика; у бренда 539 684",
+  "avatar": "",
+  "poster": "img/ms-touchland_lisbona.jpg",
+  "reel": "https://www.instagram.com/reel/DhliBVehJ10/",
+  "clip": "Shelf 9 · 55 с · моушн-ролик на английском",
+  "episode": "https://touchland.com",
+  "wa": "",
+  "email": "",
+  "ig": "andrealisbona",
+  "src": [
+    "https://www.instagram.com/andrealisbona/",
+    "https://www.instagram.com/touchland/",
+    "https://www.entrepreneur.com/leadership/she-discovered-how-to-make-hand-sanitizer-sexy/481511",
+    "https://www.cosmopolitanme.com/beauty/andrea-lisbona-founder-of-touchland",
+    "https://insideretail.us/andrea-lisbonas-desire-to-innovate-an-industry-with-touchland/",
+    "Музыка: «Midnight Funk», Michael Ramir C., Mixkit 1147, https://assets.mixkit.co/music/1147/1147.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Выдумано: ночной магазин, охранник, уборщица, все их реплики, полка 9, пять следов в пыли, обувь, календарь, чемодан, баночка skincare и пропавший флакон. Факты взяты из трёх интервью (src). 20 млн флаконов — её прогноз на 2024 год, не итог; «попросила незнакомцев» — это Kickstarter с целью $15 000. Контакт найден по её странице: в подписи к посту она пишет про Touchland, 20 242 подписчика; WhatsApp не нашёлся, сайт отдаёт проверку на бота. Микс измерен, ушами не прослушан. Whisper слышит «And» вместо «Hand» в реплике 3 и «Fife» вместо «Five» в 25, реплика 15 местами «we» вместо «she»; голос не перекуплен. RED в гейте noir: plan.see по строкам 11 и 18 («She ran out.», «How far?»): гейт ищет слова от 4 букв, а в этих репликах их нет; в кадре обе реплики показаны. RED в гейте frame: legible.smear 41.5–42.2 с — левый край кадра идёт по одноцветным флаконам, пока камера поднимается; растянутых пикселей нет, глазами проверено. Слабое место: в ig.mp4 на быстром пролёте камеры (9.6 с) видны мелкие квадраты сжатия.",
+  "subject": "A short reel about Touchland",
+  "text": "Andrea, hi! I'm an editor. I made a short motion reel about Touchland: five marks in the dust on an empty shelf, and what stood there. No filming, only public materials, nobody commissioned it.\nWatch: {reel}\nI have three more ideas: the street question, the $15,000 goal, the holiday mail drawings. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-gunia_gavryliuk",
   "date": "2026-12-26",
   "lang": "en",
