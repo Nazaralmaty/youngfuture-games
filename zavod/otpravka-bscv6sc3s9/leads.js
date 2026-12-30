@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-scampdude_tutchener",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Jo Tutchener Sharp · Scamp & Dude",
+  "sub": "основатель Scamp & Dude, одежда и плюшевые Superhero Sleep Buddies, Великобритания; Instagram @scampanddudejo, 36 638 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-scampdude_tutchener.jpg",
+  "reel": "https://www.instagram.com/reel/DhkWvNxARhT/",
+  "clip": "The Bunny Case · 49 с · моушн-ролик на английском",
+  "episode": "https://scampanddude.com",
+  "wa": "",
+  "email": "",
+  "ig": "scampanddudejo",
+  "src": [
+    "https://www.hellomagazine.com/fashion/celebrity-style/388433/jo-tutchener-sharp-inspiring-scamp-and-dude-launch (07.03.2022: снимок мамы в кармане плаща, «Mummy's still here», десять дней врозь, сыновьям было один и три года, игрушки начала делать после больницы)",
+    "https://scampanddude.com/pages/our-story (за каждую проданную игрушку вторую дарят ребёнку, который потерял родителя или тяжело болен; подарено больше 10 000; прочитано 25.12.2026)",
+    "https://scampanddude.com/pages/superhero-sleep-buddy (в карман плаща кладут фото близкого)",
+    "https://scampanddude.com/products/super-bunny-bolt-charity-superhero-sleep-buddy-plush (вид игрушки)",
+    "https://www.instagram.com/scampanddudejo/ (контакт, личная страница основателя, последний пост 19.11.2026)",
+    "Music: Cherry on Top, Michael Ramir C., https://assets.mixkit.co/music/983/983.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: детектив, медсестра, комната допроса, двор с зайцами, все реплики, картинка и почерк на снимке, детский рисунок, удостоверение, пропуск STAFF.\nИз источников: карман для снимка на плаще, фраза «Mummy's still here», десять дней без двух сыновей, игрушки появились после больницы, вторую дарят, подарено больше 10 000.\nНа сайте вторую игрушку дарят ребёнку, который потерял родителя ИЛИ тяжело болен. В ролике назван только больной ребёнок, про утрату мы не говорим.\nЛичная тема: Джо лежала в больнице, причину ролик не называет. Прочитай письмо и реши, готов ли ты это ей отправить.\nПочерк на снимке наш, настоящего снимка мы не видели.\nСведение никто не слушал ушами. Послушай, как звучат Tutchener Sharp и Scamp & Dude, и паузу перед «Got a photo?».\nWhatsApp не нашёл, писать в Instagram @scampanddudejo. Телефон 020 4634 8319 на сайте принадлежит службе клиентов.\nОдин гейт красный: noir, красное пятно 48 % кадра на 36-й секунде. Там камера ныряет в карман красного плаща, это сам товар, оставил как есть. Остальные гейты зелёные.\nСлабые места: на 9-13 секундах субтитры лежат поверх вышивки на плаще; на 24-35 секундах подписи местами заходят на зайцев и кружку.",
+  "subject": "Scamp & Dude: a masked bunny, a hidden pocket and a very tired detective",
+  "text": "Hi Jo! I made a short motion film about Scamp & Dude: a detective questions a masked bunny and finds out what the pocket is for. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the Super Scarf, the lightning bolt, your OBE letter. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-faina_yakusha",
   "date": "2026-12-25",
   "lang": "en",
