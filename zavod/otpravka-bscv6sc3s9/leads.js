@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-evoderm_korotka",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Оксана Коротка · EVO DERM",
+  "sub": "основательница EVO DERM, производство косметики в Луцке; Instagram @oksana_anatoliivna, 9 606 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-evoderm_korotka.jpg",
+  "reel": "https://www.instagram.com/reel/DhkPxyGh5aC/",
+  "clip": "All or Nothing · 57 с · моушн-ролик на английском",
+  "episode": "https://evoderm.store/",
+  "wa": "",
+  "email": "",
+  "ig": "oksana_anatoliivna",
+  "src": [
+    "https://forbes.ua/business/virobnictvo-kosmetiki-xirurgiia-i-25-000-klijentiv-iak-zasnovnicia-evo-derm-zbuduvala-v-lucku-biznes-iz-semi-napriamiv-05112026-43455 (партнёрский материал BrandVoice: бренд продавали по цене миксеров и мешалок, 4 утра и девятый месяц беременности, «Беремо», завод с нуля, раздельные маршруты сырья и готовой продукции, сертификат с первого раза, больше 10 тонн к середине октября 2026, 300 бальзамов с логотипом, 45–50% контрактного производства)",
+    "https://evoderm.store/ (логотип, фото банок, телефон и почта в подвале)",
+    "https://evoderm.store/spivpravczya/ (контрактное производство, телефоны менеджеров)",
+    "https://www.instagram.com/oksana_anatoliivna/ (контакт, личная страница, последний пост 14.12.2026)",
+    "Music: Mixkit track 24, Smooth Like Jazz, Ahjay Stelino, https://assets.mixkit.co/music/24/24.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: пекарь, продавец, все реплики, вид миксера, отпечаток руки в муке, бирка, весы, напоминание «MONTH 9» на телефоне, крышки с хлебом. Что миксер остался у компании, тоже наша выдумка. Оксаны в кадре нет, её голоса тоже.\nИз источников: бренд натуральной косметики продавали по цене миксеров и мешалок, Оксана смотрела видео мастерской в 4 утра на девятом месяце и сказала «Берём»; производство спроектировали с нуля, сырьё и готовая продукция идут разными маршрутами, сертификат (GMP, ISO 22716) получили с первого раза; больше 10 тонн к середине октября 2026; 300 бальзамов для губ со своим логотипом; 45–50% работы идёт на чужие бренды.\nСтатья в Forbes Ukraine платная (BrandVoice), цифры в ней от самой компании.\nБеременность Оксаны названа вслух: она рассказала о ней сама в этой статье. Если смущает, ролик лучше не отправлять.\nСвои посты Оксана пишет по-украински, письмо и ролик на английском. Личный WhatsApp не нашёл; общий телефон компании +380 96 056 42 09, почта info@evoderm.store. Писать в Instagram @oksana_anatoliivna.\nСведение никто не слушал ушами. Послушай, как звучат Oksana Korotka и EVO DERM.\nХирургии, медицинских обещаний и войны в ролике нет. Контраст субтитров инструмент не измерил (0 кадров), проверен глазами.",
+  "subject": "EVO DERM: a mixer that comes with a factory",
+  "text": "Hi Oksana! I made a short motion film about EVO DERM: a baker wants one mixer, and it comes with a whole factory. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the magnesium salt, the SPF 50+ fluid, jars that come back. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-atan_tan",
   "date": "2026-12-25",
   "lang": "en",
