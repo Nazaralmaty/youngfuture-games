@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-syidalza-sansgluten",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Sébastien Syidalza",
+  "sub": "Founder of Sébastien Sans Gluten (Sydney), guest of Stories Unlocked Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-syidalza-sansgluten.jpg",
+  "reel": "https://www.instagram.com/reel/Dhjj97GNodi/",
+  "clip": "people call his shop cursed, covid costs him 10 grand of food, he opens to a line and sells out by 10 o'clock, now it turns five · from 61:45 · 55 s",
+  "episode": "http://www.sebastiensansgluten.com.au",
+  "wa": "",
+  "email": "bonjour@sansgluten.com.au",
+  "ig": "sebastiensansgluten",
+  "src": "Episode https://www.youtube.com/watch?v=dmk1DGFamnY («From Sleeping in His Car to Building Sébastien Sans Gluten (S4 Episode 6 Sébastien Syidalza)», 2026-10-21, 84:49). Email: https://www.sebastiensansgluten.com.au/ and /about, also in https://www.instagram.com/p/DgjocPZvIQB/ . Instagram https://www.instagram.com/sebastiensansgluten/ (23,905 followers, last post 26.12.2026). Photos in the clip: https://www.instagram.com/p/CZ5wLeslJVa/ , https://www.instagram.com/p/CcZZyCePvcb/ , https://www.instagram.com/p/CbOgvv_Pw8M/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНО. Перед «four years» он секунду тянет «uh»: тишины рядом нет, вырезать без обрыва нельзя, оставлено. Почта общая, пекарни, но на сайте он пишет от себя. Фото витрины с пирогами от 16.04.2022, то есть сняты после открытия, а в ролике стоят на словах «всё было готово к продаже» до него; в кадре подписан только Instagram, без даты. PIZZA и DONUTS на вывесках: он называет их в этом же выпуске (60:52 и 61:07), в самом клипе этих слов нет. Гейты 33 из 35. Красные: master.py (2 шва по меткам слов, тишина там 0,33–0,35 с; 2 филлера: смех на 8,92 и «uh» на 43,20; 11 неясных участков) и onetext (подпись вместе с вывеской или титром, 9 мест). После правок ревью мастер №3 повторно не смотрели.",
+  "subject": "A clip from your Stories Unlocked episode",
+  "text": "Hi Sébastien, I watched your Stories Unlocked episode and cut a clip from it: they tell you the shop is cursed, covid puts 10 grand of food in the bin, then you open and by 10 o'clock you are sold out. From 61:45, 55 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-ortiz-luxzen",
   "date": "2026-12-30",
   "lang": "en",
