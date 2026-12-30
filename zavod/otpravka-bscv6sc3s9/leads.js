@@ -7,6 +7,38 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-creativenature_ponan",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Julianne Ponan · Creative Nature",
+  "sub": "основательница и CEO Creative Nature, снеки без 14 главных аллергенов, Великобритания; Instagram @julianne.ponan, 48 856 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-creativenature_ponan.jpg",
+  "reel": "https://www.instagram.com/reel/Dhk2_8MhosN/",
+  "clip": "May Contain Glass · 49 с · моушн-ролик на английском",
+  "episode": "https://www.creativenaturesuperfoods.co.uk",
+  "wa": "",
+  "email": "",
+  "ig": "julianne.ponan",
+  "src": [
+    "https://www.instagram.com/reel/Dg-N2VGyH4r/ (вопрос «съели бы вы то, что может содержать стекло», 15.12.2026)",
+    "https://resources.bethebusiness.com/real-business-stories/creative-nature-authentic-vision/ (90 % продуктов free-from с орехами; покупка в 22 года; свечи; долг £56 000; 14 аллергенов)",
+    "https://blog.stevieawards.com/blog/despite-long-odds-young-entrepreneur-makes-allergy-friendly-food-a-winner (Tesco, четыре недели, около 10 000 коробок вручную, двое, три недели)",
+    "https://foodmatterslive.com/speaker/julianne-ponan-mbe (аллергия на орехи)",
+    "https://creativenaturesuperfoods.co.uk/?p=10 (без 14 аллергенов, выдержка из поиска)",
+    "https://www.instagram.com/p/DhNNpQRjO2B/ (логотип)",
+    "https://www.instagram.com/p/Df4H9zziHhr/ (знак TOP 14)",
+    "https://www.instagram.com/p/Df9QsWzI3lV/ (упаковка Chocolate Chunk Cookie)",
+    "https://www.instagram.com/julianne.ponan/ (контакт: личная страница, в био @creativenature Founder)",
+    "Музыка: «Dude», Michael Ramir C., https://assets.mixkit.co/music/1190/1190.mp3 (Mixkit Stock Music Free License)",
+    "Текстуры: Poly Haven, CC0"
+  ],
+  "check": "Выдумано: лавка, продавец, покупательница, все реплики, табличка про стекло, банки, вид коробок с наклейками, крошки. Факты по источникам: вопрос про стекло (её рилс 15.12.2026), 9 из 10 продуктов free-from с орехами, купила компанию в 22, свечи, долг £56 000, 14 аллергенов, Tesco и четыре недели, около 10 000 коробок вдвоём за три недели. «Tesco» сказано словом и написано на табличке, логотипа сети нет. Их сайт из Казахстана закрыт (блокировка страны), две строки с него взяты из поисковой выдачи. Упаковки перерисованы с их фото в Instagram, мелкие надписи упрощены. WhatsApp не найден, только личный Instagram. У компании 11.12.2026 был пост с рецептом коктейля с алкоголем, в фильме его нет. Сведение ушами человека не слышали.\nСлабые места: печенье в первых кадрах больше похоже на овсяное, чем на британский biscuit; осколки стекла голубоватые, на маленьком экране могут читаться как кристаллы; на плане с десятью тысячами коробок стол мелкий.",
+  "subject": "Creative Nature: a biscuit that may contain glass",
+  "text": "Hi Julianne! I made a short motion film about Creative Nature: a shop offers a biscuit that may contain glass. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the glitter test, Allergy Explorers, the Berry & Beetroot bar. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-middaysquares_karls",
   "date": "2026-12-25",
   "lang": "en",
