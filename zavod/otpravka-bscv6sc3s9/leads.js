@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-didaskalou-july",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Athan Didaskalou",
+  "sub": "co-founder of July (luggage, Melbourne), guest of Foundr",
+  "avatar": "",
+  "poster": "img/zs-gs-didaskalou-july.jpg",
+  "reel": "https://www.instagram.com/reel/Dhjz8yFBaa5/",
+  "clip": "the lock, the chef’s sister and an investor with no due diligence · from 32:43 · 44 s",
+  "episode": "https://july.com",
+  "wa": "",
+  "email": "",
+  "ig": "july",
+  "src": "Episode https://www.youtube.com/watch?v=bwZLlhrzK7o (Foundr, 17.09.2026, 51:52). Instagram https://www.instagram.com/july/ is linked for him in the episode description; Graph API 30.12.2026: name July, bio «Travel well.», site http://july.com, 255 994 followers, last post 27.12.2026 https://www.instagram.com/p/Dhb96hkj3T6/. LinkedIn https://au.linkedin.com/in/athand (episode description). Store footage: https://www.instagram.com/reel/DgKDWIbhrfX/",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНЫ. @july — аккаунт бренда, не личный: письмо может прочитать SMM; личного Instagram, почты и WhatsApp не нашёл, есть его LinkedIn. Порядок речи изменён: «no due diligence… spreadsheets» (сказано в конце истории) стоит первым, остальное по порядку, 32:43–33:45. Инвестор, повар и её сестра нарисованы условно, двухэтажная схема придумана: в выпуске не сказано, где жила сестра. Кадр с чемоданами — из их рилса DgKDWIbhrfX, замедлен. Мастер №3, гейты красные: master (шов 13,16 с: whisper видит рез внутри «times», по замеру там 0,2 с тишины; 4 неясных места 24,02, 28,61, 36,92, 37,76 не доказаны), source («фокус слетел» 0–3, 9–17, 27,5–35,5 с, на глаз резко), onetext (подписи рисунка вместе с субтитром, 29,5 с).",
+  "subject": "A clip of you from the Foundr episode",
+  "text": "Hi Athan, I watched your Foundr episode and cut one story from it: you and Rich fixed a stranger’s lock, she turned out to be the chef’s sister, and your investor never opened Xero. From 32:43, 44 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-elyely_yurusheva",
   "date": "2026-12-25",
   "lang": "en",
