@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-middaysquares_karls",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Jake Karls · Mid-Day Squares",
+  "sub": "сооснователь и rainmaker марки шоколада Mid-Day Squares, Монреаль; Instagram @jakekarls_, 29 963 подписчика",
+  "avatar": "",
+  "poster": "img/ms-middaysquares_karls.jpg",
+  "reel": "https://www.instagram.com/reel/Dhk1NLdPawx/",
+  "clip": "One Cup of Tea · 52 с · моушн-ролик на английском",
+  "episode": "https://www.middaysquares.com",
+  "wa": "",
+  "email": "",
+  "ig": "jakekarls_",
+  "src": [
+    "https://canadiangrocer.com/trio-and-chocolate-factory (50 центов за квадратик в убыток, сами развозили заказы, чай у покупателей дома, покупатели стали просить магазины)",
+    "https://foodinstitute.com/focus/table-talk-with-mid-day-squares-co-founder/ (цель $250 000 за первый год, Джейк считал её невозможной, взяли за три месяца)",
+    "https://dailyhive.com/toronto/mid-day-squares (больше 9 000 магазинов в Северной Америке, 15.07.2024; кухня в квартире, послеобеденный шоколад для мужа)",
+    "https://www.middaysquares.com (логотип, упаковки, два слоя, вкусы)",
+    "https://www.instagram.com/jakekarls_/ (контакт: личная страница, в био @middaysquares)",
+    "Музыка: «That's the Way of Life», Michael Ramir C., https://assets.mixkit.co/music/840/840.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдумано: Харольд и хозяйка, их кухня, девять чашек, шляпа, дом напротив и все реплики; «чай как плата за доставку» это наша шутка поверх настоящего чая у покупателей. По источникам: 50 центов за квадратик в убыток, доставка своими руками, сестра, её муж и брат, цель 250 000 долларов за первый год и три месяца вместо года, просьбы покупателей к магазинам, больше 9 000 магазинов (данные июля 2024). Лиц основателей нет, их трое показаны вязаными шапками. WhatsApp не нашёл, пишем в личный Instagram. Речь местами ускорена примерно до 1,5 раза: на слух её никто не проверял. Распознавание местами ошибается («fork» слышит как «four»), послушай 40-ю секунду. Музыку под голосом тоже никто не слушал. Слабое место: герои это голоса, шляпа и чашка, людей в кадре нет. Все проверки пройдены.",
+  "subject": "Mid-Day Squares: delivery for one cup of tea",
+  "text": "Hi Jake! I made a short motion film about Mid-Day Squares: a man bets his hat you'll never make it, and the hat gets served. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: Brownie Batter, PB&J Grape, Cookie Dough. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-forvrmood_asamoah",
   "date": "2026-12-25",
   "lang": "en",
