@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-diaz-diazgroup",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Rafael Diaz",
+  "sub": "Runs Diaz Group (Chicago), guest of the CONEXPO-CON/AGG Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-diaz-diazgroup.jpg",
+  "reel": "https://www.instagram.com/reel/DhjUbhjs64k/",
+  "clip": "dad knows nothing about business, Google teaches him payroll and FICA, an accountant asks who does his books and he says «I read books» · from 05:41 · 73 s",
+  "episode": "https://diazgroupllc.com",
+  "wa": "",
+  "email": "info@diazgroupllc.com",
+  "ig": "teamdiazgroupllc",
+  "src": "Episode https://www.youtube.com/watch?v=dqjUxMuvyPw («One Dump Truck to 300 Plow Trucks: Rafael Diaz's Family Business», 2026-11-30, 47:28). Email: https://diazgroupllc.com/contact . Instagram https://www.instagram.com/teamdiazgroupllc/ (1,540 followers, last post 30.06.2026). LinkedIn https://www.linkedin.com/in/rafael-diaz-840aba13/ . Footage: https://www.instagram.com/reel/DMGnKqeS0a4/ . Shop front: https://commons.wikimedia.org/wiki/File:Barnes_%26_Noble_(Joliet,_Illinois)_1.jpg (Retail Thriller, CC BY-SA 4.0).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании; в Instagram последний пост 30.06, писать на почту. Склеены три места выпуска: 5:41, 12:29, 13:04, порядок его. Последняя фраза кончается интонацией вверх, в выпуске он говорит дальше. Книжный на фото в Джолиете, не тот, куда он ездил. RED: master.py (повторы фраз в его рассказе), source (мягкая веб-камера), tailmouth (обложка в конце), onetext 56.5 с, shotlen 0.73 и 0.93 с, p1check (интонация вверх, «yeah, yeah»). Ревью: FIX, 3 правки внесены в мастер 2.",
+  "subject": "A clip from your CONEXPO-CON/AGG episode",
+  "text": "Hi Rafael, I watched your CONEXPO-CON/AGG episode and cut a clip from it: Google taught you payroll and FICA, then an accountant asked who does your books, and you said you read books. From 5:41 and 12:29, 73 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-cummings-boltgoat",
   "date": "2026-12-30",
   "lang": "en",
