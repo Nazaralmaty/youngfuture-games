@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-missoma_hordern",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Marisa Hordern · Missoma",
+  "sub": "основательница и креативный директор Missoma, украшения demi-fine, Лондон; Instagram @marisahordern, 9 161 подписчик, у @missomalondon 673 586",
+  "avatar": "",
+  "poster": "img/ms-missoma_hordern.jpg",
+  "reel": "https://www.instagram.com/reel/DhlpLJBNxDw/",
+  "clip": "For the Meantime · 53 с · моушн-ролик на английском",
+  "episode": "https://www.missoma.com",
+  "wa": "",
+  "email": "",
+  "ig": "marisahordern",
+  "src": [
+    "https://www.instagram.com/marisahordern/ (личный аккаунт, прочитан 26.12.2026: «Founder and Creative Director of @missomalondon», последний свой пост 24.12.2026; WhatsApp не найден)",
+    "https://www.instagram.com/missomalondon/ («Founded by @marisahordern», «Jewellery designed to wear on repeat since 2007»)",
+    "https://coveteur.com/2020/01/31/missoma-jewelry-brand (предложение с кольцом Missoma: «we'll go choose a diamond together, but I wanted to give you this in the meantime»)",
+    "https://www.marieclaire.co.uk/life/work/marisa-hordern-728785 (18.02.2021: начала за кухонным столом с мамой, стол теперь в офисе, вокруг него собираются)",
+    "https://www.missoma.com/pages/ring-size-guide, /collections/engravable-necklaces, /pages/our-stores (темы следующих роликов)",
+    "Музыка: «Latino 01», https://assets.mixkit.co/music/663/663.mp3, Mixkit Stock Music Free License",
+    "Модели рук: WebXR generic-hand, @webxr-input-profiles/assets 1.0.19, MIT"
+  ],
+  "check": "Придумано: ювелир и его стол, застрявшее кольцо, мыло, масло, верёвка и щипцы, все реплики, кроме цитаты жениха, последняя сцена с кольцом на пальце ювелира, зонты на скамейке, вид кухни и офиса, стеклянный стол, форма обоих колец и камень. В письме это названо сценой. Факты: предложение с кольцом Missoma и слова «we'll go choose a diamond together» Мариса пересказала Coveteur в 2020 году; кухонный стол, мама и тот же стол в офисе взяты из Marie Claire 2021 года. В источнике одна фраза, в ролике она разбита на две: «he said» стоит между ними. Лиц нет, только руки. WhatsApp нет, писать в директ. Все 15 гейтов зелёные. Слабое: событий в кадре 50 в минуту при ориентире 120, открытие спокойное по движению (3,4 на 0–2,5 с), отчёт гейта сценария ставит спору 2 из 4. Фамилию whisper слышит как «Horden», на экране она написана верно. Сведение на слух никто не проверял, это делали только замеры.",
+  "subject": "A short motion film about Missoma",
+  "text": "Hi Marisa! I made a short motion film about Missoma, from the proposal you told Coveteur about. The jeweller and the stuck ring are an invented scene. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the ring sizer, an engraved necklace or a bracelet welded on in the shop. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-blueland_paiji",
   "date": "2026-12-26",
   "lang": "en",
