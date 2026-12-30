@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-elyely_yurusheva",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Елизавета Юрушева · ELY ELY",
+  "sub": "основатель и дизайнер ELY ELY, женская одежда премиум-класса, шоурум в Милане; Instagram @elizaveta.yurusheva, 59 553 подписчика, у @elyely.official 19 452",
+  "avatar": "",
+  "poster": "img/ms-elyely_yurusheva.jpg",
+  "reel": "https://www.instagram.com/reel/DhjyIHHPbZa/",
+  "clip": "The Door · 47 с · моушн-ролик на английском",
+  "episode": "https://ely-ely.com",
+  "wa": "",
+  "email": "",
+  "ig": "elizaveta.yurusheva",
+  "src": [
+    "https://forbes.ua/business/z-gotelnogo-biznesu-v-modniy-svit-yak-elizaveta-yurusheva-peretvorila-pristrast-do-estetiki-na-vlasniy-brend-odyagu-30042025-29066 (BrandVoice, 30.04.2025: первую коллекцию переделала, рисует сама, 600 человек в двух отелях, сама гладит вещи, вопрос лондонского универмага про год)",
+    "https://ely-ely.com/pages/sustainability (кейпы вручную, до двух дней на один)",
+    "https://ely-ely.com/pages/stockists (Милан, Берлин, Даллас)",
+    "https://ely-ely.com/pages/contact (шоурум Via Vincenzo Bellini 11, Милан)",
+    "https://ely-ely.com (фото вещей и коллекции)",
+    "https://www.instagram.com/elizaveta.yurusheva/ (контакт, личная страница)",
+    "Music: «Can't Get You Off My Mind», Michael Ramir C., https://assets.mixkit.co/music/1210/1210.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: отель и вращающаяся дверь, швейцар и посыльный (в кадре только их фуражки), все реплики, дама, которая ушла в кейпе, и её коралловая шляпа. Светлые вещи в начале не её настоящая первая коллекция: это силуэты нынешних вещей без цвета.\nПравда из источников: первую коллекцию она переделала целиком, потому что не понравилась; рисует сама; 600 человек в двух отелях; сама гладит вещи; лондонский универмаг спросил, будет ли бренд на рынке через год (в фильме универмаг не назван). Кейпы делают вручную, до двух дней на один. Милан, Берлин, Даллас есть на странице магазинов.\nВещи в кадре сделаны из фото с их сайта, по ним же вылеплен объём.\nСведение никто не слушал ушами. Послушай «Push» на 14-й секунде: на целом миксе whisper слышит «Bush», на отдельном куске слышит верно.\nПоследняя плашка на русском, хотя ролик и письмо на английском.\nЛичного WhatsApp нет, на сайте только телефон компании. Писать в Instagram.\nКрасные проверки, пороги не трогали: story.hook (ищет число русским словом или цифрой, английское «Six» не узнаёт) и joints (один кадр на 14,5 с, где край при быстром повороте двоится).\nСлабые места: первые 9 секунд на тележке пустые вешалки, одежда в цвете появляется только на 16-й секунде. Крупные планы утюга внизу пустоваты.",
+  "subject": "ELY ELY: вращающаяся дверь забирает коллекцию, которая не понравилась дизайнеру",
+  "text": "Hi Elizaveta! I made a short motion film about ELY ELY: a hotel door keeps your first collection until you like it. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the fringe skirt, the woven cardigan, the camel sweater. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-thecoat_silchenko",
   "date": "2026-12-25",
   "lang": "en",
