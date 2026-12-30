@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-uca_martynovska",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Olya Martynovska · Ukrainian Culinary Academy",
+  "sub": "Основатель кулинарной онлайн-академии UCA, шеф, судья кулинарного телешоу. Instagram @olga_martynovska, 362 669 подписчиков; у академии 64 991.",
+  "avatar": "",
+  "poster": "img/ms-uca_martynovska.jpg",
+  "reel": "https://www.instagram.com/reel/Dhkr3q8vERp/",
+  "clip": "Fifty minutes · 45 s · motion reel",
+  "episode": "https://culinara.onelink.me/NH6O/OLGA",
+  "wa": "",
+  "email": "",
+  "ig": "olga_martynovska",
+  "src": [
+    "https://www.instagram.com/p/DhVsG8djbKf/: студент-дальнобойщик готовит домашки в кабине, тарт татен без духовки на сковороде под фольгой, 50 минут; перепёлка Решилье в кабине; фото перепёлки в ролике из этого поста",
+    "https://culinaryacademy.com.ua: больше 25 000 выпускников, большинство приходит без опыта, кураторы смотрят фото этапов, «первый урок сегодня»",
+    "https://vikna.tv/istorii/interviu/olga-martynovska-intervyu-pro-blagodijnist-za-kordonom-ta-robotu-shefom/amp/: в 20 лет не умела пользоваться ножом и вилкой, была готова чистить овощи, лишь бы взяли на работу",
+    "https://fair.org.ua/olya-martynovska-biografiya-dosyagnennya-osobyste-zhyttya: пришла в шоу без кулинарного образования и выиграла, судья с 2020 года, академия с 2021",
+    "https://forbes.ua/profile/ukrainian-culinary-academy-2281: основатели академии",
+    "Контакт: https://www.instagram.com/olga_martynovska/, последний свой пост 24.12.2026 https://www.instagram.com/p/DhWXPs9A798/; WhatsApp нигде не указан, на сайте только бот поддержки",
+    "Музыка: «Smooth Like Jazz», Mixkit, Stock Music Free License, https://assets.mixkit.co/music/24/24.mp3"
+  ],
+  "check": "Придумано: парковщик, соседка-дальнобойщица, парковка, табличка «MOVE IT», таймер и все реплики. Под ними настоящая история студента из поста академии; в посте тарт и перепёлка были в разные дни, в ролике перепёлка стала следующей домашкой на воскресенье. Имени студента в ролике нет. Строки про нож с вилкой и чистку овощей взяты из её интервью: реши, не обидно ли это звучит. Шоу не названо, сказано «she judges cooks on TV». Фото Оли и перепёлки настоящие, из их Instagram; тарт, яблоки и карамель нарисованы. Она пишет по-украински, фильм и письмо на английском по правилу партии. WhatsApp нет, пиши в Instagram. Голос, музыку и сведение на слух никто не проверял; послушай имя на 12-й секунде. Слабые места: ролик 45 с; событий в кадре 73 в минуту при ориентире 120–150; яблоки на тарте похожи на груши; на тарелке на 18-й секунде виден ровный край тени; фольга местами синеватая.",
+  "subject": "UCA: the trucker who cooked his homework",
+  "text": "Hi Olya! I made a short motion reel about your student who bakes a tarte tatin in his truck: it can't leave until his homework is done. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: 3 knives for home, children as judges, a first wedding cake. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-rachytska_rachytska",
   "date": "2026-12-25",
   "lang": "en",
