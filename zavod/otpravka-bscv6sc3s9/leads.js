@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-namelaka_glotova",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Elizaveta Glotova · Namelaka",
+  "sub": "бренд-шеф и совладелица кондитерских Namelaka (Киев, Дубай) вместе с Мариной Гусак, 20 тыс. подписчиков",
+  "avatar": "",
+  "poster": "img/ms-namelaka_glotova.jpg",
+  "reel": "https://www.instagram.com/reel/DhlEVLrOyyq/",
+  "clip": "The sixth floor called first · 51 s · motion reel",
+  "episode": "https://www.instagram.com/namelaka.kyiv/",
+  "wa": "",
+  "email": "",
+  "ig": "glotova.elizaveta",
+  "src": [
+    "contact: https://www.instagram.com/glotova.elizaveta/ (media.py 26.12.2026: 20 143 followers, bio «Brand chef and co-owner @namelaka.kyiv @namelaka.dubai», last post 17.11.2026)",
+    "partner: @maryna_gusak, company: @namelaka.kyiv; the phones in the company bio are cafe lines, wa left empty",
+    "opening, owners, nearly four years: https://forbes.ua/business/u-kievi-vidkrilasya-druga-konditerska-namelaka-rozheviy-fasad-zakladu-viklikav-superechki-v-sotsmerezhakh-chi-vdale-tse-rishennya-10032026-36973",
+    "five pink marbles, no dye, terrazzo, piano, library: https://d5mag.com/?p=78237 · https://www.whitemad.pl/en/an-unusual-patisserie-in-kyiv-theyve-gone-all-out-with-pink/",
+    "hours of queue in the first days: https://24tv.ua/trends24/vidkrittya-zakladu-namelada-kiyevi-chomu-zaklad-otrimav-stilki_n3025223",
+    "print on the door: https://www.instagram.com/p/DfrHqiWEa-0/",
+    "music: I'm Hungry! — Michael Ramir C., Mixkit Stock Music Free License, https://assets.mixkit.co/music/808/808.mp3"
+  ],
+  "check": "Осторожно с темой: после открытия розовый фасад ругали в сети, она писала, что плакала два дня. В ролике об этом ни слова, соседка жалуется только на то, что розовый до неё не достаёт. Но начало звучит как жалоба, поэтому реши сам, отправлять ли ей. Придумано: соседка, диспетчер, все реплики, кондитерский мешок размером с кран, шпатель, вишня, розовый шестой этаж, талоны, розовый фургон. Факты под ними по ссылкам в src: вторая кондитерская в советском доме, почти четыре года работы, пять видов розового мрамора без краски, рояль, очереди на несколько часов. Здание, зал и рояль нарисованы по их фотографиям, это не съёмка; настоящая там одна фотография, где они вдвоём на стремянке (15–18 с). Рояль у них розовый, синим он становится только ради шутки. Письмо и ролик на английском, посты у неё на украинском. Личного WhatsApp нет, пиши в Instagram. Голоса, музыку и сведение на слух никто не проверял; Namelaka распознаётся как «na malaka», послушай 18–19 с. Ролик идёт 51 с. Слабые места: событий 59 в минуту при ориентире 120–150; тени светлее нормы; около 34 с лампа загорается так резко, что проверка считает это склейкой.",
+  "subject": "A neighbour calls repairs about the pink Namelaka facade: it stops too low",
+  "text": "Hi Liza! I made a short motion reel about Namelaka: a neighbour calls repairs because your pink stops too low. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: tiramisu in a chocolate cup, the golden tickets, the chocolate horse. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-maisondesabre_sabre",
   "date": "2026-12-25",
   "lang": "en",
