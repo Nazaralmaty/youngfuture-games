@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bogg_vaccarella",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Kim Vaccarella · Bogg",
+  "sub": "Основательница и CEO Bogg (Bogg Bag): моющиеся сумки из пены EVA. Личный Instagram @kimvaccarella, 1 750 подписчиков; марка @boggbags.",
+  "avatar": "",
+  "poster": "img/ms-bogg_vaccarella.jpg",
+  "reel": "https://www.instagram.com/reel/DhluhL5BcC7/",
+  "clip": "Nobody gets one · 50 s · motion reel",
+  "episode": "https://boggbag.com",
+  "wa": "",
+  "email": "",
+  "ig": "kimvaccarella",
+  "src": [
+    "https://boggbag.com/pages/about-us : партия 2012 года из 1 200 сумок пришла с чёрными полосами, деньги на колледж детей, сумки раздали семьям после урагана Sandy, семьи писали и спрашивали, где купить; сумка не падает, пена моется",
+    "https://www.nbcchicago.com/news/business/money-report/how-a-cult-favorite-60-beach-tote-turned-bogg-bag-into-a-100-million-a-year-business/3624456/ : жёлтые сумки с чёрными полосами, груз пришёл к ней домой, благодарственные сообщения, четыре года до новых продаж",
+    "https://insideretail.asia/2026/08/28/bogg-founder-and-ceo-kim-vaccarella-reflects-on-15-year-brand-building-journey/ : больше $100 млн выручки в год, «four years before I was in a position to try again»",
+    "Контакт: https://www.instagram.com/kimvaccarella/ (в шапке CEO + Founder @boggbags); WhatsApp не найден",
+    "Музыка: Night Patrol, Michael Ramir C., https://assets.mixkit.co/music/853/853.mp3 , Mixkit Stock Music Free License; бетон, асфальт, дерево: Poly Haven, CC0"
+  ],
+  "check": "Сцена придумана: гараж, проверяющий, волонтёр, штамп, тележка, фонарь, телефон на верстаке. Высказываний Ким в ролике нет, лица нет. Фраза «Thank you. Where can I buy this bag?» пересказывает письма семей, это не цитата. Последняя сумка с полосами, которую не отдают, придумана; в интервью она говорит о пенном прототипе 2008 года. Факты с их сайта, CNBC и Inside Retail: 1 200 бракованных жёлтых сумок, деньги на колледж детей, раздача после Sandy, четыре года до новых продаж, больше $100 млн в год. Микс на слух не проверен, только замерами. Музыка останавливается перед ураганом (14,6–18 с), под дождём держится только низкий аккорд: послушать, не пусто ли. Коробки, мокрая одежда, дома на улице и календарь тоже придуманы.",
+  "subject": "Гараж, полный жёлтых сумок с чёрными полосами: брак не отдают никому. Приходит ураган, сумки раздают семьям, и вместо жалоб приходит вопрос, где такую купить.",
+  "text": "Hi Kim! I made a short motion reel about Bogg: the streaked yellow bags nobody was allowed to have, and the families who asked where to buy one. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the hose test, the 2008 prototype, the offer you turned down. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-beautyblender_silva",
   "date": "2026-12-26",
   "lang": "en",
