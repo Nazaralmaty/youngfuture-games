@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-madebymitchell_halliday",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Mitchell Halliday · Made By Mitchell",
+  "sub": "основатель и креативный директор бренда косметики Made By Mitchell, Великобритания; Instagram @mmmmitchell, 1 041 535 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-madebymitchell_halliday.jpg",
+  "reel": "https://www.instagram.com/reel/DhkjndKtZdu/",
+  "clip": "One Every Second · 56 с · моушн-ролик на английском",
+  "episode": "https://madebymitchell.co.uk",
+  "wa": "",
+  "email": "",
+  "ig": "mmmmitchell",
+  "src": [
+    "https://www.cosmeticsbusiness.com/mitchell-halliday-on-made-by-mitchells-global-expansion (трое в команде, вопрос «продолжать ли», идея новой сотрудницы)",
+    "https://cosmeticsbusiness.com/made-by-mitchell-on-making-one-million-on-tik-tok-shop (один продукт в секунду во время 12-часового эфира; $1m за 24 часа)",
+    "https://insideretail.com.au/business/how-made-by-mitchell-grew-to-a-multi-million-dollar-beauty-brand-across-the-pond-202611 (Болтон; около 700 магазинов в США)",
+    "https://www.livethatglow.com/mitchell-halliday-interview/ (около 20 заказов в месяц)",
+    "https://madebymitchell.co.uk (логотип, Colour Case)",
+    "https://www.instagram.com/mmmmitchell/ (контакт: личная страница, в био @madebymitchell)",
+    "Музыка: «Gummies», Michael Ramir C., https://assets.mixkit.co/music/1142/1142.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдумано: сами часы, кукушка, мастер, почтальонша, жена, вид посылок и все реплики. По источникам: одна продажа в секунду во время 12-часового эфира, миллион долларов за 24 часа, около 20 заказов в месяц в начале, трое в команде и вопрос, продолжать ли, около 700 магазинов в США, Болтон. «Someone new» в реплике 10 в источнике Gabrielle Grierson, в фильме без имени. Площадку эфира и сети магазинов не называю. Контур США нарисован от руки, окна магазинов стоят на нём не по адресам. WhatsApp не нашёл, пишем в личный Instagram. Елжан, послушай музыку под голосом: на слух её никто не проверял.",
+  "subject": "Made By Mitchell: a cuckoo clock that throws parcels",
+  "text": "Hi Mitchell! I made a short motion film about Made By Mitchell: a cuckoo clock throws parcels at the man who came to fix it. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Colour Case, the Curve Case, a blusher's trip to the shelf. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-barre3_lincoln",
   "date": "2026-12-25",
   "lang": "en",
