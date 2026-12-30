@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-watkins-gcaquapark",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Daniel Watkins",
+  "sub": "Owner of GC Aqua Park (Gold Coast, Australia), three-time world wakeboarding champion, guest of The Founders Fire",
+  "avatar": "",
+  "poster": "img/zs-gs-watkins-gcaquapark.jpg",
+  "reel": "https://www.instagram.com/reel/DhjWWjyhpCP/",
+  "clip": "opening day is Saturday, on Thursday Cyclone Debbie washes the wake park away, and in 10 years there are 10 major floods · from 45:48 · 46 s",
+  "episode": "https://www.gcaquapark.com.au",
+  "wa": "",
+  "email": "team@gcaquapark.com.au",
+  "ig": "gcaquapark",
+  "src": "Episode https://www.youtube.com/watch?v=BSEtSfoy_cg (The Founders Fire, 2026-10-14, 76:15). Email: https://www.gcaquapark.com.au/contact , read 2026-12-29 (also hello@gcaquapark.com.au). Instagram gcaquapark: the park's page linked from the site, 17,629 followers, last post 2026-12-28.",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, парка, личной не нашёл; Instagram парка, не личный. Филлеры НЕ ПРОВЕРЕНО: «um», вдохи и повторённые слова заглушены по карте слов, на слух никто не проверял. Красные гейты: master (швы 9.28 и 34.42 с по карте whisper, по замеру стоят в тишине; неясные места 30.06 и 31.00 с), onetext (подписи рисунка рядом с субтитром).",
+  "subject": "A clip from your Founders Fire episode",
+  "text": "Hi Dan, I watched your Founders Fire episode and cut a clip from it: the mayor and the TV shows are coming on Saturday, Cyclone Debbie takes the wake park on Thursday, and then you count 10 floods in 10 years. From 45:48, 46 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-diaz-diazgroup",
   "date": "2026-12-30",
   "lang": "en",
