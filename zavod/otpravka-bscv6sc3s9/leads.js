@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-brushme_bogachik",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Oleksandr Bohachyk · Brushme",
+  "sub": "Сооснователь Brushme (картины по номерам, Черновцы): 6 119 подписчиков у него, 128 937 у @brushme_studio",
+  "avatar": "",
+  "poster": "img/ms-brushme_bogachik.jpg",
+  "reel": "https://www.instagram.com/reel/DhlJzSYh9Ra/",
+  "clip": "Not finished · 49 s · motion reel",
+  "episode": "https://www.instagram.com/brushme_studio/",
+  "wa": "",
+  "email": "",
+  "ig": "a.bogachik",
+  "src": [
+    "https://forbes.ua/business/popit-na-relaks-rinok-shcho-vibukhnuv-pid-chas-kovidu-i-prodovzhue-zrostati-pid-chas-viyni-istorii-virobnikiv-kartin-za-nomerami-ideyka-brushme-ta-okto-15092023-16012",
+    "https://brushme.com/info/about-us",
+    "https://brushme.com/product/pbs51736-54743-leopard-portrait",
+    "https://www.instagram.com/a.bogachik/",
+    "https://ua.linkedin.com/in/abogachik",
+    "https://wa.me/message/H3U352WUUPERD1 (WhatsApp компании, не личный)"
+  ],
+  "check": "Сцена в порту и инспектор придуманы. Проверка спроса на чужих наборах, один островок в ТЦ, 24 точки через два года, свои краска, баночки и подрамники, контейнер в Южную Африку — из статьи Forbes 2023 года; в ней от компании говорит Андрей Кравец, не Александр. На brushme.com висит «временно не принимаем новые заказы», поэтому в кадре адрес brushme.com.ua. Слабое: статика 5,1 % при норме 5 % (красный гейт, три мастера израсходованы), спокойнее всего 12–14 и 19–21 с; надпись SOUTH AFRICA уходит за верхний край на 1–3 с при наезде. Микс ушами не слушан.",
+  "subject": "An inspector stops a shipment of paint-by-numbers kits because no painting is finished, then paints one cell himself",
+  "text": "Hi Oleksandr! I made a short motion reel about Brushme: a port inspector stops your shipment because nothing in it is finished. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: a family photo as a canvas, the Japanese pond, cats in a museum. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-efi_liski",
   "date": "2026-12-26",
   "lang": "en",
