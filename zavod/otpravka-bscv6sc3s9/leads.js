@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bala_holloway",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Natalie Holloway · Bala",
+  "sub": "сооснователь Bala (утяжелители Bala Bangles, Лос-Анджелес); Instagram @natalieholloway, 22 819 подписчиков; у @bala 325 тысяч",
+  "avatar": "",
+  "poster": "img/ms-bala_holloway.jpg",
+  "reel": "https://www.instagram.com/reel/DhlVD_pBU5e/",
+  "clip": "Two Pounds Over · 53 с · моушн-ролик на английском",
+  "episode": "https://www.shopbala.com",
+  "wa": "",
+  "email": "",
+  "ig": "natalieholloway",
+  "src": [
+    "https://www.shopify.com/blog/bala-organic-marketing (салфетка, больше дюжины прототипов, сталь в силиконе, шоу отказалось и позвало снова, питч не меньше 1000 раз)",
+    "https://www.corepoweryoga.com/blog/community/founder-feature-natalie-holloway-of-bala (выгорела и уволилась, йога в Индонезии, старые утяжелители некрасивые и впитывали пот)",
+    "https://www.target.com/p/-/A-91495978 (пара браслетов по 1 фунту)",
+    "https://www.walmart.com/ip/5454922880 (2 Pound Silicone Bracelet Set)",
+    "https://www.instagram.com/bala/ (вид браслетов и логотип, пост 22.12.2026; в описании профиля «by @natalieholloway + @mkislevitz»)",
+    "https://www.instagram.com/natalieholloway/ (контакт, личная страница, последний пост 23.12.2026)",
+    "Music: Mixkit track 821, At the Playhouse, Michael Ramir C., https://assets.mixkit.co/music/821/821.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: аэропорт, сотрудник, пассажирка, все реплики, лимит 50 фунтов, табличка Out of Office, вид и номера прототипов, второй пассажир. Натали в кадре нет, её голоса тоже.\nИз источников: выгорела и уволилась ради путешествия; йога в Индонезии показалась слишком спокойной; старые утяжелители были некрасивые и впитывали пот; первый рисунок на салфетке вместе с партнёром Максом; больше дюжины прототипов; телешоу позвало, вычеркнуло и через несколько месяцев позвало снова; питч репетировали не меньше 1000 раз; пара Bala Bangles, два браслета по фунту, внутри сталь.\nНазвание шоу и имена инвесторов не называем.\nСведение никто не слушал ушами. Послушай, как звучат Bala Bangles и Natalie Holloway, и реплику «Am I? Weigh my suitcase again» (42-я секунда): она склеена из двух дублей. Распознавание речи прочло все реплики готового ролика дословно.\nАдрес shopbala.com на бирке взят из статьи Shopify; сам сайт автоматической проверке не открылся.\nWhatsApp не нашёл, писать в Instagram @natalieholloway.",
+  "subject": "Bala: a suitcase that is two pounds over",
+  "text": "Hi Natalie! I made a short motion film about Bala: a suitcase is two pounds over, and the extra weight is a pair of Bangles. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the Obsessed Vest, the Handle Weights, the Puffy Tote. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-livetinted_mutyala",
   "date": "2026-12-26",
   "lang": "en",
