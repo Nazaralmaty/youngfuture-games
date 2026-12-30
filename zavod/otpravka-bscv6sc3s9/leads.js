@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-gunia_gavryliuk",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Maria Gavryliuk · Gunia Project",
+  "sub": "Соосновательница украинской марки Gunia Project (вместе с Наталией Каменской): шёлковые платки, вышитые рубашки, керамика ручной росписи. Личный Instagram @maria.gavryliuk, 13 368 подписчиков; марка @gunia_project, 186 805.",
+  "avatar": "",
+  "poster": "img/ms-gunia_gavryliuk.jpg",
+  "reel": "https://www.instagram.com/reel/DhlgQ3HhoVV/",
+  "clip": "Six kilos over · 51 s · motion reel",
+  "episode": "https://guniaproject.com",
+  "wa": "",
+  "email": "",
+  "ig": "maria.gavryliuk",
+  "src": [
+    "https://kyivindependent.com/gunia-mixes-folklore-and-high-fashion-creating-a-new-ukrainian-standard/ : гуня, традиционная шуба весом около шести килограммов; Каменская устала от массовой моды, продала свою долю и поехала по стране; марку основала с Марией Гаврилюк; рубашку переделывали шесть раз, нить и ткань должны «подружиться»; керамика ручной росписи",
+    "https://forbes.ua/company/sorochka-dlya-zelenskoi-yak-zrobiti-natsionalni-traditsii-modnimi-ta-navchitis-na-nikh-zaroblyati-biznes-istoriya-forbes-next250-brendu-gunia-project-19062023-14267 : Карпаты, первые платки, 14 стран к 2023 году",
+    "Контакт: https://www.instagram.com/maria.gavryliuk/ , в описании «Ukrainian @gunia_project co-founder»; второй адрес @kamenska.n",
+    "Музыка: Bob, Mixkit Stock Music Free License (https://assets.mixkit.co/music/689/689.mp3); доски: Poly Haven, CC0"
+  ],
+  "check": "Придуманы канатка, шкала веса, оператор, пассажирка, её звонок, минус десять и все реплики. Факты взяты из Kyiv Independent и Forbes Ukraine, ссылки ниже: вес гуни, уход Каменской из моды, имя марки, рубашка, переделанная шесть раз, роспись вручную. «14 стран» — число Forbes за июнь 2023 года, свежего я не нашёл.\nШуба собрана в 3D по старой фотографии из статьи Kyiv Independent, тарелка вырезана из их снимка, платок и вышивка перерисованы по их фотографиям с упрощениями. Сравните их с настоящими вещами.\nМикс и голоса на слух никто не проверял, только приборами. Послушайте паузу музыки на 38–42 с и имена Natalia Kamenska (15 с) и Maria Gavryliuk (21 с).\nЛичного WhatsApp нет, поле пустое. Писать в @maria.gavryliuk.\nСлово «share» на 18-й секунде склеено: в записи оно звучало как «chair», и я подставил «sh» из её же фразы. Послушайте это место.",
+  "subject": "Gunia: a cable car six kilos over, with only a coat inside",
+  "text": "Hi Maria! I made a short motion reel about Gunia: a cable car won't leave, it is six kilos over, and there is only a coat inside. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: Riabchyk in Paris, the Kyiv showroom, the Sample Sale. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-chatbooks_quigley",
   "date": "2026-12-26",
   "lang": "en",
