@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-nyon_moore",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Quincy Moore · New York or Nowhere",
+  "sub": "Основатель New York or Nowhere (NYON, одежда, Нью-Йорк): 3 880 подписчиков у него, 329 291 у @newyorkornowhere",
+  "avatar": "",
+  "poster": "img/ms-nyon_moore.jpg",
+  "reel": "https://www.instagram.com/reel/DhlwRsnx5PJ/",
+  "clip": "New York or nowhere · 48 s · motion reel",
+  "episode": "https://nyon.nyc",
+  "wa": "",
+  "email": "",
+  "ig": "quincymoore",
+  "src": [
+    "https://www.appearhere.us/inspire/blog/meet-the-maker-knowlita",
+    "https://insideretail.com.au/business/new-york-or-nowheres-quincy-moore-discusses-building-an-eight-figure-brand-202611",
+    "https://www.glossy.co/fashion/glossy-pop-newsletter-how-new-york-or-nowhere-built-an-iconic-brand-in-less-than-2-years/",
+    "https://www.glossy.co/fashion/new-york-or-nowhere-moves-into-rockefeller-center-aiming-to-win-over-locals-and-visitors/",
+    "https://www.glossy.co/podcasts/new-york-or-nowhere-cofounders-quincy-moore-and-liz-eswein-brand-collaborations/",
+    "https://newyorkornowhere.com/pages/about",
+    "https://www.instagram.com/quincymoore/"
+  ],
+  "check": "Придуманы: кассир, путешественница и все их реплики, её два года вне Нью-Йорка, касса, табло, зонты, экран на стадионе, слова в блокноте. Из источников: поезд Париж – Амстердам и блокнот, принты с углами улиц, около 100 долларов в день, коробка одежды спортсмену, про которую забыли, полный стадион, магазин на Lafayette Street с Лиз Эсвайн, вечная очередь. Команда, матч и имя спортсмена не названы: источники расходятся. В настоящей коробке была надпись «Cleveland or Nowhere», в фильме на вещах только «or Nowhere», поле на стадионе футбольное (соккер). Слабое: первые 2,5 с спокойнее остального (2,7 против 9); тёмные участки больше 8 % кадра на 4,5–5, 14–19,5 и 23–26,5 с (на 23 с свет гаснет нарочно, 43 % кадра); субтитр ложится на кнопки кассы на 20–22,6 с. Из реплики 17 вырезано слово «Now»: распознавалось как «No». Красных гейтов нет, в отчёте 52 события в минуту при ориентире 120. Микс ушами не слушан.",
+  "subject": "A traveller in Paris asks for a train to New York, and the clerk who refuses ends up ordering the sweater",
+  "text": "Hi Quincy! I made a short motion reel about New York or Nowhere: a woman in Paris asks for a train ticket to New York. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: posters during Sandy, a print without Photoshop, the Rimowa suitcase. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-bogg_vaccarella",
   "date": "2026-12-29",
   "lang": "en",
