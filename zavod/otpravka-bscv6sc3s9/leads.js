@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rito_abramova",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Tanya Abramova · RITO Group",
+  "sub": "Основатель и CEO трикотажной фабрики RITO Group (бренды RITO и 91LAB), Украина. Личный Instagram @abramovarito, 2 834 подписчика; у бренда @rito_knits 33 479.",
+  "avatar": "",
+  "poster": "img/ms-rito_abramova.jpg",
+  "reel": "https://www.instagram.com/reel/DhlGFfEJT2_/",
+  "clip": "One tractor · 45 s · motion reel",
+  "episode": "http://www.rito.ua/",
+  "wa": "",
+  "email": "",
+  "ig": "abramovarito",
+  "src": [
+    "https://dengi.ua/business/1748795-vladelica-i-direktor-doma-mody-rito-tatyana-abramova-o-svoih-pervyh-dengahhtml: её интервью — первая машина пополам с подругой на одолженные деньги; директор завода хотел трактор, а не деньги; одели жён руководителей тракторного завода на стоимость трактора и обменяли его на машину",
+    "https://unn.ua/en/amp/it-all-started-with-dollar400-and-a-single-knitting-machine-how-a-knitting-factory-that-is-known-in-ukraine-and-abroad-works-in-brovary: 400 долларов, «the largest knitwear factory in Ukraine» (02.09.2024), как машина соединяет детали петля в петлю",
+    "https://rito.ua/pro-kompaniu и https://www.instagram.com/p/DThTFP5CMlm/: от одной домашней машины до своей фабрики",
+    "Контакт: https://www.instagram.com/abramovarito/ (в шапке «Founder, CEO»), последний свой пост 21.12.2026 https://www.instagram.com/p/DhMzMrLonbE/. Личный WhatsApp не найден; линии компании с сайта rito.ua: +380993331100, +380679362873, +380672091796",
+    "Музыка: «Fun at the Farm», Mixkit 1063, Stock Music Free License, https://assets.mixkit.co/music/1063/1063.mp3"
+  ],
+  "check": "Придумано: блошиный рынок, продавец, покупательница, велосипед, ценник, расписка и все реплики. История с трактором настоящая, из её интервью dengi.ua. Расхождение: в её посте https://www.instagram.com/p/DdrcABRiA2b/ трактор обменяли на пряжу, а в интервью на машину; ролик идёт по интервью. «Крупнейшая трикотажная фабрика Украины» сказано только по UNN. Свитера, платья, машины и трактор нарисованы, это не изделия RITO; логотип их. Она пишет по-украински, фильм и письмо на английском по правилу партии. Личного WhatsApp нет, пиши в Instagram. Голос, музыку и сведение на слух никто не проверял. Послушай 5-ю секунду: программа в общем звуке слышит «It came by bicycle» вместо «I came», отдельно фраза распознаётся верно; и 34-ю: «Now she runs» слышит как «No». Слабые места: событий в кадре 61 в минуту при ориентире 120–150; на 7–11 с один и тот же план с ценником; на 14-й секунде над маленькой машиной много пустой травы; светлый туман держит тени серыми.",
+  "subject": "RITO: the knitting machine paid for with a tractor",
+  "text": "Hi Tanya! I made a short motion reel about the machine you paid for with a tractor, and the tractor you paid for in knitwear. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the swallow dress, mums drawn in RITO, your 1995–1999 photos. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-namelaka_glotova",
   "date": "2026-12-26",
   "lang": "en",
