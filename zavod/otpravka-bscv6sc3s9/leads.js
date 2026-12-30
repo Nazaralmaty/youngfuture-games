@@ -7,6 +7,37 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-carolsdaughter_price",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Lisa Price · Carol's Daughter",
+  "sub": "основательница и президент бренда ухода за волосами Carol's Daughter, Бруклин, США; Instagram @iamlisaprice, 73 544 подписчика",
+  "avatar": "",
+  "poster": "img/ms-carolsdaughter_price.jpg",
+  "reel": "https://www.instagram.com/reel/DhlY58BpfQn/",
+  "clip": "Left on the Bus · 54 с · моушн-ролик на английском",
+  "episode": "https://www.carolsdaughter.com",
+  "wa": "",
+  "email": "",
+  "ig": "iamlisaprice",
+  "src": [
+    "https://beautymatter.com/articles/lisa-price-buys-carols-daughter-from-loreal (кухня в Бруклине, 1993, выкуп бренда)",
+    "https://www.newyorkfamily.com/MomBizLisa-PriceOwner-of-Carol-s-Daughter-/ (мама Кэрол посоветовала церковную ярмарку, почти все баночки проданы)",
+    "https://thehelm.co/carols-daughter-founder-lisa-price-interview/ (ярмарка, мама)",
+    "https://nrffoundation.org/blog/flea-market-stores-nationwide-carols-daughter-story (100 долларов, стол, цветы, скатерть)",
+    "https://madamenoire.com/1445420/mompreneurs-how-lisa-price-reclaimed-carols-daughter-and-reignited-her-entrepreneurial-spark (сделка 2014 года, возвращение бренда с партнёром)",
+    "https://www.aol.com/founder-carol-daughter-sold-company-154101683.html (злость поклонниц)",
+    "https://fox5dc.com/news/carols-daughter-founder-reclaims-her-brand-legacy (десять лет партнёрства, возвращение в 2025)",
+    "https://www.instagram.com/carolsdaughter/ (фото флакона, этикетка)",
+    "https://www.instagram.com/iamlisaprice/ (контакт: личная страница)",
+    "Музыка: «Funk Jazz», Francisco Alvear, https://assets.mixkit.co/music/643/643.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдумано: бюро находок, сотрудница, пассажирка, её мама Рут, автобус 14 и все реплики; надписи на баночках «hair», письма «WHY?» и стул «partner» нарисованы. По источникам: Лиза начала на своей кухне в Бруклине в 1993; мама Кэрол посоветовала церковную ярмарку; на тот день было 100 долларов, стол, цветы и красивая скатерть; продались почти все баночки; в 2014 бренд ушёл к крупной компании (в фильме «в 21 год»); поклонницы злились; через десять лет Лиза вернула бренд вместе с партнёром. Имени крупной компании и цены сделки в фильме нет: показано безымянной серой полкой, для Лизы тема может быть чувствительной. Мама Лизы умерла, в фильме об этом не сказано, Кэрол упомянута только как мама и советчица. Лиц нет. WhatsApp не нашёл, пишем в личный Instagram. Гейт noir красный в трёх строках: красно-коричневый пол у серой полки на 28-й секунде занял 15,3 % кадра при норме 15, и две придирки к тексту плана: plan.see на реплике «Who?» (в ней нет слова длиннее трёх букв) и plan.see_core на первой реплике (звонок на стойке принят за телефонный). Елжан, послушай музыку под голосом: на слух её никто не проверял.",
+  "subject": "Carol's Daughter: a lost bottle that only leaves with family",
+  "text": "Hi Lisa! I made a short motion film about Carol's Daughter: a lost property clerk will only hand the bottle to family. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: 7 Oil Blend, Black Vanilla, Scalp & Edge Care. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-boostjuice_allis",
   "date": "2026-12-26",
   "lang": "en",
