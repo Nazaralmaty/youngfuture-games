@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-450group_riabchun",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Oleksandr Riabchun · 450 Group",
+  "sub": "Основатель 450 Group, Киев: дома с маленькими квартирами под аренду. Личный Instagram @oleksandr_rbn (16,4 тыс. подписчиков), компания @450.group (8,5 тыс.).",
+  "avatar": "",
+  "poster": "img/ms-450group_riabchun.jpg",
+  "reel": "https://www.instagram.com/reel/DhkvWQDPZWX/",
+  "clip": "The raccoon in flat 1 · 44 s · motion reel",
+  "episode": "https://450.group",
+  "wa": "",
+  "email": "",
+  "ig": "oleksandr_rbn",
+  "src": [
+    "https://forbes.ua/business/dokhidni-insta-budinki-oleksandr-ryabchun-pridumav-yak-zdavati-zhitlo-v-orendu-na-20-dorozhche-rinku-istoriya-merezhi-kolivngiv-one-17122023-17936 : 20 м² по цене 40 м² в похожих районах, 4 этажа, 25–50 квартир, инвестор был в квартире дважды, анкета и собеседование, коворкинг, терраса, консьерж-сервис, можно с большой собакой (17.12.2023)",
+    "https://www.coliving1.com.ua/ : депозит за питомца, в списке назван енот; тишина с 22:00 до 09:00; прачечная, рабочая зона, терраса с барбекю, помощь с мастерами; собеседование до заселения",
+    "https://450.group : компания, контакты",
+    "Контакт: https://www.instagram.com/oleksandr_rbn/ ; линия компании +380738112436, +380967450450",
+    "Музыка написана кодом для ролика; дерево, штукатурка, бетон, растения: Poly Haven, CC0"
+  ],
+  "check": "Сцена и диалог придуманы: говорят домофон и хозяин квартиры, слов Александра нет. Енот-жилец придуман, в правилах дома енот только назван среди питомцев. Цена «как за сорок метров» взята из статьи 2023 года, сегодняшняя не проверена. «Twice» это случай одного инвестора, ролик переносит его на придуманного хозяина. Придуманы планировка дома, прачечная в подвале, стол на крыше, собака, «hundred metres». Телефоны на сайте принадлежат компании, поэтому wa пустой. Микс не слушан, проверен только замерами. RED: qa/flicker.py на целом мастере показывает 2,82 при норме 2,0. Из четырёх проверенных кусков три в норме, а на 33,3–34,7 с выходит 6,31: там у хозяина по сюжету включается и гаснет лампа. Слабое: собака похожа на плюшевую; енота целиком нет, только хвост.",
+  "subject": "450 Group: the raccoon who passed the interview",
+  "text": "Hi Oleksandr! I made a short motion reel about 450 Group: a flat owner finds out his tenant is a raccoon who passed the interview. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the owner who came twice, 20 metres for the price of 40, who feeds your dog. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-babyboo_conditsis",
   "date": "2026-12-25",
   "lang": "en",
