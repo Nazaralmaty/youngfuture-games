@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-evans-geelong",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Dan Evans",
+  "sub": "Director of Evans Building Group, Geelong, guest of Jimmy Talks Construction",
+  "avatar": "",
+  "poster": "img/zs-gs-evans-geelong.jpg",
+  "reel": "https://www.instagram.com/reel/Dhjni_buZ-T/",
+  "clip": "his first full house loses $40K, he says no to a $3.5M job, looks at the plans again at night, builds it, then two more on the same street · from 14:04 · 62 s",
+  "episode": "https://www.evansbuildinggroup.com.au",
+  "wa": "",
+  "email": "dan@evansbuildinggroup.com.au",
+  "ig": "evans.building.group",
+  "src": "Episode https://www.youtube.com/watch?v=lX2ZUAUsEq8 («One Job Nearly Ended the Business. Then Came a $3.5M Call», 2026-12-29, 64:29). Email: https://www.evansbuildinggroup.com.au (home page). Role: the episode description. Instagram https://www.instagram.com/evans.building.group/ (10 463 followers, last post 22.11.2026). Photo in the clip: https://www.instagram.com/p/DdQh69BCRqI/ . Drone in the clip: https://www.instagram.com/reel/DWLOvJgERf3/ . «Our largest project to date»: https://www.instagram.com/p/DJOMsvIRNJd/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНО. Инстаграм компании, не личный; описание выпуска даёт его как контакт Дэна. Фото Sanctuary стоит на словах про дом за 3,5 млн: что это тот самый дом в Werribee, это вывод (награда «$2M–$4M», «our largest project to date», ролик «Three homes. One street.»), прямо нигде не сказано. Склейка из четырёх мест выпуска: 14:04, 20:39, 24:20–26:20, 37:35. Вырезаны мат, рассказ про сарай и сам звонок; недовольный клиент первого дома не упомянут. Красные гейты: master (6 из 23 стыков «внутри слова» по меткам слов, но тишина на каждом стыке измерена, не меньше 0,10 с; 5 неясных мест: 0:00, 0:10, 0:20, 0:50, 0:51, доказательства нет) и onetext (подписи рисунка вместе с субтитром).",
+  "subject": "A clip from your Jimmy Talks Construction episode",
+  "text": "Hi Dan, I watched your Jimmy Talks Construction episode and cut a clip from it: the first house loses $40K, you nearly quit, you say no to a $3.5M job, then go home and look at the plans again. From 14:04, 62 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-oudih-boffo",
   "date": "2026-12-30",
   "lang": "en",
