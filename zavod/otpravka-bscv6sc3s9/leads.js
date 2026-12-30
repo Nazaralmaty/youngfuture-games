@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ulis_farberov",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Ігор Фарберов · УЛІС",
+  "sub": "сооснователь украинской сети загородных домиков, 2 382 подписчика, у компании 114 877",
+  "avatar": "",
+  "poster": "img/ms-ulis_farberov.jpg",
+  "reel": "https://www.instagram.com/reel/DhkERWSuSEH/",
+  "clip": "We Rent Out Silence · 37 с · моушн-ролик на английском",
+  "episode": "https://ulis.ua",
+  "wa": "",
+  "email": "",
+  "ig": "farberov_igor",
+  "src": [
+    "https://www.instagram.com/farberov_igor/ (contact: his bio names @ulis.ua, last post 14.12.2026)",
+    "https://forbes.ua/company/yak-chotiri-budinki-pid-kievom-stali-merezheyu-ulis-iz-rinkovoyu-vartistyu-ponad-20-mln-21072026-40558 (four houses and four private investors before a finished product, 50 000+ bookings in five years by company data, silence as the product; partner material, 21.07.2026)",
+    "https://kosht.media/yak-stvoryty-biznes-u-iakyy-investory-prykhodiat-sami-istoriia-zasnovnykiv-dream-hostel-ta-ulis/ (Dream Hostels, the European part sold to the British Safestay in 2019)",
+    "https://ulis.ua (no karaoke, no parties; every third night free at ULIS.Viniavy until 31.01.2027 except 23.12–03.01)",
+    "Music: «Light it Up Boy», Michael Ramir C., Mixkit 849 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Сведение никто не слушал ушами, только whisper и замеры громкости.\nСлово «hostel» (11-я секунда) программа слышит как «hostile»: по-американски они звучат почти одинаково. Записали второй дубль, с ним то же самое, оставлен первый. Смысл держат субтитр и спальня с койками. ULIS и Viniavy тоже проверить на слух.\nПридумано нами: оба голоса и все реплики, ворота, колонка со стрелкой громкости, спальня внутри колонки, синица, таблички INVESTOR 1–4 PAID, доски и ключи.\nИз статьи Forbes.ua (партнёрский материал, 21.07.2026): четыре первых дома на деньги четырёх частных инвесторов, больше 50 000 бронирований за пять лет по данным компании. Европейские хостелы проданы британской Safestay в 2019 году.\nТретья ночь бесплатно в УЛІС.Віняви действует до 31.01.2027, кроме 23.12–03.01. После 31 января ролик с этой доской не отправлять.\nДом нарисован по их фото, логотип с сайта.\nWhatsApp не найден, писать в Instagram.\nФинальная плашка на русском, хотя ролик и письмо на английском.\nКрасных проверок нет. Похожие вопросы «what did they build» и «what did they pay for» отмечены как намеренный повтор.\nСлабые места: пролёт к окну домика на 28–30-й секунде быстрый и смазанный, туман от дыхания на стекле еле виден; после 25-й секунды музыки нет намеренно, только ветер и синица.",
+  "subject": "ULIS: that speaker stays outside",
+  "text": "Hi Igor! I made a short motion film about ULIS: a guest rolls a party speaker up to your gate, and the keeper won't let it in. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: owning a house at ULIS.Sviy, the forest library, the ski jumping cup in Vorokhta. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-mudryk_pishchak",
   "date": "2026-12-25",
   "lang": "en",
