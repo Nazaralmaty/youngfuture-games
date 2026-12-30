@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-madisonreed_errett",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Amy Errett · Madison Reed",
+  "sub": "основатель и CEO бренда краски для волос Madison Reed, Сан-Франциско; Instagram @amyerrett, 2 282 подписчика",
+  "avatar": "",
+  "poster": "img/ms-madisonreed_errett.jpg",
+  "reel": "https://www.instagram.com/reel/DhlLgoPB4p_/",
+  "clip": "Sixty-One Windows · 59 s · motion reel",
+  "episode": "https://www.madison-reed.com",
+  "wa": "",
+  "email": "",
+  "ig": "amyerrett",
+  "src": [
+    "https://www.today.com/shop/see-how-1-woman-changed-hair-color-industry-she-made-t175230 (60 boxes, «Open a window before you start», «You're crazy. You can't sell hair color online», named after her daughter, over 5.5 million boxes, March 2020)",
+    "https://magazine.uconn.edu/2019/02/19/amy-errett-79-clas/ (online hair color company, 16-question quiz)",
+    "https://www.madison-reed.com (quiz, «Find your perfect shade», box photo, logo)",
+    "https://www.instagram.com/amyerrett/ (contact, bio «CEO and Founder @madisonreed»)",
+    "Music: «Grandpa's Twist», Michael Ramir C., Mixkit 800 (Mixkit Stock Music Free License), https://assets.mixkit.co/music/800/800.mp3"
+  ],
+  "check": "ЧТО ПРИДУМАНО: дом, управдом, соседка и все их реплики; окно, которое открывается с каждой коробкой; бельевая верёвка вместо «online»; 61-е окно, детский рисунок MOM + ME, счёт за отопление. Старая коробка HAIR COLOR и её листок нарисованы, это не чужой бренд.\nЧТО ИЗ ИСТОЧНИКОВ: 60 коробок, строка «Open a window before you start», «You're crazy», имя дочери, больше 5,5 млн коробок (данные Today.com на март 2020, свежей цифры не нашёл).\nПОСМОТРИ: окна закрываются, когда приезжает её коробка. Кто-то прочтёт это как «краска без запаха»; словами в фильме этого нет.\nНА СЛУХ НЕ ПРОВЕРЕНО: сведение и голоса ушами не слушал никто, только измерения. Голоса ускорены до ×1,3, иначе фильм шёл 65 секунд.\nКОНТАКТ: WhatsApp не нашёл, писать в Instagram @amyerrett.\nКРАСНЫЕ ПРОВЕРКИ, оставлены как есть: colour.red_accent (в кадре кирпичная стена и красные коробки) и joints, «копии» около 53,9 с (отъезд от кирпичной стены; кадр посмотрел крупно, там сплошной смаз).\nСЛАБЫЕ МЕСТА: на общем плане шестьдесят окон мелкие для телефона; каламбур online / on the line понятен только тем, кто хорошо знает английский.\nФАЙЛ ig.mp4 в размере 720×1280: при 1080×1920 и лимите 7,2 МБ дождь и кирпич на быстрых отъездах рассыпались на квадраты. Мастер reel.mp4 полный, 1080×1920.",
+  "subject": "Madison Reed: sixty boxes, sixty-one open windows and the one the super can't explain",
+  "text": "Hi Amy! I made a short motion film about Madison Reed: your 60 boxes open 60 windows in the rain, and the super can't find who opened the 61st. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the 16-question quiz, the UConn team, the men's kit. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-brushme_bogachik",
   "date": "2026-12-26",
   "lang": "en",
