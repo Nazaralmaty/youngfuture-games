@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-domio_danilova",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Юлія Данілова · Domio",
+  "sub": "CEO и сооснователь Domio Group, мебель и интерьеры, Киев, Варшава, Лондон; Instagram @julia.danilova.a, 66 702 подписчика, у @domio_home_interiors 57 818",
+  "avatar": "",
+  "poster": "img/ms-domio_danilova.jpg",
+  "reel": "https://www.instagram.com/reel/DhkRiuaBDTS/",
+  "clip": "It Ruined My Sofa · 53 с · моушн-ролик на английском",
+  "episode": "https://domio.com.ua",
+  "wa": "",
+  "email": "",
+  "ig": "julia.danilova.a",
+  "src": [
+    "https://forbes.ua/company/brend-shcho-formue-kontekst-istoriya-yulii-danilovoi-ta-domio-group-yaki-zrobili-interer-chastinoyu-kulturi-29112025-34088 (партнёрский материал BrandVoice: сеть фотолабораторий, итальянская фабрика рамок, мебель той же фабрики, 600 м² в шесть раз больше первого салона, Лондон больше 2000 м², имя «дім» + «я»)",
+    "https://domio.ua (сайт компании, направления, проекты, посуда Hermès)",
+    "https://www.instagram.com/julia.danilova.a/ (контакт, личная страница, последний пост 24.12.2026)",
+    "https://linktr.ee/domiohome (ссылки компании)",
+    "Textures: Poly Haven, CC0 (herringbone_parquet, oak_veneer_01, painted_plaster_wall)",
+    "Music: Mixkit track 641, Brazil Jazz, Francisco Alvear, https://assets.mixkit.co/music/641/641.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: покупательница, её старый диван и лампа, сотрудник фотолаборатории, возврат рамки, все реплики. Лица и голоса Юлии в кадре нет.\nИз источника (Forbes BrandVoice, материал самой компании): первым семейным делом была сеть фотолабораторий, рамки для фото приехали с итальянской фабрики, та же фабрика делала мебель, салон на 600 м² в шесть раз больше первого, YDF Interiors в Лондоне больше 2000 м², имя Domio сложено из «дім» и «я».\nYDF Interiors она основала вместе с партнёрами: в ролике сказано «her showroom», на вывеске стоит YDF INTERIORS.\nДиван, рамка и залы нарисованы, это не их товар и не их интерьеры. Чужих марок (Poliform, Hermès) в ролике нет, Hermès есть только в идее в письме.\nСайт domio.com.ua из исходной строки чужой, это сервис аренды; их сайт domio.ua.\nСвои посты лид пишет по-украински, письмо и ролик на английском. WhatsApp не нашёл, писать в Instagram @julia.danilova.a.\nСведение никто не слушал ушами. Послушай, как звучат Danilova и Domio.\nКрасными остались две проверки сценария: в первой реплике нет числа, и для реплики «So how big is the new one?» гейт не находит слова из кадра. Голос уже оплачен, реплики не переписывал. Остальные проверки картинки и звука прошли.",
+  "subject": "Domio: one photo frame ruined a sofa and opened London",
+  "text": "Hi Yulia! I made a short motion film about Domio: a customer returns a photo frame because it ruined her sofa, and your whole story comes through that frame. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: Goodlife Apartment, Hermès tableware, Warsaw. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-evoderm_korotka",
   "date": "2026-12-25",
   "lang": "en",
