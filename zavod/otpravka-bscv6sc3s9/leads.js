@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-etnodim_cherukha",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Андрей Черуха · Etnodim",
+  "sub": "основатель Etnodim, вышиванки и одежда с вышивкой, Киев; Instagram @andriycherukha, 782 подписчика, у @etnodim 229 611",
+  "avatar": "",
+  "poster": "img/ms-etnodim_cherukha.jpg",
+  "reel": "https://www.instagram.com/reel/DhkAxHTMW7u/",
+  "clip": "Two Signatures · 55 с · моушн-ролик на английском",
+  "episode": "https://etnodim.ua",
+  "wa": "",
+  "email": "",
+  "ig": "andriycherukha",
+  "src": [
+    "https://web.archive.org/web/20190717150917/https://rau.ua/ru/persona/etnodim-razdali-600-vyshivanok/ (RAU: второкурсник, менеджер и курьер, два телефона, четыре вышиванки за неделю, шоу-рум и команда)",
+    "https://web.archive.org/web/20190717150910/https://focus.ua/100brands/400266 (Фокус: партнёр ушёл через два месяца)",
+    "https://web.archive.org/web/20190717150909/https://retailers.ua/news/tehnologii/4725-besposchadnyiy-smm-kak-vyishivanki-etnodim-pokorili-facebook-polzovateley (рубашка за 70 лайков)",
+    "https://web.archive.org/web/20190717150908/https://mc.today/krashhe-b-tsogo-ne-robili-tri-vipadki-koli-bliskuchij-marketing-zakinchivsya-skandalom/ (650 победителей, больше миллиона гривен, раздали всем)",
+    "https://forbes.ua/lifestyle/vishivanki-na-4-mln-etnodim-zris-u-shist-raziv-za-pyat-rokiv-yak-odin-z-naybilshikh-brendiv-etnichnogo-odyagu-bude-utrimuvati-temp-15052025-29760 (выручка $4 млн)",
+    "https://etnodim.ua (фото восьми рубашек, логотип)",
+    "https://www.instagram.com/andriycherukha/ (контакт, личная страница, последний пост 29.11.2026)",
+    "Music: Mixkit track 205, https://assets.mixkit.co/music/205/205.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: стойка с посылками, приёмщица, мужчина из очереди, все их реплики, правило двух подписей и крестики вместо подписей. Самого Андрея в кадре не показываем и не озвучиваем, его имя только на бирке рюкзака.\nИз источников: второкурсник, сам был и менеджером, и курьером, говорил с двух телефонов, четыре вышиванки за первую неделю, партнёр ушёл через два месяца, рубашка за 70 лайков, около 650 победителей, подарили товара больше чем на миллион гривен, выручка $4 млн по Forbes Ukraine.\nСам Андрей позже говорил про 75 лайков, четыре издания и менеджер бренда пишут 70, у нас 70. Часть из 650 рубашек раздавали прямо в магазине, в фильме все уходят посылками. Рубашки в кадре по фото с etnodim.ua из сегодняшнего каталога, не те самые первые.\nСвои посты он пишет по-украински, письмо и ролик на английском. Личный WhatsApp не нашёл, писать в Instagram @andriycherukha.\nСведение никто не слушал ушами. Послушай, как звучат Cherukha и Etnodim.\nВойны, армии, политики и названия соцсети в ролике нет.\nОдин гейт красный: legible.smear на 35.0–36.2 с. Он принимает ровную сетку посылок у края кадра за растянутый край, сама картинка там целая. Остальные гейты зелёные.",
+  "subject": "ETNODIM: one shirt, two signatures",
+  "text": "Hi Andriy! I made a short motion film about Etnodim: you sign out 650 promised shirts, and the signatures turn into embroidery. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the wooden frame, the Polyphony drop, the Bandura shirt. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-tachejian-laidrey",
   "date": "2026-12-30",
   "lang": "en",
