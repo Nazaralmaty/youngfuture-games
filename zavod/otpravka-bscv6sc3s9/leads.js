@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-oudih-boffo",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Fadi Oudih",
+  "sub": "Director of Boffo Real Estate, Adelaide, guest of Everything It Took",
+  "avatar": "",
+  "poster": "img/zs-gs-oudih-boffo.jpg",
+  "reel": "https://www.instagram.com/reel/Dhjl2iJhtEV/",
+  "clip": "A man had a heart attack right before the auction, Fadi called it off with 13 registered bidders, moved it to Sunday and got more; the man lived · from 21:59 · 37 s",
+  "episode": "https://www.boffo.com.au/team/fadi-oudih",
+  "wa": "",
+  "email": "fadio@boffo.com.au",
+  "ig": "bofforealestate",
+  "src": "Episode https://www.youtube.com/watch?v=2I0lkIHi9Hs («Boffo Director Fadi Oudih on Real Estate, Business, Leadership & Success | Everything It Took», 2026-11-30, 57:19). Email and mobile 0455 999 007: https://www.boffo.com.au/team/fadi-oudih. Office: https://www.boffo.com.au/contact (hello@boffo.com.au, 08 8269 7711). Agency Instagram: https://www.instagram.com/bofforealestate/ (3,043 followers, last post 24.12.2026). Shot of the gate and the board in the clip: https://www.instagram.com/reel/DgrXV2oBoTC/ (Boffo's own reel).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО. Порядок изменён: «He lived» стояло раньше и перенесено в конец; по его рассказу он узнал об этом в понедельник, уже после воскресного аукциона. Из рассказа вырезано, что человек едва не умер во дворе, и район. На одном шве (26.7 с, «Sunday | And we had») cut.py даёт предупреждение: карта whisper пропускает «And we had». Сколько людей пришло в воскресенье, он не говорит, только «больше»: «13+» и толпа в рисунке условные. Мужчина в рисунке возвращается во двор на «He lived» как образ, в воскресенье его там не было. Кадр с воротами и табличкой взят из рилса Boffo, это другой дом. Личного Instagram не нашёл, указана страница агентства. Мобильный 0455 999 007 на WhatsApp не проверен. Мастер собран на мини, гейты 34 из 38. Красные: master (шов 26.76 с: гейт видит рез внутри слова «more», по уровню там 0.26 с тишины, карта слов пропускает «And we had»; «At the auction» дважды: вопрос ведущего и ответ Фади; неясный участок 16.20 с; вдох 2.91–2.98 с не заглушён), onetext (4 отрезка, 14.8 с: подписи рисунка вместе с субтитром), blocks (2 блока без события: 20.53 и 28.55 с), shotlen (5.87–5.97 с: 3 кадра следующего куска Фади перед рисунком, виден скачок). После правок рецензента второй рецензии не было.",
+  "subject": "A clip from your Everything It Took episode",
+  "text": "Hi Fadi, I watched your Everything It Took episode and cut a clip from it: a man has a heart attack right before your auction, you call it off with 13 bidders there, and Sunday brings more. From 21:59, 37 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-syidalza-sansgluten",
   "date": "2026-12-30",
   "lang": "en",
