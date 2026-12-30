@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sarahapp_happ",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Sara Happ · Sara Happ, The Lip Expert",
+  "sub": "Основатель бренда ухода за губами Sara Happ (Лос-Анджелес); страница бренда @sarahapp носит её имя, 40 003 подписчика",
+  "avatar": "",
+  "poster": "img/ms-sarahapp_happ.jpg",
+  "reel": "https://www.instagram.com/reel/Dhl3FmWhgKB/",
+  "clip": "No results · 54 s · motion reel",
+  "episode": "https://sarahapp.com",
+  "wa": "",
+  "email": "",
+  "ig": "sarahapp",
+  "src": [
+    "https://money.com/sara-happ-lip-scrub-business",
+    "https://spaandbeautytoday.com/articles/beautyboss-sara-happ-founder-of-sara-happ",
+    "https://sarahapp.com",
+    "https://sarahapp.com/pages/faq",
+    "https://www.instagram.com/sarahapp/"
+  ],
+  "check": "Придуманы: зал с ящиками, оба смотрителя и все их реплики, второй пустой ящик в конце, ящик «Day job» и табель, вид страницы журнала, окно сайта и этикетка первой банки. Из источников (Money, Spa & Beauty Today): поиск «lip scrub» без результатов в 2005 году, 10 000 $ своих сбережений, сахар, пять бутиков Лос-Анджелеса, совет не бросать работу, пока есть выбор, журнал, упавший сайт и тысячи заказов, разговор с начальником, 250 000 $ за первый год с одной кухни. Название журнала и поисковика в кадр не вошли. Строка 16 «And those are orders?» на слух местами слитная, субтитр её закрывает. Звук ушами не слушан, проверен только замером. Все гейты зелёные; отчёт сценария ждёт возражение до 4.0 с и оценил его в 4.5 с, по голосу оно звучит на 3.3 с. На проездах камеры таблички у края кадра обрезаны (DAY JOB на 26 с). WhatsApp на сайте нет, контакт только Instagram бренда.",
+  "subject": "A search for a lip scrub returns nothing, so she fills the empty drawer herself",
+  "text": "Hi Sara! I made a short motion reel about Sara Happ: a search for a lip scrub finds an empty drawer, and you fill it. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: 200 tries at The Lip Slip, The Dream Slip as a blanket, the kit's three pots. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-lipbar_butler",
   "date": "2026-12-29",
   "lang": "en",
