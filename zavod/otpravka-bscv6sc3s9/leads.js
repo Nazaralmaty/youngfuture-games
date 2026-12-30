@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-poelle_lyshak",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Пётр Лышак · Poelle",
+  "sub": "совладелец и CEO Poelle, украинский бренд кожаных сумок; Instagram @petrolyshak, 5 003 подписчика, у @poelle_atelier 101 746",
+  "avatar": "",
+  "poster": "img/ms-poelle_lyshak.jpg",
+  "reel": "https://www.instagram.com/reel/Dhj5tpXR5qC/",
+  "clip": "One Handbag, Grandma's · 50 с · моушн-ролик на английском",
+  "episode": "https://poelle.com",
+  "wa": "",
+  "email": "",
+  "ig": "petrolyshak",
+  "src": [
+    "https://forbes.ua/business/stavka-na-zhinok-virobnik-shkiryanikh-aksesuariv-poelle-za-rik-transformuvavsya-zi-zbitkovogo-v-pributkoviy-brend-z-30-mln-grn-vitorgu-yak-tse-vdalosya-10082025-31627 (Forbes Украина, 10.08.2025: бабушкина сумка, $500 от отца, с 5 до 300 продаж в день, 50 человек на 70 кв. м, почти 600 сумок в месяц)",
+    "https://poelle.com/pages/about-us (бренд основан в 2021 году)",
+    "https://poelle.com (Every piece is handmade in our own atelier in Ukraine)",
+    "https://poelle.com/products/cate-bag-small-in-red (фото красной сумки)",
+    "https://www.instagram.com/petrolyshak/ (контакт, личная страница, в описании «Співзасновник @poelle_atelier»)",
+    "Music: «Night Patrol», Michael Ramir C., https://assets.mixkit.co/music/853/853.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: следователь и стажёр, все их реплики, стол с уликами, вид старой сумки, конверт с купюрами, деревянные фигурки вместо людей, макет трёх магазинов с вывесками «Famous», «Also famous», «FOR RENT», «DUBAI», латунный штамп, покупка красной сумки в конце.\nПравда из Forbes Украина (10.08.2025): Павел Попко распорол бабушкину итальянскую сумку на чехол для ножа и кошелёк, занял у отца $500, заказы выросли с 5 до 300 в день, 50 человек на 70 кв. м, пустое место в Дубае между двумя известными домами, почти 600 сумок в месяц. «Handmade» написано на их сайте. Красная сумка в кадре сделана из их фото Cate Bag Small in Red.\nСведение никто не слушал ушами. Послушай слово «Poelle» на 42-й секунде: распознавание без подсказки слышит его как «Well».\nПётр пишет в Instagram по-украински, а ролик и письмо на английском. Последняя плашка на русском.\nЛичного WhatsApp нет, на petro.lyshak.com только телефон его консультаций. Писать в Instagram.\nСтраницы трёх идей магазин сегодня не открыл (ошибка 429, лимит запросов). Описания взяты из их же каталога товаров, прочитанного сегодня. Открой три ссылки перед отправкой.\nКрасная проверка, порог не трогали: static 10,9 % при норме 5 %. Зелёный мат местами почти неподвижен под медленной камерой; замерших кадров по movecurve нет.\nСлабые места: весь фильм на одном зелёном столе; на 31-й секунде бирка PETRO LYSHAK ложится, и фигурка на миг закрывает часть имени.",
+  "subject": "POELLE: who cut up Grandma's Italian bag",
+  "text": "Hi Petro! I made a short motion film about POELLE: a detective works out who cut up Grandma's Italian bag. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the bag that turns blue in daylight, the crocheted lemon, the gift card. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-richter-ladino",
   "date": "2026-12-30",
   "lang": "en",
