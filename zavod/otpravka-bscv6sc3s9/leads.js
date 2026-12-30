@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-vidaglow_lahey",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Anna Lahey · Vida Glow",
+  "sub": "основатель Vida Glow (Сидней, морской коллаген); личный Instagram @anna.lahey, 95 024 подписчика; у компании @vida_glow 167 384",
+  "avatar": "",
+  "poster": "img/ms-vidaglow_lahey.jpg",
+  "reel": "https://www.instagram.com/reel/Dhk-kofgrwf/",
+  "clip": "Two Rings · 56 с · моушн-ролик на английском",
+  "episode": "https://www.vidaglow.com",
+  "wa": "",
+  "email": "",
+  "ig": "anna.lahey",
+  "src": [
+    "https://www.getthegloss.com/?p=84725 (сайт запустили в 11 утра из церкви в день свадьбы, Киран весь день вёл заказы в Shopify; кожа рыбы; волосы забивали слив; ушла с работы sales executive; больше 20 миллионов единиц)",
+    "https://www.theiconic.com.au/edition/an-interview-with-vida-glow-founder-anna-lahey-beauty (первая продажа 13.09.2014, в день свадьбы; исследования)",
+    "https://www.tatlerasia.com/style/beauty/vida-glow-anna-lahey-beauty-supplements-interview (помнит имя первой покупательницы)",
+    "https://www.forbes.com.au/?p=29610 (одна единица каждые четыре секунды)",
+    "https://womensagenda.com.au/partner-content/how-anna-lahey-is-shaking-up-the-australian-beauty-game/ (Япония)",
+    "https://www.instagram.com/vida_glow/ (вид коробки)",
+    "https://www.instagram.com/anna.lahey/ (контакт, личная страница, последний пост 30.11.2026)",
+    "Music: «Romantic Getaway», Ahjay Stelino, Mixkit track 88, https://assets.mixkit.co/music/88/88.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдумано: смотритель, подружка невесты и все их реплики, телефон на подушечке вместо колец, буква M на чеке, рыба с бантом на свадебном столе, ценник «GROWS IT BACK?», коробки на скамьях. Из её интервью: запуск сайта в 11 утра из церкви в день свадьбы, первая покупательница, волосы и слив, уход с работы, 20 миллионов единиц, одна единица каждые четыре секунды (в фильме «box», в источнике «unit»). Место действия церковь: крестов, алтаря, людей и алкоголя в кадре нет, но посмотри, подходит ли тебе сама обстановка. Обещаний про волосы нет: «I never said that». Послушай «Lahey» и «Vida Glow» (в тексте для голоса «Layhee», «Veeda») и паузу музыки на 36–39-й секунде, сведение проверено только приборами. WhatsApp не найден, только личный Instagram; сайт vidaglow.com автоматической проверке не открылся. RED: контраст субтитров (qa/subcontrast) на 25,1–25,4 и 41,25 с: гейт попал на кадры смены реплик, глазами текст на тёмной подложке читается. Прогноз hookscore: 27 % на то, что пролистают меньше четверти, 26 % на выход из пробной раздачи.",
+  "subject": "Vida Glow: two rings under a ringing phone",
+  "text": "Anna, hi! I'm an editor. I made a short motion reel about Vida Glow: the groom's phone rings with orders on the ring pillow. No filming, only your public materials, nobody commissioned it.\nWatch: {reel}\nI have three more ideas: the soup in Japan, the bin for failed products, the box in China. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-cousinsmainelobster_tselikis",
   "date": "2026-12-25",
   "lang": "en",
