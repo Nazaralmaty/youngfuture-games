@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-showpo_lu",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Jane Lu · Showpo",
+  "sub": "основательница и CEO Showpo, австралийский онлайн-магазин женской одежды; Instagram @thelazyceo, 341 184 подписчика, у @showpo 2 006 031",
+  "avatar": "",
+  "poster": "img/ms-showpo_lu.jpg",
+  "reel": "https://www.instagram.com/reel/DhklWnRRo_4/",
+  "clip": "Her Bag Was Empty · 50 с · моушн-ролик на английском",
+  "episode": "https://www.showpo.com",
+  "wa": "",
+  "email": "",
+  "ig": "thelazyceo",
+  "src": [
+    "https://www.nbclosangeles.com/news/business/money-report/this-australian-quit-her-job-at-24-and-started-a-business-out-of-her-parents-garage-now-it-brings-in-over-100-million-a-year/3558379/ (CNBC Make It: костюм и завтрак с родителями, поп-ап магазин, уход партнёра, около $60,000 долга, первая продажа за неделю, товар на полмиллиона долларов, слова родителей, выручка больше $100 млн в год)",
+    "https://intheblack.cpaaustralia.com.au/people/jane-lu-lazy-ceo (INTHEBLACK: пустая сумка для ноутбука, автобус вместе с мамой, гараж родителей, сначала онлайн)",
+    "https://www.showpo.com (логотип, фото платьев)",
+    "https://www.instagram.com/thelazyceo/ (личная страница, последний пост 25.12.2026)",
+    "Music: «Groovy Jazz», https://assets.mixkit.co/music/646/646.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: водитель и пассажирка, все их реплики, рыжая сумка пассажирки, пиджак и мамина кофта на вешалках, автобус и его маршрут, зонты, вид поп-ап магазина, записка GOT A JOB. SORRY, письмо с долгом, телефон с надписью MUM, дом, посылки ORDER, сумка с посылками на столе у родителей, здание с вывеской, плакат showpo.com, вид первого платья.\nПравда из CNBC Make It и INTHEBLACK: Джейн ушла с работы, каждое утро надевала костюм, завтракала с родителями и ехала с мамой на автобусе с пустой сумкой для ноутбука. Партнёр по поп-ап магазину вернулся на работу, остался долг около $60,000. Showpo начался онлайн в гараже родителей, первая продажа была через неделю. Родители не поверили: «that's not possible».\nINTHEBLACK называет долг в австралийских долларах, CNBC просто в долларах. Выручка больше $100 млн в год взята из статьи CNBC 2024 года.\nКрасное и зелёное платья сделаны по фото их сайта, коралловое придумано.\nСведение никто не слушал ушами. WhatsApp не нашли, писать в Instagram.\nГейты: static КРАСНЫЙ, 6,4 % неподвижных клеток при лимите 5 % (гладкие спинка сиденья и небо, камера при этом движется всегда, dead holds 0 %). Остальные гейты зелёные. script даёт отчёт: спор 2 из 4, пассажирка чаще спрашивает, чем возражает.\nПроверить ухом: «Showpo» произнесено «шоу-по», распознаватель пишет «shopo»; «Jane Lu» он слышит как «Jane Liu».",
+  "subject": "Showpo: the empty bag Jane Lu took to work",
+  "text": "Hi Jane! I made a short motion film about Showpo: the empty laptop bag you carried to work every morning. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the blue Elodie maxi, the wedding guest dress, the capsule wardrobe. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-madebymitchell_halliday",
   "date": "2026-12-25",
   "lang": "en",
