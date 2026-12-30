@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rachytska_rachytska",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Khrystyna Rachytska · KHRYSTYNA RACHYTSKA (brand)",
+  "sub": "дизайнер и основательница бренда вышитой одежды ручной работы (Львов), 94 тыс. подписчиков",
+  "avatar": "",
+  "poster": "img/ms-rachytska_rachytska.jpg",
+  "reel": "https://www.instagram.com/reel/DhkphwSM4Q2/",
+  "clip": "Don't wash it · 46 s · motion reel",
+  "episode": "https://www.khrystynarachytska.com",
+  "wa": "",
+  "email": "",
+  "ig": "khrystyna_rachytska",
+  "src": [
+    "contact: https://www.instagram.com/khrystyna_rachytska/ (her name and the brand page in one, media.py 25.12.2026: 94 349 followers, last post 22.12.2026)",
+    "private account: @rachytska",
+    "company phone on the site +380 50 074 97 02 (no WhatsApp named, wa left empty): https://www.khrystynarachytska.com/",
+    "facts: https://forbes.ua/business/vartist-ponad-1000-brend-khristini-rachitskoi-vishivae-sorochki-ponad-pivroku-ta-zakhishchae-ikh-avtorskim-pravom-yak-pidpriemitsya-budue-biznes-z-milyonnim-vitorgom-28042024-20508",
+    "address, hand embroidery, the blouse photo: https://www.khrystynarachytska.com/en/",
+    "music: Keep Smiling — Ahjay Stelino, Mixkit Stock Music Free License, https://assets.mixkit.co/music/15/15.mp3"
+  ],
+  "check": "Придумано: помощник с мылом, хранительница, все реплики, сама старая сорочка и её пятно, колыбель, швейная машинка, белое платье, имена и месяцы на конвертах, молоко на новой блузе. Факты под ними из статьи Forbes и с сайта бренда, ссылки в src: больше 300 старых сорочек в сундуке, на некоторых следы грудного молока, стипендия ушла на швейную машинку, сорочку вышивают больше полугода, платье до девяти месяцев, четверть клиенток копит месяцами. Блуза с чёрной вышивкой взята с их товарной фотографии; пятно на ней нарисовал я, это может задеть, посмотри 41–46 с. Старую сорочку нарисовала нейросеть, это не вещь из её коллекции. Письмо и ролик на английском, а посты у неё на украинском. Личного WhatsApp нет, пиши в Instagram. Голос, музыку и сведение на слух никто не проверял: имя Khrystyna распознаётся как «Christina». Ролик идёт 46 с, дольше желаемых 30–40. Слабые места: событий в кадре 67 в минуту при ориентире 120–150; около 10–11 с камера полсекунды едет по пустой стене к сундуку.",
+  "subject": "A hundred-year-old milk stain nobody is allowed to wash, and what Khrystyna Rachytska makes from it",
+  "text": "Hi Khrystyna! I made a short motion reel about a hundred-year-old milk stain nobody is allowed to wash, and the shirts you make by hand. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: bead neckpieces, Venetian glass, a black blouse. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-fuelfinance_mysko",
   "date": "2026-12-25",
   "lang": "en",
