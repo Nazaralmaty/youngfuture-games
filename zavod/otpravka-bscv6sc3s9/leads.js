@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-seedsprout_kovic",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Sophie Kovic · Seed & Sprout",
+  "sub": "основательница Seed & Sprout (Байрон-Бей, Австралия), стальные ланч-боксы и посуда для кухни, 139 тыс. подписчиков",
+  "avatar": "",
+  "poster": "img/ms-seedsprout_kovic.jpg",
+  "reel": "https://www.instagram.com/reel/Dhlarb4B7lm/",
+  "clip": "It has to fit · 56 s · motion reel",
+  "episode": "https://seedsprout.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "sophiekovic",
+  "src": [
+    "contact: https://www.instagram.com/sophiekovic/ (her own account, bio «Founder of @seedandsproutco», media.py 26.12.2026: 138 876 followers, last post 11.12.2026)",
+    "facts: https://seedsprout.com.au/pages/who",
+    "facts: https://www.smartcompany.com.au/smart50-awards-2026/seed-and-sprout-ranks-sixth-smart50-awards-2026/",
+    "the million, the same week, $269,000: https://www.instagram.com/reel/DcGNK-3x0H5/ (her own reel)",
+    "Rebecca Williams: https://www.smartcompany.com.au/retail/how-seed-sprout-transformed-itself-australia-fastest-growing-retailers/",
+    "product: https://seedsprout.com.au/products/stainless-steel-bento-crunchbox-lunchbox-pots",
+    "music: Swings and Slides — Ahjay Stelino, Mixkit Stock Music Free License, https://assets.mixkit.co/music/14/14.mp3"
+  ],
+  "check": "Придумано нами: проверяющая и папа, все реплики, старый контейнер, гора коробок, монеты, счётная машина, ярлыки, картонные коробки с надписью «24 lunchboxes», укус на бутерброде. Чувствительное: в фильме сказано про долг и про то, что компания едва не закрылась. Это публично: первое есть в её же рилсе, второе в SmartCompany, но тема личная, решите до отправки. $269,000 в её рилсе — деньги, которые надо было найти в ту неделю; к приходу Rebecca Williams (сентябрь 2022) фильм ведёт только словом «then». Все суммы в австралийских долларах, в кадре это не подписано; $27.5M взято из Smart50 2026. WhatsApp не найден, кнопка только Instagram. Человек ролик не слушал: whisper разобрал весь текст, проверьте на слух голоса и музыку. Красным остался гейт статики: 5.8 % при норме 5 %, хуже всего 26–28 с (карточка TO FIND $269,000). Голоса сменяются 2.3 раза за 10 с, ориентир 2.8.",
+  "subject": "One carrot, one pasta and the wall Sophie Kovic put first into a lunchbox and then into the business",
+  "text": "Hi Sophie! I made a short motion reel about one carrot, one box of pasta and the wall you put between them. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the compost bin, the Swedish cloths, the roll-top bag. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-carolsdaughter_price",
   "date": "2026-12-26",
   "lang": "en",
