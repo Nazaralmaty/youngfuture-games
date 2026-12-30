@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-mudryk_pishchak",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Оксана Пищак · Мудрик",
+  "sub": "основательница сети детских центров «Мудрик», Украина; Instagram @oksana.pishchak, 17 084 подписчика, у @mudryk_official 5 063",
+  "avatar": "",
+  "poster": "img/ms-mudryk_pishchak.jpg",
+  "reel": "https://www.instagram.com/reel/DhkCdmRpG6I/",
+  "clip": "A, B, C · 52 с · моушн-ролик на английском",
+  "episode": "https://www.womanfranch.com",
+  "wa": "",
+  "email": "",
+  "ig": "oksana.pishchak",
+  "src": [
+    "https://forbes.ua/business/girls-power-yak-oksana-timkiv-pobuduvala-ekosistemu-yaka-robit-z-zhinok-pidpriemnits-istoriya-merezhi-tsentriv-rannogo-rozvitku-mudrik-19072023-14900 (Forbes Ukraine, 19.07.2023: игрушки взяла у своего ребёнка, комната 10 м², 1000 визиток, ABC Club, второй центр в Калуше и третий в Ивано-Франковске, четыре года на инструкции и программы, 500 евро задатка из Стрыя на первой встрече)",
+    "https://www.instagram.com/mudryk_official/ («100+ центрів», занятия с 1 года)",
+    "https://mudryk.com.ua (пробное занятие, логотип, телефон компании +380 67 522 06 91)",
+    "https://womanfranch.com (телефон компании +380 67 376 96 23, info@womanfranch.com)",
+    "https://www.instagram.com/oksana.pishchak/ (контакт, личная страница, в шапке обе её компании)",
+    "Music: «Owies Ukulele», Michael Ramir C., https://assets.mixkit.co/music/1072/1072.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: сборщик долгов, ночная уборщица, все реплики, просрочка и счёт, чемоданчик, папка с закладками, конверт. Кубики это образ: три кубика = три первых центра.\nПравда из источников: игрушки для первых занятий она взяла у своего ребёнка; первая комната 10 м²; раздала 1000 визиток; центр назывался ABC Club; второй в том же городе, третий в Ивано-Франковске; четыре года писала инструкции и программы; женщина из Стрыя дала 500 евро задатка на первой встрече.\n«Больше ста центров» это их собственная цифра из шапки Instagram, Forbes в 2023 году писал про 80.\nForbes называет её Оксаной Тимкив, в Instagram она Пищак: в ролике и письме только Пищак.\nСведение никто не слушал ушами. Послушай, как звучат «Pishchak» и «Stryi».\nЛичного WhatsApp нет, на сайтах только телефоны компании. Писать в Instagram.\nRED: plan.see на строке 22. Гейт ищет в описании кадра слова от четырёх букв, а в реплике «And up.» таких нет. Кадр у строки есть.\nСлабое место: большую часть фильма в кадре предметы без людей, сборщика заменяет луч фонаря.\nРаспознавалка на готовом звуке путает «Pishchak», «Stryi» и «kids' centre», на отдельных дублях с подсказкой имена слышит верно.\nНа 8,5 с четверть секунды 8 % кадра почти чёрные, это внутренность чемоданчика при повороте камеры.",
+  "subject": "Mudryk: three toy blocks, a hundred centres",
+  "text": "Hi Oksana! I made a short motion film about Mudryk: a debt collector comes for three toy blocks and finds a hundred children's centres. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the advent challenge, getting ready for school, one child or a group. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-etnodim_cherukha",
   "date": "2026-12-25",
   "lang": "en",
