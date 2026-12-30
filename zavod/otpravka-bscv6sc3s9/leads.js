@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-blueland_paiji",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Sarah Paiji Yoo · Blueland",
+  "sub": "сооснователь и CEO Blueland, США: чистящие таблетки и многоразовые бутылки; Instagram @spaiji, 24 731 подписчик, у @blueland 474 959",
+  "avatar": "",
+  "poster": "img/ms-blueland_paiji.jpg",
+  "reel": "https://www.instagram.com/reel/DhlnaRbBOqs/",
+  "clip": "Sign Here · 50 с · моушн-ролик на английском",
+  "episode": "https://www.blueland.com",
+  "wa": "",
+  "email": "",
+  "ig": "spaiji",
+  "src": [
+    "https://www.blueland.com/about-us (копия web.archive: Most household cleaning products are 90% water)",
+    "https://sell.amazon.com/blog/seller-stories/blueland (bananas, вода дома, упаковочные машины под пластик, машина из Европы, почти год)",
+    "https://www.shopify.com/blog/blueland-building-for-impact (three heads, таблица с сотнями химиков, один согласился)",
+    "https://www.entrepreneur.com/building-a-business/this-founders-unusual-strategy-led-her-business-to-profitability-and-300m-in-lifetime-sales (over $300 million in lifetime sales, 24.11.2025)",
+    "https://www.instagram.com/spaiji/ (личная страница, bio «Co-founder & CEO @blueland»)",
+    "Фото товара и логотип: магазин blueland.com",
+    "Music: «Down the Hill» — Michael Ramir C., https://assets.mixkit.co/music/844/844.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: водитель, хозяйка, игрушечный грузовик на её столешнице, все реплики, велосипед, вывеска «Liquid Cleaner Co.», станок «Plastic Wrapper», номера химиков, глазки у таблетки. По источникам: 90 % воды в обычных средствах, «bananas», отказы заводов и «three heads», таблица с сотнями химиков, упаковка в бумагу вместо пластика, станок из Европы и ещё почти год, больше 300 млн долларов продаж за всё время (Entrepreneur, 24.11.2025, новее цифры нет). Красный гейт: noir plan.see, строка 19 «You've got a tap»: в ней нет слова длиннее трёх букв, скрипту не с чем сверить кадр; кран в этот момент в кадре. Сведение ушами не слушали. Распознавание услышало «ma'am» как «man» и «You've got a tap» как «You've got to tap»: послушать 0:01 и 0:37. WhatsApp не найден, писать в Instagram. Первые 2,5 с спокойнее остального ролика (движение 2.5 против 5–7 дальше): посмотреть, держит ли начало. На самых быстрых пролётах (0:29) копия ig.mp4 чуть мягче мастера.",
+  "subject": "Blueland: a bottle that is 90% water meets a tap",
+  "text": "Hi Sarah! I made a short motion film about Blueland: a delivery truck brings water to a woman who has a tap. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: the Toilet Cleaner set, the Dishwasher set, the PowerDuo laundry tablets. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-goodr_crowe",
   "date": "2026-12-26",
   "lang": "en",
