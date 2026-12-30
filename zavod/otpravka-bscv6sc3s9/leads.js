@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-beautyblender_silva",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Rea Ann Silva · Beautyblender",
+  "sub": "основатель и CEO Beautyblender, спонж для макияжа, США; Instagram @reaannsilva, 31 586 подписчиков, у бренда @beautyblender 2 909 112",
+  "avatar": "",
+  "poster": "img/ms-beautyblender_silva.jpg",
+  "reel": "https://www.instagram.com/reel/DhlszbaR1jO/",
+  "clip": "Soft-Boiled · 48 с · моушн-ролик на английском",
+  "episode": "https://beautyblender.com",
+  "wa": "",
+  "email": "",
+  "ig": "reaannsilva",
+  "src": [
+    "https://podcasts.apple.com/us/podcast/beautyblender-rea-ann-silva/id1150510297?i=1000589650585 (первый спонж вырезан руками из поролонового клина; холодный звонок человеку из отрасли, который чуть не повесил трубку)",
+    "https://wearemitu.com/wearemitu/culture/rea-ann-silva-beautyblender-from-tv-sets-to-sephora/ (гримёр, одна из первых съёмок в HD, резала спонжи между дублями)",
+    "https://www.hola.com/us/latinapowerhouse/20200918521509/rea-ann-silva/ (линии и разводы видны на HDTV; актёры и гримёры забирали спонжи себе)",
+    "https://podcasts.apple.com/us/podcast/the-problem-every-makeup-artist-faces-and-how-i-turned/id900763980?i=1000750152924 (продажа каждые 12 секунд, выпуск 17.02.2026)",
+    "https://www.instagram.com/p/DeNRRyAknTg/ (спонжи без краёв, вырезанные руками)",
+    "https://www.instagram.com/reaannsilva/ (контакт: личная страница, в био Founder, CEO @beautyblender, последний пост 22.12.2026)",
+    "Музыка: Mixkit 752 «Romantic 01», Lily J, https://assets.mixkit.co/music/752/752.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придуманы осветитель, повар, звезда, все реплики, яйцо на гримёрном столе, расписки I.O.U. от актёров, тост и телефон с наклейкой THE GUY IN THE BUSINESS. Факты про срезанные углы, HD, актёров, холодный звонок и продажу каждые 12 секунд взяты из её интервью и прессы, ссылки в src.\nИмя звучит «Ри-Энн», так его произносят ведущие подкастов. Послушай его там, где на столе табличка REA ANN SILVA.\nСведение никто не слушал ушами.\nWhatsApp не нашёл, писать в Instagram.\nГейты все зелёные. Проверка subcontrast меряет только чисто белый текст и на этом ролике не измерила ни одного кадра, поэтому контраст померен отдельно: от 5,8 к 1, ниже только в доли секунды, пока титр сменяется.\nСамые длинные строки субтитров выходят за безопасную зону примерно на 6 px с каждого бока.\nВ ig.mp4 зерно мягче, чем в reel.mp4, квадратов на проверенных кадрах нет.",
+  "subject": "Beautyblender: somebody salted the sponge",
+  "text": "Hi Rea Ann! I made a short motion film about Beautyblender: a hungry gaffer salts your sponge, thinking it's his egg. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: your 18 Allure awards, starting in your forties, the Paris hot chocolate pop-up. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-lovevery_rolph",
   "date": "2026-12-26",
   "lang": "en",
