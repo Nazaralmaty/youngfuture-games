@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-gotjunk_scudamore",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Brian Scudamore · 1-800-GOT-JUNK?",
+  "sub": "Основатель и CEO 1-800-GOT-JUNK? (вывоз хлама, Ванкувер): 32 398 подписчиков у него, 27 634 у @1800gotjunk",
+  "avatar": "",
+  "poster": "img/ms-gotjunk_scudamore.jpg",
+  "reel": "https://www.instagram.com/reel/DhlyvR6BgQa/",
+  "clip": "Four legs · 52 s · motion reel",
+  "episode": "https://www.1800gotjunk.com",
+  "wa": "",
+  "email": "",
+  "ig": "brianscudamore",
+  "src": [
+    "https://www.cnbc.com/2020/08/01/how-the-1-800-got-junk-founder-became-a-multimillionaire.html",
+    "https://www.1800gotjunk.com/en-us/blog/posts/my-first-million-2019",
+    "https://www.1800gotjunk.com/en-us",
+    "https://www.instagram.com/brianscudamore/",
+    "https://www.instagram.com/1800gotjunk/"
+  ],
+  "check": "Придуманы: оба соседа и все реплики, оба дивана, шурин, кружки, записка I'M SORRY на борту, смех, часы. Из источников: пять машин и 11 сотрудников в 1994-м, «простите», отпустил всех разом, один не может вести пять машин, проверка «проведи день со мной в машине», «нанимай счастливых людей», новое имя компании, «миллион долларов в день до полудня» (блог компании 2019 года, сегодняшняя цифра не проверена), слоган All you have to do is point! Время сжато: от 1994 года до сегодня одно утро. Номер 738-JUNK был на первой машине, в фильме он на всех пяти; слоган на борту сегодняшней машины поставлен нами. Слабое: гейт static красный (8,4 % неподвижных клеток при норме 5 %, полностью замерших кадров нет): в основном это пустой асфальт внизу кадра с грузовиками. Событий 58 в минуту при ориентире 120. На 7–9 с левый край дивана за кадром, на 47–49 с диваны частично обрезаны на ходу. Первая фраза на «ты», это реплика соседа. Микс ушами не слушан, whisper расслышал все реплики.",
+  "subject": "A sofa walks out on two legs until the right second person takes the other end",
+  "text": "Hi Brian! I made a short motion reel about 1-800-GOT-JUNK?: a sofa walks out on two legs and waits for the right person to take the other end. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the wrong price in the paper, one armchair, the $700 truck. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-nyon_moore",
   "date": "2026-12-29",
   "lang": "en",
