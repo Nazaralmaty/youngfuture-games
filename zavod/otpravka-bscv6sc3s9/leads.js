@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lovevery_rolph",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Jessica Rolph · Lovevery",
+  "sub": "сооснователь и CEO Lovevery, американский бренд развивающих игрушек (Бойсе); Instagram @jessicarolph, 31 822 подписчика",
+  "avatar": "",
+  "poster": "img/ms-lovevery_rolph.jpg",
+  "reel": "https://www.instagram.com/reel/Dhlq_cNNLJT/",
+  "clip": "Aisle 9 · 48 с · моушн-ролик на английском",
+  "episode": "https://lovevery.com",
+  "wa": "",
+  "email": "",
+  "ig": "jessicarolph",
+  "src": [
+    "https://www.nbcmiami.com/news/business/money-report/49-year-old-mom-turned-her-homemade-baby-toys-into-a-business-now-it-brings-in-226-million-a-year/3371629/ (CNBC Make It, июль 2024: труба из магазина, отпилили кусок, сын «светился»; Родерик Моррис; почти два года работы, $140, примерно втрое дороже самых дорогих ковриков; первый год на Amazon; 34 страны)",
+    "https://as.cornell.edu/news/alums-company-nourishes-babies-brains-through-science-backed-play (Cornell: игрушки, которые светятся и звучат от кнопки)",
+    "https://lovevery.com (логотип, фото Play Gym)",
+    "https://www.instagram.com/jessicarolph/ (личная страница)",
+    "https://www.instagram.com/lovevery/ (темы следующих роликов)",
+    "Music: «Kidding Around», https://assets.mixkit.co/music/9/9.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Сцена выдумана: магазин, продавщица, сантехник, 9-й ряд, последняя труба, потоп, кастрюля и все реплики. Мячик тоже наш: в CNBC сказано только, что сын просунул в трубу «что-то». Игрушки, Play Gym и коробки нарисованы, Play Gym сверен с фото компании. На полке 34 посылки по числу стран (данные 2024 года, год в кадре не назван). В столбиках монет верно только «примерно втрое дороже», цен ковриков в источнике нет. «Первое место на Amazon за первый год» известно со слов представителя компании через CNBC. Микс на слух никто не проверял. Слабее всего два места: 7,5–10 с (движения меньше, чем вокруг) и быстрые пролёты, где в ig.mp4 чуть видно сжатие. RED: musicgap 19–20 с, музыка нарочно замолкает после «Wait» и возвращается на «Ha!». flashes не запустился (ему нужен spec.js), вспышки проверены flashcount: 0.",
+  "subject": "Lovevery: a plumber's last pipe went to a baby",
+  "text": "Hi Jessica! I made a short motion film about Lovevery: a plumber wants the last pipe in the store, but a baby got it first. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Woodland Play Gym, the empty Play Kit box, how to say Lovevery. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-missoma_hordern",
   "date": "2026-12-26",
   "lang": "en",
