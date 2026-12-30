@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-stingray_kukhlenko",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Serhii Kukhlenko · Stingray",
+  "sub": "Основатель и CEO Stingray: автомобильные коврики с бортиками. Дроздовичи, Львовская область; личный Instagram @kukhlenkoserhii, марка @carmats.stingray.",
+  "avatar": "",
+  "poster": "img/ms-stingray_kukhlenko.jpg",
+  "reel": "https://www.instagram.com/reel/Dhj9TWNhu4E/",
+  "clip": "Read the mat · 52 s · motion reel",
+  "episode": "https://stingray.com.ua",
+  "wa": "",
+  "email": "",
+  "ig": "kukhlenkoserhii",
+  "src": [
+    "https://stingray.com.ua/zasnovnyk/ : основатель, бортики до 35 мм, больше 1000 моделей авто, больше 15 стран",
+    "https://stingray.com.ua/pro-nas/vyrobnytstvo/ : 3D-сканер, своя форма под каждую модель",
+    "https://forbes.ua/business/zaminili-rosiyskikh-postachalnikiv-yak-virobnik-avtokilimkiv-zi-lvivshchini-vibuduvav-eksport-u-15-krain-u-vuzkiy-nishi-istoriya-stingray-29072026-40818 : новый цех 2021 года, кредит, счета «фактично нуль», выход на экспорт",
+    "https://www.instagram.com/p/DhLQFihxMOs/ : 340 000 ковриков за год",
+    "Контакт: https://www.instagram.com/kukhlenkoserhii/ ; линия компании +38 (067) 819 10 71, +38 (050) 301 11 93, manager18@stingray.ua — https://stingray.com.ua/kontakty/",
+    "Музыка: Curiosity, Diego Nava, Mixkit Stock Music Free License; бетон, асфальт, дерево: Poly Haven, CC0"
+  ],
+  "check": "Сцена придумана: ночная мойка, водитель, мойщик, золотая рыбка из лопнувшего пакета, ведро и банка. Высказываний Сергея в ролике нет, лица нет. Факты с их сайта, из Forbes Ukraine и их поста: цех 2021 года и кредит, остановка продаж, счета почти на нуле, банки просили вернуть кредиты, об экспорте раньше не думали, больше 15 стран, 340 000 ковриков за год, скан пола и своя форма под модель. Причину остановки продаж (война) ролик не называет. «До 35 мм» взято со страницы основателя; в FAQ того же сайта бортики 15 и 30 мм. «One mould for every model» коротко пересказывает страницу производства. Телефоны +38 067 819 10 71 и +38 050 301 11 93 на сайте: линия компании, поэтому wa пустой. Микс на слух не проверен, только замерами. Слабое: в цехе и на дороге субтитр местами ложится на рыбу, чистый ковёр на 44–46 с кадр простой. Все гейты зелёные; хук-прогноз 4 пункта из 5 (мало текста в первом кадре).",
+  "subject": "STINGRAY: a goldfish in the car mat",
+  "text": "Hi Serhii! I made a short motion reel about Stingray: a goldfish survives in a car mat because the rims held the water. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the 3D scanner, the mat under a washing machine, the road to thirty countries. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-papas-kazzibeach",
   "date": "2026-12-30",
   "lang": "en",
