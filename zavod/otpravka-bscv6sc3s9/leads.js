@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-gepur_sadovska",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Kateryna Sadovska · Gepur",
+  "sub": "Соосновательница украинской марки одежды Gepur (с 2012 года): платья, трикотаж, костюмы; своё производство 10 000 м². По первой профессии инженер-проектировщик. Семейный Instagram @sadovski_family; марка @gepurofficial.",
+  "avatar": "",
+  "poster": "img/ms-gepur_sadovska.jpg",
+  "reel": "https://www.instagram.com/reel/DhlAo3dO0B-/",
+  "clip": "Column seven · 52 s · motion reel",
+  "episode": "https://gepur.com",
+  "wa": "",
+  "email": "",
+  "ig": "sadovski_family",
+  "src": [
+    "https://forbes.ua/business/yak-budivelniki-sadovski-vidmovilisya-vid-roboti-mrii-i-pobuduvali-brend-odyagu-na-100-mln-grn-pochalosya-vse-z-kopiy-zirkovogo-odyagu-i-maminogo-virobnitstva-keys-brendu-gepur-27092024-23771 : она инженер-проектировщик, Олег строитель; шили параллельно как хобби, цех его мамы, клиентов в 10 раз больше несколько лет подряд, Gepur с 2012 года, производство 10 000 м²",
+    "https://gepur.com/en/article/the-sadovsky-family-at-the-marketing-forum : «A €600 dress begins with saying no to a €3 dress.»",
+    "https://gepur.com/en/product/plate-48655 : платье, по фотографии которого собрана модель",
+    "Контакт: https://www.instagram.com/sadovski_family/ , ссылка на него стоит на авторской странице Катерины https://gepur.com/en/blog-author/kateryna-sadovska ; линия компании +38 073 735 88 32, +38 096 375 52 39, +38 068 069 00 03 — https://gepur.com/en/info/contacts",
+    "Музыка: Swing is the Answer, Diego Nava, Mixkit Stock Music Free License (https://assets.mixkit.co/music/526/526.mp3); бетон и доски: Poly Haven, CC0"
+  ],
+  "check": "Придуманы стройка, прораб, голос из бюро по рации, потерянный лист 7, тубус с платьем и все реплики. Факты взяты у Forbes Ukraine и с сайта Gepur, ссылки ниже. Число 1300 на чертеже и рулетке придумано для сюжета, в карточке товара его нет. Цена €600 и €3 взята из слов Олега Садовского, а не из прайса.\nПлатье собрано в 3D по фотографии товара 48655: форма, ворот, рукава и швы те же, вязка упрощена. Швы на модели чуть слабее, чем на фото.\nМикс и голоса на слух никто не проверял, только приборами. Послушайте паузу музыки на 39–41 с и имя Kateryna Sadovska на 10 с.\nЛичного WhatsApp нет: телефоны на сайте Gepur общие, поэтому поле пустое. Писать в @sadovski_family, это их семейный аккаунт, в шапке назван Gepur.\nКрасный гейт: static 5,3 % при норме 5 %. Гладкие тёмные места под медленной камерой, заметнее всего на первой секунде, у штампа на 11 с и в финале на 50–52 с. Гейт flicker зелёный, но сам показывает 2,41 при ориентире 2,0: это свет, который зажигается по рядам в цехе.\nТкань в тубусе на 44 с сначала была похожа на бутылку, я переделал её в свёрток с петлёй. Взгляните на это место ещё раз.",
+  "subject": "Gepur: a steel column with sleeves",
+  "text": "Hi Kateryna! I made a short motion reel about Gepur: a foreman builds a column from your drawing, and it turns out to be a dress. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the new Kyiv store, the Carpathian sweaters, Gift Atelier. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-vidaglow_lahey",
   "date": "2026-12-25",
   "lang": "en",
