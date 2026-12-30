@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-thecoat_silchenko",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Katya Silchenko · The COAT",
+  "sub": "Основательница и креативный директор бренда The COAT. Киев, Украина; Instagram @katyasilchenko, 324 980 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-thecoat_silchenko.jpg",
+  "reel": "https://www.instagram.com/reel/DhjwaoJhnF8/",
+  "clip": "Hands off that switch · 45 s · motion reel",
+  "episode": "https://thecoat.com.ua",
+  "wa": "380664710002",
+  "email": "",
+  "ig": "katyasilchenko",
+  "src": [
+    "https://forbes.ua/lifestyle/golovna-emotsiya-tizhnya-zasnovnitsya-brendu-the-coat-katerina-silchenko-odruzhilasya-na-vlasnomu-pokazi-skilki-koshtuvalo-feshn-vesillya-10092025-32513: 8 сентября 2025 года, показ The Coat SS26 закрывал неделю моды, дизайнер вышла вслед за моделями в белом кружевном платье и вышла замуж на глазах у 700 гостей",
+    "https://harpersbazaar.com.ua/fashion/collections/the-coat-by-katya-silchenko-vesna-lito-2026-svyato-lyubovi-shcho-vidnakhodyt-sebe-u-modi/: свадьба закрыла показ и 57-й сезон",
+    "https://newsukraine.rbc.ua/news/next-to-eva-longoria-and-heidi-klum-katia-1759231347.html: чемпионка Украины по бальным танцам, финалистка Блэкпула, бренд создан в 2014 году; брак зарегистрировали весной 2025 года",
+    "https://thecoat.com.ua/about: основан в 2014 году",
+    "https://www.instagram.com/p/DdO-iE1Depz/: фото того вечера, по нему нарисованы окно из ламп, накидка и белый пиджак",
+    "Контакт: https://www.instagram.com/katyasilchenko/; WhatsApp +380664710002 указан на thecoat.com.ua, это номер компании, а не личный"
+  ],
+  "check": "Придумано: осветитель, костюмерша, рубильник, бирка со словами LAST и «Mine. K.», лист показа, туфли, чашка и все реплики. Факты под ними из статей, ссылки в src. Закулисье, подиум, платье и накидка нарисованы нами, накидка и окно из ламп по фото из её поста; это не её настоящее платье. Лиц нет: невеста со спины или с низко опущенной головой, лицо в тени, жених только со спины. Брак они оформили ещё весной 2025 года, поэтому в ролике «wedding» и «groom», слова «вышла замуж» нет. WhatsApp общий, компании, поэтому сначала пиши в Instagram. Голос, музыку и сведение на слух никто не проверял. Ролик идёт 45 с, дольше желаемых 30–40. Слабые места: возражение звучит на 5.0 с, ориентир 4.0; первые 2.5 с спокойнее остального ролика. Одна проверка красная: контраст субтитров, 10 замеров из 355. Она принимает ряды ламп за буквы, сам текст на тёмной подложке читается. Глянь на 29-й, 30-й и 43-й секундах. Что изменилось во второй версии (45 с, звук и текст те же): на 37–42 с невеста спереди теперь та же, что со спины: белое кружево, светлые волосы, венок, подол лежит на полу с тенью, спереди у платья виден короткий шлейф. Белый пиджак закрывает кадр на 3–4 кадра вместо 9–10.",
+  "subject": "Последний показ недели моды в Киеве. Осветитель хочет погасить свет, а костюмерша не даёт: на вешалке висит ещё одно платье с биркой LAST. На обороте бирки написано «Mine. K.»: дизайнер выходит в нём сама, и показ оказывается её свадьбой.",
+  "text": "Hi Katya! I made a short motion reel about the night your show ended with your wedding: a lighting man nearly cuts the light too early. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the OPÉRA show, the goat headpieces, the painted Sicilian dress. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-antonio-sanvalentino",
   "date": "2026-12-30",
   "lang": "en",
