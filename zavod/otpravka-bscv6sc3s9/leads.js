@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-rich-richlu",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Gavin Rich",
+  "sub": "Tough Duck, Richlu Manufacturing (Winnipeg, Canada), guest of Careers Under Construction",
+  "avatar": "",
+  "poster": "img/zs-gs-rich-richlu.jpg",
+  "reel": "https://www.instagram.com/reel/DhjYVH8BOh4/",
+  "clip": "1,200 shirts recalled, the snaps popped off with butter knives · from 41:38 · 78 s",
+  "episode": "https://toughduck.com",
+  "wa": "",
+  "email": "inquiries@toughduck.com",
+  "ig": "toughduck",
+  "src": "Episode https://www.youtube.com/watch?v=IC5NgenQ1bk (channel Careers Under Construction, 2026-12-01, 49:25). Email inquiries@toughduck.com: https://toughduck.com/pages/contact . Instagram https://www.instagram.com/toughduck/ is linked on https://toughduck.com . Shirt photos: https://toughduck.com/products/quilt-lined-flannel-shirt . Map: Natural Earth, public domain.",
+  "check": "Рез человеком не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта и Instagram общие, компании: письмо обращено к Гэвину, прочтёт тот, кто их ведёт; личный аккаунт и WhatsApp не найдены. Подписчики и дата поста 28.12 взяты из подбора лида 29.12. Филлеры и вдохи на слух НЕ ПРОВЕРЕНО («you know» внутри фразы осталось). Порядок: первая фраза взята из 43:09, дальше история идёт по времени. Название рубашки на фото взято с сайта. Красные гейты: zoomsmooth (47.37, 58.50, 59.00, 59.57, 60.17 с: там он проводит рукой перед лицом), master (5 швов по карте слов whisper, по звуку у каждого тишина от 0.13 с; 4 неясных места: 37.36, 46.79, 57.49, 69.91), staleframes (карта и нож из прошлого рендера, отличается только дрожание линии), p1check (длина 72.7 с при норме 60).",
+  "subject": "A clip from your Careers Under Construction episode",
+  "text": "Hi Gavin, I watched your Careers Under Construction episode and cut a clip from it: 1,200 quilted shirts, the snaps falling off, the butter knives, and what your father said when they were gone. From 41:38, 78 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-watkins-gcaquapark",
   "date": "2026-12-30",
   "lang": "en",
