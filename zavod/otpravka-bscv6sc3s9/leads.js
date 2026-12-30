@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-antonio-sanvalentino",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Antonio Bellantone",
+  "sub": "Owner of San Valentino Pasticceria (Sydney), guest of Stories Unlocked Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-antonio-sanvalentino.jpg",
+  "reel": "https://www.instagram.com/reel/Dhjt-_FBkdt/",
+  "clip": "He puts his 150 thousand into a pastry shop, it loses $3,000 a week, his wife asks «what have we done?»; the day he goes to hospital there is a line at the door · from 47:04 (cut from 47:04–50:14) · 75 s",
+  "episode": "https://www.sanvalentinopasticceria.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "san.valentino",
+  "src": "Episode https://www.youtube.com/watch?v=xN9xA-3dy4c («From Calabria to Sydney: The Man Behind San Valentino | Antonio Bellantone (S4 Episode 11)», 2026-12-18, 1:34:00). Owner and shops: https://www.sanvalentinopasticceria.com.au/our-story. Instagram: https://www.instagram.com/san.valentino/ (16,773 followers, last post 25.12.2026). Video of the shop: https://www.instagram.com/reel/DYqJrycAUzm/, https://www.instagram.com/reel/Df52bsHlaI7/.",
+  "check": "Пишем в Instagram магазина san.valentino: личного аккаунта, почты и WhatsApp не нашёл, на сайте только телефон 02 8094 8778. Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО. Первая фраза «I was losing $3,000 a week» вынесена вперёд, в выпуске она на 48:15. Вырезаны: рассказ о прежнем хозяине, букмекерская контора, подробности болезни. На слух спорно: «What we did?», «it wasn't making money» (whisper слышит «he»). Видео магазина снято из Instagram San Valentino. Рядом с Antonio на сайте владелицей названа и жена Josie. RED: master (4 неясных места 1.64, 3.53, 9.72, 24.63), onetext, frame, subcontrast, p1check.",
+  "subject": "A clip from your episode: the line at San Valentino",
+  "text": "Hi Antonio, I watched your Stories Unlocked episode and cut a clip from it: you put your 150 thousand into a shop, it loses $3,000 a week, and then the day you go to hospital there is a line at the door. From 47:04, 75 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-steinberg-arthurs",
   "date": "2026-12-30",
   "lang": "en",
