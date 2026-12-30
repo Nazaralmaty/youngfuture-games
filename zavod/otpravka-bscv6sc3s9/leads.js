@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-boostjuice_allis",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Janine Allis · Boost Juice",
+  "sub": "основательница Boost Juice, соки и смузи, почти 600 магазинов в 14 странах, Мельбурн; Instagram @janine_allis, 109 073 подписчика",
+  "avatar": "",
+  "poster": "img/ms-boostjuice_allis.jpg",
+  "reel": "https://www.instagram.com/reel/DhlWx-GPa8F/",
+  "clip": "Twenty Times Bigger · 53 с · моушн-ролик на английском",
+  "episode": "https://www.boostjuice.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "janine_allis",
+  "src": [
+    "https://smartcompany.com.au/?p=97487 (яблоки в 20 раз больше; рисовала магазин сама; магазины в США в дереве; $250 000 от друзей; хотела работу на полдня, вышло 17 часов; первый магазин в Аделаиде, 2000)",
+    "https://www.smartcompany.com.au/entrepreneurs/boost-juice-founder-janine-allis-success/ (свёкор сидел у магазина и считал прохожих)",
+    "https://insideretail.com.au/ir-pro/why-boost-juice-still-wins-on-loyalty-25-years-and-600-stores-later-202508 (почти 600 магазинов в 14 странах, август 2025)",
+    "https://www.boostjuice.com.au (логотип и стакан)",
+    "https://www.instagram.com/janine_allis/ (контакт: личная страница, в био Founder: @boost_juice)",
+    "Музыка: «Long Gone», Michael Ramir C., https://assets.mixkit.co/music/1186/1186.mp3 (Mixkit Stock Music Free License)",
+    "Текстуры: Poly Haven, CC0"
+  ],
+  "check": "Придуманы два грузчика и все их реплики, яблоко как предмет (у неё были картинки яблок в 20 раз больше настоящих), удары о дверь, лист со счётом и строка «with apple», пачки денег, часы, сапожки и змей, вид первого магазина и американской витрины, 600 яблок.\nИз интервью и прессы взяты: рисунок магазина от руки, дерево без фруктов в американских соковых барах, $250 000 от друзей, свёкор, который считал прохожих, работа на полдня и 17 часов в день, почти 600 магазинов (август 2025). Ссылки в src.\nСведение никто не слушал ушами. Послушай имя Janine Allis на 5-й секунде, «saw» на 10-й и «Grab your end» на 51-й: распознавание на полном миксе услышало «sold» и «rent», на чистой озвучке «saw» прочло верно; субтитры правильные.\nВ этой же партии ролик Chatbooks тоже про двух грузчиков, предмет и сюжет другие. Не ставь их рядом в ленте.\nГрузчиков в кадре почти нет: их слышно, а видно только тени.\nWhatsApp не нашёл, писать в Instagram.\nRED joints, «копии» 28.3–28.5 с: посмотрел кадры в полном размере, двоения нет, проверка цепляется за ряд одинаковых палочек на листе.\nRED colour.red_accent, 17.5 % при норме 15 на 39-й секунде: закат на стене, так задумано.\nRED plan.values и plan.see (реплика 20): подписи в плане сцен, не картинка; правил план не стал.\nПроверка контраста субтитров кремовые буквы не распознала, померил отдельно: ниже нормы только кадры, где подпись появляется или гаснет.",
+  "subject": "Boost Juice: an apple that won't fit through the door",
+  "text": "Hi Janine! I made a short motion film about Boost Juice: two movers can't get a giant apple through your first shop's door. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: Merry Cherry, Glow Latte, how you hold your Boost. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-bala_holloway",
   "date": "2026-12-26",
   "lang": "en",
