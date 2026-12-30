@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-farmgirl_stembel",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Christina Stembel · Farmgirl Flowers",
+  "sub": "Основательница и CEO Farmgirl Flowers, цветы с доставкой, Сан-Франциско. 7 788 подписчиков у неё, 522 771 у компании",
+  "avatar": "",
+  "poster": "img/ms-farmgirl_stembel.jpg",
+  "reel": "https://www.instagram.com/reel/DhlPdNfgvAF/",
+  "clip": "She Needed the Sack · 54 с · моушн-ролик на английском",
+  "episode": "https://farmgirlflowers.com",
+  "wa": "",
+  "email": "",
+  "ig": "christinastembel",
+  "src": [
+    "https://www.ypo.org/2019/09/christina-stembel-grows-farmgirl-flowers-into-a-blossoming-success/",
+    "https://sweetyhigh.com/read/christina-stembel-farmgirl-flowers-founder-interview-092922",
+    "https://spaandbeautytoday.com/articles/behind-the-brand-farmgirl-flowers-makes-thoughtfully-designed-floral-arrangements-for-every-occasion",
+    "https://fortune.com/2025/11/19/farmgirl-flowers-founder-exit-profitability/",
+    "https://www.instagram.com/p/DhR_lbVopwC/",
+    "https://assets.mixkit.co/music/847/847.mp3 · It's April, Michael Ramir C., Mixkit Stock Music Free License",
+    "https://polyhaven.com/license · текстуры CC0"
+  ],
+  "check": "Придуманы кофейня, бариста, покупатель, все реплики, грустный букет, квартира, лист от хозяина, ларёк, полки и визитка. Факты про маму, $49 000, YouTube, кофейни, $411, хозяина квартиры, рынок и $35 млн взяты из её интервью и прессы, ссылки в src.\nСведение никто не слушал ушами. Послушай фамилию Stembel на 3–4 с.\nWhatsApp не нашёл, писать в Instagram.\nRED static 8.1 % при лимите 5 %: стены и столешница в паузах почти ровные, мёртвых остановок камеры нет (0 %). Остальные 14 проверок зелёные.\nСлабые места: фотография букета и настоящий букет в конце складываются только на половину кадра; лист STOP касается правого края на 34 с.",
+  "subject": "Farmgirl Flowers: a man ordered coffee and got your sack",
+  "text": "Hi Christina! I made a short motion film about Farmgirl Flowers: a man orders coffee and gets a sack of flowers. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: the peony that looks like a gum ball, 100 stems for one wedding, the flowers florists throw out. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-stimma_paraska",
   "date": "2026-12-26",
   "lang": "en",
