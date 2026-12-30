@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-rollins-gy6",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Ron Rollins",
+  "sub": "founder of GY6 Services (security, Tulsa), guest of Brews & Business",
+  "avatar": "",
+  "poster": "img/zs-gs-rollins-gy6.jpg",
+  "reel": "https://www.instagram.com/reel/DhjaTAwPe4A/",
+  "clip": "his last $5 at a QuikTrip and the brother with the coat · from 22:20 · 75 s",
+  "episode": "https://www.gy6services.com",
+  "wa": "",
+  "email": "info@gy6services.com",
+  "ig": "gy6services",
+  "src": "Episode https://www.youtube.com/watch?v=JSfLKDRVaq0 (2026-11-21, 88 min). Site, email and phone 1-918-508-3223: https://www.gy6services.com/ (opened 29.12). Photo: https://commons.wikimedia.org/wiki/File:Exterior_of_a_QuikTrip_convenience_store_and_gas_station_in_Watkinsville,_Georgia_06.jpg (Harrison Keely, CC BY 4.0).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНЫ, Scribe закрыт. Почта общая, компании: письмо обращено к Рону, прочесть его может сотрудник. В эфире (87:50) он назвал личный номер 918-882-3844, WhatsApp на нём не проверен, в поле wa пусто. Instagram компании пустой. На 27.9 с одно слово спорное: whisper слышит «His mail won't work», YouTube «He goes, That won't work», субтитр начинается с «Won't work». Фото QuikTrip настоящее, но это магазин в Джорджии, а не тот, что в Талсе. Порядок речи не менялся; вырезаны сигарета, крещение и драка. «24 months» на рисунке это его «over two years». Красные гейты: три неясных места по whisper (3.52, 27.46, 30.22), хвост (неподвижная финальная карточка).",
+  "subject": "A clip from your Brews & Business episode",
+  "text": "Hi Ron, I watched your Brews & Business episode and cut a clip from it: your last $5 at the QuikTrip on 41st and Garnett, the Range Rover, then Ryan's brother with the coat. From 22:20, 75 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-rich-richlu",
   "date": "2026-12-30",
   "lang": "en",
