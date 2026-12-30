@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-fuelfinance_mysko",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Alyona Mysko · Fuelfinance",
+  "sub": "Основатель и CEO Fuelfinance, финансовая платформа, сейчас ИИ-агенты для финансового отдела. Личный Instagram @alyona_mysko, 7 185 подписчиков, пишет по-английски.",
+  "avatar": "",
+  "poster": "img/ms-fuelfinance_mysko.jpg",
+  "reel": "https://www.instagram.com/reel/DhknQ5OOlPl/",
+  "clip": "Which way is Europe? · 55 s · motion reel",
+  "episode": "https://www.fuelfinance.me",
+  "wa": "",
+  "email": "",
+  "ig": "alyona_mysko",
+  "src": [
+    "https://archive.kyivpost.com/top-30-under-30-of-2020/alyona-mysko-startup-entrepreneur-makes-finance-sexy-businesses-profitable.html : в 26 не умела плавать и боялась воды, переплыла Босфор, 6,5 км",
+    "https://forbes.ua/innovations/shtuchniy-intelekt-ubiv-stariy-produkt-ukrainskiy-startap-fuelfinance-led-ne-zakrivsya-yaki-pomilki-zrobila-zasnovnitsya-ta-yak-zminyuetsya-kompaniya-intervyu-22072026-40614 : шесть лет строила Fuelfinance, ИИ забрал значительную часть ценности продукта, старое не работает, нового ещё нет",
+    "https://www.instagram.com/reel/Ddwe82Kgv6h/ : дала себе 12 недель, успела за 11",
+    "https://www.instagram.com/reel/Dd4ZvWthCet/ : запуск нового продукта, агенты для финансового отдела",
+    "https://fuelfinance.me/ : адрес и кнопка Book a demo",
+    "Контакт: https://www.instagram.com/alyona_mysko/ ; почта компании go@fuelfinance.me, info@fuelfinance.me",
+    "Береговая линия: © OpenStreetMap contributors (ODbL); доски и камень: Poly Haven, CC0; фигура пловчихи: MakeHuman (MPFB), CC0, гидрокостюм из моделей Mindfront и Elvaerwyn, CC-BY; музыка написана для этого ролика"
+  ],
+  "check": "Сцена и диалог придуманы: лодка, лодочник, пловчиха, доска с числом 26, буи с неделями, причал с буквами и цифры в море. Слов Алёны в ролике нет, лица и голоса тоже. Forbes пишет «три месяца», она сама «12 недель», взяты её слова. «Eleven» взято из её рилса от 26.09: 11 недель назад дала себе 12, осталось 4 дня. Маршрут на карте условный, точек старта и финиша в источнике нет. Телефона на сайте нет, поэтому wa пустой. Переделаны по замечаниям: пловчиха в белой шапке, босые ноги на палубе, оранжевая шапка; голос, музыка и сюжет прежние. Слабые места: открытое море местами тёмное и пустое; когда пловчиха держится на воде, руки двигаются однообразно. Проверка static красная: 9,1 % неподвижных участков при норме 5 %, это тёмная вода и камень. Отчёт по сценарию: спор 2 из 4. Фамилия переозвучена один раз, теперь распознаётся как «Misko». Микс на слух не проверен, только замерами.",
+  "subject": "Fuelfinance: she couldn't swim at 26, then crossed the Bosphorus",
+  "text": "Hi Alyona! I made a short motion reel about your Bosphorus swim and the twelve weeks you gave yourself to rebuild Fuelfinance. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the controller and the agents, Fuel's own books, the first profitable month. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-showpo_lu",
   "date": "2026-12-25",
   "lang": "en",
