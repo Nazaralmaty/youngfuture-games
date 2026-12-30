@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-goodr_crowe",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Jasmine Crowe-Houston · Goodr",
+  "sub": "основательница и CEO Goodr (Атланта): забирает у компаний лишнюю еду и везёт её людям; Instagram @jasminecrowe, 27 975 подписчиков, у @goodrco 27 220",
+  "avatar": "",
+  "poster": "img/ms-goodr_crowe.jpg",
+  "reel": "https://www.instagram.com/reel/Dhllk1AhlZ-/",
+  "clip": "Zero Pounds · 58 с · моушн-ролик на английском",
+  "episode": "https://goodr.co",
+  "wa": "",
+  "email": "",
+  "ig": "jasminecrowe",
+  "src": [
+    "https://news.microsoft.com/source/features/sustainability/do-goodr-jasmine-crowe-uses-technology-to-reduce-other-companies-carbon-footprint/ (Microsoft, 12.03.2020: кухня однокомнатной квартиры в Атланте, обеды на 250–500 человек, купоны, вопрос «Who donates the food?» и ответ «nobody», приложение и водители)",
+    "https://www.cnbc.com/amp/2021/02/19/goodr-ceo-jasmine-crowes-advice-to-build-a-successful-business.html (CNBC, 19.02.2021: больше 200 встреч ради первого миллиона, «This sounds like a non-profit»)",
+    "https://goodr.co (4 Million Pounds, налоговый вычет, переработка несъедобного, логотип, фото фургона)",
+    "https://goodr.co/food-waste-solutions/surplus-food-recovery/ (заявка на вывоз в приложении)",
+    "https://www.instagram.com/jasminecrowe/ (личная страница)",
+    "https://goodr.co/contact/ (офис: (404) 261-0211, info@goodr.co)",
+    "Music: «Midnight Funk» — Michael Ramir C., https://assets.mixkit.co/music/1147/1147.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: мусорщик и повариха, все их реплики, бак на весах и оплата за фунты, сорок ужинов, двенадцать фунтов, банка с надписью CHARITY, 200 стульев как образ встреч, записки на холодильнике, вид её кухни, накрытый стол в окне.\nПравда по источникам: Жасмин Кроу готовила дома в однокомнатной квартире в Атланте для 250–500 человек и покупала еду по купонам. На вопрос, кто даёт еду, ответ был «никто». Ради первого миллиона она провела больше 200 встреч, и ей говорили, что это похоже на благотворительность. На сайте Goodr указаны 4 миллиона фунтов еды, налоговый вычет и переработка несъедобного.\nЗакрытие магазинов Goodr в декабре 2026 года в фильм не вошло: тема больная, в письме её не трогать.\nЛичного WhatsApp нет, писать в Instagram. Номер (404) 261-0211 принадлежит офису.\nСлабые места: ролик никто не слушал на колонках, проверены только цифры и расшифровка. Длина 58 секунд, длиннее желаемых 30–40. Гейт noir красный по двум пунктам плана (plan.see в строке 3 и plan.see_core в строке 1): он ищет слова в описании кадров, сами кадры показывают коробку и бак. Описание под гейт не правил.",
+  "subject": "Goodr: the night the bin weighed zero pounds",
+  "text": "Hi Jasmine! I made a short motion film about Goodr: a garbage man finds a restaurant bin that weighs zero pounds. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: a pop-up market, Student Snackpacks, a pantry inside a school. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-ordo_walsh",
   "date": "2026-12-26",
   "lang": "en",
