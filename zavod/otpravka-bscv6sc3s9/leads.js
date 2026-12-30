@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-solmar_kostetska",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Olya Kostetska · Solmar",
+  "sub": "Сооснователь бренда одежды Solmar вместе с мужем Сергеем. Живёт в Бока-Ратоне, Флорида; Instagram @olya__kostetska, 337 265 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-solmar_kostetska.jpg",
+  "reel": "https://www.instagram.com/reel/DhkfwmaPdsh/",
+  "clip": "Turtlenecks now · 46 s · motion reel",
+  "episode": "https://solmar.com.ua",
+  "wa": "",
+  "email": "",
+  "ig": "olya__kostetska",
+  "src": [
+    "https://forbes.ua/ru/company/biznes-na-bazi-solmar-vid-pereprodazhu-rechey-z-khmelnitskogo-rinku-na-olx-do-merezhi-v-19-magaziniv-i-mizhnarodnoi-ekspansii-praktichna-istoriya-brendu-28032024-20156: увлечение в декрете, вещи с рынка перепродавала онлайн, муж насчитал около $2000 в месяц, закрыл туристический бизнес и присоединился; название из имён дочерей Соломия и Мария; бренд с 2018 года",
+    "https://solmar.com.ua/about/: больше миллиона клиентов, первым бестселлером была водолазка",
+    "https://solmar-store.com: магазин для США, этот адрес на коробке в конце; телефон компании +1 727 739-0427",
+    "https://solmar.com.ua: телефоны компании +380 67 189 27 79 и +380 63 151 69 43, не личные, WhatsApp нигде не указан",
+    "Контакт: https://www.instagram.com/olya__kostetska/: в профиле «Founder @solmar.usa, Boca Raton, Florida», последний пост 24.12.2026, пишет по-английски",
+    "Музыка: «Kids», Michael Ramir C., Mixkit, Stock Music Free License"
+  ],
+  "check": "Придумано: продавщица, клиент, вся сцена в агентстве, глобус в водолазке, коляска с посылками, жёлтый свитер как первая вещь, четыре недели по 500 на листе (в статье только сумма, около $2000 в месяц) и все реплики. Факты под ними из статьи Forbes и с сайтов компании, ссылки в src. «Sol» и «mar» по-испански солнце и море: это замечает клиент, продавщица сразу поправляет, что это имена дочерей. Имена дочерей звучат и видны на бирке, лиц нет; если не хочешь имён детей в кадре, скажи. Личного WhatsApp нет, пиши в Instagram. Голос, музыку и сведение на слух никто не проверял. Послушай 25-ю секунду: «Where's my sea?» распознаётся как «seat», и 37-ю: имя Olya слышится как «Aliyah». Ролик идёт 46 с, дольше желаемых 30–40. Слабые места: возражение клиента звучит на 4.1 с, ориентир 4.0; первые 2.5 с спокойнее остального ролика; событий в кадре 60 в минуту при ориентире 120–150; рынок на 12–15 с темноват.",
+  "subject": "Solmar: a travel agency that sells turtlenecks",
+  "text": "Hi Olya! I made a short motion reel about how Solmar began: a man walks into a travel agency for sun and sea and finds turtlenecks. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the first bestseller, one turtleneck in four cities, five washes. Which one should I make next? It's free.",
+  "market": "cis"
+},
+{
   "id": "ms-unico_tomchyshyn",
   "date": "2026-12-25",
   "lang": "en",
