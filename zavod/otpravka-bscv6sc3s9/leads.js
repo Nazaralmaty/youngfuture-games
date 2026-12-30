@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sisters_bishko",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Oksana Bishko · SISTERS",
+  "sub": "сооснователь украинской сети профессиональной косметики SISTERS (Ровно): 6 магазинов, больше 60 человек, своя клиника во Львове",
+  "avatar": "",
+  "poster": "img/ms-sisters_bishko.jpg",
+  "reel": "https://www.instagram.com/reel/Dhj2NIzOcZY/",
+  "clip": "Ten Years Early · 45 с · моушн-ролик на английском",
+  "episode": "https://sisters.com.ua",
+  "wa": "",
+  "email": "",
+  "ig": "oksana.bishko",
+  "src": [
+    "https://www.instagram.com/oksana.bishko/ (contact: her bio names @sisters_stelmakh as co-owner)",
+    "https://www.instagram.com/reel/Dg2vCvsiiYT/ (12.12.2026: customers' husbands took the little jars of poured hair glaze for lab samples, poured at home in the kitchen)",
+    "https://www.instagram.com/p/Dg75-k0ghjI/ (14.12.2026: ten years ago a blog and little jars, today 6 shops and 60+ people; the photo of the real jars)",
+    "https://forbes.ua/company/sisters-na-zhal-ukrainskiy-rinok-dlya-bagatokh-brendiv-profesiynoi-kosmetiki-chasto-zarezervovaniy-za-rosieyu-mi-khochemo-pokazati-svitu-shcho-ukraina-isnue-04052023-13386 (Rivne, small containers, a bag of over 10 kg, a taxi, then the first shop)",
+    "https://forbes.ua/business/sisters-byuti-biznes-novogo-pokolinnya-yak-ukrainskiy-brend-masshtabuvavsya-pid-chas-viyni-ta-uviyshov-do-reytingu-forbes-next-250-17072025-31317 (own clinic in Lviv)",
+    "https://forbes.ua/business/biznes-bez-zupinok-i-vagan-yak-sisters-za-8-rokiv-stala-trendsetterom-na-byuti-rinku-ukraini-intervyu-zasnovnits-iloni-sich-ta-oksani-bishko-14112024-24529 (founded in 2016 by Oksana Bishko and Ilona Sych)",
+    "Music: «Never Going Broke», Arulo, Mixkit 301 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Сведение никто не слушал ушами, только whisper и замеры громкости.\nПридумано нами: лаборатория, муж, регистратор и все реплики, «четвёртый муж за сегодня», долив баночки в клинике, ценник $$$, бутыль SALON SIZE.\nИз её рилса 12.12.2026: мужья клиенток принимали баночки с глазурью для волос за анализы, разливали дома на кухне. Из поста 14.12.2026: начали 10 лет назад с блога и баночек, сейчас 6 магазинов. Из Forbes.ua: Ровно, пакет больше 10 кг, такси, потом первый магазин, своя клиника во Львове.\nШесть магазинов нарисованы на одной улице, на деле они в разных городах. Витрины и клиника условные, в цветах марки.\nАдрес sisters.co.ua взят из их профилей в Instagram, сам сайт нам не открылся (403).\nWhatsApp не найден, писать в Instagram. Финальная плашка на русском, хотя ролик и письмо на английском.\nКрасных проверок нет. Повтор «ten kilos» и «they needed a» отмечен в reel.json как намеренный, это реплики сценария.\nСлабые места: на 36-й секунде первый из шести магазинов обрезан краем кадра, считать их приходится по круглым вывескам; на 32-й секунде субтитр лежит на капоте такси.",
+  "subject": "SISTERS: twelve jars at the lab",
+  "text": "Hi Oksana! I made a short motion film about SISTERS: a husband takes his wife's twelve golden jars to a lab, and ten years later finds out he was right. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: your 7 m² office, the letters to St Nicholas, Black Friday. Which one next? It's free.",
+  "market": "cis"
+},
+{
   "id": "zs-gs-didaskalou-july",
   "date": "2026-12-30",
   "lang": "en",
