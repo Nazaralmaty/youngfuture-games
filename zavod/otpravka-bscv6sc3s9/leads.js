@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-steinberg-arthurs",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Raegan Steinberg",
+  "sub": "Chef, co-founder of Arthurs Nosh Bar (Montreal), guest of Smart Women Big Deals",
+  "avatar": "",
+  "poster": "img/zs-gs-steinberg-arthurs.jpg",
+  "reel": "https://www.instagram.com/reel/DhjsIxdBo9d/",
+  "clip": "her father died without a goodbye, she built a restaurant around him, and he is the one she would cook dinner for · from 40:13 · 52 s",
+  "episode": "https://linktr.ee/arthursmtl",
+  "wa": "",
+  "email": "",
+  "ig": "arthursmtl",
+  "src": "Episode https://www.youtube.com/watch?v=9kJpYinqOmA («Smart Women Big Deals», 2026-12-16, 46:35; name and role are in the description). Instagram https://www.instagram.com/arthursmtl/ (the restaurant's page, 58.8K followers, last post 28.12, Graph API 30.12). Her father Arthur: https://www.penguinrandomhouse.com/authors/2268295 . The storefront photo is from https://www.instagram.com/p/DTsvRG9kW_0/ , her father's photo is from the episode itself (44:36).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Контакт: страница ресторана, а не её личная (личную API не открывает), поэтому письмо начинается с её имени. Почты не нашёл. Первая фраза ролика (тизер) стоит в выпуске позже, на 41:28; вопрос про ужин и ответ взяты с 44:30. Внутри убраны куски между фразами, порядок остальных слов её. Тема личная, смерть отца: перед отправкой посмотреть ролик целиком. Красные гейты: zoomsmooth 45.17 с (отъезд 15 % за 0.53 с, пик 4.4 % на кадр), source (фокус слетел 33.5–39.5 с, в кадре видно только на ведущей 37.0–39.4), endface (финальная карточка без лица), tailmouth (фото отца принято за рот), onetext (8 мест, 34.2 с, подписи вместе с субтитром), p1check (повтор «had had», грамматика верная). Ревью: FIX внесён, повторного ревью не было.",
+  "subject": "A clip about your dad, from your podcast episode",
+  "text": "Hi Raegan, I watched your Smart Women Big Deals episode and cut a clip from it: your dad, the goodbye he never said, and who you would cook dinner for. From 40:13, 52 seconds, only words from the episode.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-salum-awnings",
   "date": "2026-12-30",
   "lang": "en",
