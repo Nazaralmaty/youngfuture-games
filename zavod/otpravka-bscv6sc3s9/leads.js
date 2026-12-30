@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-vean_ganzha",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Игорь Ганжа · VEAN TATTOO",
+  "sub": "основатель и владелец сети тату-студий VEAN TATTOO, Украина; Instagram @igor___ganzha, 11 684 подписчика",
+  "avatar": "",
+  "poster": "img/ms-vean_ganzha.jpg",
+  "reel": "https://www.instagram.com/reel/DhkcYkwhPKT/",
+  "clip": "Drop Anchor · 46 с · моушн-ролик на английском",
+  "episode": "https://igor-ganzha.com",
+  "wa": "",
+  "email": "",
+  "ig": "igor___ganzha",
+  "src": [
+    "https://forbes.ua/business/odna-kraina-obkhoditsya-minimum-u-100-000-ukrainskiy-vean-volodie-152-tatu-studiyami-po-vsomu-svitu-yak-masshtabuvati-biznes-intervyu-z-vlasnikom-28022026-36541 (Forbes Ukraine, 28.02.2026: моряк в 18 лет, 23 м², два мастера, окупилась за четыре месяца)",
+    "https://www.instagram.com/p/DhP9r4qMHX7/ (его пост: первая студия в 2013, в море ходил до 2018, совет подождать с увольнением)",
+    "https://vean-tattoo.com (160 студий, 17 стран, онлайн-запись, логотип, телефон компании +380 50 027 53 45)",
+    "https://www.instagram.com/igor___ganzha/ (контакт, личная страница)",
+    "Music: «Happy and All That», https://assets.mixkit.co/music/514/514.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: корабль, капитан, помощница, все реплики, звонки на корабль, факс, доска с бирками, мешок и ведро с фамилией, якорь в четыре тонны.\nПравда из источников: первую студию открыл моряком в 18 лет, 23 м², окупилась за четыре месяца, в море ходил до 2018 года (Forbes Ukraine 28.02.2026 и его пост). «Never quit your job too soon» это пересказ его совета подождать с увольнением, не цитата.\n160 студий и 17 стран стоят на vean-tattoo.com. У Forbes 152 студии, в его посте от 22.12 около 160 в 18 странах.\nРеши сам: тема тату. В кадре нарисованное предплечье и якорь на бумаге, на китель ложится бумажка, живой кожи нет.\nСведение никто не слушал ушами. Послушай 37-ю секунду: «Book online» распознаётся как «Look» или «Hook», второй раз голос не покупали, слово есть в субтитре и крупно на листе. И «Ganzha»: распознаётся как «Gonza».\nПоследняя плашка, ролик и письмо на английском. Его посты на украинском.\nЛичного WhatsApp нет, на сайте телефон компании +380 50 027 53 45. Писать в Instagram.\nСлабое место: людей в кадре нет, капитана играют пустой китель и фуражка.\nКрасные проверки, оставлены как есть: в первой реплике нет числа (число «four tons» звучит на пятой секунде); в плане кадров реплики 6 и 10 без описания, а реплики 1 и 4 показаны не самим предметом; наезд на якорь на третьей секунде замедляется к концу, а не разгоняется.",
+  "subject": "VEAN TATTOO: people phone a ship to book an anchor",
+  "text": "Hi Igor! I made a short motion film about VEAN TATTOO: people phone a ship to book an anchor, and in the end the captain books one too. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: Mark the Moment, the AI sketch, a beginner's first line. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-printfresh_voloshin",
   "date": "2026-12-25",
   "lang": "en",
