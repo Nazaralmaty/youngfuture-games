@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-salum-awnings",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Abraham Salum",
+  "sub": "Chef and owner of Salum (Dallas), guest of Chef's PSA",
+  "avatar": "",
+  "poster": "img/zs-gs-salum-awnings.jpg",
+  "reel": "https://www.instagram.com/reel/Dhjp3OSB8z0/",
+  "clip": "a storm rips the awnings off, one goes through the roof, the insurer offers his servers $2.13 an hour, he says he will fire everyone and they pay · from 38:00 · 80 s",
+  "episode": "http://www.salumrestaurant.com/",
+  "wa": "",
+  "email": "",
+  "ig": "salumrestaurant",
+  "src": "Episode https://www.youtube.com/watch?v=M1QJwQYbtiw («He Built a Restaurant That Survived 21 Years, COVID and a Flood», 2026-10-05, 62:02). Site http://www.salumrestaurant.com/ (photo of the front in the clip). Instagram https://www.instagram.com/salumrestaurant/ (last post 29.12). Storm closure: https://www.dmagazine.com/food-drink/2023/06/your-june-dallas-food-guide-openings-tastiest-dishes-and-the-latest-news/ ; https://dallasvoice.com/salum-temporarily-closed-from-storm-damage/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНО. Инстаграм ресторана, не личный: обращаемся по имени; личный @asalum молчит с 21.10. Почты не нашёл. Статьи про шторм видел только в выдаче поиска. В истории он ругает свою страховую (без названия): если попросит, снять. Гейты красные: master (6 неясных мест: 0:06, 0:09, 0:16, 0:45, 0:49, 1:09, послушать), source (фокус дубля), onetext (подписи рисунка вместе с субтитром), opentake (лицо 1.85 с из первых 2), musicgap (последние 0.3 с титра без музыки), p1check montage (склейки выпуска у трёх краёв, закрыты рисунком).",
+  "subject": "A clip from your Chef's PSA episode",
+  "text": "Hi Abraham, I watched your Chef's PSA episode and cut a clip from it: the awnings fly off, one goes through the roof, and the insurer offers your servers $2.13 an hour until you say you'll fire everyone. From 38:00, 80 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-evans-geelong",
   "date": "2026-12-30",
   "lang": "en",
