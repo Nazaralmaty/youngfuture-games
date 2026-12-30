@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-printfresh_voloshin",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Amy Voloshin · Printfresh",
+  "sub": "основательница и креативный директор Printfresh, пижамы и одежда с рисованными принтами (Филадельфия, США); Instagram @amyvoloshin, 2 865 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-printfresh_voloshin.jpg",
+  "reel": "https://www.instagram.com/reel/DhkasrNRNd2/",
+  "clip": "Fresh Prints · 48 с · моушн-ролик на английском",
+  "episode": "https://printfresh.com",
+  "wa": "",
+  "email": "",
+  "ig": "amyvoloshin",
+  "src": [
+    "https://spaandbeautytoday.com/articles/tastemakers-and-trendsetters-amy-voloshin-founder-of-printfresh (Bagheera, a ferocious leopard with plants around her, started it all; stationery made no profit for years; tried the prints on pajamas and it clicked; a factory on the outskirts of Jaipur, hand-printing)",
+    "https://printfresh.com/pages/about-us (journals, notebooks and cards; Amy & Leo packing and shipping orders out of her house; the zebra print)",
+    "https://montco.today/2023/01/printfresh-pajamas-amy-voloshin (the pandemic left a warehouse of inventory; over $10 million in revenue in two years)",
+    "https://icic.org/inner-city-100/printfresh/ (revenue in 2021 and 2022)",
+    "https://abc7.com/10433303/ (the business moved into her home)",
+    "https://insideretail.com.au/business/how-printfresh-founder-amy-voloshin-built-a-thriving-cpg-brand-based-on-design-202608 (founder and creative director; hand-painted patterns; family pajamas)",
+    "https://www.instagram.com/amyvoloshin/ (contact: her own page, bio «Founder @printfresh», last own post 24.12.2026)",
+    "Music: Mixkit 182 «Love Serenade», https://assets.mixkit.co/music/182/182.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придуманы следопыт, хозяйка блокнота, весь разговор, розовые следы, побег леопарда со страницы и один общий стол от Филадельфии до Джайпура. То, что на блокнотах был именно этот леопард, тоже наше допущение: в источниках сказано про блокноты с рисованными принтами и отдельно про принт Bagheera, с которого всё началось.\nЛеопард взят с их товарной фотографии: хвост дорисован, цвета подогнаны под их тёмный вариант. Зебры и кусты нарисованы нами по мотивам, это не их рисунки. Пижама собрана нами, кроя один в один я не обещаю.\nДесять миллионов долларов за два года взяты из статьи MontCo Today, это выручка тех лет, не сегодняшняя.\nГолоса, музыку и баланс звука ушами никто не слушал. Распознавание целого ролика записало «not a cent» на 8,7 с как «not a sense», на отдельном отрезке услышало верно; фамилия Voloshin ни разу не распозналась точно. Послушайте оба места.\nВ проверке плана одна красная строка: реплику «So how far did she get?» она не может сопоставить с картинкой, потому что в реплике нет слов длиннее трёх букв. На экране в этот момент растёт гора посылок.\nПисать в Instagram: личного WhatsApp нет.\nВ сжатой версии для Instagram на тёмном полу склада (29 с) заметны лёгкие квадраты: размер уже почти на пределе 7,2 МБ.",
+  "subject": "Printfresh: a leopard escapes from a notebook",
+  "text": "Hi Amy! I made a short motion film about Printfresh: a leopard leaves a notebook nobody bought and finds work on pajamas. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: Must Love Dogs, the printing tables near Jaipur, family pajamas. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-yakush_yakush",
   "date": "2026-12-25",
   "lang": "en",
