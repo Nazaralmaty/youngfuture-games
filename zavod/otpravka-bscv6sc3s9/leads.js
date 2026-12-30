@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-cousinsmainelobster_tselikis",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Jim Tselikis · Cousins Maine Lobster",
+  "sub": "сооснователь Cousins Maine Lobster, американская сеть фудтраков и ресторанов с лобстерами; Instagram @jimtselikis, 17 294 подписчика, у @cousinsmainelobster 378 802",
+  "avatar": "",
+  "poster": "img/ms-cousinsmainelobster_tselikis.jpg",
+  "reel": "https://www.instagram.com/reel/Dhk8nWeOU1p/",
+  "clip": "Table for Eighty · 52 с · моушн-ролик на английском",
+  "episode": "https://www.cousinsmainelobster.com",
+  "wa": "",
+  "email": "",
+  "ig": "jimtselikis",
+  "src": [
+    "https://money.com/cousins-maine-lobster-worth-interview/ (Money, 30.04.2018: грузовик привезли с опозданием, лобстер на семейных встречах в Мэне, по $20,000 своих денег, идею держали в секрете, необученные сотрудники, 80 человек в очереди, $890,824 за 2012 год)",
+    "https://www.qsrmagazine.com/fast-casual/10-years-after-shark-tank-cousins-maine-lobster-stays-course (QSR)",
+    "https://www.cousinsmainelobster.com/ (логотип, фото еды, «FIND A FOOD TRUCK TODAY», темы следующих роликов)",
+    "https://www.instagram.com/jimtselikis/ (личная страница, bio «Co-Founder @cousinsmainelobster»)",
+    "https://www.instagram.com/cousinsmainelobster/ (фото грузовиков и лобстеров)",
+    "Music: «Lovin' Life» — Michael Ramir C., https://assets.mixkit.co/music/1107/1107.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: инспектор и голодная девушка, все их реплики, стол, который держит место, штраф, карточки JIM и SABIN, табло IN LINE 80, стол на восемьдесят человек, чек на столе, кепка, тележка инспектора и второй грузовик. Восемьдесят человек показаны тенями.\nПравда из интервью Money 2018 года: первый грузовик пришёл с опозданием, каждый из кузенов вложил по $20,000 своих денег, идею держали в секрете, чтобы их не отговорили, сотрудники были плохо обучены, в очереди стояли 80 человек, за 2012 год грузовик продал на $890,824.\nЗаклинившее окно придумано как образ необученной команды. Телешоу и инвесторы в фильм не вошли.\nСведение никто не слушал ушами. WhatsApp не нашли, писать в Instagram.\nГейты зелёные, dead holds 0 %, склеек 0.\nСлабые места: на 24-й и 36-й секундах камера идёт быстро, кадр смазан; на последних 3 с перед карточкой слов нет, подъезжает только нос второго грузовика.\nПроверить ухом: «Sabin» распознаватель слышит верно, «ticket cart» пишет как «ticket car», окно в реплике 13 слышит как «my window».\nРамки двух предметов для гейта кадра (чек и тележка) переставлены вручную: предметы сдвинули, а рамки остались на старом месте. Положение тележки сверено по кадру, чека по пробному кадру.",
+  "subject": "Cousins Maine Lobster: the late first truck and eighty people in line",
+  "text": "Hi Jim! I made a short motion film about Cousins Maine Lobster: your first truck is late, and a dinner table is saving its space. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Lobster Roll Flight, the Garlic Butter Roll, lobster shipped overnight. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-rhone_checketts",
   "date": "2026-12-25",
   "lang": "en",
