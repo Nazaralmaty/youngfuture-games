@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lipbar_butler",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Melissa Butler · The Lip Bar",
+  "sub": "Основатель и CEO The Lip Bar (веганская косметика, Детройт): 99 145 подписчиков у неё, 478 894 у @thelipbar",
+  "avatar": "",
+  "poster": "img/ms-lipbar_butler.jpg",
+  "reel": "https://www.instagram.com/reel/Dhl0jV5BhIm/",
+  "clip": "After ten · 51 s · motion reel",
+  "episode": "https://thelipbar.com",
+  "wa": "",
+  "email": "",
+  "ig": "melissarbutler",
+  "src": [
+    "https://www.entrepreneur.com/article/333194",
+    "https://heragenda.com/power-agenda/melissa-butler",
+    "https://www.thelist.com/1338033/what-happened-the-lip-bar-after-shark-tank",
+    "https://atlantablackstar.com/2018/02/23/black-entrepreneur-laughed-off-shark-tank-inks-huge-deal-target/",
+    "https://www.shopify.com/blog/beauty-brand-the-lip-bar",
+    "https://thelipbar.com",
+    "https://www.instagram.com/melissarbutler/"
+  ],
+  "check": "Придуманы: управляющий домом, соседка и все их реплики, правило «не готовить после десяти», записка на стене и двери, что кофемолка соседская, пустая полка в магазине, пропуск с надписью Wall Street, вид писем (на письме пометка «7 of 7»), карточка с нулём. Из источников: год ночных опытов на кухне после работы на Уолл-стрит, кофемолка, не было помады её оттенка, пять отказов инвесторов и слова «практически ноль», семь писем в Target (ответил седьмой адресат), закупщица в декрете и случайно названное имя, образцы, 43 магазина в 2018. Передачу, где отказали инвесторы, фильм не называет. «Six years later» это 2012–2018. Target написан обычным шрифтом, без логотипа. Слабое: последняя реплика «knock quietly» распознаётся на слух как «not quietly», титр верный; четыре реплики переозвучены по одному разу. Микс ушами не слушан, только замерен и распознан. Проверки мастера зелёные, красных нет; статика 4,9 % при пределе 5 %, на грани. По отчёту событий в кадре 52 в минуту при ориентире 120–150, а возражение в диалоге звучит на 4,5 с вместо 4,0. В ig.mp4 (720p) зерно сглажено, квадратов на двух проверенных тёмных кадрах нет.",
+  "subject": "A pot of red lipstick keeps breaking the super's rule about ten o'clock and ends up in 43 stores",
+  "text": "Hi Melissa! I made a short motion reel about The Lip Bar: a pot of red lipstick, a borrowed coffee grinder and a super who says no cooking after ten. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the lipstick truck, the 60-second quiz, the Detroit shop. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-gotjunk_scudamore",
   "date": "2026-12-29",
   "lang": "en",
