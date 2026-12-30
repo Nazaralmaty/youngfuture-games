@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-forvrmood_asamoah",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Denis Asamoah · Forvr Mood",
+  "sub": "сооснователь и CEO бренда свечей и ароматов Forvr Mood, США; Instagram @denisasamoah, 91 143 подписчика",
+  "avatar": "",
+  "poster": "img/ms-forvrmood_asamoah.jpg",
+  "reel": "https://www.instagram.com/reel/DhkzdvQBP-p/",
+  "clip": "Put Them Out · 59 с · моушн-ролик на английском",
+  "episode": "https://forvrmood.com",
+  "wa": "",
+  "email": "",
+  "ig": "denisasamoah",
+  "src": [
+    "https://insideretail.com.au/business/how-forvr-mood-co-founders-built-an-eight-figure-business-in-sephora-and-dtc-sales-202609 (жена и свечи каждый день, около $200,000, четыре месяца, 4 августа, 10,000 units за часы, склады)",
+    "https://insideretail.com.au/business/how-forvr-mood-ceo-denis-asamoah-sets-the-mood-with-candles-and-fragrances-brand-202610 (пандемия и сделки, 200,000 заказов за первый год, записка с вопросом)",
+    "https://forvrmood.com (логотип, свеча, флакон)",
+    "https://www.instagram.com/denisasamoah/ (контакт: личная страница, в био @forvrmood)",
+    "Музыка: «Pop 03», Grigoriy Nuzhny, https://assets.mixkit.co/music/700/700.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Выдумано: инспектор, кондитер, сам торт и все реплики. По источникам: жена Дениса каждый день жгла дома свечи; в пандемию бренды стали отодвигать сделки; он бывший финансист (в источнике finance executive), на старт ушло около 200 тысяч долларов; от идеи до запуска прошло около четырёх месяцев; открылись 4 августа, в её день рождения; 10 000 единиц разошлись за несколько часов; склад 3 000, потом 35 000 квадратных футов, потом поменьше; 200 000 заказов за первый год; в каждый аромат кладут записку с вопросом к себе. В источнике «10,000 units», в фильме это свечи: первой линейкой были свечи. Текст записки не публичный, на экране нарисован вопросительный знак и пустая строка. Имени и лица жены нет. Название Forvr звучит как forever. WhatsApp не нашёл, пишем в личный Instagram. Елжан, послушай музыку под голосом: на слух её никто не проверял.",
+  "subject": "Forvr Mood: a fire inspector and a cake with 10,000 candles",
+  "text": "Hi Denis! I made a short motion film about Forvr Mood: a fire inspector orders 10,000 birthday candles put out. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: NDA, She Was Here, Not Your Type. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-potionstudio_elwanni",
   "date": "2026-12-25",
   "lang": "en",
