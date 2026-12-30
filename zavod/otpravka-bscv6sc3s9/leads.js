@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-shemax_shelest",
+  "date": "2026-12-25",
+  "lang": "en",
+  "name": "Татьяна Шелест · SHEMAX",
+  "sub": "сооснователь SHEMAX, вытяжки и техника для маникюрных салонов, Днепр; Instagram @tetiana.shelest_, 12 094 подписчика, у @shemax.official 151 993",
+  "avatar": "",
+  "poster": "img/ms-shemax_shelest.jpg",
+  "reel": "https://www.instagram.com/reel/DhkGI9hOFHq/",
+  "clip": "Who Stole My Dust? · 50 с · моушн-ролик на английском",
+  "episode": "https://www.shemax.ua",
+  "wa": "",
+  "email": "",
+  "ig": "tetiana.shelest_",
+  "src": [
+    "https://forbes.ua/company/yak-simya-pidpriemtsiv-z-dnipra-pobuduvala-virobnitstvo-pilososiv-dlya-manikyurnikh-saloniv-z-vitorgom-ponad-100-mln-grn-biznes-istoriya-forbes-next250-kompanii-shemax-15062023-14226 (издавала журнал Maxwoman, муж инженер-конструктор, съёмный фильтр вместо мешка)",
+    "https://forbes.ua/ru/business/vklali-ves-pributok-za-rik-i-prodali-kvartiru-virobnik-manikyurnikh-gadzhetiv-shemax-rozrobiv-premium-vityazhku-za-1000-evro-na-shcho-roblyat-stavku-zasnovniki-06012025-26053 (годовая прибыль и проданная квартира ушли в DUO PRO, десятки неудачных прототипов)",
+    "https://shemax.ua/about_us (больше 40 стран)",
+    "https://shemax.ua/shemax-style-pro-white-54w-dual-motor-hepa и https://shemax.ua/shemax-duo-pro-white (вид и размеры приборов)",
+    "https://www.instagram.com/tetiana.shelest_/ (контакт, личная страница, в описании Co-founder SHEMAX)",
+    "https://www.instagram.com/shemax.official/ (фильтр отряхивают после каждого клиента)",
+    "Телефоны на https://shemax.ua (+38 099 907 32 92, WhatsApp 380671456433): линия компании, не личный номер, поэтому wa пустой; Telegram на сайте t.me/TatyanaShelest_A",
+    "Music: «Smooth Grooves», https://assets.mixkit.co/music/101/101.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: ночной уборщик (совок), мастер маникюра (лампа), лопнувший серый мешок без бренда, записка «No bags, please», пачка денег и ключи с биркой FLAT как знаки прибыли и квартиры. Факты взяты из Forbes и с сайта компании. Микс на слух не проверен. Слабое место: начало спокойное, движение 2–3 против 8 у образца; самые тёмные кадры на «Dozens failed» (26 с) и «Watch» (33–37 с), чёрного там до 20 % кадра при норме 8. На 30,4 с связка ключей влетает в кадр за один кадр. КРАСНАЯ проверка sfx: 17 звуковых событий, 20,2 в минуту при норме 20, осталась после трёх мастеров.",
+  "subject": "A short film about SHEMAX: who stole my dust?",
+  "text": "Hi Tetiana! I made a short motion film about SHEMAX: a night cleaner finds a spotless nail desk and asks who stole his dust. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the hand rest, BIOSTOP PRO, Style V-PRO. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-ulis_farberov",
   "date": "2026-12-25",
   "lang": "en",
