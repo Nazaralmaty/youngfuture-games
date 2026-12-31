@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-doyle-tarmacadam",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Shauna Doyle",
+  "sub": "The Tarmacing Mammy, works in her family's firm Doyle's Tarmacadam (Carlow, Ireland), guest of Carlow Connects",
+  "avatar": "",
+  "poster": "img/zs-gs-doyle-tarmacadam.jpg",
+  "reel": "https://www.instagram.com/reel/DhoUMV8NoBv/",
+  "clip": "she jokes that she will take over the family tarmac firm, dad calls a meeting, she starts at the bottom with a wheelbarrow · from 4:11 · 61 s",
+  "episode": "http://www.doylestarmac.com",
+  "wa": "",
+  "email": "info@doylestarmacadam.com",
+  "ig": "the_tarmacing_mammy",
+  "src": "Episode https://www.youtube.com/watch?v=9gT_QoMk1A4 (Carlow Connects Podcast, 2026-10-01, 53:35). Instagram the_tarmacing_mammy: 3,007 followers, last post 2026-12-19; doylestarmacadam: 722 followers, last post 2026-12-21 (checked 2026-12-31). Email in the captions of https://www.instagram.com/reel/DOJCvEGDJtf/ and https://www.instagram.com/reel/DN1SSxUWKXw/ . Footage of her with the wheelbarrow: https://www.instagram.com/reel/DRPDWp1DH-Y/ . Company: https://www.solocheck.ie/Irish-Company/Doyles-Tarmacadam-Limited-281934 (from a search summary)",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры НЕ ПРОВЕРЕНО: на слух никто не проверял. Почта компании, не личная; WhatsApp нет, только городской. Она не владелец: фирма отца и дяди Алана. Домен www.doylestarmac.com просрочен. Последние три куска клипа переставлены: 37:32, 7:00, 37:50. Гейты 33 из 37 зелёные; красные: master (2 шва по карте слов whisper, по уровню там тишина 0.25 и 0.12 с; 6 неясных мест), onetext, zoomsmooth (ручная камера в их же съёмке), blocks. Ревью PASS.",
+  "subject": "A clip from your Carlow Connects episode",
+  "text": "Hi Shauna, I watched your Carlow Connects episode and cut a clip from it: you joke to your dad that you'll take over, he texts you to a meeting, and you start at the bottom with a wheelbarrow. From 4:11, 61 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-cooper-glowwa",
   "date": "2026-12-31",
   "lang": "en",
