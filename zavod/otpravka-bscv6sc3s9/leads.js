@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-abh_soare",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Anastasia Soare · Anastasia Beverly Hills",
+  "sub": "основательница и CEO Anastasia Beverly Hills, косметика для бровей, Беверли-Хиллз; Instagram @anastasiasoare, 784 834 подписчика, у @anastasiabeverlyhills 17 678 513",
+  "avatar": "",
+  "poster": "img/ms-abh_soare.jpg",
+  "reel": "https://www.instagram.com/reel/DhmrlfSBRhy/",
+  "clip": "Who Drew Eyebrows on My Car? · 45 с · моушн-ролик на английском",
+  "episode": "https://www.anastasiabeverlyhills.com",
+  "wa": "",
+  "email": "",
+  "ig": "anastasiasoare",
+  "src": [
+    "https://www.instagram.com/anastasiasoare/ (личный аккаунт, прочитан 29.12.2026: «CEO of @anastasiabeverlyhills», последний пост 28.12.2026; WhatsApp не найден)",
+    "https://money.com/anastasia-soare-makeup-billionaire-interview/?amp=true (1992, комната в салоне; слова хозяина «Get out of here. This is Beverly Hills. You can't make money doing eyebrows»; ждали по три часа)",
+    "https://www.yahoo.com/lifestyle/romanian-born-founder-anastasia-beverly-hills-transformed-u-s-brow-market-nobody-paid-attention-eyebrows-120127981.html (учитель рисования: чтобы показать эмоцию, меняешь брови)",
+    "https://www.success.com/the-billion-dollar-boss-everyone-said-couldnt-build-a-business (Brow Wiz, один каждые девять секунд, 09.12.2026)",
+    "https://www.anastasiabeverlyhills.com/products/brow-wiz, /pages/brow-quiz (вид карандаша, призыв)",
+    "Музыка: «Surf's Up Dude», https://assets.mixkit.co/music/83/83.mp3, Mixkit Stock Music Free License",
+    "Модели рук: WebXR generic-hand, MIT"
+  ],
+  "check": "Придумано: машина с бровями, парковщица, счётчик, штраф, очередь из машин, дверь и таблички, все реплики, кроме отказа арендодателя; сам арендодатель за рулём сегодня. По источникам: 1992 год и снятая комната, отказ «Get out of here. This is Beverly Hills. You can't make money doing eyebrows», три часа ожидания, правило учителя рисования про брови, Brow Wiz раз в девять секунд. Микс на слух не проверен: послушать, как звучит фамилия Soare на 15-й секунде, распознавание приняло её за «soiree». Фильм просмотрен по кадрам, не в движении. RED static 6,6 % при пороге 5 %: больше половины стоячих клеток даёт полоса субтитров. Слабое место: первые 5 секунд почти один план, событий 55 в минуту при ориентире 120–150.",
+  "subject": "A short motion film about Anastasia Beverly Hills",
+  "text": "Hi Anastasia! I made a short motion film about your brand, from your landlord's words in 1992. The car, the attendant and the ticket are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be your art teacher's portrait, the golden ratio or the salon chair. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-jungalow_blakeney",
   "date": "2026-12-30",
   "lang": "en",
