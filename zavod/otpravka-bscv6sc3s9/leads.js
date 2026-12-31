@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-cocoabrown_carter",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Marissa Carter · Cocoa Brown",
+  "sub": "Основательница и CEO ирландской марки автозагара Cocoa Brown, Дублин. Личный Instagram @marissacarter, 135 785 подписчиков; марка @cocoabrowntan, 107 331.",
+  "avatar": "",
+  "poster": "img/ms-cocoabrown_carter.jpg",
+  "reel": "https://www.instagram.com/reel/Dhnu4UPsG6y/",
+  "clip": "Does it come out? · 50 s · motion reel",
+  "episode": "https://cocoabrowntan.com",
+  "wa": "",
+  "email": "",
+  "ig": "marissacarter",
+  "src": [
+    "https://allgoodtales.com/?p=2622 : автозагар через три недели после родов, ждать цвет пришлось ночь, утром он перешёл на ребёнка; работа с химиками над загаром за час",
+    "https://homebusinessmag.com/success-stories-lifestyles/beauty-expert-marissa-carter-launches-cocoa-brown-laundry-room/ : салон в прачечной съёмного дома; ирландский дистрибьютор заказал 25 000 штук без денег, образцов и картинок",
+    "https://cocoabrown.ie/products/1-hour-tan-self-tan-mousse-in-dark : название и вид флакона",
+    "https://cocoabrown.ie : логотип",
+    "Контакт: https://www.instagram.com/marissacarter/ , в шапке «Founder & CEO @cocoabrowntan»",
+    "Музыка: Allure, Ahjay Stelino, Mixkit Stock Music Free License (https://assets.mixkit.co/music/55/55.mp3)"
+  ],
+  "check": "Придуманы прачечная, хозяйка, парень, все их реплики, простыня, подушка и свадьба. В источнике загар перешёл с мамы на ребёнка, след на простыне наш. Факты взяты из All Good Tales и Home Business Magazine, ссылки ниже.\nИмени ребёнка, его лица и лица Мариссы в ролике нет. Детская ладонь нарисована.\nФлакон собран по фото с cocoabrown.ie. Надпись 1 HOUR TAN на нём крупнее, чем на настоящем, чтобы читалась с телефона.\nОтвет «Yes» в конце относится к подушке: ткань отстирывается. На сайте марки такого обещания мы не искали, это шутка героини.\nМикс и голоса на слух никто не проверял, только приборами. Послушайте остановку музыки под «Why do you keep asking?» (37–40 с) и щелчок дверцы на последнем «Yes».\nWhatsApp не нашли, поле пустое. Писать в личный @marissacarter, в шапке у неё указана марка.\n\nВ последнем кадре ладонь на стекле дверцы выглядит плоской, как наклейка.",
+  "subject": "Прачечная. На простыне бронзовый отпечаток детской ладони: загар перешёл с мамы, которой пришлось ждать цвет всю ночь. Хозяйка рассказывает парню, как из этого утра вышел загар за один час, проданный на 25 000 штук без образца. Он трижды спрашивает, отстирывается ли, потому что в мешке его собственная подушка.",
+  "text": "Marissa, hello! I made a short film about Cocoa Brown: a baby's handprint on a bedsheet and the hour you sold before it existed. No shoot, from your public materials, nobody commissioned it. The scene is made up.\nWatch: {reel}\nI have three more topics for you: Gen Active, Cracker of a Tan, packing day. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-flourshop_kassem",
   "date": "2026-12-30",
   "lang": "en",
