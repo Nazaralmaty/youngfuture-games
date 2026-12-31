@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-flourshop_kassem",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Amirah Kassem · Flour Shop",
+  "sub": "Основательница Flour Shop (Лос-Анджелес): праздничные торты и наборы для выпечки, доставка по США. Личный Instagram @amirahkassem, около 55 тыс. подписчиков; марка @flourshop, 257 тыс.",
+  "avatar": "",
+  "poster": "img/ms-flourshop_kassem.jpg",
+  "reel": "https://www.instagram.com/reel/DhntGVIRHPi/",
+  "clip": "The knife waits · 53 s · motion reel",
+  "episode": "https://www.flourshop.com",
+  "wa": "",
+  "email": "",
+  "ig": "amirahkassem",
+  "src": [
+    "https://www.bustle.com/p/flour-shop-founder-amirah-kassem-tells-us-about-the-business-of-birthdays-19430660 : в первые годы забывала выставить счёт и не напоминала; придумала злого «Dough Collector» и адрес пресс-службы, они жаловались друг на друга, «it was actually all me»",
+    "https://www.hola.com/us/food/20191218541747/latina-entrepreneur-flour-shop-amirah-kassem-interview : выросла в Хуаресе (Мексика), идея торта с сюрпризом внутри пошла от пиньяты",
+    "Контакт: https://www.instagram.com/amirahkassem/ (в шапке указан Flour Shop); WhatsApp не найден",
+    "Музыка: At the Playhouse, https://assets.mixkit.co/music/821/821.mp3 , Mixkit Stock Music Free License; дерево: Poly Haven, CC0"
+  ],
+  "check": "Придумано: кухня, пара, их разговор, слова всех писем, надписи на коробке и то, что письма читает покупатель. По интервью Амиры правда: в первые годы она забывала про счёт, придумала злого «Dough Collector» и адрес пресс-службы, писала за обоих сама. Сейчас компания большая, история про её начало.\nВид торта взят с их роликов в Instagram, пиньята из рассказа о том, откуда взялась идея.\nМикс на слух не проверен, только замерами. Музыка молчит с 13-й по 26-ю секунду, под речью держится тихий аккорд.\nСлабые места: по нормам партии на 5 секундах из 53 тёмного чуть больше 8 % кадра (низ стола, до 10,7 %), самые тёмные 5 % кадра светлее нормы (38 против 22). С 7-й по 38-ю секунду в кадре почти всё время коробка с письмами.\nWhatsApp Амиры не нашёл, писать ей в Instagram.",
+  "subject": "Торт на столе, во флажке «не оплачено», нож уже занесён. Муж не даёт резать, пока не придёт счёт. Счёт присылает грубый «сборщик долгов», за него извиняется пресс-служба, и под каждым письмом одна и та же полоска посыпки: всё писала Амира. Он платит, она режет, из торта сыплются конфеты.",
+  "text": "Hi Amirah! I made a short motion reel about Flour Shop: a couple can't cut the cake until the Dough Collector gets paid. The kitchen scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the box that slides open, the melted crayons, hiring with zero experience. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-caliray_zomnir",
   "date": "2026-12-30",
   "lang": "en",
