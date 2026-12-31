@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-alysa-dolceglow",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Isabel Alysa (Isabel Vita)",
+  "sub": "Founder & CEO of Dolce Glow (self-tan sold at Sephora, Ulta, Nordstrom), guest of Against All Odds with Yris Palmer",
+  "avatar": "",
+  "poster": "img/zs-gs-alysa-dolceglow.jpg",
+  "reel": "https://www.instagram.com/reel/DhoKXc7ptEe/",
+  "clip": "$20 a week in a sock for the first spray tan, everyone calls the idea stupid, night drives till two, over $100,000 in the first year · from 9:58 · 54 s",
+  "episode": "https://www.dolceglow.com",
+  "wa": "",
+  "email": "info@dolceglow.com",
+  "ig": "isabelalysa",
+  "src": "Episode https://www.youtube.com/watch?v=JmcwC1ud7fo («From Side Hustle to Celebrity Spray Tan Artist: How Isabel Vita Built Dolce Glow | Against All Odds», 2026-11-24, 40:58), channel Yris Palmer (738 subscribers on 31.12). Instagram https://www.instagram.com/isabelalysa/ (228048 followers, last post 2026-12-28). Email from https://www.dolceglow.com/policies/privacy-policy and https://www.dolceglow.com/policies/contact-information . Company Instagram https://www.instagram.com/dolceglow/ (173724). Real picture in the clip: https://www.instagram.com/reel/DdMjIL0y-Ms/ (her kit in the trunk).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок речи изменён: сначала идея и ставка в $2,000, потом носок, мастер на дому, ночные поездки, деньги в конце; история в 22 года и поездки с дочкой в кресле стоят рядом, в жизни между ними прошло время. Послушать края 19.7, 38.5, 44.2, 44.3 с: слова там идут слитно, рез стоит в провале громкости на 20–27 дБ ниже голоса, рядом вставлено по 0.10 с её же тишины. Кадр с набором в багажнике снят в декабре 2026, не в первый год; надпись с него стёрта. Почта info@ принадлежит компании, Instagram личный. На канале она Isabel Vita, в Instagram Isabel Alysa. Красные проверки: master (4 неясных участка внутри слов: 7.52, 8.87, 12.27, 18.48 с), onetext (купюры и бирка рисунка на экране вместе с субтитром), p1check (склейки камер исходника внутри её фразы закрыты; тон в конце на «hustle» +1.9 при норме 1.0), subcontrast (2 кадра, 13.75 и 18.62 с). После правок ревьюера мастер повторно не смотрели.",
+  "subject": "A clip from your Against All Odds episode",
+  "text": "Hi Isabel, I edit video and cut a clip from your Against All Odds episode: $20 a week in a grocery sock, everyone calling spray tanning a stupid idea, and the $100,000 first year. 54 seconds, with your kit in the trunk in it.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-hodson-jobnimbus",
   "date": "2027-01-01",
   "lang": "en",
