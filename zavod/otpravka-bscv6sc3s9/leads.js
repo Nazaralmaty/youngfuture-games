@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kimai_neuhaus",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Sidney Neuhaus · Kimaï",
+  "sub": "Co-founder of Kimaï, fine jewellery with lab-grown diamonds, London and Paris · @sidneyneuhaus 2 233 followers, @kimai_jewelry 136 448",
+  "avatar": "",
+  "poster": "img/ms-kimai_neuhaus.jpg",
+  "reel": "https://www.instagram.com/reel/DhmHWkpBQOj/",
+  "clip": "Place of Birth · 44 s · motion reel",
+  "episode": "https://kimai.com",
+  "wa": "447897789225",
+  "email": "",
+  "ig": "sidneyneuhaus",
+  "src": [
+    "https://www.mishcon.com/jazzshapers/sidney-neuhaus (12.09.2025: families in the trade, nobody could give a straight answer, «it can't be the same», the microscope)",
+    "https://kimai.com/about/ (friends from Antwerp, crafted in Antwerp)",
+    "https://kimai.com/learn/lab-grown-diamonds/ (identical to mined ones)",
+    "https://kimai.com/london-store/ (WhatsApp +44 7897 789225 is the company's store line, not Sidney's own)",
+    "https://www.instagram.com/sidneyneuhaus/ (bio «co-founder @kimai_jewelry», last post 30.11.2026)",
+    "https://www.instagram.com/kimai_jewelry/ (wordmark and shop front of Chiltern Street)",
+    "Music: Mixkit 165 «Pianinni», https://assets.mixkit.co/music/165/165.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: паспортный контроль для бриллиантов, офицер, путешественница, паспорта, лупы торговцев, два чемодана, домик HOME, микроскоп, лента и все реплики; в письме это названо сценкой. Факты из интервью Jazz Shapers и с их сайта. WhatsApp — линия магазина в Лондоне, а не личный номер. Сведение ушами не проверено. Произношение не подтверждено: Kimaï как «ки-май», Neuhaus как «ной-хаус», Warch как «уорш». Красные гейты: static 5,6 % при норме 5 %; subcontrast 7 кадров, на них текст читается, гейт принял за буквы блики бриллианта.",
+  "subject": "A diamond stopped at passport control",
+  "text": "Hi Sidney! I made a short motion film about Kimaï, from your Jazz Shapers story about asking dealers where a diamond comes from. The officer and the passport are an invented scene. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Toi et Moi earring, engraving or ring resizing. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-cheekbonebeauty_harper",
   "date": "2026-12-29",
   "lang": "en",
