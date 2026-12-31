@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-caliray_zomnir",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Wende Zomnir · Caliray",
+  "sub": "Основатель Caliray и сооснователь Urban Decay (косметика, Калифорния): 62 985 подписчиков у неё, 85 024 у @caliray",
+  "avatar": "",
+  "poster": "img/ms-caliray_zomnir.jpg",
+  "reel": "https://www.instagram.com/reel/DhnrJbRtRTK/",
+  "clip": "Ten fingernails · 52 s · motion reel",
+  "episode": "https://caliraybeauty.com",
+  "wa": "",
+  "email": "",
+  "ig": "wendezomnir",
+  "src": [
+    "https://beyondbeautybydillie.substack.com/p/wende-zomnir-urban-decay-and-caliray",
+    "https://northtexan.unt.edu/issues/makeup-and-mayhem.html",
+    "https://en.wikipedia.org/wiki/Urban_Decay_(cosmetics)",
+    "https://www.aol.com/articles/helped-build-urban-decay-sold-101701660.html",
+    "https://caliraybeauty.com",
+    "https://www.instagram.com/wendezomnir/"
+  ],
+  "check": "Микс никто не слушал ушами: послушать целиком. Распознавание слышит в «beach bungalow» слово beef (31-я секунда) и имя как Wendy Zomner; отдельный дубль бунгало распознан верно. Красный гейт: статика 6.3 % при норме 5 % (сильнее всего 14–16, 43–44 и 47-я секунды: телефон и тушь почти стоят, живёт камера). Событий в кадре 49 в минуту при ориентире 120–150. Придумано: работники автосервиса и все их реплики, зелёный цвет, заказ-наряд, повторные звонки в сервис, номер 555-0142, дочь и её рисунок, ногти на ногах, места булавок на карте. История про автосервис и завод в Нью-Джерси взята из одного источника (Substack Beyond Beauty by Dillie). 12 лаков, 10 помад, 60 стран и бунгало взяты из North Texan. Партнёр в ролике назван без имени. Тушь в кадре вырезана из фото на caliraybeauty.com. Музыка: Mixkit, бесплатная лицензия.",
+  "subject": "A car body shop gives away one phone number, and it grows into a makeup brand sold in sixty countries",
+  "text": "Hi Wende! I made a short motion reel about Caliray: a car body shop gives away one phone number and ends up in sixty countries. The shop talk is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the 2018 surf trip, the ocean plastic tube, the shades named after surf breaks. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-gymshark_francis",
   "date": "2026-12-30",
   "lang": "en",
