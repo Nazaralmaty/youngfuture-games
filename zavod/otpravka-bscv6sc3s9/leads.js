@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-slade-onewayair",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Kyle Vocaturo",
+  "sub": "Founder of One Way Air, HVAC, Florida, guest of Beyond the Skills (Chris Rood)",
+  "avatar": "",
+  "poster": "img/zs-gs-slade-onewayair.jpg",
+  "reel": "https://www.instagram.com/reel/DhoC9IZR7XN/",
+  "clip": "told he would never amount to nothing, quits a night job over the freezer, takes the HVAC job his friend refused, now $20 million · from 08:31 · 50 s",
+  "episode": "http://onewayairfl.com",
+  "wa": "",
+  "email": "Social@onewayairfl.com",
+  "ig": "alleyezonkyle",
+  "src": "Episode https://www.youtube.com/watch?v=OZlsTjFGJoY («How Big Kay with One Way Air scaled to $20 million», 2026-12-23, 49:42). Name: the episode description. Email: bio of https://www.instagram.com/onewayairfm/ (364 435 followers, last post 30.12.2026). Personal Instagram https://www.instagram.com/alleyezonkyle/ (231 676 followers, last post 29.12.2026). Van photo in the clip: http://onewayairfl.com .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНО. В строке пула стояла фамилия Slade, это ошибка: гость Kyle Vocaturo. Почта общая, компании; Инстаграм личный. Хук взят из 8:48 и поставлен первым, финал из 18:47; «at CVS» вырезано. Фото фургона с сайта компании, на нём сотрудник, не Кайл (подписано). Красные гейты: master (3 неясных места: 25,05, 31,68 и 33,93 с, растянутые «And», «nah», «And», доказательства нет), onetext (подписи рисунка вместе с субтитром), staleframes (дрожание карандашной линии после пересборки куска, содержание то же).",
+  "subject": "A clip from your Beyond the Skills episode",
+  "text": "Hi Kyle, I watched your Beyond the Skills episode and cut a clip from it: the lady who said you'd never amount to nothing, the freezer you quit over, the HVAC job your best friend turned down, then 20 million. From 8:31, 50 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-flourbakery_chang",
   "date": "2026-12-30",
   "lang": "en",
