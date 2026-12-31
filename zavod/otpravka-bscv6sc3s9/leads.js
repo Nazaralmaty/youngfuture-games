@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-alvarez-gadesign",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Gabe Alvarez",
+  "sub": "Founder and owner of GA Design & Build (Los Angeles), guest of The Carlos Reyes Show",
+  "avatar": "",
+  "poster": "img/zs-gs-alvarez-gadesign.jpg",
+  "reel": "https://www.instagram.com/reel/DhoGuAvhr9i/",
+  "clip": "he is served with an $850,000 lawsuit at his house while on vacation and pays nothing out of pocket · from 40:47 · 41 s",
+  "episode": "https://gadesignbuild.com",
+  "wa": "",
+  "email": "info@gadesignbuild.com",
+  "ig": "_gabe_alvarez_",
+  "src": "Episode https://www.youtube.com/watch?v=GkpEmRVmR0U (The Carlos Reyes Show, 2026-09-29, 69 min, 14,443 views). Email: https://gadesignbuild.com and https://gadesignbuild.com/contact , read 2026-12-31. Instagram https://www.instagram.com/_gabe_alvarez_/ : bio «Owner @gadesignbuild», 405 followers, last post 2026-12-11; company https://www.instagram.com/gadesignbuild/ , 20,464 followers, last post 2026-12-30.",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, компании; Instagram личный. WhatsApp не нашёл: телефон 562-417-0679 есть только в подписях Instagram. Порядок фраз наш: вопрос ведущего и история перед ним переставлены. RED: master (2 неясных места: 23.46 и 25.80 с), onetext (подписи рисунка рядом с субтитром, форма)",
+  "subject": "A clip from your episode of The Carlos Reyes Show",
+  "text": "Hi Gabe, I watched your episode of The Carlos Reyes Show and cut a clip from it: you get served at your house while on vacation, $850,000, and in the end you pay nothing out of pocket. From 40:47, 41 seconds, your words and one question from the host.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-horohan-tilenstyle",
   "date": "2026-12-31",
   "lang": "en",
