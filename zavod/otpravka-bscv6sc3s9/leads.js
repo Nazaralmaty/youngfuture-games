@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-cocokind_tsai",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Priscilla Tsai · Cocokind",
+  "sub": "Основатель и CEO Cocokind (уход за чувствительной кожей, Сан-Франциско): 17 942 подписчика у неё, 397 349 у @cocokind",
+  "avatar": "",
+  "poster": "img/ms-cocokind_tsai.jpg",
+  "reel": "https://www.instagram.com/reel/DhniO1lOPS-/",
+  "clip": "Sixty dollars short · 56 s · motion reel",
+  "episode": "https://www.cocokind.com",
+  "wa": "",
+  "email": "",
+  "ig": "priscilla.tsai",
+  "src": [
+    "https://www.newhope.com/business-management/entrepreneur-profile-priscilla-tsai-founder-owner-of-cocokind",
+    "https://www.instagram.com/p/Db1RupKkqmc/",
+    "https://www.whowhatwear.com/living/career/second-life-podcast-priscilla-tsai",
+    "https://www.yahoo.com/lifestyle/cocokind-founder-priscilla-tsai-went-193844472.html",
+    "https://www.instagram.com/cocokind/",
+    "https://www.cocokind.com",
+    "https://www.instagram.com/priscilla.tsai/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. Слово «pulled» на 30-й секунде программа слышит то верно, то как «pooled», реплику уже переозвучивали: послушать.\n2) Все проверки мастера зелёные, кроме тёмных пятен в кадре: норма 8 % площади, у нас до 11 % на 3–6 с и 24 % на 33,5 с, где в магазине погасла лампа. Событий 74 в минуту при ориентире 120–150. Возражение в споре звучит на 4,4 с, нужно до 4,0.\n3) Придуманы магазин, продавщица, хозяин и все их реплики, кроме цитаты; чек «SALE No. 1»; простая банка крема и баночки бальзама (упаковку 2015 года не нашли); страница интервью и стена магазинов.\n4) Первый заказ ровно на 60 долларов тоже наше допущение. Она писала так про все ранние заказы: «every sale to a store was $60 orders at a time».\n5) Из источников взяты: уход с Уолл-стрит, кокосовое масло, дегустации крема почти каждые выходные, бальзам с гибискусом, который пришлось отозвать, цитата «They definitely did not know they were our first store», две сети, где бренд стоит во всех магазинах. Сети в ролике не названы.\n6) Цитата дословная, взята из интервью New Hope; в источнике после неё многоточие.\n7) WhatsApp не нашли, писать в личный Instagram.",
+  "subject": "A shop register is sixty dollars short because the owner paid a stranger cash for skin cream; ten years later they learn they were her first store",
+  "text": "Hi Priscilla! I made a short motion reel about Cocokind: a shop register is sixty dollars short, and the reason is a jar of your cream. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the banana ice cream company, the push-up pop pump, the lip balm purses. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-oneractive_cela",
   "date": "2026-12-30",
   "lang": "en",
