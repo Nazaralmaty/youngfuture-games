@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-offseason_juszczyk",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Kristin Juszczyk · Off Season",
+  "sub": "основатель и креативный директор Off Season (лицензированная одежда для болельщиков), США; Instagram @kristinjuszczyk, 1 237 109 подписчиков, у @offseasonbrand 175 478",
+  "avatar": "",
+  "poster": "img/ms-offseason_juszczyk.jpg",
+  "reel": "https://www.instagram.com/reel/Dhm1QCXB2vJ/",
+  "clip": "Two Tickets · 44 с · моушн-ролик на английском",
+  "episode": "https://offseasonbrand.com",
+  "wa": "",
+  "email": "",
+  "ig": "kristinjuszczyk",
+  "src": [
+    "https://www.instagram.com/kristinjuszczyk/ (личный аккаунт, последний пост 14.12.2026; WhatsApp не найден)",
+    "https://offseasonbrand.com",
+    "https://www.nylon.com/fashion/kristin-juszczyk-off-season/ (джерси поверх огромных курток, почти половина болельщиков женщины, маленький отдел сзади)",
+    "https://ca.style.yahoo.com/kristin-juszczyk-found-viral-success-135800184.html (никто не интересовался, две куртки, один холодный матч, лицензия NFL через несколько недель)",
+    "https://www.fortune.com/2026/07/17/kristin-juszczyk-off-season-brand-nba-mlb-female-fan/ (корсет: «никто не наденет на футбол», распродан первым)",
+    "Музыка: Mixkit 480 «Curiosity», https://assets.mixkit.co/music/480/480.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: говорящий турникет, болельщица, правило «билет за каждые два рукава», все реплики, места и надпись FAN. Факты по ссылкам: джерси поверх курток, маленький отдел для женщин, почти половина болельщиков, две отправленные куртки, лицензия NFL, корсет, который распродали первым. Логотипов клубов, лиц и знаменитостей в кадре нет. Звук ухом не слушали, только измерили; фамилию (ЮЗ-чек) стоит проверить на слух на 11-й секунде.\nСлабые места: слева в кадре часто виден край турникета, его билет подходит вплотную к субтитру (7-я и 11–13-я секунды). Повтор «two tickets» на 2,3 с намеренный, второй голос переспрашивает; в проверке он отмечен как разрешённый. Красных гейтов нет.",
+  "subject": "A short motion film about Off Season",
+  "text": "Hi Kristin! I made a short motion film about Off Season: a stadium gate charges by the sleeve, and a jersey over a coat has four. The gate and the fan are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Sherpa, the matching set or the old shirt. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-milkbar_tosi",
   "date": "2026-12-30",
   "lang": "en",
