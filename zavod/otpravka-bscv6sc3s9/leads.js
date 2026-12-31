@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-oliveandjune_tuttle",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Sarah Gibson Tuttle · Olive & June",
+  "sub": "основатель и CEO Olive & June, Лос-Анджелес: лаки и наборы для маникюра дома; Instagram @gibsontuttle, 32 985 подписчиков, у @oliveandjune 775 985",
+  "avatar": "",
+  "poster": "img/ms-oliveandjune_tuttle.jpg",
+  "reel": "https://www.instagram.com/reel/Dhmd0AnhOQJ/",
+  "clip": "Magnitude Left · 53 с · моушн-ролик на английском",
+  "episode": "https://oliveandjune.com",
+  "wa": "",
+  "email": "",
+  "ig": "gibsontuttle",
+  "src": [
+    "https://www.thezoereport.com/p/olive-junes-nail-polish-new-product-launches-will-make-your-at-home-mani-nights-so-much-simpler-16912913 (опрос женщин, жалоба № 1 на неведущую руку, ручка похожа на лампочку)",
+    "https://www.entrepreneur.com/business-news/explosive-company-seeing-125m-a-year-just-launched-dip-mani-system-olive-june (папа не разрешал красить ногти, коробка лаков под кроватью, 127 попыток)",
+    "https://girlscouts.org/en/our-stories/alumnae/betting-on-yourself.html (десять лет трейдером, три салона, «teach everyone how to paint their own nails»)",
+    "https://www.brit.co/olive-and-june (первый салон 2013, потом ещё два)",
+    "https://oliveandjune.com/products/the-poppy (The Poppy, подходит к любому лаку, ровные мазки)",
+    "https://www.instagram.com/gibsontuttle/ (личная страница)",
+    "Фото товара и логотип: магазин oliveandjune.com",
+    "Music: «Clumsy Daddy» — Michael Ramir C., https://assets.mixkit.co/music/827/827.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: человек из службы землетрясений, женщина, соседка, все реплики, сейсмограф, ноль на ленте, вид спальни и салонов. Правда по открытым источникам: Сара Гибсон Таттл опросила женщин, жалоба № 1 в опросе: трудно красить неведущей рукой; до бренда работала на Уолл-стрит; папа не разрешал красить ногти, и лаки лежали в коробке под кроватью; три салона в Лос-Анджелесе; ручка The Poppy подходит к любому лаку и похожа на лампочку. Контакт: личный Instagram @gibsontuttle, WhatsApp не нашёл. Сведение звука на слух не проверено, только по замерам.",
+  "subject": "Olive & June: an earthquake office traces a quake to a woman painting her nails with her left hand",
+  "text": "Hi Sarah! I made a short motion film about Olive & June: the earthquake office traces a quake to a left hand painting nails. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: Dip Mani's 127 tries, Press-Ons, the Remover Pot. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-larroude_larroude",
   "date": "2026-12-30",
   "lang": "en",
