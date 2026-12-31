@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kendrascott_scott",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Kendra Scott · Kendra Scott",
+  "sub": "основательница и chief visionary officer ювелирного бренда Kendra Scott (Остин, Техас), около 150 магазинов; Instagram @officialkendrascott, 215 014 подписчиков, у @kendrascott 1 584 461",
+  "avatar": "",
+  "poster": "img/ms-kendrascott_scott.jpg",
+  "reel": "https://www.instagram.com/reel/DhmQfjDBrgF/",
+  "clip": "Rule 1 · 53 с · моушн-ролик на английском",
+  "episode": "https://www.kendrascott.com",
+  "wa": "",
+  "email": "",
+  "ig": "officialkendrascott",
+  "src": [
+    "https://fortune.com/2025/10/27/kendra-scott-jewelry-design-career-life-entrepreneur/ (Fortune, 27.10.2025: 500 долларов, карточный стол, образцы в чайной коробке, трёхмесячный сын в переноске, «He was my little sales rep»)",
+    "https://www.icsc.com/news-and-views/icsc-exchange/how-kendra-scott-turned-her-side-hustle-into-a-billion-dollar-brand (ICSC, 2025: первый бутик отказал, следующий посмотрел коробку, в последнем она продала все образцы, чтобы купить материалы; 152 магазина)",
+    "https://www.kendrascott.com/colorbarlanding.html (Color Bar, больше 50 камней)",
+    "https://www.instagram.com/officialkendrascott/ (личная страница, в био указана @kendrascott)",
+    "Контакты офиса: (866) 677-7023, service@kendrascott.com",
+    "Music: Mixkit 1007, https://assets.mixkit.co/music/1007/1007.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: бутик, хозяйка и продавец, все их реплики, правило номер один и табличка, заказ на 10 пар, тележка, вывески GIFTS и BOUTIQUE, числа в книге заказов, табличка PICK YOUR STONE.\nПравда по источникам: в 2002 году Кендра Скотт начала с 500 долларов и карточного стола, носила образцы по бутикам в чайной коробке, с трёхмесячным сыном в переноске, и называла его «my little sales rep». Первый магазин отказал. В последнем она продала все образцы, чтобы купить материалы на заказы. Сейчас у бренда около 150 магазинов, в Color Bar больше 50 камней.\nРазвод, болезни в семье, долги и оценка компании в фильм не вошли, в письме их не трогать.\nЛичного WhatsApp нет, писать в Instagram. Телефон (866) 677-7023 и почта service@kendrascott.com принадлежат поддержке магазина.\nСлабые места: на колонках ролик никто не слушал, проверены цифры и расшифровка. Послушать реплику продавца «Rule 1, ma'am?» на 48-й секунде: распознавание услышало её как «Real one». Длина 53 секунды, длиннее желаемых 30–40. Музыку выбрали по замерам, на слух её не проверяли.\nКрасные проверки: 1) plan.see, строка 6: в реплике «It isn't tea.» нет слов от 4 букв, проверке не за что зацепиться. 2) subcontrast: контраст субтитра 1,19:1 и 1,17:1 в двух кадрах, 12,38 и 12,62 с. 3) movecurve: наезд камеры на 33,8–34,9 с идёт не одним ускорением, как и остальные проверенные наезды. Не проверено: flashes.py не запустился, ему нужен файл другого движка; вспышки посчитаны через flashcount, их ноль.",
+  "subject": "Kendra Scott: the sales rep was three months old",
+  "text": "Hi Kendra! I made a short motion film about your first sales day: a shop bans salespeople, but yours is 3 months old. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Color Bar in a children's hospital, a birthday stone, books for a school. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-beautypie_kilgore",
   "date": "2026-12-29",
   "lang": "en",
