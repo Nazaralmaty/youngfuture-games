@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kellyhoppen_hoppen",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Kelly Hoppen · Kelly Hoppen Interiors",
+  "sub": "основатель Kelly Hoppen Interiors, Лондон: интерьеры домов, гостиниц и яхт; Instagram @kellyhoppen, 432 412 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-kellyhoppen_hoppen.jpg",
+  "reel": "https://www.instagram.com/reel/DhmnjFfvEKw/",
+  "clip": "Three Inches · 60 с · моушн-ролик на английском",
+  "episode": "https://kellyhoppen.com",
+  "wa": "",
+  "email": "",
+  "ig": "kellyhoppen",
+  "src": [
+    "https://mishcon.com/jazzshapers/kelly-hoppen-23-12-2016 (сдвинуть одну вещь на столе: «all the difference»; коричневые войлочные стены в 11 лет; бизнес в шестнадцать с половиной; не спится, и она переставляет комнату в голове)",
+    "https://sheerluxe.com/home/interior-design/in-conversation-with-kelly-hoppen (первая работа: кухня; дома, гостиницы, салоны первого класса)",
+    "https://squaremile.com/property/kelly-hoppen/ (книги; училась сама; войлочные стены с хромом)",
+    "https://www.kellyhoppeninteriors.com (сайт на обложке книги)",
+    "https://www.instagram.com/kellyhoppen/ (личная страница: контакт; две фотографии их работ в рамах и в книге)",
+    "Music: «Danger», Diego Nava, https://assets.mixkit.co/music/495/495.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: ночной вызов, инспектор, хозяин, все реплики, сдвиг на 3 дюйма, тапки, диван соседа, латунная табличка, обложка и страницы книги (настоящие её книги выглядят иначе), вид комнат. Правда по открытым источникам: Келли Хоппен двигает одну вещь на столе, и это «all the difference»; в 11 лет сделала себе комнату с коричневыми войлочными стенами; в шестнадцать с половиной начала бизнес; первая работа была кухня; делает дома, гостиницы, делала салоны первого класса; когда не спится, переставляет комнату в голове. Фотографии в рамах настоящие, из её Instagram. Контакт: личный Instagram @kellyhoppen, WhatsApp не нашёл. Сведение звука на слух не проверено, только по замерам.",
+  "subject": "Kelly Hoppen Interiors: a burglar takes nothing and moves an armchair three inches",
+  "text": "Hi Kelly! I made a short motion film about Kelly Hoppen Interiors: a burglar takes nothing, but moves an armchair 3 inches. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: a Pearl 72 stowaway, black marble, a crooked photo. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-jacquestorres_torres",
   "date": "2026-12-30",
   "lang": "en",
