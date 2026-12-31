@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-larroude_larroude",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Marina Larroudé · Larroudé",
+  "sub": "сооснователь обувного бренда Larroudé (своя фабрика в Бразилии), Нью-Йорк; Instagram @marinalarroude, 110 533 подписчика, у @larroude 659 018",
+  "avatar": "",
+  "poster": "img/ms-larroude_larroude.jpg",
+  "reel": "https://www.instagram.com/reel/Dhmb_-hPFMF/",
+  "clip": "Margherita, Size Seven · 41 с · моушн-ролик на английском",
+  "episode": "https://larroude.com",
+  "wa": "",
+  "email": "",
+  "ig": "marinalarroude",
+  "src": [
+    "https://www.instagram.com/marinalarroude/ (личный аккаунт, прочитан 30.12.2026: «Co-Founder at @larroude», последний пост 28.12.2026; WhatsApp не найден)",
+    "https://www.instagram.com/p/DhijzOxFg07/ (белая сандалия с ромашками, по фото собрана модель)",
+    "https://shopify.substack.com/p/qa-larroude (обеденный стол, начало продаж)",
+    "https://www.shopify.com/blog/larroude-bootstrapped-to-footwear-brand-of-the-year (600 пар и 120 дней, подержанные машины по цене одного большого заказа, фабрика в Бразилии, сравнение с пиццерией)",
+    "Музыка: Mixkit 529, https://assets.mixkit.co/music/529/529.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Выдумано: пиццерия, повар-лопата, покупательница-вилка, их реплики, снег, весы, размер 7, вид фабрик. Из интервью бренда: старт с обеденного стола, «нужно ещё 600 пар», ответ «120 дней», старые машины по цене одного большого заказа, своя фабрика в Бразилии, сравнение с пиццерией. Сандалия с ромашками собрана по их фото.\nСлабые места: на 24–27 с сцена с весами спокойнее остальных; бренд назван на 8-й секунде; имя бренда голос читает «Ларуде» по-английски, послушать.\nСведение проверено замером и распознаванием речи, ушами не слушал никто. WhatsApp не найден, писать в Instagram. Гейты зелёные.",
+  "subject": "A short motion film about Larroudé",
+  "text": "Hi Marina! I made a short motion film about Larroudé: a customer orders a Margherita and gets your daisy sandal. The pizzeria is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the boat shoe, the seamstresses or the gift with no size. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-crownaffair_cohen",
   "date": "2026-12-30",
   "lang": "en",
