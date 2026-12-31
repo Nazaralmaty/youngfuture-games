@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lawless_lawless",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Annie Lawless Jacobs · Lawless Beauty",
+  "sub": "основательница Lawless Beauty, косметика в Sephora, США; Instagram @annielawless, 184 071 подписчик, у @lawless 188 929",
+  "avatar": "",
+  "poster": "img/ms-lawless_lawless.jpg",
+  "reel": "https://www.instagram.com/reel/DhmUayEhIcm/",
+  "clip": "One Lipstick · 46 с · моушн-ролик на английском",
+  "episode": "https://www.lawlessbeauty.com",
+  "wa": "",
+  "email": "",
+  "ig": "annielawless",
+  "src": [
+    "https://www.instagram.com/annielawless/ (личный аккаунт, прочитан 29.12.2026: «Founder @lawless»; WhatsApp не найден)",
+    "https://www.instagram.com/lawless/ («by @AnnieLawless», последний пост 28.12.2026)",
+    "https://www.glossy.co/beauty/annie-lawless-lipstick-makeup-clean-beauty/ (помаду съедают: «we ate it, essentially»; чистая косметика, которую она скупала, не держалась)",
+    "https://www.makeup.com/makeup-tutorials/expert-tips/lawless-beauty-annie-lawless-interview (ни сотрудника, ни офиса, ни инвесторов на старте; стенды в Sephora)",
+    "https://www.nbcsandiego.com/news/local/how-suja-juice-founder-anne-lawless-made-her-passion-a-multi-million-company/1987677/ (сок и кухня)",
+    "https://www.lawlessbeauty.com (оттенки блеска с названиями десертов, Cherry Vanilla, $26)",
+    "Музыка: «Latin Lovers», https://assets.mixkit.co/music/39/39.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: ресторан, официант, гостья, счёт, цены супа и салата, все реплики, пустые колпаки, падающие тюбики, вид полки. В письме ресторан назван выдуманной сценой. Факты: помаду съедают, Энни рассказала Glossy сама; чистая косметика, которую она скупала, её не устроила, на старте не было ни офиса, ни инвесторов, ни сотрудника (Makeup.com); сок делала у себя на кухне (NBC); Cherry Vanilla существует и стоит $26 (lawlessbeauty.com, 29.12.2026). Слово SEPHORA набрано нашим шрифтом, это не их логотип. Блеск и помада нарисованы по фото с их сайта. Людей в кадре нет. WhatsApp нет, писать в директ.\nПослушать: сведение на слух не проверено, только замерами (−14.2 LUFS, пик −2.7). «Cherry Vanilla» звучит дважды подряд намеренно: официант предлагает, гостья повторяет; это отмечено в reel.json restart_ok. RED: subcontrast, 3 кадра из 371 (34.25, 44.75, 45.75 с), там за субтитром белая тарелка и белый корпус принтера; на глаз читается. Слабое место: между 38 и 43 с колпаки закрывают счёт на заднем плане.",
+  "subject": "A short motion film about Lawless Beauty",
+  "text": "Hi Annie! I made a short motion film about Lawless Beauty: a waiter puts a lipstick on the lunch bill, because she ate it. The restaurant is an invented scene. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the law textbook, the mascara she held back or the yoga juice. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-chillhouse_ramirez",
   "date": "2026-12-29",
   "lang": "en",
