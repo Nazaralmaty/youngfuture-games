@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-counter_renfrew",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Gregg Renfrew · Counter",
+  "sub": "основательница и CEO Counter (раньше Beautycounter), косметика без ингредиентов из своего списка, США; Instagram @greggrenfrew, 75 672 подписчика, у @counterbeautyofficial 465 268",
+  "avatar": "",
+  "poster": "img/ms-counter_renfrew.jpg",
+  "reel": "https://www.instagram.com/reel/DhnkgXjBDvj/",
+  "clip": "One Copy · 52 с · моушн-ролик на английском",
+  "episode": "https://counter.com",
+  "wa": "",
+  "email": "",
+  "ig": "greggrenfrew",
+  "src": [
+    "https://www.instagram.com/greggrenfrew/ (личный аккаунт, прочитан 30.12.2026: «Founder and CEO of @counterbeautyofficial», последний пост 14.12.2026; WhatsApp не найден)",
+    "https://www.instagram.com/counterbeautyofficial/ (465 268 подписчиков, последний пост 29.12.2026)",
+    "https://uk.finance.yahoo.com/news/gregg-renfrew-buys-beautycounter-back-172312179.html (Never List, больше 2 800 ингредиентов; 65 000 продавцов; основательница выкупила бренд)",
+    "https://www.whowhatwear.com/living/career/second-life-podcast-gregg-renfrew (продавала копиры; продала бренд, её попросили уйти с поста CEO; вернулась; новое имя Counter)",
+    "https://counter.com/pages/ingredients (The Never List и названия на бумаге, прочитано 30.12.2026)",
+    "Музыка: «Hip Latin Jazz Groove», https://assets.mixkit.co/music/112/112.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: копировальная лавка, оба голоса и все реплики, фургон с пончиками, лист FOR SALE на двери, банка в очереди, туфли, витрина и холм. Лист на двери показывает продажу образно: такого объявления в источниках нет. Банка смоделирована по фото компании, логотип взят с её сайта. Лица основательницы нет. WhatsApp нет, писать в директ. Сведение на слух никто не проверял. Слабые места: начало чуть спокойнее образца (движение 8,0 против 8,2), событий в кадре 51 в минуту при ориентире 120–150; смятый лист похож на взбитые сливки; туфли на 26–28 с местами заходят под субтитр. Красных проверок нет.",
+  "subject": "A short motion film about Counter",
+  "text": "Hi Gregg! I made a short motion film about Counter: a jar of your cream at a copy shop tells how you bought your company back. The shop and the sign are made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Airplane Mode trio, the Jellies or Sugarbuff. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-cocokind_tsai",
   "date": "2026-12-30",
   "lang": "en",
