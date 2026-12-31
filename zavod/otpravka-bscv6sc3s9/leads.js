@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-diaspora_kadri",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Sana Javeri Kadri · Diaspora Co.",
+  "sub": "основательница и CEO Diaspora Co., американский бренд специй прямо от индийских фермеров; Instagram @sanajaverikadri, 50 235 подписчиков, у @diasporaco 199 129",
+  "avatar": "",
+  "poster": "img/ms-diaspora_kadri.jpg",
+  "reel": "https://www.instagram.com/reel/DhmK06DtQ75/",
+  "clip": "The Gold Watch · 47 s · motion reel",
+  "episode": "https://www.diasporaco.com",
+  "wa": "",
+  "email": "",
+  "ig": "sanajaverikadri",
+  "src": [
+    "https://fortune.com/2025/07/03/diaspora-co-spices-india-startup-turmeric/ (Fortune, 03.07.2025: звонки в сельскохозяйственные институты, Prabhu Kasaraneni, фермер в четвёртом поколении, органике учился по YouTube и WhatsApp)",
+    "https://www.shopify.com/blog/diaspora-co-changing-the-spice-trade (Shopify: «Most people have spices for five to seven years», билет в один конец)",
+    "https://www.diasporaco.com/pages/about (сайт: больше 40 поездок на фермы, звонки без ответа, специи переходят из рук в руки больше 10 раз, начали с одной специи)",
+    "https://www.diasporaco.com/products/pragati-turmeric (фото розовой жестянки, цвет куркумы, фермер Prabhu)",
+    "https://www.instagram.com/sanajaverikadri/ (личная страница)",
+    "https://www.instagram.com/diasporaco/ (страница компании)",
+    "Music: Mixkit 868, https://assets.mixkit.co/music/868/868.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: полка на кухне, оба голоса и все реплики, проводы банки на пенсию, золотые часы, наклейка THE SHOP, номера на мешках, четыре телефона, корица с часами, фраза «gone by spring». Старая банка ничья, марки на ней нет.\nПравда из источников: Сана сама сказала Shopify, что специи у людей стоят 5–7 лет; сайт пишет, что они переходят из рук в руки больше 10 раз; она взяла билет в один конец в Мумбаи, звонила в сельскохозяйственные институты, и трубку не брали; было больше 40 поездок на фермы; Prabhu Kasaraneni учился органике по YouTube и WhatsApp; компания начала с одной специи, его куркумы.\nГод билета в фильме не назван: Shopify пишет 2017, сайт 2016. San Francisco на билете поставили мы: Fortune пишет, что тогда она работала там в магазине, а откуда летела, не сказано.\nСведение никто не слушал ушами. Проверить ухом реплику на 31-й секунде: в сценарии «Oh. It's orange», распознаватель слышит «No, it's orange».\nWhatsApp не нашли, писать в Instagram.\nСлабое место: на 12-й, 24-й и 34-й секундах камера быстро переезжает, кадр на полсекунды смазан.",
+  "subject": "Diaspora Co.: a spice jar retires after 7 years with a gold watch",
+  "text": "Hi Sana! I made a short motion film about Diaspora Co.: an old turmeric jar retires with a gold watch, and nobody knows who grew it. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the saffron, the mortar and pestle, the popcorn seasoning. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-caulipower_becker",
   "date": "2026-12-29",
   "lang": "en",
