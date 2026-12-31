@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-camilla_franks",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Camilla Franks · Camilla",
+  "sub": "Основательница и креативный директор Camilla (кафтаны и принты, Сидней): 11 882 подписчика у неё, 677 084 у @camillawithlove",
+  "avatar": "",
+  "poster": "img/ms-camilla_franks.jpg",
+  "reel": "https://www.instagram.com/reel/Dhl42wHhHEJ/",
+  "clip": "Changing hats · 53 s · motion reel",
+  "episode": "https://camilla.com",
+  "wa": "",
+  "email": "",
+  "ig": "camillafranks",
+  "src": [
+    "https://www.nowtolove.com.au/fashion/fashion-news/camilla-franks-how-to-succeed-in-business-14233",
+    "https://gulfnews.com/lifestyle/fashion/kaftan-queen-1.165285",
+    "https://insideretail.com.au/sectors/fashion-accessories/camilla-franks-on-creating-a-dialogue-through-the-language-of-fashion-202510",
+    "https://www.instagram.com/camillafranks/",
+    "https://www.instagram.com/camillawithlove/"
+  ],
+  "check": "Придуманы: звонящий и его жена, все реплики, шляпы, табличка, велосипед, один стул на всех, сотрудник бухгалтерии, фасад из 31 окна (на деле магазины стоят в разных городах). Из источников: первый магазин на Бондай-Бич в 2004-м, одна телефонная линия и притворные переводы звонков в другие отделы, она сама была дизайнером, курьером, производством и бухгалтером; актриса, которая сама шила себе костюмы, и все хотели такие же. 31 магазин по данным на 01.10.2025. Ткани в кадре сняты с фотографий их Instagram, надпись Camilla перерисована с фото. Голос магазина о ней говорит в третьем лице, лица нет, только тень. Силуэты нарисованы генератором, живой съёмки нет. Слабое: на 10–11 с и 22–23 с голова тени уходит за верхний край, главные там табличка и телефон; событий 57 в минуту при ориентире 120; пауза 2,1 с на 36–38 с без реплик сделана нарочно (клиент ждёт на линии, проходят годы, играет музыка); самые тёмные 5 % кадра в среднем на яркости 31 при норме 22, чёрное только в тенях. Реплика 11 пересклеена из того же дубля. Красных гейтов нет. Микс ушами не слушан, whisper расслышал все реплики.",
+  "subject": "One woman with one phone line changes hats for every department",
+  "text": "Hi Camilla! I made a short motion reel about Camilla: one shop, one phone line and a new hat for every department. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: a trip photo on silk, one size for everyone, the customer aged 96. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-sarahapp_happ",
   "date": "2026-12-29",
   "lang": "en",
