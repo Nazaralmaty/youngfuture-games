@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rodial_hatzistefanis",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Maria Hatzistefanis · Rodial",
+  "sub": "Основательница Rodial, британской марки ухода и макияжа. Личный Instagram @mrsrodial, 815 тыс. подписчиков; марка @rodialbeauty, 263 тыс.",
+  "avatar": "",
+  "poster": "img/ms-rodial_hatzistefanis.jpg",
+  "reel": "https://www.instagram.com/reel/DhmiNEdBOSk/",
+  "clip": "One chair · 54 s · motion reel",
+  "episode": "https://www.rodial.com",
+  "wa": "",
+  "email": "",
+  "ig": "mrsrodial",
+  "src": [
+    "https://fortune.com/europe/2024/09/24/rodial-founder-maria-hatzistefanis-nip-fab/ : уволена из банка в 1999, инвесторы не дали денег, все сбережения £20 000, «one-woman-show», 25 лет, 35 стран, больше 3 000 магазинов, Selfridges, книга How To Be An Overnight Success",
+    "https://thenationalnews.com/business/money/2024/11/29/money-me-i-have-valued-financial-freedom-since-i-was-very-young : 1999, задняя комната дома, без внешних денег",
+    "https://www.instagram.com/reel/Dge038ltRjf/ : прилавок Selfridges, увольнение и задняя комната её словами",
+    "https://www.instagram.com/mrsrodial/ : контакт, личный аккаунт основательницы",
+    "https://assets.mixkit.co/music/881/881.mp3 : музыка, Mixkit Stock Music Free License"
+  ],
+  "check": "Сцена придумана: грузчики, оба голоса, кресло с табличками, фургон, три кресла инвесторов, банка сбережений. Марии в кадре нет, её слов от первого лица нет. Обложка книги нарисована нами по названию, настоящая выглядит иначе. Число магазинов взято из Fortune (больше 3 000); в The National стоит 10 000. «Пять отделов» наша раскладка её слов «от формул до шума вокруг марки». В реплике «I'll just sit down» первое слово звучит как вздох. Сведение никто не слушал. Послушать, как голос произносит Hatzistefanis.",
+  "subject": "Грузчики перевозят пять отделов Rodial, а во всех отделах одно кресло, и на обороте каждой таблички написано MARIA. Кресло едет из задней комнаты до прилавка, грузчик садится отдохнуть, и телефон делает его всеми пятью отделами сразу.",
+  "text": "Hi Maria! I made a short motion reel about Rodial: movers come for five departments and find one chair. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the lowlighter sold every minute, The Peel, your first desk at Seventeen. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-hollyandco_tucker",
   "date": "2026-12-30",
   "lang": "en",
