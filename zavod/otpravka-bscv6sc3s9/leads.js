@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-astridmiyu_nam",
+  "date": "2026-12-26",
+  "lang": "en",
+  "name": "Connie Nam · Astrid & Miyu",
+  "sub": "основательница ювелирного бренда Astrid & Miyu, Лондон; Instagram @connienam, 5 873 подписчика",
+  "avatar": "",
+  "poster": "img/ms-astridmiyu_nam.jpg",
+  "reel": "https://www.instagram.com/reel/DhmCF8SBegj/",
+  "clip": "You Pay for the Word · 53 с · моушн-ролик на английском",
+  "episode": "https://astridandmiyu.com",
+  "wa": "",
+  "email": "",
+  "ig": "connienam",
+  "src": [
+    "https://sg.finance.yahoo.com/news/boss-jewellery-firm-astrid-miyu-135728493.html (бывший инвестбанкир, фабрики в Южной Корее, пожилая женщина объяснила термины, квартира в Гонконге, магазины «всё под стеклом»)",
+    "https://fortune.com/europe/2024/09/03/astrid-miyu-founder-connie-nam-bought-two-flats-in-her-20s-one-to-fund-mba-and-other-to-fund-her-business-wholefoods-pelaton/ (179 363 пары серёжек за год, статья от 03.09.2024)",
+    "https://www.instagram.com/connienam/ (контакт: личная страница, в описании «Founder @astridandmiyu»)",
+    "https://www.instagram.com/astridandmiyu/ (вид магазинов, вывеска, серьги)",
+    "Музыка: «Up Work All My Life», Arulo, https://assets.mixkit.co/music/245/245.mp3 (Mixkit Stock Music Free License, https://mixkit.co/license/#musicFree)"
+  ],
+  "check": "Послушать целиком: микс, голоса и произношение «Мию» на слух не проверены. Вымышлены: лавка, продавец и покупатель, цены £50 и 50p, слова на бирках и все реплики; факты только из двух статей (Yahoo Finance, Fortune). 179 363 пары за год: статья от 03.09.2024, в ролике год не назван. В статье женщина из угла предупреждала о завышенной цене, продавец лавки её сцену только обыгрывает. Коробочка Astrid & Miyu с первого кадра стоит рядом с биркой «THINGY £50», это цена лавки, не бренда. Серьги и витрина нарисованы по постам бренда, это не фото их товара. WhatsApp не найден, писать в личный Instagram Конни. Фасад магазина в ролике сливовый и бледнее настоящего бордового. В копии для Instagram на пролёте золотых застёжек (42–43 с) чуть видны квадраты сжатия, в полном мастере их нет.",
+  "subject": "Astrid & Miyu: a stall where you pay for the word",
+  "text": "Hi Connie! I made a short motion film about Astrid & Miyu: a stall where the wrong word for a butterfly costs you £50. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: Orbit Studs, Tiny Totes, your New York stores. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-rebeccaminkoff_minkoff",
   "date": "2026-12-29",
   "lang": "en",
