@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-shanidarden_darden",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Shani Darden · Shani Darden Skin Care",
+  "sub": "косметолог с опытом 20+ лет, основательница Shani Darden Skin Care, Беверли-Хиллз; Instagram @shanidarden, 342 127 подписчиков, у @shanidardenskincare 15 375",
+  "avatar": "",
+  "poster": "img/ms-shanidarden_darden.jpg",
+  "reel": "https://www.instagram.com/reel/DhmxdbChc-T/",
+  "clip": "Cross Your Legs · 45 с · моушн-ролик на английском",
+  "episode": "https://shanidarden.com",
+  "wa": "",
+  "email": "",
+  "ig": "shanidarden",
+  "src": [
+    "https://www.instagram.com/shanidarden/ (личный аккаунт, прочитан 29.12.2026: «I know skin. It's kind of my thing. Esthetician for 20+ years. Founder of @shanidardenskincare», последний пост 28.12.2026; WhatsApp не найден)",
+    "https://www.instagram.com/shanidardenskincare/ (вид флаконов и цвета, последний пост 26.12.2026)",
+    "https://www.ipsy.com/blog/shani-darden-hitting-pan-podcast-season-2 (потеряла работу по письму после первого ребёнка, крошечная студия во дворе без туалета, дети прячутся в спальне)",
+    "https://news.yahoo.com/skin-care-studio-minimalism-luxury-183110072.html (сарай во дворе, выросла из него; арка, балки, фонтан у входа, цветы с потолка)",
+    "https://www.hollywoodreporter.com/news/hollywood-facialist-shani-darden-opens-first-flagship-skincare-studio-1216605 (студия в Беверли-Хиллз, июнь 2019)",
+    "https://www.glossy.co/beauty/shani-darden-glossy-50/ (лист ожидания Retinol Reform больше 5000)",
+    "https://www.shanidarden.com/pages/shani-darden-spa (facials by appointment)",
+    "Музыка: «Feeling Happy», https://assets.mixkit.co/music/5/5.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: водитель, соседка, все реплики, шланг, игрушечная машинка, вид двора, сарая и дома, конверт и коробка; очередь на ретинол (была в 2020) рассказана в настоящем времени; есть ли в студии туалет, фильм не утверждает. Из источников: работа потеряна по письму после первого ребёнка, крошечная студия во дворе без туалета, клиенты шли через дом, дети прятались в спальне, фонтан у входа, Беверли-Хиллз, лист ожидания больше 5000. Слабое место: у лида 342 тысячи подписчиков, личный директ может не открыть. WhatsApp не найден. Сведение на слух человеком не проверено. Гейт static красный: 5,7 % при лимите 5 %, 4,3 из них дают неподвижные субтитры.",
+  "subject": "A short motion film about Shani Darden Skin Care",
+  "text": "Hi Shani! I made a short motion film about Shani Darden Skin Care, from your backyard shed to the fountain. The driver looking for a bathroom is an invented scene. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the sculpting wand, the acid peel or Retinol Reform. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-gadventures_poontip",
   "date": "2026-12-30",
   "lang": "en",
