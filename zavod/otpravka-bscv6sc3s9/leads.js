@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-bradley-blkbox",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Gregory Bradley",
+  "sub": "Founder of BLK BOX (gym equipment, Belfast), guest of The Hidden Hustle Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-bradley-blkbox.jpg",
+  "reel": "https://www.instagram.com/reel/DhocqjuByKI/",
+  "clip": "on his honeymoon he is told the PureGym contract went to another company; the caller was joking, and he does the same to his team · from 32:30 · 49 s",
+  "episode": "https://www.blkboxfitness.com",
+  "wa": "",
+  "email": "info@blkboxfitness.com",
+  "ig": "gregorybradley",
+  "src": "Episode https://www.youtube.com/watch?v=rU4avw2duzw (The Hidden Hustle Podcast, 2026-11-12, 77 min; about €40M revenue, 180 people and 600+ PureGym sites are in the description). Email https://www.blkboxfitness.com/pages/contact . Instagram https://www.instagram.com/gregorybradley/ (his own, 1,937 followers, last post 09.07.2026) and https://www.instagram.com/blkboxfitness/ (company, 95,319, last post 31.12.2026), Graph API 31.12. Team photo: https://www.blkboxfitness.com/pages/about . Positano photo: Bernard Gagnon, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Positano_(Italy)_03.jpg",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, а не его личная; в личном Instagram тихо с июля, у компании посты свежие. Первые две фразы ролика (тизер) стоят в выпуске на 33:37, дальше порядок его. Целиком убраны запинки и слова ведущего. PureGym он называет на 32:26, вне клипа, в кадре он подписан на рисунке контракта; снимок команды 2018 года, до этой истории. КРАСНЫЕ: master (швы 9.06 и 10.28 по карте слов, тишина там 0.24 и 0.14 с; неясные места 19.05, 22.00, 22.20; незаглушённый звук 20.07–20.14), zoomsmooth 2.50 и 44.27 с, onetext 31.7 с, blocks 37.98–39.50.",
+  "subject": "A clip about the Positano call, from your podcast episode",
+  "text": "Hi Greg, I watched your Hidden Hustle episode and cut a clip from it: the PureGym contract, the bad-news call in Positano, and how you did the same to your team. From 32:30, 49 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-davila-esencia",
   "date": "2026-12-31",
   "lang": "en",
