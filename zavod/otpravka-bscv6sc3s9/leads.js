@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-anyahindmarch_hindmarch",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Anya Hindmarch · Anya Hindmarch",
+  "sub": "основатель Anya Hindmarch, Лондон: сумки и аксессуары, квартал магазинов The Village на Понт-стрит; Instagram @anyahindmarch, 801 233 подписчика",
+  "avatar": "",
+  "poster": "img/ms-anyahindmarch_hindmarch.jpg",
+  "reel": "https://www.instagram.com/reel/DhnH7DwsnzA/",
+  "clip": "Twenty-Four Bags · 56 с · моушн-ролик на английском",
+  "episode": "https://www.anyahindmarch.com",
+  "wa": "",
+  "email": "",
+  "ig": "anyahindmarch",
+  "src": [
+    "https://www.mishcon.com/jazzshapers/anya-hindmarch (18 лет, поездка во Флоренцию, популярная кожаная сумка; деньги в долг, образцы на местной фабрике; 500 продаж через страницы журнала)",
+    "https://sheerluxe.com/chapters-in-my-life-anya-hindmarch (работа за кухонным столом; 1993, магазин этажом выше, потому что первый этаж был не по карману)",
+    "https://luxurylondon.co.uk/lifestyle/women-in-luxury/anya-hindmarch-fashion-designer-interview/ (The Village, Понт-стрит, Челси)",
+    "https://www.anyahindmarch.com/pages/bespoke (рукописная надпись, вытисненная на коже; адрес сайта на карточке)",
+    "https://www.instagram.com/anyahindmarch/ (страница бренда на её имя: контакт)",
+    "Music: «Mi Gente», Arulo, https://assets.mixkit.co/music/284/284.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: бюро находок, служащий, пассажирка и её мама, все реплики, 24 сумки, слова на бирке, пресс, вид всех мест, сама сумка на шнурке (не их модель). Правда по открытым источникам: в 18 лет во Флоренции заметила популярную кожаную сумку; заняла деньги и заказала образцы; продала сотни через журнал (источники расходятся: 400 или 500, в фильме «hundreds»); первый магазин был этажом выше, на нижний не хватало денег; сейчас квартал магазинов на Понт-стрит в Челси; у них можно вытиснить на коже надпись от руки. Контакт: страница бренда на её имя, личной страницы и WhatsApp не нашёл. Сведение звука и музыка на слух не проверены, только по замерам.",
+  "subject": "Anya Hindmarch: a lost property clerk opens 24 identical bags to find hers",
+  "text": "Hi Anya! I made a short motion film about Anya Hindmarch: 24 identical lost bags, and one has a mother's note inside. The lost property office is invented. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: a stubborn keepsake box, bossy pouches, an uncut cake. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-danessamyricks_myricks",
   "date": "2026-12-30",
   "lang": "en",
