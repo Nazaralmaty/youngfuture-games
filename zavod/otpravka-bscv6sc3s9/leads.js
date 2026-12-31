@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-annoushka_ducas",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Annoushka Ducas · Annoushka",
+  "sub": "основательница Annoushka (ювелирные украшения, Лондон) и сооснователь Links of London; Instagram @annoushkaducas, 6 353 подписчика, у @annoushkajewellery 164 688",
+  "avatar": "",
+  "poster": "img/ms-annoushka_ducas.jpg",
+  "reel": "https://www.instagram.com/reel/Dhm5hIAMTne/",
+  "clip": "Don't Cook the Fish · 49 с · моушн-ролик на английском",
+  "episode": "https://www.annoushka.com",
+  "wa": "",
+  "email": "",
+  "ig": "annoushkaducas",
+  "src": [
+    "https://www.instagram.com/annoushkaducas/ (личный аккаунт, прочитан 29.12.2026: «Founder of @annoushkajewellery & Links of London», последний пост 28.11.2026; WhatsApp не найден)",
+    "https://www.annoushka.com/hk/stories/a-splash-of-magic",
+    "https://gulfnews.com/uae/linking-up-1.336325",
+    "https://sheerluxe.com/chapters-my-life-annoushka-ducas",
+    "https://www.irishtimes.com/life-and-style/going-for-gold-1.711337",
+    "https://www.annoushka.com/uk/18ct-yellow-gold-fish-bones-charm-pendant-030223.html (£3,900.00 на 30.12.2026)",
+    "Музыка: «Yo Chucky», https://assets.mixkit.co/music/861/861.mp3, Mixkit Stock Music Free License",
+    "Модели рук: WebXR generic-hand, @webxr-input-profiles/assets 1.0.19, MIT"
+  ],
+  "check": "Придумано: кухня, повар, курьер, кот, ящик на 60 пар, чек, все реплики, эскиз, коробка. В письме сказано, что повар и кот придуманы. Форму первых запонок я придумал: их фото не нашёл. Факты: мать продавала рыбу шеф-поварам и спросила дочь, что подарить им на Рождество; мысль о рыбках пришла после визита в маленькую серебряную мастерскую; 60 пар ушли матери, остальные взял Harvey Nichols и попросил коллекцию. Подвеска Fish Bones: 18 карат, белые бриллианты по хребту, рёбра двигаются, £3,900 на сайте 30.12.2026. Подвеску я построил по их фото: голова ниже, а полировка проще, чем у настоящей. Надпись Harvey Nichols набрана шрифтом, это не их логотип. Красный гейт один: static 6,6 % при пороге 5 %, почти все неподвижные клетки приходятся на субтитры, сама сцена движется. Отчёт гейта сценария ставит спору 2 из 4, событий в кадре 58 в минуту при ориентире 120. WhatsApp нет, писать в директ. Сведение на слух никто не проверял, только замеры.",
+  "subject": "A short motion film about Annoushka",
+  "text": "Hi Annoushka! I made a short motion film about your first fish cufflinks and the gold fish bones you make now. The chef and the cat are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the yellow submarine, the ski gondola or a bespoke charm. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-carlosbakery_valastro",
   "date": "2026-12-30",
   "lang": "en",
