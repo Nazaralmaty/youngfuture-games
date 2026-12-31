@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-redballoon_simson",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Naomi Simson · RedBalloon",
+  "sub": "основательница RedBalloon, подарки-впечатления онлайн, Сидней; 25 119 подписчиков, у компании 72 224",
+  "avatar": "",
+  "poster": "img/ms-redballoon_simson.jpg",
+  "reel": "https://www.instagram.com/reel/Dhl6rr_vE-J/",
+  "clip": "Hold the ladder · 59 s · motion reel",
+  "episode": "https://www.redballoon.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "naomisimson",
+  "src": [
+    "https://www.smartcompany.com.au/startupsmart/up-up-and-away/",
+    "https://www.smartcompany.com.au/advice/two-important-lessons-for-new-startups-from-naomi-simsons-first-days-with-redballoon/",
+    "https://mixergy.com/interviews/redballoon-naomi-simson/amp/",
+    "https://www.instagram.com/p/DgYjlfjEl7s/",
+    "https://www.naomisimson.com/about",
+    "https://www.instagram.com/p/DhJqqLePZOo/",
+    "https://www.instagram.com/p/Dgt0Vd-hNJg/",
+    "https://assets.mixkit.co/music/1057/1057.mp3"
+  ],
+  "check": "Смотреть: первые 2 секунды, взгляд вниз на 53-й секунде и тост в конце. Микс на слух не проверен, только замерами. В реплике 7 слово «she» может слышаться как «you»: переозвучить не вышло, на балансе озвучки ошибка 402, деньги кончились. Придумано: пара и все их реплики, тостер, лестница, дома, таблички, вид чека. Первый сайт нарисован по словам основательницы (красный фон, белые буквы, найденное второй раз не найти), список подарков на нём наш. Яхта, пикник и ночь в зоопарке: иллюстрации, не фото компании. Факты из её интервью: 25 000 долларов на сайт, шары на портфеле, первая продажа через 2 месяца и 4 дня, 9 долларов, сосед-программист.",
+  "subject": "жена просила тостер, а получила красный шар с биркой; она лезет за ним по лестнице, пока муж рассказывает про первый сайт, шары на портфеле, заказ на 9 долларов и соседа-программиста",
+  "text": "Hi Naomi! I made a short motion reel about RedBalloon: a birthday balloon gets away, and the first $9 order is told on the way up the ladder. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the giraffe at the zoo, the mosaic lamp, the golf lesson. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-camilla_franks",
   "date": "2026-12-29",
   "lang": "en",
