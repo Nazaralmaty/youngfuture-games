@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-newton-first",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "James Newton",
+  "sub": "Founder of Newton First (hospitality recruitment, Glasgow), guest of Focus on Founders",
+  "avatar": "",
+  "poster": "img/zs-gs-newton-first.jpg",
+  "reel": "https://www.instagram.com/reel/DhoXkcuhJ5o/",
+  "clip": "one client was 90% of the construction desk, it went under and James's first company was gone in a day, then Newton First was born · from 36:23 · 48 s",
+  "episode": "https://newtonfirst.co.uk",
+  "wa": "",
+  "email": "hr@newtonfirst.co.uk",
+  "ig": "newtonfirstgroup",
+  "src": "Episode https://www.youtube.com/watch?v=5D3j1-nSDdY (Focus on Founders, host Matthew Adams, 2026-11-19, 63:07). Email hr@newtonfirst.co.uk and phone 0141 266 0614: https://newtonfirst.co.uk/ and https://newtonfirst.co.uk/contact-us/ (read 2026-12-31). Instagram newtonfirstgroup: site and episode description, 3,283 followers, last post 2026-12-01 (checked 2026-12-31). LinkedIn linkedin.com/in/jamesnewtonscotstaff: episode description",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Первые фразы переставлены вперёд с 38:01, дальше его порядок. Почта общая (hr@), Instagram компании, личного не нашёл; есть его LinkedIn. WhatsApp не нашёл. Слова-паразиты на слух никто не проверял. Гейты: 34 из 37 зелёные; RED master (1 неясный участок на 9.76 с, протянутый конец слова employees) и onetext (подписи рисунка вместе с субтитром); wordtime не проверялся (нет озвучки).",
+  "subject": "A clip from your Focus on Founders episode",
+  "text": "Hi James, I watched your Focus on Founders episode and cut a clip from it: one construction client goes under, your company is gone in a day, and Newton First is what you started next. From 36:23, 48 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-tedmori-efish",
   "date": "2027-01-01",
   "lang": "en",
