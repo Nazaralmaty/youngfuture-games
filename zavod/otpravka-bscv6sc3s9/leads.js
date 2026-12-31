@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rebeccaminkoff_minkoff",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Rebecca Minkoff · Rebecca Minkoff",
+  "sub": "основательница и дизайнер бренда сумок и одежды Rebecca Minkoff, Нью-Йорк; Instagram @rebeccaminkoff, 854 967 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-rebeccaminkoff_minkoff.jpg",
+  "reel": "https://www.instagram.com/reel/DhmAB9ohhPX/",
+  "clip": "Seat Nine · 56 с · моушн-ролик на английском",
+  "episode": "https://www.rebeccaminkoff.com",
+  "wa": "",
+  "email": "",
+  "ig": "rebeccaminkoff",
+  "src": [
+    "https://www.instagram.com/rebeccaminkoff/ (личный аккаунт, прочитан 29.12.2026: «Founder. Designer. Co-Founder: @thefemalefoundercollective», последний пост 28.12.2026; WhatsApp не найден)",
+    "https://rebeccaminkoff.substack.com/p/unhinged-things-i-did-when-starting (актриса спросила про сумки, «Of course», эскиз и последние $1,600, «call tomorrow», опоздание на три дня, носила сумку сама)",
+    "https://www.yahoo.com/lifestyle/rebecca-minkoff-book-fearless-tracks-040125014.html (сумка была нужна для фильма, в фильме взяли другую)",
+    "https://fashionweekdaily.com/rebecca-minkoff-reflects-on-how-she-made-it-big (подруга написала о сумке, «75 bags was a lot of bags to make at the time»)",
+    "Музыка: «Classical 6», https://assets.mixkit.co/music/713/713.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: капельдинер, женщина, кинотеатр «Seat Nine», семьдесят мест, паучок на полке и все реплики, кроме «Of course» и «Call tomorrow». Из её текстов и интервью: актриса спросила про сумки, неделя срока, эскиз и последние $1,600 фабрике, опоздание на три дня, в фильме взяли другую сумку, она носила свою сама, подруга написала о ней, 75 сумок. Сумка в кадре сделана по фото бренда; название модели и имя актрисы не звучат. Микс, голоса и музыку на слух никто не проверял: Елжан, послушай перед отправкой. «For a movie» звучит дважды намеренно: капельдинер переспрашивает её слова. WhatsApp не найден, писать в Instagram. RED: static — 5,1 % неподвижных клеток при пределе 5 %. В ig.mp4 на быстрых проездах видна лёгкая пикселизация (потолок 7,2 МБ), reel.mp4 чистый.",
+  "subject": "A short motion film about Rebecca Minkoff",
+  "text": "Hi Rebecca! I made a short motion film about your first bag: it missed its movie, so now it has a seat in a cinema. The usher is an invented scene. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the bag you stitched by hand, the gingerbread purse or the raffia bags. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-ranavat_ranavat",
   "date": "2026-12-29",
   "lang": "en",
