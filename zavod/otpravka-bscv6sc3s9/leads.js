@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-skinrocks_hirons",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Caroline Hirons · Skin Rocks",
+  "sub": "основатель Skin Rocks, Великобритания: уход за кожей и процедуры; Instagram @carolinehirons, 803 454 подписчика",
+  "avatar": "",
+  "poster": "img/ms-skinrocks_hirons.jpg",
+  "reel": "https://www.instagram.com/reel/Dhn5VeWOYI0/",
+  "clip": "One Goes Back · 58 s · motion reel",
+  "episode": "https://skinrocks.com",
+  "wa": "",
+  "email": "",
+  "ig": "carolinehirons",
+  "src": [
+    "https://ca.finance.yahoo.com/news/caroline-hirons-outspoken-queen-skincare-050020339.html (The Guardian: «Do I need this?» — чаще отвечает «No»; начинала за прилавком, мама и бабушка тоже; бабушка за прилавком духов «always smelled incredible»; отговаривала от дорогого тонального; «Just blog it»; «give this cream to your mum»)",
+    "https://ca.news.yahoo.com/secrets-beauty-queen-caroline-hirons-141008204.html (Evening Standard, 06.12.2022: с 2010 года ответила на 250 000 вопросов)",
+    "https://www.instagram.com/skinrocks/ (By @carolinehirons; «We tell you what you need and don't.»)",
+    "https://skinrocks.com (вид баночки The Moisturiser, очищающего крема и подарочной коробки — с их же фото)",
+    "https://www.instagram.com/carolinehirons/ (личная страница: контакт)",
+    "Music: «Dirty Thinkin'», Michael Ramir C., https://assets.mixkit.co/music/989/989.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: кассир и покупательница, правило «один вопрос — один крем назад», лента с окошком BACK, надписи на девяти баночках, все реплики, вид трёх прилавков, кухня с ноутбуком, башни из банок, оба чека. Правда по открытым источникам: на вопрос «мне это нужно?» Кэролайн Хайронс чаще отвечает «нет»; начинала за бьюти-прилавком, как мама и бабушка; бабушка продавала духи и «всегда невероятно пахла»; вместо дорогого тонального советовала то, что поможет коже; ей сказали «просто веди блог»; 250 000 ответов — её собственная оценка на декабрь 2022; фраза на последнем чеке взята из профиля @skinrocks. Контакт: личный Instagram @carolinehirons, WhatsApp и почту не нашёл. Моушн, выпуска с её речью нет. Сведение звука на слух не проверено, только по замерам. Четыре красные проверки (три в noir, одна в frame), мастеров сделано 3 из 3: бордового до 19 % кадра на башнях из банок (34 с, норма 15 %); реплика 11 длиннее 14 слов; в описании первого кадра есть надпись BACK; на 32,5–33,0 с гейт видит растянутый край, на глаз там гладкая розовая тумба у левого края, растяжения не видно. На 17 с название прилавка GRAN на мгновение проходит под субтитром.",
+  "subject": "Skin Rocks: a cashier takes one cream back for every question you ask",
+  "text": "Hi Caroline! I made a short motion reel about Skin Rocks: a cashier takes one cream back for every question you ask. The scene is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: two tired eyes argue, a shelf gets interviewed, a facial cuts off a chat. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-gisou_mirsalehi",
   "date": "2026-12-31",
   "lang": "en",
