@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-reneerouleau_rouleau",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Renée Rouleau · Renée Rouleau Skin Care",
+  "sub": "основатель Renée Rouleau Skin Care, Остин, Техас: уход за кожей, 9 типов кожи; Instagram @reneerouleau, 94 005 подписчиков, у @reneerouleauskincare 52 271",
+  "avatar": "",
+  "poster": "img/ms-reneerouleau_rouleau.jpg",
+  "reel": "https://www.instagram.com/reel/Dhmj-kxRr6V/",
+  "clip": "Same Hole · 54 с · моушн-ролик на английском",
+  "episode": "https://www.reneerouleau.com",
+  "wa": "",
+  "email": "",
+  "ig": "reneerouleau",
+  "src": [
+    "https://blog.reneerouleau.com/?p=5757 (компания с 1996 года; маленькое объявление на спортивной странице газеты за три дня до Рождества; подарочные сертификаты для жён; «the phone rang off the hook and there was a line out the door»; переезд в Техас, где она никого не знала)",
+    "https://blog.reneerouleau.com/2026-year-in-review-30-years/ (30 лет компании, 9 типов кожи)",
+    "https://www.reneerouleau.com/pages/skin-type-quiz (квиз по типу кожи)",
+    "https://www.instagram.com/reneerouleau/ (личная страница, в био «Founder @reneerouleauskincare»)",
+    "Music: «Year 2001» — Michael Ramir C., https://assets.mixkit.co/music/860/860.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: газетный киоск, продавщица, старый покупатель, все реплики, 40 газет с дырой, счёт 21–17 на обороте объявления, вид объявления и салона, мужья за газетами. Правда по её блогу: компания с 1996 года, объявление на спортивной странице за три дня до Рождества, телефон не умолкал, очередь за дверь, переезд в Техас без знакомых, 30 лет, квиз на 9 типов кожи. В фильме вместо Рождества сказано «holidays». Контакт: личный Instagram @reneerouleau, WhatsApp не нашёл. Сведение звука на слух не проверено, только по замерам. Открытый красный: первая фраза 10 слов при законе 1–9 (голос уже куплен). Контраст субтитров автоматика не измерила, проверен глазами.",
+  "subject": "Renée Rouleau Skin Care: forty old sports pages with the same square hole",
+  "text": "Hi Renée! I made a short motion film about your 1996 ad on the sports page: 40 old papers, all with the same square hole. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: Pearberry Enzyme Peel, Skin Drink I.V., Don't Pick It. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-rodial_hatzistefanis",
   "date": "2026-12-30",
   "lang": "en",
