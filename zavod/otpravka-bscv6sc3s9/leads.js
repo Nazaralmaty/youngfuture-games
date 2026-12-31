@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-oneractive_cela",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Krissy Cela · Oner Active",
+  "sub": "Основатель и креативный директор Oner Active (женская одежда для тренировок, Лондон): 3 247 395 подписчиков у неё, 1 763 492 у @oneractive",
+  "avatar": "",
+  "poster": "img/ms-oneractive_cela.jpg",
+  "reel": "https://www.instagram.com/reel/DhnULmABRDm/",
+  "clip": "Thirty sick notes · 58 s · motion reel",
+  "episode": "https://www.oneractive.com",
+  "wa": "",
+  "email": "",
+  "ig": "krissycela",
+  "src": [
+    "https://ca.style.yahoo.com/family-immigrated-uk-nothing-5-122737520.html",
+    "https://hypebae.com/2026/12/krissy-cela-oner-active-new-york-flagship-store-activewear-womens-fitness-interview",
+    "https://www.instagram.com/oneractive/",
+    "https://www.instagram.com/krissycela/",
+    "https://www.instagram.com/reel/Dg8itgYx7K6/",
+    "https://www.instagram.com/reel/DhIzhhPz1VI/",
+    "https://www.instagram.com/p/DgVrV7NjBVt/"
+  ],
+  "check": "1. На слух микс и голоса не проверены: слова сверил whisper, громкость измерена. Послушать целиком, особенно «And my thirty?» (whisper слышит «Am I thirty»).\n2. Название озвучено как «Honor Active»: так его произносит сама Krissy в рилсе https://www.instagram.com/reel/Dg8itgYx7K6/ (услышал whisper). Проверить ухом.\n3. Придумано нами: школа, учитель Mr Hall, женщина с формой и все их реплики, тридцать записок и имена, бордовая рубашка, таблички DAVE / STEVE / GARY на шкафчиках, следы на полу, банковский бланк «ALL SAVINGS», коробка «SCHOOL KIT × 30» и то, что было в этой школе после неё.\n4. Факты из её рассказа в Business Insider (16.09.2024): ненавидела физкультуру и форму, искала отговорки, зал с 17 лет, бег не понравился, женщин в зоне весов не видела, около шести лет тренировок, все сбережения, два сооснователя. Записки «Please excuse Krissy» (cold, lost shoe, Tuesday) — шутка, её настоящую отговорку мы не взяли.\n5. «Three thousand schoolgirls» — в статье «roughly 3,000», это вещи на £270 000 по Project Power на сентябрь 2024. Свежей цифры не нашёл.\n6. Сиреневая куртка нарисована по фото из их Instagram, это не точная модель. Их сайт отвечал 429, каталог не смотрел. Адрес oneractive.com на коробке.\n7. В их ленте есть открытая одежда и напитки. В ролике нет ни людей, ни тела, ни напитков.\n8. WhatsApp не нашёл, писать в её личный Instagram @krissycela.\n9. Музыка «Playground Fun», Ahjay Stelino (Mixkit, бесплатная лицензия): взята с 4,63 с, перед «One.» остановлена и возвращена.\n10. Whisper склеил слова в строках 17 и 18, карту времени для них разделил руками; звук не тронут.\n11. Красных гейтов нет (мастер 2 из 3). Близко к порогу: статика 4,9 % при лимите 5 %. Отчётом, не красным: 74 события в минуту при ориентире 120–150. На 14,5 с субтитр ненадолго ложится на табличку KRISSY; на 19,5 с край «0.0 km/h» уходит за кадр на проезде.",
+  "subject": "Thirty girls bring thirty sick notes because of the ugly PE kit; a woman who hated hers too made kit she would wear and gave it to schools, and the last sick note is the teacher's",
+  "text": "Hi Krissy! I made a short motion reel about Oner Active: thirty girls, thirty sick notes, one ugly PE shirt, and what your kit does to them. The school is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the resin mannequins, the New York door, the second office. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-christiansiriano_siriano",
   "date": "2026-12-30",
   "lang": "en",
