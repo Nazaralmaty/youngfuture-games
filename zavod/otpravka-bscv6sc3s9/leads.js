@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-gadventures_poontip",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Bruce Poon Tip · G Adventures",
+  "sub": "Основатель G Adventures (путешествия малыми группами, Торонто): 23 045 подписчиков у него, 391 463 у @gadventures",
+  "avatar": "",
+  "poster": "img/ms-gadventures_poontip.jpg",
+  "reel": "https://www.instagram.com/reel/Dhmvvdxh34e/",
+  "clip": "One chair short · 46 s · motion reel",
+  "episode": "https://www.gadventures.com",
+  "wa": "",
+  "email": "",
+  "ig": "brucepoontip",
+  "src": [
+    "https://nuvomagazine.com/magazine/summer-2019/the-conscious-traveller-bruce-poon-tip-of-g-adventures",
+    "https://www.travelweek.ca/news/interview-g-adventures-bruce-poon-tip-looks-back-on-30-years-of-travel/",
+    "https://www.gadventures.com",
+    "https://www.gadventures.com/about-us/lifetime-deposits/",
+    "https://www.gadventures.com/about-us/ripple-score/",
+    "https://www.instagram.com/brucepoontip/",
+    "https://www.instagram.com/gadventures/"
+  ],
+  "check": "Факты со страниц nuvomagazine, travelweek и gadventures.com: два пути (путеводитель или автобус), две кредитки до лимита, просьба к мужчине в эквадорской Амазонии посмотреть деревню и просто побыть рядом, дружба после этой поездки. Придуманы: водитель и туристка, все их реплики, автобус с табло на четыре минуты, дом, обед, место за столом, рюкзак с биркой, карты под ножкой, дождь у двери. Людей в кадре нет. Микс ушами не слушан: whisper все слова слышит верно, имя пишет как «Bruce Puntip», послушай 0:18. Слабые места: спор по отчёту 2 из 4 (голоса меняются 2.5 раза за 10 с, возражение на 4.1 с); 0:26–0:32 у двери кадр темнее и спокойнее остального; фраза про третий путь начинается на пустой земле, рюкзак падает через полсекунды. Логотип на подголовнике и адрес на табло с их сайта. На концовке имя латиницей «Elzhan», по-русски Елжан. Ролик про основателя, пишем ему в личный Instagram; ответит ли он сам при 23 тысячах подписчиков, неизвестно.",
+  "subject": "A traveler takes her seat off the tour bus and pulls it up to a family's lunch table",
+  "text": "Hi Bruce! I made a short motion reel about G Adventures: a traveler takes her seat off the tour bus and pulls it up to a family's lunch table. The scene is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the ten-year deposit, one dinner bill, the $800 move. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-dominiqueansel_ansel",
   "date": "2026-12-30",
   "lang": "en",
