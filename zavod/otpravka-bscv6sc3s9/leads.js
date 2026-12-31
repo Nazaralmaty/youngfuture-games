@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-jacquestorres_torres",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Jacques Torres · Jacques Torres Chocolate",
+  "sub": "основатель Jacques Torres Chocolate, шоколадная фабрика и магазины в Нью-Йорке; Instagram @jacquestorres, 252 470 подписчиков, у @jacquestorreschocolate 20 404",
+  "avatar": "",
+  "poster": "img/ms-jacquestorres_torres.jpg",
+  "reel": "https://www.instagram.com/reel/DhmlyZjhHJV/",
+  "clip": "One Brick Left · 51 с · моушн-ролик на английском",
+  "episode": "https://mrchocolate.com",
+  "wa": "",
+  "email": "",
+  "ig": "jacquestorres",
+  "src": [
+    "https://amp.cnn.com/cnn/2018/10/03/success/jacques-torres-mr-chocolate-interview (CNN, 03.10.2018: $120,000 пенсионных сбережений в аренду на 10 лет, пустое помещение в промышленном DUMBO, ремонт с друзьями за три месяца к Рождеству, план «только отели и рестораны» отменён в последний момент, очередь каждую субботу, оранжево-коричневая упаковка)",
+    "https://mrchocolate.com/pages/chef-jacques-torres (страница о шефе)",
+    "https://mrchocolate.com/pages/contact-us (контакты: info@mrchocolate.com, 929-337-8856)",
+    "https://www.fa-mag.com/news/rich-chocolate-9974.html?section=160 (интервью: «If you sell to everybody, you get richer»)",
+    "https://www.instagram.com/jacquestorres/ (личная страница)",
+    "https://mrchocolate.com/collections (темы следующих роликов)",
+    "Music: «Goin' Back to Alabama» — Michael Ramir C., https://assets.mixkit.co/music/830/830.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: каменщик и прохожая, все их реплики, нос в стене, сама стена и последний кирпич, который держит дверь.\nПравда из интервью CNN 2018 года: $120,000 пенсионных сбережений ушли в пустое помещение в промышленном DUMBO, ремонт с друзьями занял три месяца, открылись к Рождеству, план был продавать только отелям и ресторанам, в последний момент Жак его отменил и открыл магазин, по субботам снаружи стояла очередь.\nСлова «Nobody even walks down this street» придуманы, это мнение прохожей.\nСведение никто не слушал ушами. WhatsApp не нашли, писать в Instagram. Есть почта магазина info@mrchocolate.com.\nСлабые места: на первых секундах и на улице субтитр лежит поверх низа стены и снега; тележка въезжает из-за края кадра на 18.7 с.",
+  "subject": "Jacques Torres: a nose in the wall and one brick left",
+  "text": "Hi Jacques! I made a short motion film about your first store: a nose pokes through the wall, 1 brick before it closes. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the hot chocolate, the bonbon box, the chocolate-covered snacks. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-reneerouleau_rouleau",
   "date": "2026-12-30",
   "lang": "en",
