@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-hollyandco_tucker",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Holly Tucker · Holly & Co",
+  "sub": "Основательница Holly & Co (магазин малых мастерских, Лондон) и Not On The High Street. Личный Instagram @hollytucker, 166 780 подписчиков; компания @holly.co, 152 110.",
+  "avatar": "",
+  "poster": "img/ms-hollyandco_tucker.jpg",
+  "reel": "https://www.instagram.com/reel/DhmflzjPOvI/",
+  "clip": "Three Carrots · 59 s · motion reel",
+  "episode": "https://holly.co",
+  "wa": "",
+  "email": "",
+  "ig": "hollytucker",
+  "src": [
+    "https://www.mishcon.com/jazzshapers/holly-tucker-13-05-2017 : венки по ночам, ярмарки в Чизике не было, обеденные перерывы, сто прилавков, лучший себе, всё продала, бросила через неделю",
+    "https://www.cityam.com/?p=2341068 : дождь мешал ярмаркам, ратуша, открытая круглые сутки, это интернет",
+    "https://holly.co : 25 000 вещей, каждой касались руки; есть раздел Wreaths",
+    "Контакт: https://www.instagram.com/hollytucker/ (в шапке Founder of @holly.co and notonthehighstreet); WhatsApp не найден",
+    "Music: Mixkit 1054 «Blue Funk», Michael Ramir C. (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: пара у двери, зелёная дверь № 7, все реплики, три морковки и их число (в интервью только «vegetable wreaths»), улица дверей, вид кухни, конторы и зала. Лица и слов Холли в ролике нет.\nПравда из источников: днём работала, по ночам плела венки из овощей; рождественской ярмарки в Чизике не нашла; ярмарку делала в обеденные перерывы; сто прилавков, лучший взяла себе; всё продала и примерно через неделю бросила венки; дождь мешал ярмаркам, и они ушли в интернет, это Not On The High Street; на holly.co 25 000 вещей, «touched by hand», и есть раздел Wreaths.\n99 чужих прилавков мы посчитали сами: сто минус её один.\nНа 11-й секунде слово Chiswick распознаватель каждый раз слышит иначе: проверить ухом. Сведение ушами никто не слушал.\nWhatsApp не нашли, писать в Instagram.\nСлабые места: светлая зелень венка после цветокора тускловата; последнюю морковку не видно, слышен только хруст на 42-й секунде. Подписчиков 30.12 перепроверить не удалось, числа от 29.12.",
+  "subject": "Holly & Co: a man eats the carrots off a vegetable wreath while his wife tells how Holly Tucker started",
+  "text": "Hi Holly! I made a short motion reel about your first Chiswick fair: a man eats the carrots off a vegetable wreath while his wife tells him how you started. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the junior tea maker, 25,000 handmade things, the town hall that never closes. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-oliveandjune_tuttle",
   "date": "2026-12-29",
   "lang": "en",
