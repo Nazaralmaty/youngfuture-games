@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-horohan-tilenstyle",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Bernard Horohan",
+  "sub": "guest of Carlow Connects Podcast · founder of Tile N Style, Carlow (tiles and bathrooms, 13 staff, a 10,000 sq ft showroom)",
+  "avatar": "",
+  "poster": "img/zs-gs-horohan-tilenstyle.jpg",
+  "reel": "https://www.instagram.com/reel/DhoEzy5hkwr/",
+  "clip": "Ollie: five days' work for three days' pay · from 16:35 · 46 s",
+  "episode": "http://www.tilenstyle.ie/",
+  "wa": "",
+  "email": "info@tilenstyle.ie",
+  "ig": "tilenstylecarlow",
+  "src": "Episode https://www.youtube.com/watch?v=xzBTtt3Rfh0 (uploaded 2026-10-29, 77 min, @carlowconnectspodcast, 64 subscribers). Email info@tilenstyle.ie — said by him on air at 72:13 («That's me. It's my direct email.»), also in the IG bio per the pool row. Instagram https://www.instagram.com/tilenstylecarlow/ (company account, 5 904 followers, bio «Award Winning Business»; not re-read on this Mac). Site http://www.tilenstyle.ie/ (under maintenance 31.12). 13 staff — 19:00 in the episode; 10,000 sq ft showroom — 57:30.",
+  "check": "П1 Елжан не слушал (mp3 в B/П1/). Рынок en: письмо на email, Instagram — аккаунт компании, личного не нашёл. Порядок в нарезке переставлен: его строка «When things got really tough…» стоит тизером в начале и ещё раз на своём месте. На слух не проверено вторым ухом: «I'd come in for a cup of tea» (может быть «he'd») и «I wouldn't have survived». Кадры ведущего (Patty Carroll) закрыты листом, лицо Бернара — только на его планах. Филлеры машиной не проверены (нет venv-f5 на M1). Монеты на листе — €, Ирландия.",
+  "subject": "A clip from your episode «Carlow Connects, Episode 17»",
+  "text": "Hi Bernard, I watched «Carlow Connects, Episode 17» and cut a clip from it: how Ollie worked five days for three days' pay when things got tough at Tile N Style. From 16:35, 46 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-slade-onewayair",
   "date": "2027-01-01",
   "lang": "en",
