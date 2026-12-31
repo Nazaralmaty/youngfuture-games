@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-aliceandolivia_bendet",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Stacey Bendet · alice + olivia",
+  "sub": "Стейси Бендет, основатель, креативный директор и CEO женского бренда alice + olivia (Нью-Йорк), 123 858 подписчиков в Instagram; WhatsApp не найден",
+  "avatar": "",
+  "poster": "img/ms-aliceandolivia_bendet.jpg",
+  "reel": "https://www.instagram.com/reel/DhmD6K5OIHP/",
+  "clip": "Eight Wheels · 46 с · моушн-ролик на английском",
+  "episode": "https://www.aliceandolivia.com",
+  "wa": "",
+  "email": "",
+  "ig": "staceybendet",
+  "src": [
+    "https://luxurylondon.co.uk/lifestyle/women-in-luxury/stacye-bendet-founder-ceo-alice-and-olivia-fashion-brand-interview/",
+    "https://www.interviewmagazine.com/fashion/introducing-stacey-bendet-alice-and-olivia",
+    "https://www.aliceandolivia.com/pages/about-us",
+    "https://www.instagram.com/staceybendet/",
+    "https://www.instagram.com/reel/DgdzQ0Px88I/",
+    "https://www.instagram.com/reel/Dgfl1kgxZJQ/",
+    "music: Mixkit «Sounds Good», Mixkit Stock Music Free License, https://assets.mixkit.co/music/1077/1077.mp3"
+  ],
+  "check": "Придумано: уборщик и девушка за стойкой, все реплики, банк (без названия), газеты и шляпы, таблички, полосы от колёс, коньки под столом, следующая девушка. Факты: опоздала и приехала на собеседование в банк на роликах, в длинном платье в цветах и шубе; «not my world»; первые брюки в полоску; The Olivia, 2002; названо в честь дочерей подруг мамы; до сих пор CEO, почти 25 лет. Журнал Interview называет вместо подруг двух других мам; взята версия с сайта компании. На вывеске логотип без нижней строки «BY STACEY BENDET», чтобы не спорить с репликой «neither one's hers». Лицо Стейси не показано.\nМикс измерен, ушами не прослушан. Слабые места: быстрые пролёты камеры на 8–11 с и 16–17,5 с смазаны; на 11 с шуба на миг закрывает весь кадр.\nRED: frame — красная дверь на 25,5–28,5 с крупнее кадра и лежит под субтитрами (таблички ALICE и OLIVIA видны целиком); noir colour.red_accent — красный занавес занимает 40 % кадра около 32 с на пролёте (лимит 15 %). Остальные гейты зелёные.\nМастеров 3 из 3; второй испорчен чужим pkill соседней сессии и пересобран целиком. Платных картинок 0.",
+  "subject": "Stacey Bendet rollerblading to a bank interview, and the striped pants that came after",
+  "text": "Hi Stacey! I made a short motion film about alice + olivia: the day you rollerbladed to a bank interview. No shoot, only your public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: a MISSING poster for the Olivia jean, the Eve dress roses, toys in your windows. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-astridmiyu_nam",
   "date": "2026-12-26",
   "lang": "en",
