@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-mcgeeco_mcgee",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Shea McGee · Studio McGee / McGee & Co.",
+  "sub": "Дизайнер интерьеров, сооснователь Studio McGee и магазина мебели McGee & Co. (Юта) вместе с мужем Сидом: 409 336 подписчиков у неё, 4 081 972 у @studiomcgee",
+  "avatar": "",
+  "poster": "img/ms-mcgeeco_mcgee.jpg",
+  "reel": "https://www.instagram.com/reel/DhmWMT0JwBL/",
+  "clip": "The pillow was here first · 54 s · motion reel",
+  "episode": "https://studio-mcgee.com",
+  "wa": "",
+  "email": "",
+  "ig": "shea_mcgee",
+  "src": [
+    "https://www.utahbusiness.com/entrepreneurship/2024/07/18/syd-mcgee-co-founded-mcgee-co",
+    "https://studio-mcgee.com/about",
+    "https://studio-mcgee.com",
+    "https://studio-mcgee.com/projects/our-flagship-retail-store",
+    "https://www.mcgeeandco.com",
+    "https://www.instagram.com/shea_mcgee/",
+    "https://www.instagram.com/studiomcgee/"
+  ],
+  "check": "Придуманы: хозяйка участка и крановщик, все реплики, диван на верёвке, нитка, дверь с табличкой SOLD, шлагбаумы на столе, надпись DO NOT REMOVE на бирке и дом в конце. Мебель и подушки в кадре не их товары, а модели: логотип на бирке настоящий, с их сайта. Из источников: продали дом в Калифорнии и с новорождённым жили в одной свободной комнате, стол за 70 долларов с Craigslist (их страница About), мебельные компании не хотели продаваться через них онлайн, Сида шить научила мама, первым товаром были подушки, узоры выбирали вдвоём, шил он (колонка Сида в Utah Business). Переезд в Юту назван в реплике. Не упомянуты телешоу и партнёрство с Target. Живой съёмки нет. Слабое: в реплике «And the house?» первые два слова проглочены, распознавание слышит «In the house?», в субтитре верно; на 2,5–5 с движения меньше, чем дальше; событий 51 в минуту при ориентире 120; возражение крановщика по расчёту гейта поздно (4,5 с), в озвучке оно на 2,85 с. Красных гейтов нет. Микс ушами не слушан.",
+  "subject": "A sofa has to go under the pillow, because the company started with pillows",
+  "text": "Hi Shea! I made a short motion reel about McGee & Co.: a sofa that has to go under the pillow, because the pillows came first. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Trolley Square store, the sledgehammer sizzle reel, the warehouse. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-lawless_lawless",
   "date": "2026-12-30",
   "lang": "en",
