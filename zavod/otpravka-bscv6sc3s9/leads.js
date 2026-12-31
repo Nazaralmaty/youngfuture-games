@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-tedmori-efish",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Jeff Tedmori",
+  "sub": "Founder and CEO of E-Fish (Costa Mesa, seafood delivery), guest of Shopify Masters",
+  "avatar": "",
+  "poster": "img/zs-gs-tedmori-efish.jpg",
+  "reel": "https://www.instagram.com/reel/DhoV309MFvx/",
+  "clip": "home in a neck brace, a cold message to the CEO of Whatnot, live with fish five days later · from 13:34 · 68 s",
+  "episode": "https://e-fish.com",
+  "wa": "",
+  "email": "hello@e-fish.com",
+  "ig": "efish_co",
+  "src": "Episode https://www.youtube.com/watch?v=YX5WN6YwZ4M (Shopify Masters, 2026-11-17, 38:49). Founder and CEO: https://e-fish.com/pages/about-us . Email hello@e-fish.com and Instagram efish_co: linked on https://e-fish.com ; 15,301 followers, last post 2026-12-14 (Graph API, checked 2026-12-31)",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта и Instagram компании, не личные; WhatsApp не нашёл. Филлеры НЕ ПРОВЕРЕНО: на слух никто не проверял. Гейты 35/38, красные: master (6 неясных звуков на 2.94, 6.03, 10.61, 16.08, 58.68, 60.43 с), onetext (подписи рисунка рядом с субтитром), p1check (склейки камеры в исходнике, закрыты листами).",
+  "subject": "A clip from your Shopify Masters episode",
+  "text": "Hi Jeff, I watched your Shopify Masters episode and cut a clip from it: you're home in a neck brace, you message the CEO of Whatnot, and five days later you're live, holding up black cod between the sneakers and the Pokémon cards. From 13:34, 68 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-doyle-tarmacadam",
   "date": "2027-01-01",
   "lang": "en",
