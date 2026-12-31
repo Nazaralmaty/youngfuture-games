@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-danessamyricks_myricks",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Danessa Myricks · Danessa Myricks Beauty",
+  "sub": "основательница и CEO марки косметики Danessa Myricks Beauty, Нью-Йорк; личный Instagram @danessa_myricks, 1 298 252 подписчика, у @danessamyricksbeauty 369 492",
+  "avatar": "",
+  "poster": "img/ms-danessamyricks_myricks.jpg",
+  "reel": "https://www.instagram.com/reel/DhnFzzHOgXr/",
+  "clip": "Not for Sale · 51 с · моушн-ролик на английском",
+  "episode": "https://danessamyricksbeauty.com",
+  "wa": "",
+  "email": "",
+  "ig": "danessa_myricks",
+  "src": [
+    "https://news.yahoo.com/danessa-myricks-accidentally-became-makeup-130000925.html (интервью Allure: смешивала крем, пигмент и глиттер на занятиях, ученики просили продать, наборы собирала в подвале, работала директором по продажам и маркетингу в издателе журналов о волосах, компания закрылась, почти год без оплаты, самоучка)",
+    "https://www.glossy.co/beauty/danessa-myricks-danessa-myricks-beauty-glossy-50-2026/ (ломала и плавила карандаши из аптеки, красила ими глаза, щёки, губы)",
+    "https://www.instagram.com/p/DhA2Z1eD_yZ/ (их картинка Colorfix Stix Metallics: плакат на полке и образец мазка)",
+    "https://www.instagram.com/danessa_myricks/ (личная страница, контакт)",
+    "Music: Mixkit track 832, https://assets.mixkit.co/music/832/832.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: ученица и уборщик, все их реплики, двадцать долларов, выпиленный кусок стола в раме, табличка «Not for sale».\nПравда из интервью: на занятиях Данесса смешивала крем, пигмент и глиттер; ученики после каждого просили это продать; наборы она собирала в подвале; карандаши из аптеки ломала и плавила; до этого была директором по продажам и маркетингу у издателя журналов о волосах, компания закрылась, почти год красила бесплатно.\nПлакат на полке — их картинка из Instagram, остальное нарисовано.\nСведение никто не слушал ушами. В реплике 8 распознаватель слышит «where'd you get it» вместо «where'd she get it»: послушать. WhatsApp не нашли, писать в Instagram.\nСлабые места: пустая банка на 33-й секунде читается не сразу; гейт контраста субтитров не нашёл ни одного кадра с субтитром, проверено глазами на 360 px; доллары после цветокора почти серые, а не зелёные.",
+  "subject": "Danessa Myricks: 20 dollars for the mess on the class table",
+  "text": "Hi Danessa! I made a short motion film about your first classes, when everyone wanted to buy what you were mixing. The student, the janitor and the dialogue are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: Gloss on Lock, MUA Mondays, the barrier serum. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-hayleypaige_gutman",
   "date": "2026-12-30",
   "lang": "en",
