@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-makeupbymario_dedivanovic",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Mario Dedivanovic · Makeup by Mario",
+  "sub": "визажист, основатель и CEO Makeup by Mario (декоративная косметика, Нью-Йорк); Instagram @makeupbymario, 13 858 528 подписчиков, личная страница и страница бренда одна",
+  "avatar": "",
+  "poster": "img/ms-makeupbymario_dedivanovic.jpg",
+  "reel": "https://www.instagram.com/reel/Dhm7nOoBg2m/",
+  "clip": "No Shoes · 50 с · моушн-ролик на английском",
+  "episode": "https://www.makeupbymario.com",
+  "wa": "",
+  "email": "",
+  "ig": "makeupbymario",
+  "src": [
+    "https://www.instagram.com/makeupbymario/ (прочитан 30.12.2026: «Makeup Artist & Founder, CEO #MakeupByMario», последний пост 29.12.2026; WhatsApp не найден)",
+    "https://whowhatwear.com/who-what-wear-podcast-mario-dedivanovic",
+    "https://malaysia.news.yahoo.com/makeup-by-mario-founder-on-growth-weve-only-scratched-the-surface-150011559.html",
+    "Вид пудреницы: https://www.instagram.com/p/DhLo9-kCCYM/",
+    "Логотип: https://www.makeupbymario.com",
+    "Музыка: «Boulevard», https://assets.mixkit.co/music/422/422.mp3, Mixkit Stock Music Free License",
+    "Модели рук: WebXR generic-hand, @webxr-input-profiles/assets 1.0.19, MIT",
+    "Контуры на глобусе: Natural Earth 1:110m, public domain"
+  ],
+  "check": "Придумано: бюро находок, клерк, женщина с сумкой, что коробку теряли, телефонный счёт, карточки клиентов, вид магазина и все реплики. В письме сказано, что бюро и голоса придуманы. Факты с его слов в интервью: звонил в штаб-квартиру во Франции узнать, почему не берут; получил работу и держал корзинки у двери; выбрал покупательнице красноватую помаду, ей понравилось; менял бесплатные духи на косметику; хранил набор в обувной коробке; первые два клиента, 25 долларов; 20 лет до бренда. Сеть магазинов и марку обуви в ролике не называю. 25 долларов показаны как 20 и 5, как именно ему заплатили, не знаю. Пудреница построена по их фото, шрифт букв похожий, логотип на крышке настоящий. Страница большая, 13,8 млн подписчиков, директ может читать команда. WhatsApp нет. Сведение на слух никто не проверял, только замеры. Красный гейт static: 6,4 % при норме 5 %, больше половины неподвижных клеток это строка субтитров, камера движется весь ролик. Имя Dedivanovic голос произносит близко к «Дедивинович».",
+  "subject": "A short motion film about Makeup by Mario",
+  "text": "Hi Mario! I made a short motion film about your shoebox kit and the call to France. The lost-property office and its two voices are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be Master Mattes, the Jumbo bronzer or the 20,000-person waitlist. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-annoushka_ducas",
   "date": "2026-12-30",
   "lang": "en",
