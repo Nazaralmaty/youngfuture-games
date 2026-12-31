@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-crownaffair_cohen",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Dianna Cohen · Crown Affair",
+  "sub": "Основательница Crown Affair (Нью-Йорк): уход за волосами, гребни, щётки, полотенца. Личный Instagram @diannacohen, около 47 тыс. подписчиков; марка @crownaffair, 174,5 тыс.",
+  "avatar": "",
+  "poster": "img/ms-crownaffair_cohen.jpg",
+  "reel": "https://www.instagram.com/reel/DhmZtVHBc-2/",
+  "clip": "Forty feet of hair · 53 s · motion reel",
+  "episode": "https://www.crownaffair.com",
+  "wa": "",
+  "email": "",
+  "ig": "diannacohen",
+  "src": [
+    "https://www.adroll.com/blog/unrolling-crown-affair-a-fireside-chat-with-founder-and-ceo-dianna-cohen : друзья спрашивали про уход, она разослала Google Doc со средствами и порядком, друзья друзей дописывали свои истории и советы",
+    "https://www.refinery29.com/en-us/crown-affair-founder-interview : работа по ночам и выходным, сначала полотенце, гребни, щётки; запуск 28 января 2020, за шесть недель до ковида; Sephora",
+    "https://graziamagazine.com/us/articles/game-changers-dianna-cohen/ : многие так и не поняли свои волосы, документ стал отправной точкой",
+    "Контакт: https://www.instagram.com/diannacohen/ (в шапке Founder @crownaffair); WhatsApp не найден",
+    "Музыка: That's the Way of Life, https://assets.mixkit.co/music/840/840.mp3 , Mixkit Stock Music Free License; дерево: Poly Haven, CC0"
+  ],
+  "check": "Сцена придумана: коридор, мастер по обоям, хозяйка, рулоны, сорок футов, счёт, рисунок дочки и магазин, нарисованный на стене. Записки на обоях («my grandma's comb», «nobody showed me how» и другие) сочинены нами, это не слова клиентов, и цитатами они не названы. Три пункта на первой странице (wash, comb, oil) тоже наши: в источниках сказано только, что Дианна записала средства и порядок. По источникам: просьбы друзей рассказать про уход, документ, который дополняли друзья друзей, ночи и выходные, гребни, щётки и полотенце, запуск 28 января 2020 за шесть недель до локдауна, Sephora. Лица и слов Дианны нет, обещаний про рост волос нет. Флаконы упрощены, надписи на них условные. WhatsApp не найден, писать в Instagram. Микс на слух не проверен, только замерами. Слабые места: в хуке и на словах про Sephora субтитр частично закрывает счёт и низ флаконов; тёмные участки больше нормы 8 % на 9 секундах из 53 (стол в хуке, ночная полка, зелёный рулон, последний кадр); самые тёмные 5 % кадра светлее нормы, потому что почти весь фильм идёт на светлых обоях. Гейты движка зелёные.",
+  "subject": "Мастер клеит в коридоре двенадцать метров советов про волосы. Всё началось с одной страницы Дианны для подруг, остальные рулоны дописали незнакомые люди, последний, зелёный, стал маркой. Один рулон, про кудри, мастер забирает дочке.",
+  "text": "Hi Dianna! I made a short motion reel about Crown Affair: one page about your hair grows into forty feet of wallpaper. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the hourglass, the pool chlorine, the 10,000 bottles. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-clarev_vivier",
   "date": "2026-12-30",
   "lang": "en",
