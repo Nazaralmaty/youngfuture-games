@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-hayleypaige_gutman",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Hayley Paige Gutman · Hayley Paige",
+  "sub": "дизайнер свадебных платьев, бренд Hayley Paige, США; личный Instagram @misshayleypaige, 1,1 млн подписчиков",
+  "avatar": "",
+  "poster": "img/ms-hayleypaige_gutman.jpg",
+  "reel": "https://www.instagram.com/reel/DhnDyvdAzjJ/",
+  "clip": "What Name? · 47 s · motion reel",
+  "episode": "https://hayleypaige.com",
+  "wa": "",
+  "email": "",
+  "ig": "misshayleypaige",
+  "src": [
+    "https://alumni.cornell.edu/cornellians/hayley-paige-bridal (имя на стакане в кофейне; договор в середине двадцати без юриста; запрет на свадебные платья; обувь She Is Cheval; три года)",
+    "https://www.aol.com/bridal-designer-hayley-paige-making-121801313.html (коллекция Twice Upon A Time, 30 платьев)",
+    "https://prnewswire.com/news-releases/bridal-designer-hayley-paige-announces-acquisition-of-her-name-social-media-accounts-designs-and-right-to-work-in-landmark-agreement-302156961.html (28.05.2024 вернула имя, дизайны и право работать)",
+    "https://hayleypaige.com/pages/hayleys-story (Cheval — «лошадь» по-французски)",
+    "https://hayleypaige.com/pages/rein (коллекция Rein)",
+    "https://www.instagram.com/misshayleypaige/ (личная страница: контакт)",
+    "Music: «Baby Yohan», Michael Ramir C., https://assets.mixkit.co/music/1052/1052.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Решить: история с потерей имени для неё личная и связана с судом; прежний работодатель, суд и суммы в фильме не названы, но писать ли ей с этим сюжетом, решает Елжан. Придумано: кофейня, бариста, невеста и её свадьба, все реплики, лошадь на стакане вместо имени, полки с сохранёнными стаканами, бумажные платья, букет, блестящее платье, вывеска. Правда по открытым источникам: она рассказывала, что не могла назвать своё имя даже для стакана в кофейне; договор подписала в середине двадцати; три года не могла делать свадебные платья; выпускала обувь She Is Cheval; в мае 2024 вернула имя; первая новая коллекция — 30 платьев; есть коллекция Rein. Фото сапог и платья сняты с её же страниц, показаны карточками. Контакт: личный Instagram, WhatsApp не нашёл. Озвучка и сведение проверены только распознаванием и замерами, на слух нет: распознавание слышит Rein как Rain. Красная проверка одна, frame: на 1,0–1,2 с камера наезжает на лошадь, край стакана уходит за кадр, а субтитр ложится на его низ. Не запускались: musicgap (нет отдельного файла музыки) и flashes (нужен spec.js; flashcount зелёный). Слабое место: быстрые переезды камеры между предметами смазаны, в сжатой копии на них видна мягкость.",
+  "subject": "Hayley Paige: a café customer orders a latte for a horse because its owner may not use her own name",
+  "text": "Hi Hayley! I made a short motion reel about Hayley Paige: a latte for a horse, because its owner can't use her own name. The café is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: boots returned to sender, a lost trunk show, a secret in a dress pocket. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-makeupbymario_dedivanovic",
   "date": "2026-12-30",
   "lang": "en",
