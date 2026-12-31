@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-clarev_vivier",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Clare Vivier · Clare V.",
+  "sub": "Основательница и дизайнер Clare V., сумки из Лос-Анджелеса. Личный Instagram @clarevivier, 258 765 подписчиков; марка @shopclarev, 342 006.",
+  "avatar": "",
+  "poster": "img/ms-clarev_vivier.jpg",
+  "reel": "https://www.instagram.com/reel/DhmX-e-hFYJ/",
+  "clip": "Opening or closing · 49 s · motion reel",
+  "episode": "https://www.clarev.com",
+  "wa": "",
+  "email": "",
+  "ig": "clarevivier",
+  "src": [
+    "https://www.thewiesuite.com/post/clare-vivier-on-how-prioritizing-diversity-and-sustainability-is-good-for-business : Нью-Йорк, около 2010 года, чемодан на колёсах по брусчатке Franklin St; директор шоурума качала головой ещё до показа, «not what is selling right now», «I'm not going to hit my numbers»; сумки убраны, молния застёгнута; владелец магазинов догнал на улице и заказал сумки; через год директор позвонила сама и попросила вернуться, Клэр согласилась",
+    "https://www.createcultivate.com/blog/createcultivate100-fashion-clare-vivier : 400 долларов на тротуаре, швейная машина, слова байера (для следующих тем)",
+    "Контакт: https://www.instagram.com/clarevivier/ (в шапке Bag designer, Clare V. @shopclarev); WhatsApp не найден",
+    "Музыка: Soul Jazz, https://assets.mixkit.co/music/652/652.mp3 , Mixkit Stock Music Free License; брусчатка, кирпич, дерево: Poly Haven, CC0"
+  ],
+  "check": "Диалог придуман, это не цитаты; голоса директора и владельца магазинов озвучены, имён в ролике нет, лица и голоса Клэр нет. По её рассказу верны отказ, чемодан и брусчатка, погоня на улице, год продаж и звонок директора. Придуманы цвета сумок, порядок продаж и фраза «That one went first», спор про звонок, окно над улицей, молния, которая едет сама. Сумки похожи на нынешние модели, не на модели 2010 года. Все замеры мастера зелёные, на пределе эффекты (20 в минуту) и неподвижность (4,5 % при норме 5). Микс на слух не проверен, только замерами: послушать молнию на 11,6 с и место на 39,5–45,2 с, где музыка обрывается и остаётся один тихий аккорд.",
+  "subject": "Директор шоурума отказывает чемодану сумок, увидев одну. Владелец магазинов забирает весь чемодан и за год распродаёт. Директор звонит сама, а вместо ответа слышит молнию.",
+  "text": "Hi Clare! I made a short motion reel about Clare V.: the suitcase a New York showroom turned down, and the phone call a year later. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the $400 on the sidewalk, «No one knows who you are», three preschool hours. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-mcgeeco_mcgee",
   "date": "2026-12-30",
   "lang": "en",
