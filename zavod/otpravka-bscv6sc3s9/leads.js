@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-flourbakery_chang",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Joanne Chang · Flour Bakery + Cafe",
+  "sub": "Основательница и кондитер Flour Bakery + Cafe (11 пекарен в Бостоне и Кембридже): 124 072 подписчика у неё, 89 801 у @flourbakeryandcafe",
+  "avatar": "",
+  "poster": "img/ms-flourbakery_chang.jpg",
+  "reel": "https://www.instagram.com/reel/Dhn7u2GP2lM/",
+  "clip": "I don't know how to do anything · 53 s · motion reel",
+  "episode": "https://flourbakery.com",
+  "wa": "",
+  "email": "",
+  "ig": "joannebchang",
+  "src": [
+    "https://thecrimson.com/column/the-vanguard-of-global-cuisine/article/2023/12/5/vanguard-cuisine-joanne-chang-flour-bakery",
+    "https://www.harvardmagazine.com/index%2ephp/2008/03/sweet-science-html",
+    "https://www.instagram.com/reel/DdwQQ8ARQlK/",
+    "https://www.instagram.com/p/DhahLxipbmj/",
+    "https://flourbakery.com/about-us",
+    "https://www.instagram.com/flourbakeryandcafe/",
+    "https://www.instagram.com/joannebchang/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. Все 27 реплик программа слышит верно, кроме «Then she asked herself» (15-я секунда): в миксе ей слышится «And she asked herself». Послушать.\n2) Из проверок мастера красная одна, «статика»: 7,2 % при пределе 5 %. На пробной сборке больше половины этой цифры давали сами титры, которые и должны стоять на месте. Слабее всего движение с 8-й по 12-ю секунду, где читают вопрос на листе. Событий около 73 в минуту при ориентире 120–150. Возражение в споре скрипт-проверка ставит на 4,5 с, нужно до 4,0.\n3) Придуманы оба повара и все их реплики, вид письма и второе письмо, кабинет с табличкой, листы студентов и ответы на них, телефон шефа, фартуки, игрушечные пекарни.\n4) Из источников взяты: строка «I don't know how to do anything, but I work really hard», звонок шефа и «Come in for an interview», вопрос студентам, который она потом задала себе, «flour, butter, sugar, eggs», одиннадцать пекарен и их названия.\n5) В её вопросе студентам было слово «lottery». Мы его убрали, поэтому вопрос идёт пересказом, без кавычек.\n6) Булочка с их фотографии, логотип с их сайта.\n7) WhatsApp не нашли, писать в личный Instagram.",
+  "subject": "A cook laughs at an old job letter that says \"I don't know how to do anything\"; its author got the job and now has eleven bakeries, so the cook writes her the same line",
+  "text": "Hi Joanne! I made a short motion reel about Flour: your job letter, \"I don't know how to do anything\", ends up as eleven bakeries. The two cooks are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: cookbook launch day, the cookie potluck, Eli's 100 out of 5 stars. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-skinrocks_hirons",
   "date": "2026-12-30",
   "lang": "en",
