@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-charmcity_goldman",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Duff Goldman · Charm City Cakes",
+  "sub": "основатель Charm City Cakes, кондитерская тортов на заказ в Балтиморе; личный Instagram @duffgoldman, 787 618 подписчиков, у @charmcitycakes 247 284",
+  "avatar": "",
+  "poster": "img/ms-charmcity_goldman.jpg",
+  "reel": "https://www.instagram.com/reel/DhnmeWAMbSA/",
+  "clip": "Yeah, Sure · 56 с · моушн-ролик на английском",
+  "episode": "https://www.charmcitycakes.com",
+  "wa": "",
+  "email": "",
+  "ig": "duffgoldman",
+  "src": [
+    "https://prod.177milkstreet.com/stories/02-2019-duff-goldman-ace-of-cakes (интервью: чужие фото тортов на первом сайте, «yeah, sure» на каждый звонок, фото менял на своё после каждого торта, пёк в квартире ради аренды, приехал в Балтимор играть в группе)",
+    "https://umbc.edu/stories/archive/the-business-world-according-to-duff/ (нанял друзей)",
+    "https://www.charmcitycakes.com/about (торты-слонята в натуральную величину; «If you can dream it, we can create it!»; звук, дым, движущиеся части)",
+    "https://www.charmcitycakes.com/faqs (Lil' Cakes, почта)",
+    "https://www.charmcitycakes.com/kids-camp (детский лагерь)",
+    "https://www.instagram.com/duffgoldman/ (личная страница, контакт)",
+    "https://www.instagram.com/charmcitycakes/ (фото их тортов на стене)",
+    "Music: «Marcus» — Michael Ramir C., https://assets.mixkit.co/music/850/850.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: хозяйка квартиры и барабанщик, все их реплики, угроза забрать барабаны, число девять, табличка «House rule», счёт за аренду с заказом на обороте, кто первым попросил слонёнка. В жизни чужие фото висели на сайте, а не на стене; в источнике про нанятых сказано только «my friends».\nПравда из интервью: Дафф выложил на первый сайт фото чужих тортов, на звонки отвечал «yeah, sure», делал торт и заменял чужое фото своим; пёк в квартире, чтобы платить аренду; приехал в Балтимор ради группы. Слонята в натуральную величину есть на сайте компании.\nРешить: в ролике прямо сказано, что фото были чужие. Он сам рассказывает об этом в интервью, но это тема деликатная.\nФото тортов на стене взяты из Instagram компании; с фото корабля и ковбойского торта убраны цифры, которые стояли на фоне. Жёлтый торт и слон нарисованы нами.\nСведение никто не слушал ушами. WhatsApp не нашли, писать в Instagram; есть почта info@charmcitycakes.com.\nСлабые места: контраст субтитров гейт не измерил (не нашёл их на странице), проверен глазами; на 21–25-й секунде субтитр лежит поверх торта.",
+  "subject": "Charm City Cakes: nine cakes for sale, none of them baked",
+  "text": "Hi Duff! I made a short motion film about how you started: a wall of borrowed cake pictures and a “yeah, sure” to every call. The landlady, the drummer and the dialogue are invented. Only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: Lil' Cakes, the kids camp, a cake that moves and smokes. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-counter_renfrew",
   "date": "2026-12-30",
   "lang": "en",
