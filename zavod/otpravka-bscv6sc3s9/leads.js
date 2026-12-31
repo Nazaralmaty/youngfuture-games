@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-gisou_mirsalehi",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Negin Mirsalehi · Gisou",
+  "sub": "основательница Gisou, уход за волосами на мёде, Нидерланды; Instagram @negin_mirsalehi, 6 861 597 подписчиков, у @gisou 2 351 887",
+  "avatar": "",
+  "poster": "img/ms-gisou_mirsalehi.jpg",
+  "reel": "https://www.instagram.com/reel/DhnwyEnMh3Z/",
+  "clip": "There's a Bee on Your Ponytail · 50 с · моушн-ролик на английском",
+  "episode": "https://gisou.com",
+  "wa": "",
+  "email": "",
+  "ig": "negin_mirsalehi",
+  "src": [
+    "https://www.instagram.com/negin_mirsalehi/ (личный аккаунт; WhatsApp не найден)",
+    "https://www.thezoereport.com/beauty/gisou-founder-negin-mirsalehi (мама училась на парикмахера и сама подбирала рецепты с мёдом; пчелиный сад отца в Алмере; подписчики спрашивали, чем она пользуется; масло 2013 года по маминому рецепту)",
+    "https://gisou.com/products/honey-infused-hair-oil (вид флакона)",
+    "https://gisou.com/products/honey-gloss-ceramide-therapy-hair-mask (вид банки)",
+    "https://www.instagram.com/p/Dgfprl7kW0A/ (тема для следующего ролика)",
+    "Музыка: «A Father's Magic», Michael Ramir C., https://assets.mixkit.co/music/1017/1017.mp3, Mixkit Stock Music Free License",
+    "Модели рук: WebXR generic-hand, MIT"
+  ],
+  "check": "Придумано: папа, девочка, пчела, лошадка, ботинок, гребень, записки «What is it?», число неудачных проб и все реплики. По источнику (The Zoe Report): мама Негин училась на парикмахера и сама подбирала рецепты с мёдом методом проб, у семьи пчелиный сад в Алмере, подписчики спрашивали про волосы, масло 2013 года по маминому рецепту. Флакон и банка нарисованы кодом по фото с gisou.com, логотип сверить глазами. Микс на слух не проверен: послушать, как звучат имена Negin и Gisou на 10-й, 26-й и 33-й секундах. Фильм просмотрен по кадрам, не в движении. Слабые места: спор голосов по замеру 2 из 4, событий 55 в минуту при ориентире 120–150; WhatsApp не найден, только личный Instagram. RED subcontrast: один кадр на 47,0 с, проверка приняла белую табличку gisou.com за буквы, сам субтитр читается.",
+  "subject": "A short motion film about Gisou",
+  "text": "Hi Negin! I made a short motion film about Gisou and your mum's honey recipe. The dad, the girl and the bee are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Secret Salon in SoHo, the hive jar or the bee garden. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-cocoabrown_carter",
   "date": "2026-12-31",
   "lang": "en",
