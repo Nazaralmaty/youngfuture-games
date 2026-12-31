@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-cooper-glowwa",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Suzanne Cooper",
+  "sub": "Founder of GLOWWA (UK), guest of The Blowout Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-cooper-glowwa.jpg",
+  "reel": "https://www.instagram.com/reel/DhoScW1B6WT/",
+  "clip": "every penny into stock, all of it given to salons for free, the third order smashed in the warehouse, now about 15 countries · from 8:00 · 55 s",
+  "episode": "https://www.glowwa.com",
+  "wa": "",
+  "email": "hello@glowwa.com",
+  "ig": "suzannencooper",
+  "src": "Episode https://www.youtube.com/watch?v=4jYDhqHkXPY (The Blowout Podcast, 2026-09-27, 51:24). Instagram https://www.instagram.com/suzannencooper/ (own page, bio «Founder @GLOWWA», 6,307 followers, last post 31.12, Graph API 31.12). Email from https://glowwa.com and her bio. Can pay: @glowwa 90,965 followers; https://www.instagram.com/p/DdwFcJXjfiO/ and https://www.instagram.com/p/DeG5UpXDd0T/ . The photo of open boxes at 3 s is from her post https://www.instagram.com/p/DdwFcJXjfiO/ (cropped, her text on it left out), the photo at 46 s is from https://glowwa.com (about us).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. В выпуске она говорит «I think we're 15 countries now», в её посте 26.09 стоит 17: в ролике оставлены её слова. Рассказ собран из трёх мест выпуска: 8:00–9:01, 42:47–44:09, 27:01. Убраны фразы про страховку и про то, что склад не признал вину. Рисунок магазинов и склада условный. Красные гейты мастера №3: blocks, onetext, p1check, scenes, source, staleframes (разбор в gates.txt).",
+  "subject": "A clip from your Blowout Podcast episode",
+  "text": "Hi Suzanne, I watched your Blowout Podcast episode and cut a clip from it: every penny into stock, all of it given to salons for free, then the third order dropped in the warehouse. From 8:00, 55 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-alysa-dolceglow",
   "date": "2026-12-31",
   "lang": "en",
