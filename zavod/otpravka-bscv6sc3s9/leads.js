@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-hodson-jobnimbus",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Ben Hodson",
+  "sub": "Co-founder and CEO of JobNimbus (Lehi, Utah), software for roofing contractors, guest of Startup Ignition",
+  "avatar": "",
+  "poster": "img/zs-gs-hodson-jobnimbus.jpg",
+  "reel": "https://www.instagram.com/reel/DhoInOIsOIj/",
+  "clip": "people sell their homes for his Seattle office, the $12M investor turns out to be a Ponzi scheme, and he digs out of the debt for two years · from 50:42 · 58 s",
+  "episode": "https://www.jobnimbus.com",
+  "wa": "",
+  "email": "karlee.andrews@jobnimbus.com",
+  "ig": "jobnimbus",
+  "src": "Episode https://www.youtube.com/watch?v=OqKapMbljm0 (Startup Ignition, EP. 067, 2026-11-19, 69:39). Email: https://www.jobnimbus.com/press (media contact on the releases of 08.10 and 22.10.2026); also support@jobnimbus.com, (855) 964-6287, https://www.jobnimbus.com/contact . Money: https://utahbusiness.com/press-releases/2024/11/13/sumeru-equity-partners-330m-jobnimbus . Instagram jobnimbus: the company's page, 6,756 followers, last post 2026-12-22 (API, 2026-12-31).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта не личная: Karlee Andrews, контакт для прессы компании; личной почты и страницы Бена не нашёл, письмо обращено к Бену. Сайт jobnimbus.com отдаёт нам 403: почта и телефон прочитаны только через поисковый индекс 31.12.2026, не на самой странице. Instagram компании, не личный. Филлеры НЕ ПРОВЕРЕНО: два «uh» вырезаны по карте слов, на слух никто не проверял. Две тихие фразы («to do the diligence», «no, I can») подняты по громкости. Красные гейты: master (неясные места 1.74, 29.04, 56.11 с, вдох 56.63 с), onetext (подписи рисунка рядом с субтитром), staleframes (0,34–0,50 % пикселей).",
+  "subject": "A clip from your Startup Ignition episode",
+  "text": "Hi Ben, I watched your Startup Ignition episode and cut a clip from it: people sell their homes for your Seattle office, the $12 million never lands, your friend finds cop cars out front, and you spend two years digging out. From 50:42, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-alvarez-gadesign",
   "date": "2026-12-31",
   "lang": "en",
