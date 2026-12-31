@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-davila-esencia",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Leo Davila",
+  "sub": "Chef of Esencia, St. Anthony Hotel (San Antonio, TX), guest of 86'd Table Talk",
+  "avatar": "",
+  "poster": "img/zs-gs-davila-esencia.jpg",
+  "reel": "https://www.instagram.com/reel/Dhoa704Ba6q/",
+  "clip": "three one-star reviews say too salty, Leo drives over to prove them wrong and finds he doubled the salt · from 33:42 · 52 s",
+  "episode": "https://www.instagram.com/esencia_sanantonio/",
+  "wa": "",
+  "email": "",
+  "ig": "chefleodavila",
+  "src": "Episode https://www.youtube.com/watch?v=-jIGABtTycw (Chef Jason Dady channel, 2026-12-01, 46:44). Instagram https://www.instagram.com/chefleodavila/ : named by him in the episode at 46:16, 4,157 followers, last post 2026-12-26 (picker's check 2026-12-31). Hotel site answers 403",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры НЕ ПРОВЕРЕНО: на слух никто не проверял. Контакт только Instagram, почты и WhatsApp не нашёл; Graph API сегодня не ответил (лимит), держусь на проверке подборщика от 31.12. В речи остались «BS», «pissed», «crap». «Ratio was off» говорит ведущий. История про его прошлую, уже закрытую кухню, в письме её не называю. Гейты 33/39. Красные: master (самоисправление про 40 и 80 фунтов, 8 неясных участков, 1 вдох), onetext, p1check (конец вверх, +3.3), subcontrast (тёмный субтитр на бумаге), tailmouth (превью на финальной карточке).",
+  "subject": "A clip from your 86'd Table Talk episode",
+  "text": "Hi Leo, I watched your 86'd episode and cut a clip from it: three one-star reviews say the barbacoa is too salty, you drive over sure they're wrong, taste it, and find out who salted the batch. From 33:42, 52 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-degaspe-nannette",
   "date": "2026-12-31",
   "lang": "en",
