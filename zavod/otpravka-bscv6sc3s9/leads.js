@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-christiansiriano_siriano",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Christian Siriano · Christian Siriano",
+  "sub": "дизайнер, основатель модного дома Christian Siriano, Нью-Йорк; Instagram @csiriano, 2 478 609 подписчиков, последний пост 27.12.2026",
+  "avatar": "",
+  "poster": "img/ms-christiansiriano_siriano.jpg",
+  "reel": "https://www.instagram.com/reel/DhnR4t-h57i/",
+  "clip": "The Hole in the Red Carpet · 41 с · моушн-ролик на английском",
+  "episode": "https://christiansiriano.com",
+  "wa": "",
+  "email": "",
+  "ig": "csiriano",
+  "src": [
+    "https://www.instagram.com/csiriano/ (личный аккаунт, он же аккаунт бренда, прочитан 30.12.2026; WhatsApp не найден)",
+    "https://www.refinery29.com/2016/07/116373/christian-siriano-interview-leslie-jones-dress (ответ «Hey, I'm here», красное платье на заказ, размеры 0 и 20)",
+    "https://christiansiriano.com (адрес из шапки Instagram)",
+    "Музыка: Mixkit 494, https://assets.mixkit.co/music/494/494.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: улица, рабочий, фотограф, их реплики, дыра в ковре, вешалка вместо актрисы, текст поста, таблички SORRY, вид ателье и платья. По источнику: дизайнер ответил «Hey, I'm here», красное платье сшили на заказ, размеры 0 и 20. Имени актрисы в фильме нет.\nКрасный гейт: static 5,9 % при пределе 5 %. Дольше всего стоят субтитры и экран телефона.\nПовтор «from scratch» намеренный: фотограф говорит, рабочий переспрашивает. Он указан в reel.json restart_ok.\nМузыку, голоса и эффекты вместе на слух никто не проверял, только замерами и распознаванием речи.\nСлабые места: таблички CREW и PRESS местами засвечены лучом, чёрный в части сцен мягче нормы партии, цифра 20 видна около половины секунды.",
+  "subject": "A short motion film about Christian Siriano",
+  "text": "Hi Christian! I made a short motion film about your red premiere gown: somebody cut a dress out of a red carpet. The scene is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be your sketchbook, the red Christmas dress or a Siriano Interiors chair. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-anyahindmarch_hindmarch",
   "date": "2026-12-30",
   "lang": "en",
