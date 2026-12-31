@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ranavat_ranavat",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Michelle Ranavat · RANAVAT",
+  "sub": "Основатель и CEO RANAVAT (аюрведический уход за кожей и волосами, Лос-Анджелес): 110 144 подписчика у неё, 344 196 у @ranavat",
+  "avatar": "",
+  "poster": "img/ms-ranavat_ranavat.jpg",
+  "reel": "https://www.instagram.com/reel/Dhl-SPasgJv/",
+  "clip": "I asked first · 50 s · motion reel",
+  "episode": "https://www.ranavat.com",
+  "wa": "",
+  "email": "",
+  "ig": "michelleranavat",
+  "src": [
+    "https://thebetterindia.com/289927/indian-americans-ayurvedic-oil-for-hair-fall-has-fans-in-mindy-kaling-gwyneth-paltrow",
+    "https://www.yahoo.com/lifestyle/inspiring-story-behind-skincare-brand-191500114.html",
+    "https://theindustry.beauty/harrods-launches-ayurvedic-skincare-and-haircare-brand-ranavat/",
+    "https://www.ranavat.com/products/mighty-majesty-fortifying-hair-serum",
+    "https://www.ranavat.com/pages/our-story",
+    "https://www.instagram.com/michelleranavat/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. На 35-й секунде «Under what name?» программа слышит как «I wonder what name?»: послушать, смысл держит субтитр.\n2) Проверка неподвижности static красная: 5,0 % при норме меньше 5 %. Самое спокойное место на 36–38 с, где камера стоит на имени RANAVAT. Остальные замеры мастера зелёные. Событий 58 в минуту при ориентире 120–150.\n3) Придуманы буфетчица, уборщик и все их реплики, пакет с надписью SAMOSA, чаша с крышкой, надкушенный сэндвич RAY, новая девочка с настоящей самосой и очередь меняться.\n4) Из источников взяты: сэндвичи с арахисовой пастой, которые она в школе представляла самосами, мамино масло для волос каждую неделю, Уолл-стрит и увольнение в 2008 году, фармкомпания отца, второй ребёнок в 2016 году и возвращение к маслу, Sephora, Harrods с апреля 2022 года. В статье она «представляла», что это самосы; в ролике называет их так вслух.\n5) SEPHORA и HARRODS набраны простым шрифтом, вывески и витрина наши. Флакон нарисован по фото товара, это не съёмка.\n6) Ranavat девичья фамилия или по мужу, не нашли. В ролике сказано только «Hers».\n7) WhatsApp нет, писать в личный Instagram.",
+  "subject": "A schoolgirl hides her mom's hair oil, bottles it years later under her own name, and it reaches Harrods",
+  "text": "Hi Michelle! I made a short motion reel about RANAVAT: a school lunch table, a sandwich called a samosa and the hair oil that ended up in Harrods. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: 450 saffron threads, the Kansa artisans, the bakuchi seeds. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-proudpoppy_mckeon",
   "date": "2026-12-29",
   "lang": "en",
