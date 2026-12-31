@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-dominiqueansel_ansel",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Dominique Ansel · Dominique Ansel Bakery",
+  "sub": "шеф-кондитер и владелец Dominique Ansel Bakery, Нью-Йорк; Instagram @dominiqueansel, 575 656 подписчиков, последний пост 26.12.2026",
+  "avatar": "",
+  "poster": "img/ms-dominiqueansel_ansel.jpg",
+  "reel": "https://www.instagram.com/reel/DhmtxGFuM1o/",
+  "clip": "Forty Umbrellas · 51 с · моушн-ролик на английском",
+  "episode": "https://www.dominiqueansel.com",
+  "wa": "",
+  "email": "",
+  "ig": "dominiqueansel",
+  "src": [
+    "https://www.instagram.com/dominiqueansel/ (личный аккаунт, прочитан 30.12.2026: «Chef/Owner @DominiqueAnselBakery», последний пост 26.12.2026; WhatsApp и почта не найдены)",
+    "https://pastryartsmag.com/people/inside-the-mind-of-dominique-ansel/ (каждое утро выносят очереди тёплые мадлены и горячий шоколад или лимонад, зонты в дождь, грелки в холод; ему говорили печь капкейки и чизкейки)",
+    "https://www.yahoo.com/lifestyle/dominique-ansel-leading-light-pastry-123000804.html (6:45 утра, очередь уже за угол, 2013)",
+    "https://www.dominiqueansel.com/chef/ (открыл пекарню с командой из четырёх человек)",
+    "https://www.instagram.com/p/DhPG_sWI5zb/ (часы: SoHo с 8 утра)",
+    "https://www.instagram.com/reel/Dg5NK-Ix0u6/ (цветок из маршмеллоу раскрывается в горячем шоколаде)",
+    "Музыка: «Marcus», https://assets.mixkit.co/music/850/850.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: продавец зонтов, женщина из очереди, все реплики, жёлтый цвет зонтов, рисунки на стекле, часы, вид фасада и тележки. Очередь в 6:45 описана в статье 2013 года, зонты и грелки в другом, более позднем интервью. Самого Доминика в кадре нет, его фирменной выпечки с зарегистрированным названием тоже нет. WhatsApp нет, писать в директ. Сведение на слух никто не проверял. Слабые места: событий в кадре 55 в минуту при ориентире 120–150; люди условные, без лиц; в конце субтитр лежит на первом ряду чашек; в копии для Instagram дождь на быстрых пролётах мягче, чем в мастере. Красных проверок нет.",
+  "subject": "A short motion film about Dominique Ansel Bakery",
+  "text": "Hi Dominique! I made a short motion film about your bakery: a man sells umbrellas in the rain, but your line already got them free. He and his lines are made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Gingerbread Pinecone, Papa d'Amour or the Frozen S'more. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-abh_soare",
   "date": "2026-12-30",
   "lang": "en",
