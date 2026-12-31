@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-beautypie_kilgore",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Marcia Kilgore · Beauty Pie",
+  "sub": "Основательница Beauty Pie: уход и косметика по членству, прямо из лабораторий. Личный Instagram @marcia.kilgore, 42,5 тыс. подписчиков; марка @beautypie, 529 тыс.",
+  "avatar": "",
+  "poster": "img/ms-beautypie_kilgore.jpg",
+  "reel": "https://www.instagram.com/reel/DhmOxCQRC5t/",
+  "clip": "Nobody's come out · 57 s · motion reel",
+  "episode": "https://www.beautypie.com",
+  "wa": "",
+  "email": "",
+  "ig": "marcia.kilgore",
+  "src": [
+    "https://www.ibtimes.co.uk/marcia-kilgore-beauty-industry-pioneer-1811750 : Нью-Йорк в 18 лет, $300, университет, студенческий кредит сорвался, проблемная кожа, процедуры в своей квартире",
+    "https://www.encyclopedia.com/books/culture-magazines/kilgore-marcia : курс по уходу ради своей кожи, окружающие заметили, «they just wouldn't go home», офис, очередь семь месяцев",
+    "https://www.glossy.co/beauty/beauty-pie-founder-marcia-kilgore-were-telling-everybody-what-cosmetics-truly-cost-to-make : «When you buy a $99 cream, you're probably getting something that's worth about $6»",
+    "https://www.beautypie.com/pages/about : магазины забирают до 70 %, реклама стоит дорого, членство, прямо из лабораторий",
+    "Контакт: https://www.instagram.com/marcia.kilgore/ (в шапке Founder of @beautypie); WhatsApp не найден",
+    "Музыка: Kidding Around, https://assets.mixkit.co/music/867/867.mp3 , Mixkit Stock Music Free License; дерево: Poly Haven, CC0"
+  ],
+  "check": "Сцена придумана: площадка, соседка, мастер по замкам, девять гостей, ящик и кепка. Высказываний Марсии от первого лица нет, лица нет. «She says about six of that is cream» пересказывает её слова в Glossy про обычный крем за $99, это не цена Beauty Pie. $93 посчитано как 99 минус 6. Пятна на зеркале пропадают после курса: это её биография, крем лечения не обещает. Комната, чемодан, книга, пальто и магазин с щитом нарисованы образно. Прошлые компании и их продажа не названы. Слабые места: в хуке обувь мелкая, на первых секундах субтитр несёт больше картинки; пальто и туфли упрощённые, игрушечные; надпись BEAUTY PIE на крышке коробки частично закрыта завитком крема; под обувью в хуке пустой пол выше нормы (около четверти кадра против 20 %); в ночной комнате чёрные пятна больше нормы 8 % на 10 секундах из 58. Гейты движка зелёные. Микс на слух не проверен, только замерами.",
+  "subject": "Девять человек вошли в квартиру и не выходят. Мастер проверяет замок, а держит их розовая коробка с кремом; у основательницы гости тоже не расходились. Мастер идёт их выгонять и остаётся десятым.",
+  "text": "Hi Marcia! I made a short motion reel about Beauty Pie: nine people went in for a face cream, and the locksmith sent to get them out stayed too. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the free lipsticks, the labs' hug, the coffee bar. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-kulfi_ganjoo",
   "date": "2026-12-29",
   "lang": "en",
