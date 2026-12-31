@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-caulipower_becker",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Gail Becker · Caulipower",
+  "sub": "основатель Caulipower, замороженная пицца на корже из цветной капусты, США; Instagram @gailbecker, 3 008 подписчиков, у бренда @caulipower 151 303",
+  "avatar": "",
+  "poster": "img/ms-caulipower_becker.jpg",
+  "reel": "https://www.instagram.com/reel/DhmJIoEhcXf/",
+  "clip": "67 Miles · 46 с · моушн-ролик на английском",
+  "episode": "https://eatcaulipower.com",
+  "wa": "",
+  "email": "",
+  "ig": "gailbecker",
+  "src": [
+    "https://www.entrepreneur.com/growing-a-business/what-motivated-this-executive-to-leave-her-job-and-start-a/318051 (67 миль за коробкой, 90 минут на корж после работы, сыновья просили ещё, «no way», отец приехал ни с чем и построил salvage business, всё наследство в компанию, 30 магазинов и распродажа)",
+    "https://magazine.northwestern.edu/people/secret-recipe (искала корж в магазинах и не нашла; 17 500 магазинов)",
+    "https://eatcaulipower.com (рендеры коробок, логотип, поиск магазина, «thousands of other retailers»)",
+    "https://www.instagram.com/gailbecker/ (контакт: личная страница, в био Founder @caulipower, последний пост 08.12.2026)",
+    "Музыка: Mixkit 246, https://assets.mixkit.co/music/246/246.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придуманы пара в машине, все реплики, придорожные вещи и то, что ближний магазин всё распродал. 67 миль, 90 минут, сыновья, отец, наследство и 30 магазинов взяты из интервью Gail Becker, ссылки в src. В интервью 67 миль проехала покупательница, в фильме её не показываем.\nСведение никто не слушал ушами.\nWhatsApp не нашёл, писать в Instagram.\nКрасные гейты: red_accent 20,6 % при норме 15 % (кирпичные стены магазинов на 32-й секунде); plan.see на строках «All of it?» и «All of it.»: гейт ищет слова от 4 букв, в этих строках их нет, в кадре купюра и коробка.\nСлабые места: бирка SOLD OUT видна меньше секунды; на «67 miles?» машина на миг закрывает щит; пара в машине показана силуэтами.\n",
+  "subject": "Caulipower: 67 miles for a frozen pizza",
+  "text": "Hi Gail! I made a short motion film about Caulipower: a hungry man is driven past three pizza places to your box, 67 miles away. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nI have three more ideas: chili crisp squash, the plain crust, Pizza Snacks. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-kimai_neuhaus",
   "date": "2026-12-29",
   "lang": "en",
