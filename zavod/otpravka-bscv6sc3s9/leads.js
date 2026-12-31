@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-proudpoppy_mckeon",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Tara McKeon · Proud Poppy Clothing",
+  "sub": "Основательница австралийской марки платьев Proud Poppy (с августа 2019 года, размеры 6–30), бывшая медсестра. Голд-Кост. Личный Instagram @taramckeon_, 14 601 подписчик; марка @proudpoppyclothing, 206 197.",
+  "avatar": "",
+  "poster": "img/ms-proudpoppy_mckeon.jpg",
+  "reel": "https://www.instagram.com/reel/Dhl8dyzva-G/",
+  "clip": "Over the string · 53 s · motion reel",
+  "episode": "https://www.proudpoppyclothing.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "taramckeon_",
+  "src": [
+    "https://www.nowtolove.com.au/news/real-life/proud-poppy/ : «struggling to find nice clothes in her new size», «I'd stay at home»; размеры «from size 6 to a size 30»; имя марки от Tall Poppy Syndrome, «after being told by many people it wouldn't work»; выкладывала свои фото в платьях, «women couldn't get enough»",
+    "https://proudpoppyclothing.com.au/pages/our-story : медсестра, запуск в августе 2019 года в конце декрета",
+    "https://insideretail.com.au/ir-pro/how-tara-mckeon-built-proud-poppy-into-a-20m-brand-with-community-at-heart-202504 : фото Тары на экране телефона, история марки",
+    "https://www.instagram.com/p/DhRuCi6jMhb/ : кобальтовое платье, по которому собрана модель, «Sizes 6 - 30»",
+    "Контакт: https://www.instagram.com/taramckeon_/ , в шапке Founder @proudpoppyclothing",
+    "Музыка: Where Are My Boots?, Michael Ramir C., Mixkit Stock Music Free License (https://assets.mixkit.co/music/820/820.mp3); трава и доски: Poly Haven, CC0"
+  ],
+  "check": "Придуманы двор, садовник Мерв, соседка Джесс, мак по имени Тара, 11 сантиметров, жена Мерва и все реплики. Факты взяты у Woman's Day, Inside Retail и со страницы Our Story, ссылки ниже.\nПлатье собрано в 3D по фотографии из поста компании про магазин на Голд-Косте («Sizes 6 - 30»): вырез, пуговицы, кулиска и три яруса те же, складки проще. На том фото модель, не Тара. На экране телефона сама Тара, её открытое фото из Inside Retail, лицо и одежда не менялись.\nМикс и голоса на слух никто не проверял, только приборами. Послушайте паузы музыки на 20, 29 и 49 с: они стоят перед щелчками ножниц.\nЛичного WhatsApp нет, поэтому поле пустое. Писать в @taramckeon_, в шапке она названа основательницей.\nКрасный гейт: static 5,1 % при норме 5 %. Это вялые места под медленной камерой: первая секунда, 8, 10, 22–23 и финальная бирка на 52–53 с. Остальные девять проверок зелёные.",
+  "subject": "Садовник срезает любой мак выше бечёвки. Соседка говорит, что этот зовут Тара. Он срезает его дважды, мак вырастает выше, за ним поднимается вся грядка, и на бечёвке висят тринадцать платьев, от 6 до 30.",
+  "text": "Tara, hello! I made a short film about Proud Poppy: a gardener keeps cutting one tall poppy, and it keeps coming back. No shoot, from your public materials, nobody commissioned it.\nWatch: {reel}\nI have three more topics for you: the Burleigh Heads pop-up, the gift card, dresses with pockets. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-redballoon_simson",
   "date": "2026-12-29",
   "lang": "en",
