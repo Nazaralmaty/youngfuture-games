@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-cheekbonebeauty_harper",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Jenn Harper · Cheekbone Beauty",
+  "sub": "Основатель и CEO Cheekbone Beauty (косметика, Сент-Катаринс, Онтарио): 14 738 подписчиков у неё, 203 018 у @cheekbonebeauty",
+  "avatar": "",
+  "poster": "img/ms-cheekbonebeauty_harper.jpg",
+  "reel": "https://www.instagram.com/reel/DhmFpkGRYE9/",
+  "clip": "Who for? · 60 s · motion reel",
+  "episode": "https://www.cheekbonebeauty.com",
+  "wa": "",
+  "email": "",
+  "ig": "cheekbonejenn",
+  "src": [
+    "https://femfounded.org/case-studies/cheekbone-beauty",
+    "https://nuvomagazine.com/daily-edit/cheekbone-beauty-when-transformation-is-part-of-the-journey",
+    "https://marieclaire.com/beauty/cheekbone-beauty-interview",
+    "https://www.cheekbonebeauty.com/products/sustain-lipstick",
+    "https://www.cheekbonebeauty.com/pages/about",
+    "https://www.instagram.com/cheekbonejenn/"
+  ],
+  "check": "Придуманы: девочка и тётя, все их реплики, маска с поцелуем, лица девочек (лица вымышленные). Из источников: мечта про девочек в блеске для губ, ноутбук среди ночи, 500 долларов, 125 000 долларов за половину компании и отказ, помада в марте 2020, слёзы на полу гардероба, рост в 2020 году на 350 %, то есть в 4,5 раза. Рост относится ко всей компании, не к одной помаде; источник пишет, что в основном его дала она. Субтитр на первых секундах ложится на помаду и колпачок. Пальто и ботинки простые по форме, на 38-й секунде тюбик уходит за левый край. Средняя часть, со счётом и посылками, спокойнее начала. Часть реплик проверка озвучки назвала неровными по темпу, но все слова слышны. Красный гейт один: статика 5,6 % при лимите 5 %. Микс ушами не слушан.",
+  "subject": "A girl finds a lipstick kiss inside an old mask and asks who it was for",
+  "text": "Hi Jenn! I made a short motion reel about Cheekbone Beauty: a girl finds a lipstick kiss inside an old mask and asks who it was for. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the $80 football jacket, the seven teachings, 2% for scholarships. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-aliceandolivia_bendet",
   "date": "2026-12-29",
   "lang": "en",
