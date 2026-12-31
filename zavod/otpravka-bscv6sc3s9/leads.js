@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-carlosbakery_valastro",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Buddy Valastro · Carlo's Bakery",
+  "sub": "владелец Carlo's Bakery (Хобокен, Нью-Джерси); Instagram @buddyvalastro, 5 078 404 подписчика, у @carlosbakery 2 828 211",
+  "avatar": "",
+  "poster": "img/ms-carlosbakery_valastro.jpg",
+  "reel": "https://www.instagram.com/reel/Dhm3mWZByDj/",
+  "clip": "The Lobster Cracker · 44 с · моушн-ролик на английском",
+  "episode": "https://www.carlosbakery.com",
+  "wa": "",
+  "email": "",
+  "ig": "buddyvalastro",
+  "src": [
+    "Контакт: https://www.instagram.com/buddyvalastro/ (30.12.2026: 5 078 404 подписчика, последний пост 29.12.2026); компания https://www.instagram.com/carlosbakery/",
+    "Его рассказ о слойке и сне: https://guideposts.org/?p=15094",
+    "О том же: https://mashed.com/394816/the-one-pastry-buddy-valastro-struggled-to-make",
+    "С 1910 года, Хобокен, логотип: https://www.carlosbakery.com",
+    "Тесто и стол: https://www.instagram.com/reel/DhTchWEBXW8/",
+    "Вид выпечки: https://www.mashed.com/473400/this-is-buddy-valastros-favorite-pastry-from-carlos-bakery/",
+    "Музыка: «Happy Times», https://assets.mixkit.co/music/158/158.mp3, Mixkit Stock Music Free License",
+    "Модели рук: WebXR generic-hand, @webxr-input-profiles/assets, MIT"
+  ],
+  "check": "Придумано: гостья, пекарь и все их реплики, щипцы для омаров, табличка «Contains no lobster», чеки-заказы, два фартука, вид пекарни, постановка сна, коробка. По источникам: слойка lobster tail — фирменная в Carlo's; отец, Buddy Sr., умел её делать, у сына в 17 лет тесто рвалось; покупатели просили; отца не стало; во сне руки отца и сына стали одними; наутро получилось без дыр (Guideposts, его рассказ); с 1910 года, Хобокен (carlosbakery.com). Посмотреть до отправки: шутка с щипцами стоит рядом со смертью отца, о ней сказано одной фразой «His dad was gone». Слойка смоделирована по фото из статьи Mashed, логотип с сайта компании. Микс на слух не проверен, только замерами и расшифровкой. WhatsApp не найден, контакт — личный Instagram. RED: static 6.0 % при пороге 5 % — доля неподвижной картинки, в основном под субтитрами; три мастера израсходованы.",
+  "subject": "A short motion film about Carlo's Bakery",
+  "text": "Hi Buddy! I made a short motion film about Carlo's Bakery: a guest brings a lobster cracker for your lobster tail. The guest is invented, the dough story is yours. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the hundred lobster tails, the cake ATM or the rainbow cake. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-offseason_juszczyk",
   "date": "2026-12-30",
   "lang": "en",
