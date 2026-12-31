@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kulfi_ganjoo",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Priyanka Ganjoo · Kulfi Beauty",
+  "sub": "основатель и CEO Kulfi Beauty, США: подводка-каджал и макияж, продаётся в Sephora; Instagram @priyankaganjoo, 5 599 подписчиков, у @kulfi.beauty 169 111",
+  "avatar": "",
+  "poster": "img/ms-kulfi_ganjoo.jpg",
+  "reel": "https://www.instagram.com/reel/DhmMkVfs0RS/",
+  "clip": "Hole 4 · 56 с · моушн-ролик на английском",
+  "episode": "https://kulfibeauty.com",
+  "wa": "",
+  "email": "",
+  "ig": "priyankaganjoo",
+  "src": [
+    "https://www.createcultivate.com/blog/priyanka-ganjoo-founder-kulfi-beauty-interview (кульфи летом в Дели, сотни интервью, все сбережения, «no» 99% of the time)",
+    "https://makeup.com/makeup-tutorials/expert-tips/priyanka-ganjoo-kulfi-beauty (мамин каджал, которым не пользуются)",
+    "https://www.hellomagazine.com/hfm/beauty-trends/847563/kulfi-founder-priyanka-ganjoo-interview (один продукт, «crazy»)",
+    "https://kulfibeauty.com/products/underlined-kajal-eyeliner (не стирается, 20 секунд до застывания)",
+    "https://www.instagram.com/kulfi.beauty/ (bio: available at Sephora US & CA)",
+    "https://www.instagram.com/priyankaganjoo/ (личная страница)",
+    "Фото товара и логотип: магазин kulfibeauty.com",
+    "Music: «Summer Fun» — Ahjay Stelino, https://assets.mixkit.co/music/13/13.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "ПРИДУМАНО (в источниках этого нет): тележка с мороженым, продавец, покупательница и все их реплики, лунка № 4 и облизанный колпачок, ящик с банкой каджала и фото рук, банка SAVINGS, сто крышек NO и купюры под ними, полка с карандашами, таймер, бирка SOLD, туфля, «just as excited» вместо «with the same enthusiasm». ИЗ ИСТОЧНИКОВ: кульфи летом в Дели, сотни интервью «что им не хватало», мамин каджал, которым не пользуются, все личные сбережения и один продукт, «crazy», «no» 99% of the time, Sephora US & CA (bio бренда), 20 секунд до застывания, не стирается. Подводка нарисована по фото товара. WhatsApp не найден, писать в Instagram.\n\nПРОВЕРКИ: зелёные redact, fresh, hold, ending, joints, sfx, frame, static. RED noir: plan.see — короткие реплики 10 «And?», 16 «So nobody said yes?», 20 «And now?» не называют предмет, поэтому гейт не находит его в плане; в кадре под ними палочка с глазами, крышки с купюрами и свет из лунки. НЕ ПРОВЕРЕНО НА СЛУХ: микс и голоса мерил приборами (−14.2 LUFS, пик −2.2), ушами не слушал никто; whisper ошибается на «Kajal?», «dripping» и «pitched». СЛАБОЕ: быстрые переезды камеры между местами тележки смазаны; грани шоколада на крупном мороженом чуть заметны; SEPHORA набрана обычным шрифтом, логотип их не взят.",
+  "subject": "Kulfi Beauty: she licked an eyeliner at an ice cream cart",
+  "text": "Hi Priyanka! I made a short motion film about Kulfi Beauty: a woman at an ice cream cart licks your eyeliner. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: Lassi Lips, Zari Eyes, Badi Lash mascara. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-diaspora_kadri",
   "date": "2026-12-29",
   "lang": "en",
