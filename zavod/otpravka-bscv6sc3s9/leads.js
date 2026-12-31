@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-milkbar_tosi",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Christina Tosi · Milk Bar",
+  "sub": "основатель Milk Bar, США: пекарни, печенье и торты с доставкой по стране; Instagram @christinatosi, 559 044 подписчика",
+  "avatar": "",
+  "poster": "img/ms-milkbar_tosi.jpg",
+  "reel": "https://www.instagram.com/reel/DhmzZU4upxV/",
+  "clip": "One Spoon · 52 s · motion reel",
+  "episode": "https://milkbarstore.com",
+  "wa": "",
+  "email": "",
+  "ig": "christinatosi",
+  "src": [
+    "https://fortune.com/2024/06/20/christina-tosi-milk-bar-founder-interview-profile-james-beard-success-failure (бабушка выгнала с кухни за овсяное тесто; мука, сахар и молоко; духовку одной нельзя; пекарня на острове после колледжа; миксер, в котором можно принять ванну; в первый день не хватило печенья, плохо спала)",
+    "https://www.restaurantdive.com/news/milk-bar-chef-and-ceo-christina-tosi-talks-growth-the-future-and-her-favor/698151/ (больше 10 000 магазинов, 30.10.2023; тесто пришлось научиться делать самой)",
+    "https://milkbarstore.com (сайт на карточке, доставка по стране, вид коробок)",
+    "https://www.instagram.com/christinatosi/ (личная страница: контакт)",
+    "Music: «I Will Marry That Cowgirl», Michael Ramir C., https://assets.mixkit.co/music/805/805.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: эта бабушка и внук (не семья Тоси), все реплики, обе кухни, кружка с пастой вверх дном, вид острова и пекарни, уточка в миксере, поле коробок, карточка в коробке. Правда по открытым источникам: бабушка выгнала Кристину Тоси с кухни за лишнее овсяное тесто в 4–5 лет; она мешала муку, сахар и молоко; духовку одной включать не разрешали; после колледжа вела пекарню на острове Стар; миксер на 80 кварт, «хоть ванну принимай»; в первый день печенья не хватило, и она плохо спала; продукты Milk Bar стоят больше чем в 10 000 магазинов (данные октября 2023). В подсказке строки нехватка печенья приписана открытию Milk Bar, это ошибка: Fortune относит её к острову. Надпись milk на коробке снята с их же фото. Контакт: личный Instagram @christinatosi, WhatsApp не нашёл. Сведение звука на слух не проверено, только по замерам.",
+  "subject": "Milk Bar: a grandma throws her grandson out for three spoons of cookie dough",
+  "text": "Hi Christina! I made a short motion reel about Milk Bar: a grandma throws her grandson out for three spoons of cookie dough. The scene is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: a Compost Cookie trial, the last slice of pie, a cake with bare sides. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-shanidarden_darden",
   "date": "2026-12-29",
   "lang": "en",
