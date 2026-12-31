@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-chillhouse_ramirez",
+  "date": "2026-12-29",
+  "lang": "en",
+  "name": "Cyndi Ramirez-Fulton · Chillhouse",
+  "sub": "основательница Chillhouse, накладные ногти и салон в SoHo, Нью-Йорк; Instagram @cyndiramirez, 108 587 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-chillhouse_ramirez.jpg",
+  "reel": "https://www.instagram.com/reel/DhmStSbMugq/",
+  "clip": "No Fingers · 52 с · моушн-ролик на английском",
+  "episode": "https://www.chillhouse.com",
+  "wa": "",
+  "email": "",
+  "ig": "cyndiramirez",
+  "src": [
+    "https://www.instagram.com/cyndiramirez/ (личный аккаунт, прочитан 29.12.2026: «Founder @chillhouse», последний пост 28.12.2026; WhatsApp не найден)",
+    "https://remezcla.com/culture/latina-nail-founder-nail-empire-cyndi-ramirez-fulton/ (спа мамы, просила делать ногти и ставить музыку помоложе, «she wouldn't really listen to me», салон с марта 2017, «We closed for a bit», ногти из-за известности росписи)",
+    "https://abc7ny.com/post/woman-reimagines-wellness-soho-manhattan-spa-national-nail-care-brand-chillhouse/17999559/ (через три года после открытия; «a nail that anyone, everywhere can experience»)",
+    "https://www.hola.com/us/beauty/20251001858559/cyndi-ramirez-fulton-latina-entrepreneur-chillhouse (мама держала спа в Jackson Heights, Queens; SoHo, 2017)",
+    "https://www.target.com/p/chillhouse-fake-nails-pool-day-24ct/-/A-93103491 (24 ногтя в коробке)",
+    "https://www.chillhouse.com (логотип, коробка Chill Tips, дизайн «Babs on the Beach»)",
+    "Музыка: «Dreamy Jazz», https://assets.mixkit.co/music/645/645.mp3, и «See Line Funk», https://assets.mixkit.co/music/105/105.mp3, Mixkit Stock Music Free License (названия взяты со страницы жанра по порядку)",
+    "Модели рук: WebXR generic-hand, @webxr-input-profiles/assets 1.0.19, MIT"
+  ],
+  "check": "Придумано: ночная сортировка почты, сортировщица и новичок, сканер, посылка и адрес на ней, табличка NAILS BY CYNDI, вид обоих салонов, поезд над спа, все реплики, кроме «anyone, everywhere». Рука в сканере посылок показана как шутка. Факты: спа мамы в Квинсе, просьбы про ногти и музыку, SoHo 2017, закрытие через три года и ногти после него. Причину закрытия (пандемию) ролик не называет. На Target набор назван «24ct», но в описании одного дизайна стоит 30 штук. Сведение на слух никто не проверял: послушай «Three years in» (29.8 с), на полном мастере whisper расслышал её неверно, отдельно слышит чисто. Проверка static красная: 7.1 % при пределе 5 %, неподвижны в основном строки субтитров.",
+  "subject": "A short motion reel about Chillhouse",
+  "text": "Hi Cyndi! I made a short motion reel about Chillhouse: 24 nails on a mail room X-ray, and no fingers. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: polish that dries with no lamp, your weekly nail change as a forced screen break, the 2017 cafe with manicures. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-kendrascott_scott",
   "date": "2026-12-29",
   "lang": "en",
