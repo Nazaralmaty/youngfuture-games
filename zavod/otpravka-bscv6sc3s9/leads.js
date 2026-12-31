@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-degaspe-nannette",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Nannette de Gaspé Beaubien",
+  "sub": "Founder of NANNETTE de GASPÉ (Montreal), guest of Smart Women Big Deals",
+  "avatar": "",
+  "poster": "img/zs-gs-degaspe-nannette.jpg",
+  "reel": "https://www.instagram.com/reel/DhoZQisgED_/",
+  "clip": "A marketing company takes $20,000 a month and sells nothing online, her department stores go bankrupt, then three twenty-somethings build the online business that is now larger than the stores · from 41:19 (cut from 41:19–45:13) · 65 s",
+  "episode": "https://nannettedegaspe.com",
+  "wa": "",
+  "email": "customerservice@nannettedegaspe.com",
+  "ig": "ndegb",
+  "src": "Episode https://www.youtube.com/watch?v=Varjg6_w8lw («The Woman Behind the Mask: How Nannette de Gaspé Beaubien Reinvented Herself and Luxury Skincare», 2026-11-18, 58:24). Email: https://nannettedegaspe.com/pages/contact-us. Instagram: https://www.instagram.com/nannettedegaspe/ (23,835 followers, last post 30.11.2026). Product photos: https://nannettedegaspe.com.",
+  "check": "Почта общая, клиентская служба марки, не лично Нанетт; Instagram тоже марки, личный @ndegb (1901 подписчик) не проверен. Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО. Первые три фразы ($20,000 в месяц) вынесены вперёд, в выпуске они на 42:52, после историй про магазины. Вырезаны слова ведущей, рассказ про Space NK в Англии и то, как марка попала в Bluemercury. На вывеске третьего магазина её слова „another store“, название сети убрано. onetext (form: sign + subtitle), subcontrast (dark subtitle on paper), staleframes (sub-pixel line edges outside the repaired span)",
+  "subject": "A clip from your episode: the boys and $20,000 a month",
+  "text": "Hi Nannette, I watched your episode with Liza Kaufman and cut a clip from it: $20,000 a month and no sale online, Barneys goes bankrupt, then \"the boys\" build your online business. From 41:19, 65 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-newton-first",
   "date": "2026-12-31",
   "lang": "en",
