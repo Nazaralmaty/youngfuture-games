@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-jungalow_blakeney",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Justina Blakeney · Jungalow",
+  "sub": "Основательница американской марки для дома Jungalow (ковры, обои, постеры), художница и дизайнер. Лос-Анджелес. Личный Instagram @justinablakeney, 526 508 подписчиков; марка @thejungalow, 1 530 485.",
+  "avatar": "",
+  "poster": "img/ms-jungalow_blakeney.jpg",
+  "reel": "https://www.instagram.com/reel/DhmpW7ateO_/",
+  "clip": "Out of wheels · 47 s · motion reel",
+  "episode": "https://www.jungalow.com",
+  "wa": "",
+  "email": "",
+  "ig": "justinablakeney",
+  "src": [
+    "https://businessofhome.com/articles/how-justina-blakeney-built-a-colorful-empire : арт-директор в компании вертикальных садов с девяти до пяти, каждое утро до работы выкладывала картинки; «I actually thought it was a glitch. It looked like every day I had 10,000 new followers»; «After about eight months … over a million followers»; «I should be using this to promote my own stuff»; Jungalow — имя её блога",
+    "https://www.jungalow.com/about : начиналось в «tiny, plant-filled living room»",
+    "https://www.instagram.com/p/DgI6KAQEhXd/ : ковёр Vera, по фото собран узор ковра и постера",
+    "https://www.jungalow.com : логотип",
+    "Контакт: https://www.instagram.com/justinablakeney/ , в шапке @thejungalow и jungalow.com",
+    "Музыка: Owies Ukulele, Michael Ramir C., Mixkit Stock Music Free License (https://assets.mixkit.co/music/1072/1072.mp3); растения, лейка, дерево: Poly Haven, CC0"
+  ],
+  "check": "Придуманы мастер, соседка, все их реплики, сам счётчик, пропуск на гвозде, коробки и комната. Факты взяты из интервью Business of Home и со страницы About, ссылки ниже.\nНазвание соцсети, где у неё набрался миллион, в ролике не звучит: это Pinterest, а в кадре просто «Followers».\nКовёр сделан по фото их модели Vera из Instagram. Середина узора собрана из чистого куска этого фото, поэтому цветы повторяются, у настоящего ковра рисунок другой. Кайма та же.\nНа стене их собственные снимки интерьеров, её лица в кадре нет.\nМикс и голоса на слух никто не проверял, только приборами. Послушайте короткую паузу музыки на 22-й секунде, она стоит на словах «It's run out!».\nWhatsApp не нашли, поле пустое. Писать в личный @justinablakeney, в шапке у неё указаны марка и сайт.\nКрасный гейт: static 5,1 % при норме 5 %. Камера вяловата в первые три секунды, на стене с картинками (8–9 с) и на обнулении счётчика (15–16 с). Остальные девять проверок зелёные.",
+  "subject": "Мастер пришёл чинить счётчик подписчиков: десять тысяч за сутки, значит, сломан. Он обнуляет его, а счётчик набирает снова, пока не кончаются шесть колёсиков. С седьмым выходит миллион. Чужие коробки «SELL OURS?» сметает её собственный ковёр, который до этого был картинкой на стене.",
+  "text": "Justina, hello! I made a short film about Jungalow: a repairman takes your ten thousand followers a day for a broken counter. No shoot, from your public materials, nobody commissioned it.\nWatch: {reel}\nI have three more topics for you: your art prints, the Vera rug, the collage party. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-kellyhoppen_hoppen",
   "date": "2026-12-30",
   "lang": "en",
