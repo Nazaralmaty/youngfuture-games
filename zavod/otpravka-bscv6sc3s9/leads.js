@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-butler-whitemeadow",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Emma Butler",
+  "sub": "guest of Carlow Connects (host Paddy) · interior designer, founder of White Meadow Interiors (Carlow, Ireland) and Relocate to Ireland; Network Ireland Carlow Businesswoman of the Year (episode description)",
+  "avatar": "",
+  "poster": "img/zs-gs-butler-whitemeadow.jpg",
+  "reel": "https://www.instagram.com/reel/DhonOrLBGNC/",
+  "clip": "her dad's envelope of money at 40, «invest in yourself», and a design course that cost exactly what was inside · from 34:49 · 68 s",
+  "episode": "https://www.whitemeadowinteriors.ie",
+  "wa": "",
+  "email": "emma@whitemeadowinteriors.ie",
+  "ig": "whitemeadowinteriors",
+  "src": "Episode: https://www.youtube.com/watch?v=g_BCithDvzE («Carlow Connects, Episode 15 w/ Emma Butler (Founder of White Meadow Interiors & Relocate to Ireland)», Carlow Connects Podcast, 2026-10-14, 62:34). Email emma@whitemeadowinteriors.ie and phone +353 86 345 2774 — https://www.whitemeadowinteriors.ie (home and /contact), read 31.12. Instagram instagram.com/whitemeadowinteriors — linked on the site; she names it herself at 61:18 in the episode. Her face on the end card: episode frame at 36:29 (section t 209.0).",
+  "check": "Монтаж не слышан никем (П1 пропущен, mp3 в B/П1/). Филлеры машиной не проверены (нет venv-f5). Три вдоха заглушены вручную: 3.8, 39.3 (вплотную к «of» в «dream of becoming» — whisper слышит фразу целой) и 56.5 с — проверить на слух. Гейт onetext красный на обоих мастерах: подписи рисунка (одно её слово у каждой части) стоят вместе с субтитром — так устроена форма besbay 029. WhatsApp на +353 86 345 2774 не проверен — поле wa пустое, канал email. Instagram-био сам не открывал. Муж — Lar (так в описании выпуска; «Lara» в авто-субтитрах YouTube была ошибкой, исправлено в субтитрах и на рисунке). Shorts-вкладку канала не смотрел (YouTube не пускает этот Air); у канала 64 подписчика.",
+  "subject": "A clip from your Carlow Connects episode",
+  "text": "Hi Emma, I watched «Carlow Connects, Episode 15» and cut a clip from it: your dad's envelope, and the design course that cost exactly what was inside. From 34:49, 68 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-menghini-sixstories",
   "date": "2026-12-31",
   "lang": "en",
