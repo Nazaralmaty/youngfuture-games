@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-roxanneassoulin_assoulin",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Roxanne Assoulin · Roxanne Assoulin",
+  "sub": "Основательница и дизайнер ювелирного бренда Roxanne Assoulin, Нью-Йорк. Личный Instagram @roxanneassoulin, 241 834 подписчика.",
+  "avatar": "",
+  "poster": "img/ms-roxanneassoulin_assoulin.jpg",
+  "reel": "https://www.instagram.com/reel/Dhpw5yfPVzX/",
+  "clip": "No grout · 53 s · motion reel",
+  "episode": "https://roxanneassoulin.com",
+  "wa": "",
+  "email": "",
+  "ig": "roxanneassoulin",
+  "src": [
+    "https://www.marieclaire.com/fashion/a32343500/roxanne-assoulin-office-style-interview : играла с плитками, сложила линию, вышел браслет; подруга надела 17 штук и выложила фото; шесть вечера, телефон разрывался; подруга сделала сайт, всё продали за день",
+    "https://refinery29.com/en-gb/roxanne-assoulin-interview : плитки лежали у неё около 30 лет; годы работы под чужими марками",
+    "https://www.bustle.com/style/28-with-roxanne-assoulin : собиралась закрыть бизнес, когда играла с плитками",
+    "https://roxanneassoulin.com/pages/visit-us : 49 W 27th Street, можно прийти без записи и собрать свой браслет",
+    "Вид браслета: https://www.instagram.com/p/DhODV4ZBk1Y/",
+    "Контакт: https://www.instagram.com/roxanneassoulin/",
+    "Музыка: Groovy Jazz, Francisco Alvear, Mixkit Stock Music Free License (https://assets.mixkit.co/music/646/646.mp3)"
+  ],
+  "check": "Придуманы оба плиточника, весь разговор, деревянная рука как заказ, кабинет, бирки, сообщения в телефоне, страница сайта и узор плиток. По источникам: плитки пролежали у неё около тридцати лет, работа под чужими марками, бизнес был на грани закрытия, линия из плиток стала браслетом, подруга надела семнадцать и выложила фото, шесть вечера, сайт от подруги, всё продали за день, адрес на 27-й улице. То, что проданные браслеты сделаны из тех самых старых плиток, в ролике не утверждается. Микс на слух не проверен, только замерами. Замеры все зелёные. Слабые места: в 11–12 с и 34–35 с субтитр ложится на надпись в кадре, на 36-й секунде экран ноутбука полсекунды пустой, фразу «Now empty that pocket» распознавание слышит как «I'll empty that pocket», стоит послушать 45-ю секунду.",
+  "subject": "Два плиточника выкладывают деревянную руку плиткой, как ванную: семнадцать рядов от запястья до локтя. Ученик смеётся, мастер рассказывает, что случилось за этим столом: заказы кончились, хозяйка сдвинула старые плитки в ряд, и вышел браслет. Подруга надела сразу семнадцать, фото разошлось, всё продали за день. А пропавшая плитка лежит у ученика в кармане.",
+  "text": "Hi Roxanne! I made a short motion reel about your first tile bracelet: two tilers cover an arm in tiles and think it's a bathroom. No shoot, only public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: the wooden heart with gold dots, the word charms, the showroom table. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-leebroom_broom",
   "date": "2027-01-01",
   "lang": "en",
