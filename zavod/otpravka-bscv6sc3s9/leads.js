@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-darjeelingexpress_khan",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Asma Khan · Darjeeling Express",
+  "sub": "основательница и шеф ресторана Darjeeling Express в Лондоне (Rupert Street); личный Instagram @asmakhanlondon, 141 485 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-darjeelingexpress_khan.jpg",
+  "reel": "https://www.instagram.com/reel/DhpAYfyh8Qk/",
+  "clip": "36 Shoes · 56 с · моушн-ролик на английском",
+  "episode": "https://www.darjeeling-express.com",
+  "wa": "",
+  "email": "",
+  "ig": "asmakhanlondon",
+  "src": [
+    "https://www.yahoo.com/lifestyle/london-cult-favorite-indian-restaurant-113506905.html (тайные ужины в своей квартире, муж не знал; казан за 50 фунтов на распродаже; «He doesn't like people»; поварихи — в основном няни)",
+    "https://www.thecaterer.com/news/chef-asma-khans-darjeeling-express-to-relocate (первый ресторан, 2017, 56 мест)",
+    "https://www.restaurantonline.co.uk/Article/2026/06/26/darjeeling-express-reopens-for-its-fourth-iteration/ (больше 150 мест)",
+    "https://www.darjeeling-express.com/aboutus (докторская по праву)",
+    "https://www.darjeeling-express.com/biryani (бирьяни в меню)",
+    "https://www.instagram.com/p/DaambfAiGyh/ (чаша с лепестками у входа)",
+    "https://www.instagram.com/asmakhanlondon/ (личная страница, контакт)",
+    "Music: Mixkit 175, https://assets.mixkit.co/music/175/175.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: сосед и гостья, все их реплики, 18 гостей и 36 туфель, «вернётся в десять» и вся спешка, забытая красная туфля, казан под кроватью, бирьяни именно на том ужине, кресло мужа в зале и слова «I think he knows», 37-я и 38-я туфли в ресторане. Казан нарисован, стоит ли он в ресторане, мы не знаем.\nПравда из источников: тайные ужины у неё в квартире, о которых муж не знал; казан за 50 фунтов с распродажи; муж не любит компании; через пять лет ресторан на 56 мест; докторская по праву; на кухне в основном бывшие няни; сейчас больше 150 мест.\nРешить: муж в ролике — предмет шутки (кресло, очки, «He's not a people person»). Она сама шутит о нём так в интервью, но это семья.\nСведение никто не слушал ушами. WhatsApp не нашли, писать в Instagram; в профиле и на сайте есть почта info@darjeeling-express.com.",
+  "subject": "Darjeeling Express: 36 shoes on the stairs and one very big pot",
+  "text": "Hi Asma! I made a short motion film about your secret supper clubs: 36 shoes on the stairs, a £50 pot that won't hide. The neighbour, the guest and their lines are invented. No shoot, only public materials.\nHere it is: {reel}\nThree more ideas: a masterclass, a gift voucher, a biryani table. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-normakamali_kamali",
   "date": "2026-12-31",
   "lang": "en",
