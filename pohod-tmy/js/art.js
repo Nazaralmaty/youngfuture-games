@@ -13,7 +13,7 @@ const LOOK = {
   knight:    { s: 1.12, skin: '#2f3346', body: '#373c54', leg: '#262a3b', plate: 1, head: 'visor', wpn: 'great', shield: ['#2b2f43', '#c22e4a'], cape: '#6b1428', limb: 6.4 },
   wolf:      { s: 1.2, skin: '#5a5468', body: '#5a5468', leg: '#433e50', fur: 1, head: 'wolf', claws: 1, limb: 7, hunch: 1 },
   mage:      { s: 1.05, skin: '#1b1230', body: '#34205e', leg: '#1b1230', robe: '#34205e', head: 'hood', hood: '#34205e', orb: '#c77bff', limb: 4.4 },
-  demon:     { s: 2.15, skin: '#a8242b', body: '#a8242b', leg: '#571019', head: 'demon', wpn: 'axe', wings: '#3c0d18', limb: 8.5, belt: '#e0a03a', hunch: 0.5 },
+  demon:     { s: 2.15, skin: '#a8242b', body: '#a8242b', leg: '#571019', head: 'demon', wpn: 'axe', wings: '#3c0d18', limb: 8.5, belt: '#e0a03a', hunch: 0.2 },
   peasant:   { s: 0.94, skin: '#e9b78d', body: '#c9a36a', leg: '#6d5136', head: 'straw', wpn: 'fork', limb: 4.4 },
   militia:   { s: 0.98, skin: '#e9b78d', body: '#3f74b5', leg: '#5b4a3c', head: 'cap', wpn: 'spear', shield: ['#9c713f', '#5c3d1c'], limb: 4.6 },
   bowman:    { s: 0.97, skin: '#e9b78d', body: '#4e8a53', leg: '#5b4a3c', head: 'hooded', hood: '#3c6e42', bow: '#8b5a2c', limb: 4.2 },
@@ -22,7 +22,7 @@ const LOOK = {
   madman:    { s: 1.12, skin: '#dba27a', body: '#dba27a', leg: '#6a4a33', belt: '#4b2f1b', head: 'mad', wpn: 'axe', off: 'axe', limb: 6.4 },
   guard:     { s: 1.14, skin: '#e9b78d', body: '#8f9bb0', leg: '#6f7a90', plate: 1, head: 'plume', wpn: 'halberd', shield: ['#dfe6f2', '#2f66b0'], limb: 6.4 },
   paladin:   { s: 1.16, skin: '#f2e7c4', body: '#f1ead2', leg: '#cdbf94', plate: 1, head: 'crown', wpn: 'hammer', shield: ['#fff6d8', '#e0a93a'], cape: '#f7f3e6', limb: 6.6, halo: 1 },
-  titan:     { s: 2.9, skin: '#d8cfb6', body: '#e5dcc2', leg: '#b9ad8f', plate: 1, head: 'titan', wpn: 'maul', limb: 9, halo: 1, belt: '#e0a93a', cape: '#8c97ad' },
+  titan:     { s: 3.4, skin: '#d8cfb6', body: '#e5dcc2', leg: '#b9ad8f', plate: 1, head: 'titan', wpn: 'maul', limb: 9, halo: 1, belt: '#e0a93a', cape: '#8c97ad' },
 };
 export const lookScale = (id) => LOOK[id].s;
 
@@ -138,13 +138,16 @@ function head(c, L, hx, hy, R, t) {
       c.fillStyle = '#08040f'; c.beginPath(); c.ellipse(hx + 3.5, hy, 5, 7, 0, 0, TAU); c.fill();
       eye(hx + 3, hy - 1, '#e0a5ff', 1.4); eye(hx + 7, hy - 1, '#e0a5ff', 1.2); glow(c, hx + 5, hy - 1, 8, 'rgba(199,90,255,.6)');
       break;
-    case 'demon':
-      shape(c, '#2b1116', (q) => { q.moveTo(hx - 4, hy - 5); q.quadraticCurveTo(hx - 14, hy - 8, hx - 12, hy - 20); q.quadraticCurveTo(hx - 7, hy - 12, hx + 1, hy - 9); q.closePath(); }, 1);
-      shape(c, sk, ell(hx, hy, R * 0.95, R));
-      shape(c, '#2b1116', (q) => { q.moveTo(hx + 2, hy - 6); q.quadraticCurveTo(hx + 13, hy - 9, hx + 12, hy - 20); q.quadraticCurveTo(hx + 7, hy - 13, hx - 1, hy - 9); q.closePath(); }, 1);
+    case 'demon': {
+      const horn = (x, w) => shape(c, '#e8d3a8', (q) => { q.moveTo(x - 2.6, hy - 5); q.quadraticCurveTo(x - 7 * w, hy - 12, x - 3 * w, hy - 23); q.quadraticCurveTo(x - 1 * w, hy - 13, x + 2.6, hy - 7); q.closePath(); }, 1);
+      horn(hx - 3.5, 1.1);
+      shape(c, sk, (q) => { q.moveTo(hx - R + 1, hy + 4); q.quadraticCurveTo(hx - R - 1, hy - R, hx, hy - R); q.quadraticCurveTo(hx + R + 1, hy - R + 1, hx + R, hy); q.lineTo(hx + R + 1, hy + 4); q.lineTo(hx + 4, hy + 10); q.quadraticCurveTo(hx - 4, hy + 10, hx - R + 1, hy + 4); q.closePath(); });
+      horn(hx + 3.5, 0.9);
+      c.strokeStyle = '#3c0d18'; c.lineWidth = 1.8; c.beginPath(); c.moveTo(hx, hy - 4.6); c.lineTo(hx + 5, hy - 2.8); c.lineTo(hx + 8.5, hy - 4.2); c.stroke();
       eye(hx + 3, hy - 1.5, '#ffe169', 1.7); eye(hx + 7, hy - 1.5, '#ffe169', 1.3); glow(c, hx + 5, hy - 1, 8, 'rgba(255,190,40,.6)');
       c.fillStyle = '#1b0509'; c.fillRect(hx + 1, hy + 3, 7, 2.6); c.fillStyle = '#fff'; for (const d of [1.5, 4, 6.5]) c.fillRect(hx + d, hy + 3, 1, 1.6);
       break;
+    }
     case 'straw':
       shape(c, sk, ell(hx, hy, R * 0.9, R * 0.92)); eye(hx + 4, hy - 0.5, '#22160f'); eye(hx + 7, hy - 0.5, '#22160f', 1);
       c.strokeStyle = '#7a3e28'; c.lineWidth = 1; c.beginPath(); c.arc(hx + 5, hy + 5.5, 1.8, Math.PI, 0); c.stroke();
