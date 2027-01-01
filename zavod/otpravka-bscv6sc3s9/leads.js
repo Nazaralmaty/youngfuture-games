@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-normakamali_kamali",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Norma Kamali · Norma Kamali",
+  "sub": "Основательница и дизайнер американской марки одежды Norma Kamali, Нью-Йорк. Instagram @normakamali, 287 452 подписчика.",
+  "avatar": "",
+  "poster": "img/ms-normakamali_kamali.jpg",
+  "reel": "https://www.instagram.com/reel/Dho-QGZsz3m/",
+  "clip": "Every part · 46 s · motion reel",
+  "episode": "https://normakamali.com",
+  "wa": "",
+  "email": "",
+  "ig": "normakamali",
+  "src": [
+    "https://www.yahoo.com/style/legendary-designer-norma-kamali-shares-stories-behind-iconic-designs-182951436.html : поход в семидесятых, мешок вокруг себя, мысль про рукава, каждая часть мешка в деле, та же выкройка до сих пор",
+    "https://cfda.com/news/norma-kamali-on-her-most-iconic-looks/ : вернулась в город и сразу разрезала мешок, ни куска не пропало",
+    "https://fashionmuseum.fitnyc.edu/objects/127808/coat--storage-bag : вид пальто, чёрный нейлон с изнанкой цвета жёлтого такси, около 1977",
+    "https://www.instagram.com/reel/Dhgoj-ahrpk/ : пальто продаётся и сейчас",
+    "https://normakamali.com : логотип",
+    "Контакт: https://www.instagram.com/normakamali/",
+    "Музыка: Cat Walk, Arulo, Mixkit Stock Music Free License (https://assets.mixkit.co/music/371/371.mp3)"
+  ],
+  "check": "Страница @normakamali ведётся от имени марки и самой Нормы, личной отдельной страницы нет: кто читает сообщения, неизвестно. Выдуманы брат и сестра, их палатка и разговор, руки, которые ловят пальто как такси, витрина и шутка в конце. Цвет самого первого пальто неизвестен: жёлтый и чёрный взяты с пальто около 1977 года из музея FIT. Лица Нормы и её голоса в ролике нет. Микс никто не слушал ушами: послушай щелчки ножниц в паузе музыки около 41-й секунды и голоса.\nПроверка musicgap красная: музыка молчит с 41,5 до 44,5 секунды, так задумано под ножницы. Проверка flicker даёт 2,95 при пороге 2,0: в начале у края кадра прыгает жёлтый мешок, мигания света на кадрах не видно. Затемнения дольше кадра остались на чёрном пальто и на быстрых поворотах камеры.",
+  "subject": "Зимний лес, ночь. Сестра уходит из палатки прямо в спальном мешке брата и рассказывает, что Норма Камали сделала это первой: замёрзла в походе, вернулась в Нью-Йорк, разрезала мешок и сшила из всех его частей пальто. Брат просит свой мешок назад и слышит ножницы.",
+  "text": "Norma, hello! I made a short film about your Sleeping Bag Coat: a cold night in a tent, a pair of scissors, and not one piece wasted. The scene is made up: no shoot, only public materials, nobody commissioned it.\nWatch: {reel}\nI have three more topics for you: the parachute from the balcony, gray sweatshirts, 6 a.m. patterns. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-shabbychic_ashwell",
   "date": "2026-12-31",
   "lang": "en",
