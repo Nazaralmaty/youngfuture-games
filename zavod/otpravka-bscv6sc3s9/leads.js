@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-grant-b51",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Lauren Grant",
+  "sub": "Founder of B51 Boutique (Glasgow), guest of Focus on Founders",
+  "avatar": "",
+  "poster": "img/zs-gs-grant-b51.jpg",
+  "reel": "https://www.instagram.com/reel/DhogJ5-OD1Z/",
+  "clip": "a forgotten £3,000 pension buys a welder, one TikTok brings 250,000 views, she is booked three months ahead · from 32:59 · 65 s",
+  "episode": "https://b51boutique.co.uk",
+  "wa": "+447917192752",
+  "email": "Hello@b51boutique.co.uk",
+  "ig": "b51boutique",
+  "src": "Episode https://www.youtube.com/watch?v=0otdxj_DzLs (Focus on Founders, 2026-10-22, 61:49). Email and phone: the caption of the @b51boutique post of 2026-12-02. Instagram https://www.instagram.com/b51boutique : the shop page, 18.7K followers, linked from https://b51boutique.co.uk .",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта и телефон магазина, взяты из подписи её поста 02.12.2026; есть ли WhatsApp на номере, НЕ ПРОВЕРЕНО. Личного аккаунта не нашёл. Филлеры и вдохи НЕ ПРОВЕРЕНО. В магазине проводят девичники, куда приносят свой алкоголь: в клипе и кадре этого нет. SHIP, красные гейты: master (3 шва по меткам whisper, 9 неясных участков), onetext (подписи рядом с субтитром), staleframes (сдвиг краёв рисунка на долю пикселя), blocks (1.46 с при норме 1.5), p1check (повтор «Tippex, Tippex», нет тизера)",
+  "subject": "A clip from your Focus on Founders episode",
+  "text": "Hi Lauren, I watched your Focus on Founders episode and cut a clip from it: the pension you forgot about, the welder, the TikTok with 250,000 views and one sheet of paper full of Tippex. From 32:59, 65 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-frangias-spiros",
   "date": "2027-01-01",
   "lang": "en",
