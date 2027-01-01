@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kennethcole_cole",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Kenneth Cole · Kenneth Cole",
+  "sub": "основатель бренда Kenneth Cole, Нью-Йорк; личный Instagram @kennethcolereal, 45 351 подписчик; бренд @kennethcole, 691 162",
+  "avatar": "",
+  "poster": "img/ms-kennethcole_cole.jpg",
+  "reel": "https://www.instagram.com/reel/DhpUmQwttvZ/",
+  "clip": "The Birth of a Shoe Company · 48 с · моушн-ролик на английском",
+  "episode": "https://www.kennethcole.com",
+  "wa": "",
+  "email": "",
+  "ig": "kennethcolereal",
+  "src": [
+    "https://www.instagram.com/kennethcolereal/ (личный аккаунт, на него ведёт био @kennethcole; WhatsApp не найден)",
+    "https://en.wikipedia.org/wiki/Kenneth_Cole_Productions (декабрь 1982, прицеп 40 футов на Avenue of the Americas, правило о разрешениях, смена имени, «The Birth of a Shoe Company», полицейские как швейцары, канат, 40 000 пар за два с половиной дня)",
+    "https://www.fundinguniverse.com/company-histories/kenneth-cole-productions-inc-history/ (прицеп одолжен, шоурум не по карману, правило о разрешениях)",
+    "https://www.kennethcole.com (адрес сайта в финале)",
+    "Музыка: «Need for speed», Arulo, https://assets.mixkit.co/music/369/369.mp3, Mixkit Stock Music Free License",
+    "Все предметы и тени нарисованы кодом, чужих фото и логотипов в кадре нет"
+  ],
+  "check": "Выдуманы полицейский, водитель, эвакуатор, дама в шляпе и все реплики. Туфли, надпись на прицепе, бланк разрешения и салон нарисованы нами, сходства с вещами 1982 года не заявлено. «Phone crews» в реплике стоит вместо «utility companies» источника. Факты взяты по ссылкам в src. Гейты мастера 2 зелёные, 15 из 15. Повтор «a movie» на 3.76 с объявлен в reel.json как намеренный: водитель говорит, полицейский переспрашивает. Ухом микс никто не слушал, музыка выбрана по замерам. Слабое: верхняя четверть кадра почти везде занята размытыми окнами; в сцене со стулом чёрный светлее нормы (5 % самых тёмных точек до 32 при норме 22).",
+  "subject": "A short motion film about Kenneth Cole",
+  "text": "Hi Kenneth! I made a short motion film about the forty-foot trailer that got its permit as a movie. The cop and the driver are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Tully boot, one pair through winter or the Dear Annabelle stationery. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-moniquelhuillier_lhuillier",
   "date": "2027-01-01",
   "lang": "en",
