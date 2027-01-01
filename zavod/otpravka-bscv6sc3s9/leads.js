@@ -7,6 +7,39 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-hillhouse_diamond",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Nell Diamond · Hill House Home",
+  "sub": "основатель и CEO бренда Hill House Home (Nap Dress), Нью-Йорк · 106 784 подписчика",
+  "avatar": "",
+  "poster": "img/ms-hillhouse_diamond.jpg",
+  "reel": "https://www.instagram.com/reel/Dhp2BWShH7i/",
+  "clip": "Take It Back · 49 s · motion reel",
+  "episode": "https://hillhousehome.com",
+  "wa": "",
+  "email": "",
+  "ig": "nelliediamond",
+  "src": [
+    "https://www.instagram.com/nelliediamond/ (bio: Founder & CEO, @hillhouse; 106 784)",
+    "https://review.brunswickgroup.com/article/hill-house-home-ceo-nell-diamond/ (bed sheets first, «try Nap Dress once», bath salts, fitting-room quotes, friend at a dinner party)",
+    "https://www.whowhatwear.com/who-what-wear-podcast-nell-diamond («Okay, so it's a night gown»)",
+    "https://www.instagram.com/p/Df-cE9OI2Rt/ (16 stores)",
+    "https://www.instagram.com/p/DgqBjKKD0ei/ (Ellie Nap Dress, pink stripe)",
+    "music: Okay, Michael Ramir C., Mixkit 780, https://assets.mixkit.co/music/780/780.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "выдумано: муж, продавщица, их разговор, жена и её три ужина, тостер, девять подруг на кухне, дом с комнатами и машина",
+    "людей в кадре нет намеренно: голоса, ноги, спящее одеяло, тень подруги в шляпе",
+    "цитаты примерочной и подруги взяты из интервью Нелл, в фильме их произносит актриса",
+    "WhatsApp не найден, только Instagram"
+  ],
+  "subject": "He returned her nightgown",
+  "text": "Hi Nell! I made a short film about Hill House Home: a husband secretly returns his wife's nightgown. No shoot, from your public materials, nobody commissioned it. The scene is made up.\nWatch: {reel}\nThree more topics: a hotel robe on New Year's Eve, each store's own chocolate bar, 43,980 searches for one dress. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-communityclothing_grant",
   "date": "2027-01-01",
   "lang": "en",
