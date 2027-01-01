@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-endo-rotunda",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Kazutoshi Endo",
+  "sub": "Sushi chef, Endo Chelsea (London), before that Endo at the Rotunda; guest of HUNGRY.",
+  "avatar": "",
+  "poster": "img/zs-gs-endo-rotunda.jpg",
+  "reel": "https://www.instagram.com/reel/DhqzjKjucdE/",
+  "clip": "his restaurant burns down, he hides in Japan, over 1,000 people write, his mother books the ticket back to London: the seven years are never lost · from 74:01 · 59 s",
+  "episode": "https://www.endoatrotunda.com",
+  "wa": "",
+  "email": "reservations@endo-chelsea.com",
+  "ig": "kazutoshi.endo",
+  "src": "Episode https://www.youtube.com/watch?v=ghxNq3eFwTg (HUNGRY., 2026-10-14, 110 min). Instagram https://www.instagram.com/kazutoshi.endo/: 53,861 followers, last post 2026-12-29 (checked 2027-01-01), linked from https://www.endoatrotunda.com and https://www.endo-chelsea.com. Email reservations@endo-chelsea.com: https://www.endo-chelsea.com; PR crg@bacchus.agency: https://www.endoatrotunda.com; https://kioku-london.com. Photo of the counter: https://www.endoatrotunda.com",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Порядок его. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Писать в личный Instagram; почта общая, ресторана; личной почты и WhatsApp не нашёл. Тема тяжёлая: мама умерла за три месяца до записи. Полка с бокалами за его плечом размыта. Гейты 34/37. Красные: master (4 неясных места речи: 8.45, 16.15, 32.66, 37.26 с), onetext (подписи рисунка вместе с субтитром), p1check (камера выпуска меняется у 8 швов, закрыто рисунком).",
+  "subject": "A clip from your episode «The Art of Discipline & Destiny»",
+  "text": "Hi Kazutoshi, I watched your HUNGRY. episode and cut a clip from it: the fire, the weeks at home in Japan, over 1,000 people writing to you, and your mom's last words about the seven years. From 74:01, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-laxton-inkeylist",
   "date": "2027-01-02",
   "lang": "en",
