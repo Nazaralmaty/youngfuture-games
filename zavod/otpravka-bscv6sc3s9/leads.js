@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-fischer-fischerfarms",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Joseph Fischer",
+  "sub": "Fifth generation at Fischer Farms (beef, Saint Anthony, Indiana), guest of Get IN.",
+  "avatar": "",
+  "poster": "img/zs-gs-fischer-fischerfarms.jpg",
+  "reel": "https://www.instagram.com/reel/DhorJL9u31J/",
+  "clip": "A restaurant orders 200 pounds of burgers for tomorrow, cancels within the hour, his dad brings one box anyway and they buy every week since · from 30:47 · 70 s",
+  "episode": "https://fischerfarmsin.com/home",
+  "wa": "",
+  "email": "info@ffnatural.com",
+  "ig": "fischerfarmsin",
+  "src": "Episode https://www.youtube.com/watch?v=blfy_1U7Ajg («How a 161-Year-Old Family Farm Became a Beef Industry Leader», Get IN., channel Nate Spangle, 28.12.2026, 87:44). Email and phone +1 812 266-0537: https://ffnatural.com/contact-us. Family: https://ffnatural.com/our-farm-story. Instagram: https://www.instagram.com/fischerfarmsin/ (3,613 followers, last post 31.12.2026, Graph API 01.01.2027). Footage in the clip, all theirs: https://www.instagram.com/p/DdSG7NKH8Fs/ (crate of ground beef), https://www.instagram.com/reel/DeJzn5pyMi5/ (Dave in the field), https://www.instagram.com/p/DeMaqbtCEfB/ (the three on the road), https://www.instagram.com/reel/Df76Mg8xVhl/ (cows).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО. Почта, телефон и Instagram общие, фермы: личных контактов Джозефа не нашёл. Фраза «I don't care what you got to do. I need 200 pounds of burgers tomorrow» вынесена в начало со своего места (31:35), второй раз не звучит. Вырезаны шутка ведущего на 31:03 и «You know, to your point». Nick's English Hut известен и как паб: в ролике он только ресторан, его фото нет. Ферма продаёт и свинину: в ролике её нет, но на поло и кепках с семейного фото мелкий логотип с коровой и свиньёй. На семейном фото подписей нет: отца узнал по страницам фермы, кто слева, не проверено. Рисунок условный: пять мест на полке, число коробок и вид зданий придуманы. Красные гейты мастера №2: master (9 неясных участков речи, 1 вдох на 17.04), zoomsmooth (наезд на 10.67 с: 1.8 % на кадр при норме 1.7), onetext (названия зданий рядом с субтитром, 42 с), subcontrast (гейт ждёт белый субтитр, на бумаге он тёмный и читается). Два «uh» (8.7 и 49.3 с) слышны: слиты со следующим словом, вырезать без щелчка негде; из субтитра убраны.",
+  "subject": "A clip from your Get IN. episode",
+  "text": "Hi Joseph, I watched «How a 161-Year-Old Family Farm Became a Beef Industry Leader» and cut a clip from it: the restaurant cancels 200 pounds of burgers, your dad brings one box anyway. From 30:47, 70 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-swan-swanselectrical",
   "date": "2027-01-01",
   "lang": "en",
