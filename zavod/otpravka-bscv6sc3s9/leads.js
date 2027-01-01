@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-trishmcevoy_mcevoy",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Trish McEvoy · Trish McEvoy Beauty",
+  "sub": "Визажист, основательница бренда косметики и кистей Trish McEvoy Beauty (Нью-Йорк): 81 860 подписчиков у @trishmcevoy",
+  "avatar": "",
+  "poster": "img/ms-trishmcevoy_mcevoy.jpg",
+  "reel": "https://www.instagram.com/reel/DhqhXgxJA2H/",
+  "clip": "A little off the top · 53 s · motion reel",
+  "episode": "https://www.trishmcevoy.com",
+  "wa": "",
+  "email": "",
+  "ig": "trishmcevoy",
+  "src": [
+    "https://hotlineskin.substack.com/p/trish-mcevoys-makeup-secrets",
+    "https://bluemercury.com/pages/the-founders-series-trish-mcevoy",
+    "https://spaandbeautytoday.com/articles/beauty-boss-trish-mcevoy-founder-of-trish-mcevoy-beauty",
+    "https://www.trishmcevoy.com/pages/about-us"
+  ],
+  "check": "Придумано: говорящие кисти, магазин и его витрина, все реплики, Джеральд, банка, сумка, карта лица, пудреницы, чехол на шесть карманов и его вид, даты на календаре, кисть, которая простояла пятьдесят лет. По источникам: в 70-е кистей для макияжа в продаже не было, она покупала кисти для рисования и стригла их; клиентки спрашивали «Where did you get that brush?», она дарила кисти; бренд начался в 1975 году с шести кистей; их и сейчас делают вручную. Сама Триш в ролике не показана и не озвучена. Микс никто не слушал ушами: распознавание поняло все реплики, но имя слышит как «McVoy», а «Gives him away» как «Gives them away». Проверки мастера зелёные. Слабые места: надпись trishmcevoy.com на бирке обрезана краем кадра около 47 и 50 с, целиком видна с 47,5 до 49 с и в финале; имя Trish McEvoy на ручке мелко видно уже с 41 с, до реплики с именем на 44 с; субтитр на 0:35 слегка задевает надпись на банке. WhatsApp не найден: писать в @trishmcevoy, это страница бренда под её именем, читать может команда.",
+  "subject": "Paintbrushes in an art shop hide from a makeup artist with scissors; fifty years later the one left in the jar asks for a haircut",
+  "text": "Hi Trish! I made a short motion reel about Trish McEvoy: paintbrushes hide from a makeup artist with scissors. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the makeup planner, perfume No. 9, your grandmother's perfumery. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-rachelcomey_comey",
   "date": "2027-01-01",
   "lang": "en",
