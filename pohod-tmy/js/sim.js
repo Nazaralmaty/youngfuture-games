@@ -1,7 +1,7 @@
 // Симуляция боя. Не знает про экран: наружу отдаёт события, которые рисует render.js.
-import { UNITS, ENEMIES, LANDS, BOMB, unitStats } from './data.js';
+import { UNITS, ENEMIES, LANDS, BOMB, LOOT, unitStats } from './data.js';
 
-export const LINE_GAP = 46, COL_GAP = 21, ROWS = 5, ROW_GAP = 15;
+export const LINE_GAP = 50, COL_GAP = 25, ROWS = 5, ROW_GAP = 15;
 const SQUAD_GAP = 330, ENGAGE = 235, LAND_GAP = 150;
 const MID = (ROWS - 1) / 2;
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
@@ -48,22 +48,26 @@ export class Battle {
   soldier(side, id, def, st, x, y, line) {
     return {
       side, id, def, st, line, x, y, hp: st.hp, max: st.hp, cd: this.rng() * 0.5, wind: 0, tgt: null,
-      anim: 'idle', at: this.rng() * 2, face: side ? -1 : 1, flash: 0, dead: false, vx: 0, big: !!def.big, rise: 0,
+      anim: 'idle', at: this.rng() * 2, jx: (this.rng() - 0.5) * 9, jy: (this.rng() - 0.5) * 0.24, face: side ? -1 : 1, flash: 0, dead: false, vx: 0, big: !!def.big, rise: 0,
     };
   }
   squadDef(land = this.land, squad = this.squad) { return LANDS[land].squads[squad]; }
   spawnSquad() {
     this.squad++;
-    const def = this.squadDef();
+    let def = this.squadDef();
+    const loot = LOOT.gold[this.land] && this.squad > 0 && this.rng() < LOOT.chance;
+    if (loot) def = [...def, ['treasurer', 1]];
+    this.fightT = 0;
     this.foes = this.foes.filter((f) => !f.dead);
     this.squadX = this.nextX;
     this.foeLines = def.map(([id, n], i) => {
       const e = ENEMIES[id], k = this.scale;
       const st = { ...e, hp: Math.round(e.hp * k), atk: Math.round(e.atk * (1 + (k - 1) * 0.7)) };
-      const line = { id, def: e, st, total: n, foe: true };
+      if (e.runner) { st.hp = Math.round(e.hp * k * (1 + this.land * 0.55)); st.gold = LOOT.gold[this.land]; }
+      const line = { id, def: e.runner ? { ...e, gold: st.gold } : e, st, total: n, foe: true };
       for (let s = 0; s < n; s++) {
         const h = this.home(i, s, n, e.big);
-        this.foes.push(this.soldier(1, id, e, st, this.squadX - h.x, h.y, line));
+        this.foes.push(this.soldier(1, id, line.def, st, this.squadX - h.x, h.y, line));
       }
       return line;
     });
@@ -228,6 +232,7 @@ export class Battle {
       }
     }
     this.rain = Math.max(0, this.rain - dt);
+    if (this.state === 'fight') this.fightT += dt;
 
     const men = this.men.filter((m) => !m.dead), foes = this.foes.filter((f) => !f.dead);
     if (!men.length) { this.state = 'lost'; this.emit('lost', {}); return; }
@@ -269,12 +274,18 @@ export class Battle {
       }
       m.x += m.vx * dt; m.vx *= Math.pow(0.002, dt);
       const fight = this.state === 'fight';
+      if (m.def.runner && this.fightT > LOOT.after) {
+        if (!m.fled) { m.fled = 1; this.emit('flee', {}); }
+        m.wind = 0; m.x += m.def.move * dt; m.face = 1; this.setAnim(m, 'walk');
+        if (m.x > this.front + 330) { m.dead = true; this.emit('escaped', {}); }
+        continue;
+      }
       if (fight) {
         if (!m.tgt || m.tgt.dead || this.rng() < dt * 1.2) m.tgt = this.pick(m, theirs);
         const t = m.tgt;
         if (t) {
           const dx = Math.abs(t.x - m.x), dy = Math.abs(t.y - m.y);
-          const reach = 23 + (m.big ? 20 : 0) + (t.big ? 20 : 0);
+          const reach = 31 + (m.big ? 20 : 0) + (t.big ? 20 : 0);
           const close = dx < reach && dy < (m.big || t.big ? 2.6 : 0.8);
           const spd = m.st.spd / ((m.side ? 1 : this.mod.spd) * (!m.side && this.has(m.line, 'gold') ? 1.35 : 1));
           if (close) {
@@ -283,7 +294,7 @@ export class Battle {
             else if (m.anim === 'walk') this.setAnim(m, 'idle');
             continue;
           }
-          if (m.def.ranged && dx < 92 + m.st.range * 46) {
+          if (m.def.ranged && dx < 96 + m.st.range * 50) {
             m.face = dir;
             if (m.cd <= 0) { this.begin(m, spd, true); continue; }
             if (li === 0 || dx < 60) { if (m.anim === 'walk') this.setAnim(m, 'idle'); continue; }
@@ -293,7 +304,7 @@ export class Battle {
       }
       const line = m.line, alive = mine.reduce((c, q) => c + (q.line === line), 0);
       const h = this.home(li, n, alive, m.big);
-      this.walk(m, front + dir * h.x, h.y, dt, !fight);
+      this.walk(m, front + dir * h.x + (m.big ? 0 : m.jx), h.y + (m.big ? 0 : m.jy), dt, !fight);
     }
   }
   pick(m, list) {
@@ -399,7 +410,7 @@ export class Battle {
       const n = b.hp < b.max * 0.4 ? 3 : 2;
       for (let i = 0; i < n; i++) {
         const t = men[Math.floor(this.rng() * men.length)];
-        this.meteors.push({ side: 1, x: t.x, y: t.y, t: -i * 0.25, T: 1.3, dmg: 260 * this.scale });
+        this.meteors.push({ side: 1, x: t.x, y: t.y, t: -i * 0.25, T: 1.3, dmg: 210 * this.scale });
       }
       this.emit('judge', {});
     }

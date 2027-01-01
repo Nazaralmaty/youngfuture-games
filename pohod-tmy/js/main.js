@@ -10,6 +10,7 @@ const $ = (id) => document.getElementById(id);
 const test = new URLSearchParams(location.search).get('test');
 let S = load(), B = null, view = new Renderer($('view')), screen = 'title', paused = false, demo = null, slow = 0, cards = [], pick = null, reloadLater = false, callT = 0;
 if (test) try { Object.assign(S, JSON.parse(test)); } catch (e) { /* обычная проверка без подмены */ }
+if (test !== null) { const log = (k, m) => { let d = $('errs'); if (!d) { d = document.createElement('div'); d.id = 'errs'; d.style.cssText = 'position:fixed;left:0;top:60px;z-index:99;background:#900;font-size:11px;max-width:100%'; document.body.append(d); } d.textContent += k + ': ' + m + ' | '; }; window.addEventListener('error', (e) => log('error', e.message)); window.addEventListener('unhandledrejection', (e) => log('promise', e.reason)); for (const k of ['error', 'warn']) { const o = console[k]; console[k] = (...a) => { log(k, a.join(' ')); o(...a); }; } }
 const save = () => store(S);
 const fmt = (n) => Math.round(n).toLocaleString('ru-RU');
 const pics = {};
@@ -131,7 +132,7 @@ function hint(ready) {
     else if (S.seen.skill && B.lines.length > 1 && !S.seen.swap && B.time > 9) t = 'Перетащи карточку на другую, чтобы сменить ряд';
     else if (B.bombs && !S.seen.bomb && S.seen.skill) t = 'Кнопка 💣 отправит подрывника в гущу врагов';
   } else if (B.state === 'march' && !S.seen.arrow && B.lines.length > 1 && S.seen.swap) t = '▲ силён против этих врагов, ▼ слаб';
-  if (set(view, 'hint', t)) { $('hint').textContent = t; $('hint').classList.toggle('on', !!t); if (t.startsWith('▲')) setTimeout(() => { S.seen.arrow = 1; save(); }, 5000); }
+  if (set(view, 'hint', t)) { $('hint').textContent = t; $('hint').classList.toggle('on', !!t); $('hint').classList.toggle('high', B.bombs > 0); if (t.startsWith('▲')) setTimeout(() => { S.seen.arrow = 1; save(); }, 5000); }
 }
 function call(s) { const c = $('call'); c.textContent = s; c.classList.remove('go'); void c.offsetWidth; c.classList.add('go'); }
 function useSkill(i) { if (!B || paused) return; if (B.useSkill(i)) { S.seen.skill = 1; } else snd.play('no'); }
@@ -147,7 +148,9 @@ function drain() {
     if (e.t === 'skill') call(e.name);
     if (e.t === 'boom' && e.r > 60) slow = Math.max(slow, 0.12);
     if (e.t === 'land') { call(LANDS[e.land].name); snd.play('horn'); }
+    if (e.t === 'engage' && B.foeLines.some((l) => l.id === 'treasurer')) { call('Казначей с золотом!'); snd.play('coin'); }
     if (e.t === 'engage' && B.foeLines.some((l) => l.id === 'titan')) { call('Титан'); snd.setMood('boss'); snd.play('judge'); }
+    if (e.t === 'flee') call('Казначей бежит!');
     if (e.t === 'landDone') landDone(e.land);
     if (e.t === 'won') setTimeout(() => finish('won'), 1500);
     if (e.t === 'lost') setTimeout(() => finish('lost'), 1100);
@@ -193,6 +196,9 @@ function menu() {
 }
 
 // ---------- нажатия ----------
+// Звук браузер разрешает только после касания
+let touched = false;
+function gesture() { if (!touched) { touched = true; snd.setSound(S.sound); } snd.unlock(); }
 const acts = {
   enter() { show('camp'); renderCamp(); if (!S.seen.start) { S.seen.start = 1; save(); go(); } },
   close: closeSheet, menu,
@@ -216,7 +222,7 @@ const acts = {
   wipe2() { S = wipe(); home(); },
 };
 document.addEventListener('click', (e) => {
-  snd.unlock();
+  gesture();
   const t = e.target.closest('[data-act]');
   if (t && !t.disabled) acts[t.dataset.act](t.dataset);
   else if (e.target.id === 'sheet' && pick) closeSheet();
@@ -236,7 +242,7 @@ document.addEventListener('pointermove', (e) => {
 function drop(e) {
   if (!drag || e.pointerId !== drag.id) return; const d = drag; drag = null; d.el.classList.remove('drag'); d.el.style.transform = '';
   if (e.type === 'pointercancel') return;
-  snd.unlock();
+  gesture();
   const from = +(d.card ? d.el.dataset.card : d.el.dataset.slot);
   if (!d.moved) { if (d.card) useSkill(from); else { snd.play('tap'); unitSheet(S.army[from]); } return; }
   let to = -1, best = 1e9; for (const q of document.querySelectorAll(d.card ? '.card' : '.slot[data-slot]')) { const r = q.getBoundingClientRect(), k = Math.abs(r.left + r.width / 2 - e.clientX); if (k < best) { best = k; to = +(d.card ? q.dataset.card : q.dataset.slot); } }
@@ -269,7 +275,7 @@ window.addEventListener('resize', resize); window.addEventListener('orientationc
 const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 $('installTip').textContent = standalone ? '' : /iPhone|iPad|Macintosh/.test(navigator.userAgent) ? 'На iPhone: «Поделиться», затем «На экран Домой». Игра откроется на весь экран и без интернета.' : 'Добавь игру на главный экран: откроется на весь экран и без интернета.';
 if (S.seen.start) $('enterBtn').textContent = 'Продолжить';
-snd.setSound(S.sound); show('title'); resize(); requestAnimationFrame(frame);
+show('title'); resize(); requestAnimationFrame(frame);
 
 // Новая версия: обновляемся сразу в лагере, а из боя не выдёргиваем
 if ('serviceWorker' in navigator) {

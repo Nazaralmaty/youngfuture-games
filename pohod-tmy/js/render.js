@@ -14,16 +14,16 @@ export class Renderer {
   }
   layout() {
     const fh = Math.max(200, this.H - this.inset);
-    this.z = Math.max(0.78, Math.min(1.7, Math.min(this.W / 365, fh / 330)));
+    this.z = Math.max(0.78, Math.min(1.7, Math.min(this.W / 350, fh / 320)));
     this.hz = Math.round(fh * (fh > 430 ? 0.46 : 0.42));
-    this.rowTop = this.hz + 34 * this.z;
-    this.rowPx = Math.min(38 * this.z, (fh - this.rowTop - 16) / 4);
+    this.rowTop = this.hz + 42 * this.z;
+    this.rowPx = Math.min(47 * this.z, (fh - this.rowTop - 16) / 4);
     setResolution(Math.min(3, this.z * this.dpr));
   }
   setInset(px) { if (Math.abs(px - this.inset) > 1) { this.inset = px; if (this.W) this.layout(); } }
-  x(w) { return (w - this.cam) * this.z + this.W * 0.5; }
+  x(w) { return (w - this.cam) * this.z + this.W * (this.W > this.H ? 0.47 : 0.53); }
   y(r) { return this.rowTop + r * this.rowPx; }
-  k(r) { return (0.9 + r * 0.045) * this.z; }
+  k(r) { return (1.02 + r * 0.05) * this.z; }
   spark(x, y, n, col, sp, life = 0.45, g = 260, size = 2.2) {
     if (this.parts.length > 260) n = Math.ceil(n / 3);
     for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, s = sp * (0.3 + Math.random()); this.parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - sp * 0.5, l: life * (0.6 + Math.random() * 0.6), t: 0, col, g, s: size * (0.6 + Math.random() * 0.8) }); }

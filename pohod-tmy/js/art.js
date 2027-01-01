@@ -17,6 +17,7 @@ const LOOK = {
   peasant:   { s: 0.94, skin: '#e9b78d', body: '#c9a36a', leg: '#6d5136', head: 'straw', wpn: 'fork', limb: 4.4 },
   militia:   { s: 0.98, skin: '#e9b78d', body: '#3f74b5', leg: '#5b4a3c', head: 'cap', wpn: 'spear', shield: ['#9c713f', '#5c3d1c'], limb: 4.6 },
   bowman:    { s: 0.97, skin: '#e9b78d', body: '#4e8a53', leg: '#5b4a3c', head: 'hooded', hood: '#3c6e42', bow: '#8b5a2c', limb: 4.2 },
+  treasurer: { s: 1.0, skin: '#f0c49b', body: '#d9a62e', leg: '#6b4a1a', robe: '#d9a62e', head: 'hooded', hood: '#b9801a', staff: '#ffe27a', limb: 4.6 },
   swordsman: { s: 1.04, skin: '#e9b78d', body: '#2f66b0', leg: '#7a8496', plate: 1, head: 'helm', wpn: 'sword', shield: ['#2f66b0', '#f0f4ff'], limb: 5.4 },
   madman:    { s: 1.12, skin: '#dba27a', body: '#dba27a', leg: '#6a4a33', belt: '#4b2f1b', head: 'mad', wpn: 'axe', off: 'axe', limb: 6.4 },
   guard:     { s: 1.14, skin: '#e9b78d', body: '#8f9bb0', leg: '#6f7a90', plate: 1, head: 'plume', wpn: 'halberd', shield: ['#dfe6f2', '#2f66b0'], limb: 6.4 },
