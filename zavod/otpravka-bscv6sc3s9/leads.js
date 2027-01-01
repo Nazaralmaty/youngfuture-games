@@ -7,6 +7,42 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-moniquelhuillier_lhuillier",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Monique Lhuillier · Monique Lhuillier",
+  "sub": "основатель и креативный директор дома свадебных платьев Monique Lhuillier, Лос-Анджелес · 39 005 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-moniquelhuillier_lhuillier.jpg",
+  "reel": "https://www.instagram.com/reel/DhpSkj_OP_J/",
+  "clip": "Two Miles · 48 s · motion reel",
+  "episode": "https://www.moniquelhuillier.com",
+  "wa": "",
+  "email": "",
+  "ig": "moniquelhuillierofficial",
+  "src": [
+    "https://www.instagram.com/moniquelhuillierofficial/ (bio: Founder & Creative Director; 39 005)",
+    "https://www.whowhatwear.com/who-what-wear-podcast-monique-lhuillier (six dresses, trade show, five stores in three days, drive back)",
+    "https://www.yahoo.com/lifestyle/moore-l-monique-lhuillier-reflects-040155202.html (sleeves, parents' basement)",
+    "https://www.moniquelhuillier.com/pages/flagship-store-los-angeles (1996, 8485 Melrose Place)",
+    "https://www.instagram.com/p/DhI70JcGPpp/ (30 years)",
+    "https://www.instagram.com/p/DhbGLQOmNZ7/ (tiered tulle dress)",
+    "https://www.instagram.com/p/DhONCpIkjEx/ (vintage convertible)",
+    "music: The Duel, Mixkit 817, https://assets.mixkit.co/music/817/817.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "слово «Now» в 29,8 с распознаётся как «Oh», на экране оно есть в субтитре",
+    "при первом взгляде платье без манекена и головы может показаться странным: людей в кадре нет намеренно, полицейский показан тенью и шляпой",
+    "выдумано: полицейский, невеста, их разговор, миля шлейфа, его жена, дочь и сорок платьев, пустой час у стенда, первая старая машина, вид шести платьев",
+    "WhatsApp не найден, только Instagram",
+    "28.12 у Моник умерла собака: в письме и фильме этого нет"
+  ],
+  "subject": "A mile of dress on the highway",
+  "text": "Monique, hello! I made a short film about Monique Lhuillier: a patrolman stops a bride whose dress trails a mile behind her car. The scene is made up, the facts come from public sources, nobody commissioned it.\nWatch: {reel}\nThree more topics: Chloe and her 1999 Valerie gown, thirty years of archives, Vittoria worn three ways. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-vieve_genevieve",
   "date": "2026-12-31",
   "lang": "en",
