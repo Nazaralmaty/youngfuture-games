@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lindseyadelman_adelman",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Lindsey Adelman · Lindsey Adelman Studio",
+  "sub": "Дизайнер светильников, основательница Lindsey Adelman Studio, Нью-Йорк. Instagram @lindseyadelman, 131 140 подписчиков, страница бренда под её именем.",
+  "avatar": "",
+  "poster": "img/ms-lindseyadelman_adelman.jpg",
+  "reel": "https://www.instagram.com/reel/DhqqdC3BLmL/",
+  "clip": "Put it back in the box · 43 s · motion reel",
+  "episode": "https://www.lindseyadelman.com",
+  "wa": "",
+  "email": "",
+  "ig": "lindseyadelman",
+  "src": [
+    "https://businessofhome.com/articles/lindsey-adelman-if-it-s-fun-do-it : для выставки ICFF придумала себе роскошного клиента и покрыла люстру золотом; «People are going to hate this!»; люстра понравилась, заказывали в основном никель и латунь",
+    "https://www.lindseyadelman.com/about : студия с 2006 года, первая вещь Branching Bubble",
+    "https://www.instagram.com/p/DhgSYYHHTTJ/ : самая длинная Branching Bubble, чуть больше 46 футов, 28.12.2026",
+    "Контакт: https://www.instagram.com/lindseyadelman/",
+    "Музыка: We Will Get It, Eugenio Mininni, Mixkit Stock Music Free License (https://assets.mixkit.co/music/598/598.mp3)"
+  ],
+  "check": "Звук никто не слушал ушами, только замеры. Голоса синтетические. Это страница бренда, сообщение может читать команда студии. Придуманы: помощница и рабочий, все реплики, одеяло, десять минут до открытия, проверка ламп, очередь из сумок, таблички SOLD и пустое кресло клиента. По интервью: люстру покрыли золотом для придуманного клиента, дизайнер боялась, что её возненавидят, а заказывали в основном никель и латунь. Слабые места: посетители показаны плоскими силуэтами, на крупном плане одеяло читается просто синим куполом, углы зала местами темнее нашей нормы, камера между планами проносится со смазом.",
+  "subject": "Выставочный зал, десять минут до открытия. Из ящика достают первую люстру студии, а она покрыта золотом. Помощница велит её спрятать, но одеяло светится, потом сползает, а двери уже открыты. Посетители встают в очередь и заказывают никель и латунь. Через двадцать лет новая люстра вышла длиной сорок шесть футов, и теперь ящик просят не закрывать.",
+  "text": "Hi Lindsey! I made a short motion reel about Lindsey Adelman Studio: your first lamp comes out gold ten minutes before the fair opens. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Chinatown fruit molds, the Canal Street joints, the Kanazawa gold. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-alighieri_mahtani",
   "date": "2027-01-01",
   "lang": "en",
