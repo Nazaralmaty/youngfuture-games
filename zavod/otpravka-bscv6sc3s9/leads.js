@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-karenwalker_walker",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Karen Walker · Karen Walker",
+  "sub": "Дизайнер и основательница марки Karen Walker (Окленд, Новая Зеландия): 243 450 подписчиков у @karenwalker",
+  "avatar": "",
+  "poster": "img/ms-karenwalker_walker.jpg",
+  "reel": "https://www.instagram.com/reel/DhqdDcCODy1/",
+  "clip": "Turn that shirt down · 41 s · motion reel",
+  "episode": "https://www.karenwalker.com",
+  "wa": "",
+  "email": "",
+  "ig": "karenwalker",
+  "src": [
+    "https://www.odt.co.nz/lifestyle/magazine/ideas-you-can-wear",
+    "https://www.nzherald.co.nz/indepth/news/will-the-real-karen-walker-please-stand-up",
+    "https://www.nzherald.co.nz/viva/fashion/i-want-your-job-karen-walker/7KMBW4NH6FTPIHI3DAGB6F2NMY/",
+    "https://www.iheart.com/podcast/207871749/episode/218013060",
+    "https://www.nzherald.co.nz/business/karen-walker-listen-to-that-little-guy-in-your-head/2TWO7T7Q3GDVBUZWHCHLQY524I/",
+    "https://www.karenwalker.com/pages/stores",
+    "https://www.instagram.com/karenwalker/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. Под музыкой программа слышит «Karen Walker» (29-я секунда) как «Cameron Walker», а «Britomart, Ponsonby» (33-я) как «Brico Mart, Ponson B». Без музыки голос распознан верно, оба места есть в субтитрах. Послушать их первыми.\n2) Слабые места: камера быстрая, движения в кадре заметно больше, чем в эталоне 253, на проездах между сценой и пультом картинка смазана. Событий около 92 в минуту при ориентире 120–150. Возражение во втором голосе стоит на 4,1 с вместо 4,0. Плакаты в толпе и адрес сайта видны около секунды. Фасон рубашки наш, в ткани цветы зеркально повторяются.\n3) Придуманы: оба голоса и все реплики, школьный зал, пульт, толпа, плакаты, рисунок рубашки, студенческая карточка, афиша, банка с чаевыми, город из магазинов, столб с указателями, рубашка на гитаре. Ярлык и вывеска набраны нашими буквами, это не их логотип.\n4) Из источников: первая рубашка в цветок для друга из группы, 100 долларов, заработанных официанткой, 18 лет, ещё училась моде; другие увидели рубашку и захотели такие же. «Тысяча магазинов» это 1020 магазинов в 42 странах, где продавали марку, по статье 2018 года, сейчас число может быть другим. Год начала в источниках расходится, в ролике его нет. Адреса со страницы магазинов марки.\n5) На плакате в витрине фото из их Instagram. Других их вещей в ролике нет.\n6) Музыка: Surf's Up Dude, Mixkit, бесплатная лицензия Mixkit.\n7) WhatsApp не нашли. Писать в Instagram @karenwalker, это страница марки, там 243 тысячи подписчиков, сообщение может попасть в запросы и к команде, а не к самой Karen.",
+  "subject": "A sound engineer tries to turn down a floral shirt that is louder than the guitar, and ends up pushing it to full volume himself",
+  "text": "Hi Karen! I made a short motion reel about your first shirt: a sound engineer tries to turn it down because nobody can hear the guitar. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the pyjama day, Robi looking for a home, the leather garden charms. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-jonathanadler_adler",
   "date": "2027-01-01",
   "lang": "en",
