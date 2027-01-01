@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-communityclothing_grant",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Patrick Grant · Community Clothing",
+  "sub": "Основатель и директор Community Clothing, владелец фабрики Cookson & Clegg (Блэкберн, Великобритания), одежда британского пошива: 172 093 подписчика",
+  "avatar": "",
+  "poster": "img/ms-communityclothing_grant.jpg",
+  "reel": "https://www.instagram.com/reel/Dhp0Wi5B9bU/",
+  "clip": "Twelve years late · 51 s · motion reel",
+  "episode": "https://communityclothing.co.uk",
+  "wa": "",
+  "email": "",
+  "ig": "patrickgrantism",
+  "src": [
+    "https://communityclothing.co.uk/pages/our-story",
+    "https://communityclothing.co.uk/pages/how-we-work-1",
+    "https://communityclothing.co.uk/blogs/news/thanks-to-you-nearly-three-quarters-of-a-million-hours-and-over-two-thousand-jobs",
+    "https://communityclothing.co.uk/collections/mens-jumpers-knitwear",
+    "https://communityclothing.co.uk/",
+    "https://en.wikipedia.org/wiki/Patrick_Grant_(designer)",
+    "https://www.instagram.com/patrickgrantism/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. Программа слышит «Says here» как «So there's», «found us work» как «found his work», «They told him» как «I told him». Послушать эти три места: 5-я, 32-я и 43-я секунды.\n2) Проверки мастера зелёные, но статика почти на пределе: 4,8 % при 5 %. Тише всего движение на джемпере и карте (40–45 с) и в последнем кадре. Событий около 64 в минуту при ориентире 120–150. Первое возражение полной фразой звучит на 5-й секунде, нужно до 4-й; короткое «Shut?» есть на 3-й.\n3) Придуманы электрик и швея со всеми репликами, наряд на отключение, слова письма на экране, стойка с карточками, ключи с бирками, касса, манекен, двадцать лекал, доска, порядок, в котором гаснут лампы, и места 54 фабрик на карте.\n4) Цитата на карте «It'll never work» пересказывает слова Патрика «a lot of people told me that the model would never work», дословно её никто не говорил.\n5) Футболка и джинсы не с их фотографий, это нарисованный реквизит. Джемпер с фотографии компании, логотип с их сайта.\n6) Из источников взяты: письмо в воскресенье вечером в 2015 году, 60 рабочих мест, фабрика с 1860 года, простои между сезонами, 54 фабрики-партнёра. Дом, машина и около 20 клиентов взяты из Википедии.\n7) В начале 2015 года прошло почти двенадцать лет, отсюда «twelve years late».\n8) WhatsApp не нашли, писать в личный Instagram.",
+  "subject": "An electrician comes to cut the power of a closed factory and finds out he is twelve years late",
+  "text": "Hi Patrick! I made a short motion reel about Community Clothing: an electrician comes to cut a factory's power and he's twelve years late. No shoot, only public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: socks that never change, the buy-back jumper, jeans in court. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-kellywearstler_wearstler",
   "date": "2027-01-01",
   "lang": "en",
