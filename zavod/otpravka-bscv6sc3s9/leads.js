@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-jennifermeyer_meyer",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Jennifer Meyer · Jennifer Meyer Jewelry",
+  "sub": "Основательница ювелирного бренда Jennifer Meyer, Лос-Анджелес. Страница бренда @jenmeyerjewelry, 471 440 подписчиков, последний пост 30.12.2026; личную @jennifermeyer не проверяли, WhatsApp не нашли.",
+  "avatar": "",
+  "poster": "img/ms-jennifermeyer_meyer.jpg",
+  "reel": "https://www.instagram.com/reel/DhqQhj_Pjul/",
+  "clip": "This leaf won't blow away · 49 s · motion reel",
+  "episode": "https://jennifermeyer.com",
+  "wa": "",
+  "email": "",
+  "ig": "jenmeyerjewelry",
+  "src": [
+    "https://en.wikipedia.org/wiki/Jennifer_Meyer : золотой лист как новая страница (turning over a new leaf), эмаль в шесть лет с бабушкой Edith Meyer",
+    "https://jennifermeyer.com/pages/about : работа в моде, бабушка, бренд основан в 2005 году",
+    "https://www.whowhatwear.com/second-life-podcast-jennifer-meyer : сама научилась ювелирному делу, 7500 долларов",
+    "https://cfda.com/news/l-a-stories-jennifer-meyer-a-true-los-angeles-native : хотела перенести задуманное из головы на шею (пересказано)",
+    "https://jennifermeyer.com/products/large-leaf-necklace : сам лист, модель сделана по этому фото",
+    "Контакт: https://www.instagram.com/jenmeyerjewelry/",
+    "Музыка: Dude, Mixkit Stock Music Free License (https://assets.mixkit.co/music/1190/1190.mp3)"
+  ],
+  "check": "Микс на слух не проверен: громкость и речь измерены, но ролик никто не слушал. Оба садовника, газон, пропажа листа, дерево с листьями и все реплики придуманы; из публичных материалов взяты только шаги Дженнифер: мода, бабушка и эмаль в шесть лет, 7500 долларов, лист. Фраза про голову и шею пересказана, это не цитата. Контакт: страница бренда, личную @jennifermeyer не проверяли, WhatsApp не нашли. Слабые места: имя звучит только на двенадцатой секунде, рука в перчатке видна лишь миг и без человека, длина 49 секунд вместо 30–40. Послушать слово Boss на 38-й и 44-й секундах: распознаватель услышал в нём Paz. Ролик смотрели кадрами, не видео целиком.",
+  "subject": "Садовник не может сдуть с газона один лист. Начальница подсказывает по рации и слишком много знает: лист золотой, его придумала Jennifer Meyer. Потом она признаётся, что лист её, потеряла во вторник, а одиннадцать газонов им никто не заказывал. В доме открывается дверь, и садовник бежит к пикапу.",
+  "text": "Hi Jennifer! I made a short motion reel about your gold leaf: a gardener can't blow it off a lawn. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the anniversary leaf, the ginkgo leaf, the Edith links. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-naeemkhan_khan",
   "date": "2027-01-01",
   "lang": "en",
