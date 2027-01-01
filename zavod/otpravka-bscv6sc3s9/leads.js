@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-riflepaper_bond",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Anna Bond · Rifle Paper Co.",
+  "sub": "сооснователь и креативный директор Rifle Paper Co., открытки, обои и посуда с её рисунками, Флорида. Личный Instagram @annariflebond, 420 732 подписчика.",
+  "avatar": "",
+  "poster": "img/ms-riflepaper_bond.jpg",
+  "reel": "https://www.instagram.com/reel/Dhq2-jKPBRP/",
+  "clip": "Two Cans of Beans · 54 с · моушн-ролик на английском",
+  "episode": "https://riflepaperco.com",
+  "wa": "",
+  "email": "",
+  "ig": "annariflebond",
+  "src": [
+    "https://www.entrepreneur.com/article/311724 : коробка из-под обуви с подарочными картами со свадьбы, на них жили; деньги от приглашений ушли на первый тираж; открытки треснули и сложены криво; ещё два печатника; сайт открылся 23 ноября перед праздниками; Нейтан написал каждому покупателю, заказ отменил один; магазины просили опт сразу, им ответили позже",
+    "https://www.cakenwhiskey.com/?p=522 : «rice and bean days»",
+    "https://riflepaperco.com/pages/about : рисунки на открытках, кружках, обоях",
+    "https://riflepaperco.com/products/digital-gift-card : подарочная карта магазина",
+    "Контакт: https://www.instagram.com/annariflebond/",
+    "Музыка: My Pride and Joy, Mixkit Stock Music Free License (https://assets.mixkit.co/music/1069/1069.mp3)"
+  ],
+  "check": "Придумано: касса, управляющий, кассир Джун и весь их разговор, её свадьба и тётя, обои у жены управляющего, две банки фасоли, бланк заказа, штампы, письма со словом LATE, номера на коробках. Правда из источников: жили на подарочных картах со свадьбы, первый тираж треснул и был сложен криво, нашли ещё двух печатников, Нейтан написал всем, отменил один, магазинам сначала отказали по срокам. Открытки, кружки и обои в кадре сегодняшние, не 2009 года; треснувшие открытки нарисованы нами, её рисунки испорченными не показаны. В одной истории сжаты несколько месяцев. Людей в кадре нет, только голоса. Сведение ушами никто не проверял. WhatsApp не найден.",
+  "subject": "Rifle Paper Co.: beans paid for with a wedding gift card",
+  "text": "Hi Anna! I made a short motion reel about Rifle Paper Co.: a newlywed pays for beans with wedding gift cards, then her flowers turn up on the store manager's mug. No shoot, made from public materials, nobody commissioned it. The scene is invented.\n{reel}\nNext could be the hot dog card, the umbrella or the recipe binder. Which one? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-contaldo-gennaro",
   "date": "2027-01-02",
   "lang": "en",
