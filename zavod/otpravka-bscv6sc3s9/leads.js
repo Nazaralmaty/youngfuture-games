@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-violetcakes_ptak",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Claire Ptak · Violet Cakes",
+  "sub": "основательница пекарни Violet Cakes в Лондоне (Wilton Way, Хакни), пекарь и автор книг; пишем в Instagram пекарни @violetcakeslondon, 249 071 подписчик",
+  "avatar": "",
+  "poster": "img/ms-violetcakes_ptak.jpg",
+  "reel": "https://www.instagram.com/reel/DhpYVgUPWlM/",
+  "clip": "Not a Bakery · 45 с · моушн-ролик на английском",
+  "episode": "https://www.violetcakes.com",
+  "wa": "",
+  "email": "",
+  "ig": "violetcakeslondon",
+  "src": [
+    "https://www.cbsnews.com/news/the-dish-american-claire-ptak-violet-bakery-cookbook-london (лоток на рынке, без заварных пирожных: восемь часов на улице; пекла дома, муж: «Get out of the house!»; увидел вывеску об аренде и ударил по тормозам; хотела только кухню; люди стучали в дверь, «maybe we should»)",
+    "https://semaine.com/tastemakers_claire-ptak (рынок Broadway Market, масляный крем)",
+    "https://www.violetcakes.com/about (лоток с 2005, Wilton Way с 2010, адрес)",
+    "https://www.instagram.com/violetcakeslondon/ (страница пекарни, контакт)",
+    "Music: Mixkit 64 «Fun and Games», Ahjay Stelino, https://assets.mixkit.co/music/64/64.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: маляр и женщина за стеклом, их реплики, носы на окне, торт на подоконнике, звонок Клэр, длина очереди, кухня, заставленная тортами, чемодан у двери, вывеска на подоконнике.\nПравда из источников: лоток на рынке без заварных пирожных, потому что товар восемь часов стоит на улице; пекла дома, и муж сказал «Get out of the house!»; он увидел вывеску об аренде и затормозил; Клэр хотела только кухню, а прохожие стучали и спрашивали про пекарню, пока она не согласилась.\nВ источнике вывеска «For Rent», у нас британская «To Let». Фразы пересказаны, кроме слов мужа.\nНа странице пекарни пишет, возможно, команда, а не сама Клэр. WhatsApp не нашли.\nСлабые места: люди в очереди показаны только пальто и зонтами, без лиц; кадр с чемоданом длится около секунды.\nСведение никто не слушал ушами.",
+  "subject": "Violet Cakes: three noses on a window and one lilac cake",
+  "text": "Hi Claire! I made a short motion reel about Violet: three noses on a whitewashed window, one lilac cake, and a man who swears it's not a bakery. The scene is invented. No shoot, only public materials.\nHere it is: {reel}\nThree more ideas: 20-minute toastie, Smash Cakes, salt vanilla madeleine. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-martynbullard_bullard",
   "date": "2027-01-01",
   "lang": "en",
