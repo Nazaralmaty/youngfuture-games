@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-templestclair_stclair",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Temple St. Clair · Temple St. Clair",
+  "sub": "Основательница и дизайнер ювелирного бренда Temple St. Clair, Нью-Йорк, мастерская во Флоренции. Личный Instagram @templestclair, 48 013 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-templestclair_stclair.jpg",
+  "reel": "https://www.instagram.com/reel/DhpaAXptGqA/",
+  "clip": "Two minutes · 42 s · motion reel",
+  "episode": "https://templestclair.com",
+  "wa": "",
+  "email": "",
+  "ig": "templestclair",
+  "src": [
+    "https://coveteur.com/2017/05/31/temple-st-clair-jewelry-designer-new-couture-collection : мама приехала во Флоренцию и поручила оправить древнюю монету в колье, так она нашла ювелира",
+    "https://www.boatinternational.com/luxury-yacht-life/people-parties/renaissance-woman-temple-st-clair-discusses-diving-and-jewellery-design--31967 : девять мастеров; хотела работать с золотом сама, но доверила мастерам; старшему за 80, ходит в мастерскую каждый день",
+    "https://www.jckonline.com/magazine-article/jck-askstemple-st-clair/ : первая вещь, колье с карфагенской монетой",
+    "https://templestclair.com : основан в 1986, фото изделий; запись https://templestclair.com/appointments",
+    "Рисунки из её альбома: https://www.instagram.com/p/Dgu5bWWGeco/ , https://www.instagram.com/p/DhEanP0mZkq/ , https://www.instagram.com/p/DhN__iplmFd/",
+    "Контакт: https://www.instagram.com/templestclair/",
+    "Музыка: Little Bells, Diego Nava, Mixkit Stock Music Free License (https://assets.mixkit.co/music/506/506.mp3)"
+  ],
+  "check": "Придуманы такси, таксист, диспетчер, счётчик, весь разговор, вид улицы и мастерской, лошадь на монете, чек. По источникам: мамино поручение, карфагенская монета в первом колье, 1986 год, девять мастеров, мастер старше восьмидесяти (оба факта из статьи 2016 года). Рисунки и украшения взяты с её страницы и сайта. Микс на слух не проверен. Гейт света красный: 2.97 при норме 2.0, замер по всему фильму с движущейся камерой. Слабые места: в 32–33 с субтитр лежит на кольце, лиса из альбома видна меньше секунды, на 20-й секунде камера быстро проезжает мимо двери, украшения в витрине плоские (фото с сайта).",
+  "subject": "Такси ждёт у флорентийской мастерской, на счётчике сорок лет: пассажирка обещала зайти на две минуты, оправить монету для мамы. Диспетчер по рации требует закрыть поездку, таксист рассказывает, почему она осталась: рисунки зверей, девять мастеров, витрина. Чек выписан, а она просит ещё две минуты.",
+  "text": "Hi Temple! I made a short motion reel about the coin your mother asked you to set: a Florence taxi is still waiting outside, forty years later. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: Kifaru the rhino, Duma the cheetah, Trippy the snail. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-violetcakes_ptak",
   "date": "2027-01-01",
   "lang": "en",
