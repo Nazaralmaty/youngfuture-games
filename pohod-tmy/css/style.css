@@ -81,7 +81,7 @@ h1,h2,.land{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif}
 .note{font-size:14.5px;line-height:1.5;color:#d9cdee;margin:9px 0}
 .gift{display:flex;width:100%;text-align:left;align-items:center;gap:14px;background:var(--card2);border-radius:16px;padding:13px 15px;margin-top:9px;min-height:72px}
 .gift:active{background:#35244f}.gift em{font-style:normal;font-size:30px}.gift b{font-size:17px}.gift small{display:block;font-size:13.5px;color:var(--dim);margin-top:2px;line-height:1.35}
-.list{display:grid;gap:9px;margin-top:14px}.list .btn{width:100%}
+.list{display:grid;gap:9px;margin-top:14px}.over.mid .list{position:sticky;bottom:-20px;background:linear-gradient(180deg,rgba(23,16,34,0),#171022 12px);padding:10px 0 20px;margin-bottom:-20px}.list .btn{width:100%}
 .deed{display:flex;gap:11px;align-items:center;background:var(--card2);border-radius:13px;padding:9px 13px;font-size:14px;font-weight:700;opacity:.55}.deed.ok{opacity:1}.deed small{display:block;color:var(--dim);font-weight:600;font-size:12.5px;margin-top:1px}.deed>span:last-child{margin-left:auto;color:var(--gold)}
 
 /* бой */
@@ -116,7 +116,8 @@ h1,h2,.land{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif}
 .bomb:disabled{opacity:.5}
 
 @media (orientation:landscape) and (max-height:520px){
-  .card{height:74px}.card img{left:4px;transform:none;width:66px;height:66px;top:4px}.card .nm{left:66px;right:5px;bottom:26px;height:34px;font-size:12px}.card .hp{left:70px;bottom:11px}.card .n{right:8px;top:5px}
+  .card{height:74px}.card img{left:4px;transform:none;width:66px;height:66px;top:4px}.card .nm{left:62px;right:4px;bottom:24px;height:34px;font-size:11.5px}.card .hp{left:70px;bottom:11px}.card .n{right:8px;top:5px}
+  .over.mid .list{grid-auto-flow:column}.over.mid .sheet{max-width:560px}
   .ends{display:none}.call{top:20%}
   .title-in{padding-top:calc(var(--st) + 14px)}#title h1{font-size:46px}#title h1 br{display:none}.install{min-height:0;margin-top:8px}
   .grid{grid-template-columns:repeat(5,1fr)}

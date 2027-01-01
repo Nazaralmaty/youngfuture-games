@@ -2,7 +2,7 @@
 import { UNITS, ENEMIES, LANDS, BOMB, LOOT, unitStats } from './data.js';
 
 export const LINE_GAP = 50, COL_GAP = 25, ROWS = 5, ROW_GAP = 15;
-const SQUAD_GAP = 330, ENGAGE = 235, LAND_GAP = 150;
+const SQUAD_GAP = 300, ENGAGE = 235, LAND_GAP = 150;
 const MID = (ROWS - 1) / 2;
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
 

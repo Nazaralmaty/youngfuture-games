@@ -167,7 +167,7 @@ const DEEDS = {
   k500: ['Мясорубка', 'Убить 500 людей', 500, () => S.kills >= 500], four: ['Полный строй', 'Собрать четыре ряда', 300, () => S.army.length === 4],
   max: ['Кузница тьмы', 'Полностью улучшить отряд', 800, () => Object.keys(S.owned).some((id) => Object.keys(UNITS[id].costs).every((st) => (S.owned[id][st] || 0) >= upgradeMax(id, st)))],
   long: ['Три земли подряд', 'Взять три земли за один поход', 600, () => B && B.land - B.from >= 3], city: ['Столица пала', 'Взять Столицу', 1500, () => S.clear >= 5],
-  demon: ['Из глубин', 'Призвать Демона', 1000, () => owned('demon')], titan: ['Богоборец', 'Свергнуть Титана', 3000, () => S.won > 0],
+  demon: ['Из глубин', 'Призвать Демона', 1000, () => owned('demon')], titan: ['Гибель Титана', 'Свергнуть Титана', 3000, () => S.won > 0],
 };
 function deeds() { const got = []; for (const k in DEEDS) if (!S.deeds[k] && DEEDS[k][3]()) { S.deeds[k] = 1; S.gold += DEEDS[k][2]; got.push(DEEDS[k]); } return got; }
 function finish(how) {
@@ -178,7 +178,7 @@ function finish(how) {
   const got = deeds(); save(); snd.setMood('camp'); snd.play(how === 'won' ? 'win' : 'lose');
   const foe = B.foeLines.find((l) => B.foes.some((f) => f.line === l && !f.dead)), goodU = foe ? UNIT_ORDER.filter((u) => UNITS[u].strong.includes(foe.id)) : [], nextU = UNIT_ORDER.find((u) => !owned(u));
   const tip = how === 'won' ? `Королевство пало за ${day} ${day % 10 === 1 && day % 100 !== 11 ? 'день' : day % 10 > 1 && day % 10 < 5 && (day % 100 < 10 || day % 100 > 20) ? 'дня' : 'дней'}. Можно начать новый круг: отряды останутся, враги станут сильнее, а золота больше.`
-    : `${foe ? `${foe.id === 'titan' ? 'Вас остановил <b>Титан</b>.' : `Вас остановили: <b>${foe.def.name.toLowerCase()}</b>.`}${goodU.length ? ` Против них хороши ${goodU.slice(-3).map((u) => UNITS[u].name.toLowerCase()).join(', ')}.` : ' Копи силу и береги умения на удары с неба.'}` : ''}${nextU ? (S.gold >= UNITS[nextU].price ? ` Хватает золота на новый отряд: ${UNITS[nextU].name.toLowerCase()}.` : ` До отряда «${UNITS[nextU].name}» осталось ${fmt(UNITS[nextU].price - S.gold)}.`) : ''}`;
+    : `${foe ? `${foe.id === 'titan' ? 'Вас остановил <b>Титан</b>.' : `Вас остановили: <b>${foe.def.name.toLowerCase()}</b>.`}${goodU.length ? ` Против них хороши ${goodU.slice(-3).map((u) => UNITS[u].name.toLowerCase()).join(', ')}.` : ' Светлый круг на земле показывает, куда ударит луч: включай Твердыню заранее.'}` : ''}${nextU ? (S.gold >= UNITS[nextU].price ? ` Хватает золота на новый отряд: ${UNITS[nextU].name.toLowerCase()}.` : ` До отряда «${UNITS[nextU].name}» осталось ${fmt(UNITS[nextU].price - S.gold)}.`) : ''}`;
   sheet(`<h2>${how === 'won' ? 'Титан повержен' : how === 'flee' ? 'Отступление' : 'Орда пала'}</h2>
     <div class="stats"><div class="g"><b>+${fmt(B.gold)}</b>золота</div><div><b>${fmt(B.kills)}</b>убито</div><div><b>${at}/${TOTAL}</b>${rec ? 'новый рекорд' : 'застав'}</div></div>
     ${got.map((d) => `<div class="deed ok" style="margin-bottom:7px"><span>🏆</span><span>${d[0]}<small>${d[1]}</small></span><span>+${d[2]}</span></div>`).join('')}
