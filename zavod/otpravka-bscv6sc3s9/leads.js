@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-martynbullard_bullard",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Martyn Lawrence Bullard · Martyn Lawrence Bullard Design",
+  "sub": "Дизайнер интерьеров, основатель студии Martyn Lawrence Bullard Design, Лос-Анджелес, США. Личный Instagram @martynbullard, 575 928 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-martynbullard_bullard.jpg",
+  "reel": "https://www.instagram.com/reel/DhpWqZazmhe/",
+  "clip": "The actor's lamp · 40 s · motion reel",
+  "episode": "https://www.martynlawrencebullard.com",
+  "wa": "",
+  "email": "",
+  "ig": "martynbullard",
+  "src": [
+    "https://en.wikipedia.org/wiki/Martyn_Lawrence_Bullard : продюсер его фильма увидел дом и позвал оформить свой офис; заработок оплатил актёрскую школу, торговля антиквариатом дала деньги на переезд в Лос-Анджелес",
+    "https://interiordesign.net/designwire/10-questions-with-martyn-lawrence-bullard/ : в 12 лет продавал мелочи на прилавке, который снял отец, Greenwich Antiques Market",
+    "https://www.instagram.com/p/DgdD5_uGMDc/ : его пост от 02.12.2026, двадцать лет в списке AD100",
+    "https://www.martynlawrencebullard.com/about : сайт студии",
+    "Контакт: https://www.instagram.com/martynbullard/",
+    "Музыка: Music and Life, Michael Ramir C., Mixkit Stock Music Free License (https://assets.mixkit.co/music/852/852.mp3)"
+  ],
+  "check": "Придумано: весь разговор, ассистентка с планшетом, рулетка, обе лампы, размеры кабинета 15 на 12 футов, уродливая лампа, которая осталась. По источникам: продюсер его фильма увидел дом и позвал оформить свой офис, прилавок в Гринвиче снял отец, заработок оплатил актёрскую школу и переезд. Возраст в источниках расходится: Interior Design пишет 12 лет, Википедия 13, взяли 12. Двадцать лет в AD100 из его поста от 02.12.2026, на сайте студии до сих пор 18. Реплика 17 переозвучена один раз с новым текстом. Лица, похожего человека, названия фильма и имён клиентов в кадре нет. Микс на слух не проверен. Гейт света красный: 2.51 при норме 2.0, замер по всему фильму с движущейся камерой. Слабые места: планшет ассистентки местами срезан правым краем, тёмный офис до включения света длится около полсекунды, таблички «15 feet» и «12 feet» вместе видны меньше секунды.",
+  "subject": "Кинопродюсер приходит к актёру говорить о фильме и вместо этого меряет рулеткой его лампу. Ассистентка объясняет: в двенадцать лет у него был прилавок на рынке в Гринвиче, на эти деньги он выучился на актёра. Продюсер даёт ему роль побольше: свой некрасивый кабинет. Уродливую лампу так и не убрали.",
+  "text": "Hi Martyn! I made a short motion reel about the film producer who asked you to do his office: he comes to talk film and measures the lamp. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the Atelier shop, pink Villa Dolphin, Luddy Estate. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-kennethcole_cole",
   "date": "2026-12-31",
   "lang": "en",
