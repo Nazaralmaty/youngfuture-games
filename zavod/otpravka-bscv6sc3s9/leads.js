@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-savour_tibballs",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Kirsten Tibballs · Savour School",
+  "sub": "основательница и директор Savour Chocolate & Patisserie School, школа шоколада и десертов в Мельбурне. Личный Instagram @kirstentibballs, 783 289 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-savour_tibballs.jpg",
+  "reel": "https://www.instagram.com/reel/DhqCSXVtKFA/",
+  "clip": "There's a Car on My Ceiling · 52 с · моушн-ролик на английском",
+  "episode": "https://savourschool.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "kirstentibballs",
+  "src": [
+    "https://pastryartsmag.com/people/kirsten-tibballs-the-queen-of-chocolate/ : ученица кондитера с 15 лет, смена с двух ночи, выезд в час, 45 минут в машине с отцом, он возвращался домой, так три года; старшая школа пропущена из-за болезни, пекла дома и продавала торты; школа с 2002 года",
+    "https://employmenthero.com/news/queen-of-chocolate-kirsten-tibballs-business-success/ : больше 60 000 учеников",
+    "https://savourschool.com.au/hands-on-classes/ : занятия начинаются в 7:30",
+    "Контакт: https://www.instagram.com/kirstentibballs/ (в шапке «Director @savourschool»)",
+    "Телефон школы +61 3 9380 9777 общий, это не WhatsApp",
+    "Музыка: Lounging By Moonlight, Ahjay Stelino, Mixkit Stock Music Free License (https://assets.mixkit.co/music/40/40.mp3)"
+  ],
+  "check": "Придумано: соседи через дорогу и весь их разговор, машины и номера на них, комната и дом, ранец с паутиной, куртка с надписью BOSS, ценники, счётчик в классе, ночёвка мужа у двери школы. Правда из источников: выезд в час ночи, смена с двух, отец возил 45 минут туда и обратно три года, старшая школа пропущена, торты на продажу, больше 60 000 учеников, начало занятий в 7:30. Болезнь по имени и развод родителей в ролике не названы. По источнику торты были раньше кондитерской, в разговоре соседей порядок не уточнён. Сведение ушами никто не проверял.",
+  "subject": "Savour School: headlights on a neighbour's ceiling at 1 a.m.",
+  "text": "Hi Kirsten! I made a short motion reel about Savour: a neighbour is woken at 1 a.m. by the car taking you to work, and years later he drives to your class. The scene is invented. No shoot.\nHere it is: {reel}\nI can also do the Black Forest tart, the marble cake or the hazelnut tart. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-drsturm_sturm",
   "date": "2027-01-01",
   "lang": "en",
