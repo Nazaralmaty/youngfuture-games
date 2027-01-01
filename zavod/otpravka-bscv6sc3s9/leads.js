@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-naeemkhan_khan",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Naeem Khan · Naeem Khan",
+  "sub": "Основатель и дизайнер дома Naeem Khan (Нью-Йорк): 671 234 подписчика у @naeemkhannyc",
+  "avatar": "",
+  "poster": "img/ms-naeemkhan_khan.jpg",
+  "reel": "https://www.instagram.com/reel/DhqOQuzPAzK/",
+  "clip": "Somebody parked a car on the wedding dress · 56 s · motion reel",
+  "episode": "https://www.naeemkhan.com",
+  "wa": "",
+  "email": "",
+  "ig": "naeemkhannyc",
+  "src": [
+    "https://www.globalindian.com/story/indian-fashion-designer/indian-fashion-designer-naeem-khan-putting-indian-fashion-on-global-map/",
+    "https://uk.news.yahoo.com/fashion-designer-naeem-khans-early-161941808.html",
+    "https://cfda.com/news/honoring-immigrant-heritage-month-with-naeem-khan/",
+    "https://www.naeemkhan.com/pages/about",
+    "https://www.instagram.com/p/DfsaiB3pxMO/",
+    "https://www.instagram.com/naeemkhannyc/",
+    "https://www.instagram.com/p/DfPxdpBJhgD/"
+  ],
+  "check": "Сведение и голоса на слух не проверены, только замером и распознаванием речи. Слабое: 56 секунд вместо 30–40; событий в кадре 45 в минуту при ориентире 120–150. Придумано: обе вышивальщицы и все их реплики, машинка (он рассказывал про игрушки из катушек, не про машину), красное свадебное платье, парковка, чемодан, лист FASHION SCHOOL, лупа и взгляд на мальчика, манекен, эскиз, мешок INDIA. Имя знаменитого дизайнера в ролике не названо. Надпись NAEEM KHAN набрана нашим шрифтом, это не его логотип. Настоящие фото: look 19 (финал) и look 12 (цветы) из Spring 2027, взяты из его Instagram без разрешения. WhatsApp не найден, писать в директ. Ссылка на книгу взята с его сайта, страница при проверке не открылась (ошибка 429, сайт ограничил запросы).",
+  "subject": "Two Bombay embroiderers find a toy car on a wedding dress; it drives their thread to New York and ends on the designer's own gown",
+  "text": "Hi Naeem! I made a short motion reel about your way from Bombay to New York: a toy car on thread spools, parked on a wedding dress. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the dotted coat, the flower skirt, the book Embellished. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-jonopandolfi_pandolfi",
   "date": "2027-01-01",
   "lang": "en",
