@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-shabbychic_ashwell",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Rachel Ashwell · Shabby Chic",
+  "sub": "основатель Shabby Chic, США: диваны в чехлах из белого денима, постельное бельё, винтаж; Instagram @rachelashwell, 122 499 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-shabbychic_ashwell.jpg",
+  "reel": "https://www.instagram.com/reel/Dho8bSYsdrs/",
+  "clip": "Jam First · 44 s · motion reel",
+  "episode": "https://www.shabbychic.com",
+  "wa": "",
+  "email": "",
+  "ig": "rachelashwell",
+  "src": [
+    "https://dallas.culturemap.com/news/home-design/06-23-15-shabby-chic-rachel-ashwell-interview (белый деним, «crazy», липкие детские пальцы, двое её детей, чехлы заранее выстираны; мама чинила старых кукол)",
+    "https://en.wikipedia.org/wiki/Rachel_Ashwell (чехлы «sloppy, wrinkled ones»; блошиные рынки с отцом)",
+    "https://www.shabbychic.com/our-story-1/ (основан в 1989)",
+    "https://www.shabbychic.com (логотип на полотенце, «lived in, not staged», клочки бумаги, которые становятся принтами)",
+    "https://www.instagram.com/rachelashwell/ (личная страница: контакт)",
+    "Music: «I'm Excited», Michael Ramir C., https://assets.mixkit.co/music/1067/1067.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано: магазин, продавщица и покупатель, все реплики, правило с вареньем, соседи со ставнями, вышитая ладошка и чья она. Правда по открытым источникам: Рэйчел Эшвелл основала Shabby Chic в 1989 году; чехлы из белого денима, их стирают; сначала её считали сумасшедшей и спрашивали про липкие детские пальцы; у неё двое детей, и пальцы у них тоже были липкие; мятый вид чехлов задуман. Обещания «пятна отстираются всегда» в ролике нет, но в кадре варенье отстиралось. Контакт: личный Instagram @rachelashwell, WhatsApp не нашёл. Сведение звука на слух не проверено, только по замерам.",
+  "subject": "Shabby Chic: a white sofa you can buy only after two kids eat jam on it",
+  "text": "Hi Rachel! I made a short motion reel about Shabby Chic: a white sofa you can buy only after two kids eat jam on it. It's invented, no shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: a doll keeping her flaw, a chair nobody wants, a doodle that becomes a print. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-abigailahern_ahern",
   "date": "2026-12-31",
   "lang": "en",
