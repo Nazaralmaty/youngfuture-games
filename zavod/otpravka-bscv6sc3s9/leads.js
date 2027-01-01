@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rogue_henniger",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Bill Henniger · Rogue Fitness",
+  "sub": "основатель и владелец Rogue Fitness, производитель оборудования для залов, Колумбус, Огайо; личный Instagram @billhenniger, 34 451 подписчик; у бренда 2,5 млн",
+  "avatar": "",
+  "poster": "img/ms-rogue_henniger.jpg",
+  "reel": "https://www.instagram.com/reel/Dhq9wFisDxA/",
+  "clip": "Add Six Zeros · 49 с · моушн-ролик на английском",
+  "episode": "https://www.roguefitness.com",
+  "wa": "",
+  "email": "",
+  "ig": "billhenniger",
+  "src": [
+    "https://www.instagram.com/billhenniger/ (личный аккаунт; подпись «Soon to be 1 Million square foot under roof»; WhatsApp не найден)",
+    "https://www.roguefitness.com/theindex/news/rocking-chair-check (2006: покупал оборудование в свой гараж, блины у одного продавца, грифы у другого, стойка и гири через eBay, дорогая и долгая доставка; своя сварка; 200 000 фунтов стали в день)",
+    "https://www.roguefitness.com/about («When we started Rogue in a garage»)",
+    "https://en.wikipedia.org/wiki/Rogue_Fitness (начинали со скакалок и ящиков)",
+    "https://www.instagram.com/reel/Dhne7FYBFYb/ (20 лет, маленький гараж в Колумбусе, новый завод)",
+    "Логотип и вид товаров (гриф, блины, стойка, гиря, ящик): roguefitness.com, модели построены по их фото",
+    "Музыка: «Vertigo», Eugenio Mininni, https://assets.mixkit.co/music/597/597.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Гейты мастера 1 зелёные, 15 из 15; статика 4,7 % при пределе 5 %. Микс на слух никто не проверял: музыка выбрана по замерам. Движение оценено по кадрам, целиком ролик никто не смотрел. qa/hookscore.py не запускался. Выдумано: инспектор, сосед и все реплики; что гараж был на одну машину и она стояла на улице; гараж и завод как одно помещение; бланк, меловые контуры, посылки, календарь, штамп SHIPPING, табло весов. Миллион квадратных футов в ролике назван со словом «Soon», как в подписи его профиля. Факты взяты со страниц из src. Оборудование в кадре: 3D-модели по фото товаров. Слабые места: 54 события в минуту при ориентире 120–150; планшет с бланком держит кадр около 5,5 с (36–41,5 с); ig.mp4 мягче мастера, дерево и тёмный цех сглажены.",
+  "subject": "A short motion film about Rogue Fitness",
+  "text": "Hi Bill! I made a short motion film about your garage: an inspector tries to measure it, and his tape runs out before the back wall. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the rocking chair test, the first jump ropes or the late nights in Columbus. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-patlafrieda_lafrieda",
   "date": "2027-01-01",
   "lang": "en",
