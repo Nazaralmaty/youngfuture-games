@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-jonesroad_brown",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Bobbi Brown · Jones Road Beauty",
+  "sub": "Основательница бренда косметики Jones Road Beauty (США), визажист: 956 406 подписчиков в личном Instagram",
+  "avatar": "",
+  "poster": "img/ms-jonesroad_brown.jpg",
+  "reel": "https://www.instagram.com/reel/DhqZXk4hJWF/",
+  "clip": "Which Half? · 50 s · motion reel",
+  "episode": "https://www.jonesroadbeauty.com",
+  "wa": "",
+  "email": "",
+  "ig": "justbobbidotcom",
+  "src": [
+    "https://www.instagram.com/justbobbidotcom/",
+    "https://www.cbsnews.com/news/bobbi-brown-makeup-mogul-new-cosmetics-line-jones-road-beauty",
+    "https://fortune.com/2026/06/15/bobbi-brown-jones-road-second-time-founder/",
+    "https://www.aol.com/bobbi-brown-explains-exactly-foundation-103000063.html",
+    "https://www.marieclaire.co.uk/news/beauty-news/are-you-buying-the-wrong-foundation-183100",
+    "https://www.jonesroadbeauty.com/pages/quiz-landing",
+    "https://en.wikipedia.org/wiki/Metamerism_(color)"
+  ],
+  "check": "1. Микс и голоса никто не слушал: слова сверил whisper, громкость измерена (−14,1 LUFS). Послушать целиком. В «What The Foundation» (37 с) после «What» пауза, на слух может звучать как «What? The foundation?». Название держат надписи на экране.\n2. Перед отправкой реши про момент: 28.11.2026 она написала в Instagram, что умер её отец. В ролике об этом ничего нет, но тон шуточный.\n3. Тест честный по цвету: под лампой половины лица в мастере почти одного цвета (RGB 214,169,140 и 215,171,141), при дневном свете разные (207,168,140 и 231,148,151). Губы в конце тоже совпадают (157,66,67 и 155,63,67). Кривые отражения двух кремов рассчитаны нами, случай взят сильный, это не замер её продукта.\n4. Ответа про помады в ролике нет, его надо закрепить комментарием: «Two different lipsticks. Open the curtain and the bottom one goes pinker.»\n5. Красный гейт один: static, 33,1 % при лимите 5 %. У примера этого жанра 35 %. Гейт flashes не запускался: ему нужен spec.js; по картинке вспышек 0. Мастер 2 из 3: в первом была рваная склейка на 14 с.\n6. Отчётом, не красным: спор 3 из 4. Длина 50 с.\n7. Придумано нами: Рут, Уолт, ванная, свадебное фото, все реплики, лист с запретом и замок. Из источников: 25 лет запрета, запуск в день его окончания, дорожный знак, правило про дневной свет, квиз. Фраза правила пересказана короче её цитаты. Старый бренд по имени не назван.\n8. Крышка и банка нарисованы по фото с сайта, логотип их.\n9. WhatsApp не нашёл. Instagram личный (@justbobbidotcom), почти миллион подписчиков, директ может не прочитать.\n10. Музыка: Dance with Me, Ahjay Stelino (Mixkit, бесплатная лицензия).",
+  "subject": "Half a face wears the wrong shade. Under a bulb both halves match, then her husband opens the curtain",
+  "text": "Hi Bobbi! I made a short motion reel about Jones Road: half a face wears the wrong shade, and only daylight shows which. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the road sign, the shade quiz, the Sparkle Wash recipe. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-fubu_john",
   "date": "2027-01-01",
   "lang": "en",
