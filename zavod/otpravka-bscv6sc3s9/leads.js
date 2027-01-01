@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-levitt-inospace",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Rael Levitt",
+  "sub": "Founder and CEO of Inospace (logistics parks, Cape Town and Johannesburg), guest of the Braadcast podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-levitt-inospace.jpg",
+  "reel": "https://www.instagram.com/reel/Dho1KM_uudF/",
+  "clip": "a house goes to the bank for 10 rand because nobody came, he asks if he could buy it for 11, and before 21 he buys over 20 properties · from 11:05 · 62 s",
+  "episode": "https://www.inospace.com",
+  "wa": "",
+  "email": "info@inospace.com",
+  "ig": "inospaceza",
+  "src": "Episode https://www.youtube.com/watch?v=hk-ch4qkQOo (Braadcast, 2026-12-18, 89:36; about 500,000 m² and 54–55 parks at 72:02–72:21). Email info@inospace.com and phone +27 21 180 5000: https://www.inospace.com/contact (read 01.01.2027). Instagram https://www.instagram.com/inospaceza/ (16,540 followers, last post 25.12.2026, Graph API)",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта info@ и Instagram — компании, а не личные; посты компании отмечают личный аккаунт raelway, он не проверен. Одна фраза переставлена в начало: «Before I was 21, I bought over 20 properties» в выпуске стоит на 13:44. Фраза на африкаансе в субтитрах — по выравниванию и субтитрам YouTube, носитель не проверял. Люди, дом и улица на рисунке придуманы нами. О прежней компании Рэйла и её закрытии не писать. Красные гейты: master — 2 шва, которые карта слов считает резом внутри слова (19.16 и 43.06 с, по уровню там тишина 0.24 и 0.36 с), и 7 неясных участков без доказательства (3.61, 5.76, 16.71, 22.36, 27.10, 27.30, 51.84 с); onetext — подписи рисунка стоят вместе с субтитром, 41.9 с (форма besbay 029).",
+  "subject": "A clip about the 10 rand house, from your podcast episode",
+  "text": "Hi Rael, I watched your Braadcast episode and cut a clip from it: the Happiness Street auction where a house goes to the bank for 10 rand, and you ask if you could buy it for 11. From 11:05, 62 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-leanneford_ford",
   "date": "2026-12-31",
   "lang": "en",
