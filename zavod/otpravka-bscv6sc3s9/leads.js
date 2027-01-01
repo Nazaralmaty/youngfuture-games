@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-nicolemiller_miller",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Nicole Miller · Nicole Miller",
+  "sub": "Дизайнер и основательница бренда Nicole Miller, Нью-Йорк. Instagram @nicolemillernyc, 138 383 подписчика, страница бренда под её именем.",
+  "avatar": "",
+  "poster": "img/ms-nicolemiller_miller.jpg",
+  "reel": "https://www.instagram.com/reel/DhqKFFRxGJD/",
+  "clip": "No ticket, no coat · 43 s · motion reel",
+  "episode": "https://www.nicolemiller.com",
+  "wa": "",
+  "email": "",
+  "ig": "nicolemillernyc",
+  "src": [
+    "https://www.kazu.org/2004-09-08/nicole-millers-runway-to-success : платья с театральными билетами, «awful», галстуки; охранник бутика на Мэдисон работал ночами в опере, взял галстук и показал закупщице; назавтра купили все 35, удвоили цену и продали; за два года бизнес на 12 млн долларов",
+    "https://www.instagram.com/p/DgYPJURTtW5/ : старые галстуки стали платьем, 30.11.2026",
+    "https://cfda.com/news/nicole-miller-on-building-a-fashion-empire/ : история бренда",
+    "Контакт: https://www.instagram.com/nicolemillernyc/",
+    "Музыка: Classical 6, Jonny S., Mixkit Stock Music Free License (https://assets.mixkit.co/music/713/713.mp3)"
+  ],
+  "check": "Сведение звука на слух не проверено. Голоса синтетические. Гардеробщица, гость, все реплики, гардероб и киоск выдуманы. Ножницы на платье тоже выдумка: NPR пишет только, что от платьев перешли к галстукам. Половина билета на галстуке, вторая половина на платье и место 35 выдуманы. Платье в конце собрано по фото бренда от 30.11.2026, но это не точная копия модели. Оперу по имени не называем и спор с ней не упоминаем. У бренда есть побочная линия бокалов, в прошлом были галстуки с алкоголем и азартными играми; в ролике этого нет. Страница @nicolemillernyc — страница бренда под её именем, писать может команда.",
+  "subject": "Гардероб оперы, полночь. Гардеробщица просит билет, а гость вешает на зажим галстук в театральных билетах. Пока она сердится, он рассказывает, откуда галстук: платье назвали ужасным, вышло тридцать пять галстуков, один взял охранник с ночной работой в опере, назавтра скупили все. В чехле платье из старых галстуков, и половина билета на нём сходится с половиной на галстуке.",
+  "text": "Hi Nicole! I made a short motion reel about Nicole Miller: a man tries to get his bag back with a tie covered in theater tickets. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the dog and whale ties, the 1992 plaids, the Hall of Fame. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-merabi_merabi",
   "date": "2027-01-01",
   "lang": "en",
