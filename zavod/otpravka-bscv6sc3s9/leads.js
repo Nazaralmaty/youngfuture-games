@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-hall-hmconstruction",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Shawn Hall",
+  "sub": "H&M Construction Co., Demopolis, Alabama, guest of Impact Steward",
+  "avatar": "",
+  "poster": "img/zs-gs-hall-hmconstruction.jpg",
+  "reel": "https://www.instagram.com/reel/DhouzO_BFYP/",
+  "clip": "a 2009 job lost a lot of money, he confesses to his partners in tears, «best money we ever spent… go make it back» · from 11:58 · 49 s",
+  "episode": "https://handmconstructionllc.com",
+  "wa": "",
+  "email": "",
+  "ig": "hmconstructionco",
+  "src": "Episode https://www.youtube.com/watch?v=5c-jNd2xBqk («What Do You Do When the Job Goes South? - Shawn Hall», 2026-12-09, 33:49). Company Instagram https://www.instagram.com/hmconstructionco/ (90 followers, last post 26.12.2026); its post https://www.instagram.com/p/Dgi6wH5ReBh/ names «Episode 34 - Shawn Hall». Founders and partners: https://handmconstructionllc.com/about . Footage in the clip: https://www.instagram.com/reel/Dez4AkUylJe/ and https://www.instagram.com/reel/DgvS20DxXUC/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры на слух НЕ ПРОВЕРЕНО; «uh» Шона, «Amen» ведущего и щелчки заглушены шумом комнаты. Инстаграм компании, а не личный; почты и WhatsApp нет, телефон 334-641-4250 на сайте. Точная должность в выпуске не названа. Хук взят из 15:02 и поставлен первым, молитвенная часть вырезана. Съёмка цеха и стройки из их Инстаграма, это не объект 2009 года. Гейты: 36 из 38, красные master (4 шва 21.24, 24.28, 28.38, 33.16 названы резом внутри слова, 5 неясных мест) и onetext (подписи рисунка вместе с субтитром); wordtime не проверялся.",
+  "subject": "A clip from your Impact Steward episode",
+  "text": "Hi Shawn, I watched your Impact Steward episode and cut a clip from it: the 2009 job that lost money, you telling Mr. McElroy and Jay the whole story, and what he said back. From 11:58, 49 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-coinu-cuda",
   "date": "2027-01-01",
   "lang": "en",
