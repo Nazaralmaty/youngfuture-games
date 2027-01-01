@@ -7,6 +7,38 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-margarethowell_howell",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Margaret Howell · Margaret Howell",
+  "sub": "Основательница британской марки одежды Margaret Howell (Лондон): 291 756 подписчиков у @margarethowellltd",
+  "avatar": "",
+  "poster": "img/ms-margarethowell_howell.jpg",
+  "reel": "https://www.instagram.com/reel/Dhq_diTJrLa/",
+  "clip": "That new shirt won't stand up · 51 s · motion reel",
+  "episode": "https://www.margarethowell.co.uk",
+  "wa": "",
+  "email": "",
+  "ig": "margarethowellltd",
+  "src": [
+    "https://www.margarethowell.co.uk/pages/about-margaret-howell",
+    "https://northlondonnews.co.uk/local/haringey/harringay/margaret-howell-opens-new-shirtmaking-workroom-in-harringay-london-2026/",
+    "https://www.wallpaper.com/fashion-beauty/margaret-howell-london-workroom-tour",
+    "https://en.wikipedia.org/wiki/Margaret_Howell",
+    "https://www.highsnobiety.com/p/margaret-howell-interview-fall-2025/",
+    "https://www.margarethowell.co.uk/pages/shops-margaret-howell",
+    "https://www.margarethowell.co.uk/pages/the-white-shirt",
+    "https://www.instagram.com/margarethowellltd/",
+    "https://www.instagram.com/p/DgiNr9DNKWQ/",
+    "https://www.instagram.com/p/DgLG4KyIveT/",
+    "https://www.instagram.com/p/DgLGaRjod4O/"
+  ],
+  "check": "Сведение и голоса на слух не проверены, только замером и распознаванием речи. Страница в инстаграме принадлежит марке, личная страница Маргарет не найдена: письмо может прочитать сотрудник. Придумано: магазин, управляющий и продавщица, все их реплики, рубашки, которые стоят, дама и продажа, коробка с квартирой, письма из Америки как сцена. Между квартирой 1970-х и лондонской мастерской 2026 года ролик перескакивает без даты. Старую рубашку с распродажи и вывеску Wigmore Street нарисовали мы, настоящих фото в кадре нет. В реплике «It's sold» звук «s» раздвинут вручную. Перед «Wait» музыка нарочно молчит 1,6 с, общая проверка музыки считает это провалом. Событий в кадре 59 в минуту при ориентире 120–150. WhatsApp не найден, писать в директ.",
+  "subject": "A stiff London shop where shirts must stand on the counter; hers sits down, gets sold, and then one of their own sits down too",
+  "text": "Hi Margaret! I made a short motion reel about Margaret Howell: a stiff shop where shirts must stand, and yours sits down. No shoot, only public materials, nobody ordered it. The shop scene is made up.\nHere it is: {reel}\nThree more ideas: the Fisherman's Jumper, the striped porcelain, the undyed wool blanket. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-rogue_henniger",
   "date": "2027-01-01",
   "lang": "en",
