@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-merabi_merabi",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Nadine Merabi · Nadine Merabi",
+  "sub": "Основательница и креативный директор бренда вечерней одежды Nadine Merabi, Манчестер, магазин в Лондоне. Страница бренда @nadinemerabi, 1 490 818 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-merabi_merabi.jpg",
+  "reel": "https://www.instagram.com/reel/DhqGHBnMIpz/",
+  "clip": "Their goalkeeper's a dress · 39 s · motion reel",
+  "episode": "https://nadinemerabi.com",
+  "wa": "",
+  "email": "",
+  "ig": "nadinemerabi",
+  "src": [
+    "https://www.theindustry.fashion/how-i-started-in-fashion-nadine-merabi-founder-of-merabi/ : машинка за 250 фунтов, 2015 год; играла в хоккей; Selfridges попросили полную линейку; магазин на South Molton Street",
+    "https://www.harpersbazaararabia.com/fashion/nadine-merabi-on-building-her-global-fashion-brand-and-designing-affordable-luxury : десять лет назад не умела шить, училась по YouTube; десять лет за сборную Англии по хоккею; встреча с Selfridges, срок три месяца, подписала",
+    "https://www.nadinemerabi.com/pages/london-store : адрес 63 South Molton Street, вид магазина",
+    "https://www.instagram.com/p/DhgGN4aDa6d/ : платье Georgia, вратарь",
+    "Ткани платьев Camille, Diane, Lydia вырезаны из фото на https://www.nadinemerabi.com",
+    "Контакт: https://www.instagram.com/nadinemerabi/",
+    "Музыка: The Duel, Mixkit 817, Mixkit Stock Music Free License (https://assets.mixkit.co/music/817/817.mp3)"
+  ],
+  "check": "Придуманы матч, бьющая, судья, весь разговор, счёт, карточка заказа, лоскут с кривым швом, табличка про Англию и мяч. По источникам: машинка за 250 фунтов, уроки с YouTube, заказ полной линейки от Selfridges, срок три месяца, десять лет в хоккее за Англию, адрес магазина. Платье Georgia сделано по фото с её страницы, ткань остальных платьев вырезана из фото с сайта. Фасад магазина условный, не копия. Микс на слух не проверен. Слабые места: пайетки вблизи крупные, ткань между ними гладкая; ярлык у ворота больше настоящего. Два замера красные: мерцание света 2,96 при норме 2,0 (по всему фильму с движущейся камерой) и доля неподвижной картинки 5,2 % при норме 5 %.",
+  "subject": "Ночной пенальти в хоккее на траве, на воротах стоит пустое платье в пайетках и отбивает всё. Судья после каждого сейва рассказывает, кто его сшил: машинка за 250 фунтов, уроки с YouTube, заказ от Selfridges. Платье умеет ловить, потому что Надин десять лет играла в хоккей за Англию.",
+  "text": "Hi Nadine! I made a short motion reel about your ten years of hockey for England: a sequin gown stands in goal and saves every shot. The scene is made up. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: your bridal line, the denim, the staff meditation class. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-toryburch_burch",
   "date": "2027-01-01",
   "lang": "en",
