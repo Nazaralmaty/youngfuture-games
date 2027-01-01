@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-fubu_john",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Daymond John · FUBU / The Shark Group",
+  "sub": "Основатель бренда одежды FUBU и агентства The Shark Group (Нью-Йорк): 1 483 979 подписчиков у личной страницы, 144 711 у @fubu",
+  "avatar": "",
+  "poster": "img/ms-fubu_john.jpg",
+  "reel": "https://www.instagram.com/reel/DhqXsCLpbRi/",
+  "clip": "The Biggest Catch · 51 s · motion reel",
+  "episode": "https://thesharkgroup.com",
+  "wa": "",
+  "email": "",
+  "ig": "thesharkdaymond",
+  "src": [
+    "https://en.wikipedia.org/wiki/Daymond_John",
+    "https://en.wikipedia.org/wiki/FUBU",
+    "https://uk.finance.yahoo.com/news/shark-tank-investor-daymond-john-180122915.html",
+    "https://thesharkgroup.com",
+    "https://fubu.com",
+    "https://www.instagram.com/thesharkdaymond/",
+    "https://www.instagram.com/fubu/"
+  ],
+  "check": "1. Сведение и голоса никто не слушал: слова сверил whisper, громкость измерена (−14,2 LUFS). Послушать целиком. «Daymond» распознаётся как «Damon», «filled» на скорости как «felt», а «something pulled» (35–37 с) в миксе слышно хуже остального.\n2. Лид трудный: телезвезда, 1,48 млн подписчиков, страницу, скорее всего, читает команда. Ответ маловероятен. WhatsApp не нашёл.\n3. Придумано нами: хозяин рыболовного магазина Сэл, покупательница Рита, все их слова, сам магазин, покупка лески именно там, пустая доска для трофея, вид объявления в газете. В Википедии есть: шапки, завязанные леской, магазинная цена 20 долларов, мама научила шить, около 90 шапок по 10 долларов, 800 долларов за день на Jamaica Avenue, заказы на 300 000, отказы банков, объявление в New York Times на последние деньги, сделка с Samsung Textiles.\n4. Про банки источник пишет «26 или 27», в ролике «twenty-six». Порядок событий сжат.\n5. Ипотека, рэперы, слоган, телешоу и его лицо в ролик не вошли. Логотип FUBU не рисовали, имя набрано обычным шрифтом. На рулонах надпись «SAMSUNG TEXTILES» тоже обычным шрифтом.\n6. Красный гейт один: flashcount, 5 «цветных вспышек» (7,8–8,0; 29,9–30,1; 34,0 с). По кадрам это быстрые проезды камеры между местами, вспышек нет. Проверь, не резко ли на телефоне.\n7. Отчётом, не красным: событий в минуту меньше ориентира 120–150, возражение на 5,0 с вместо 4,0. Длина 51 с, больше желаемых 30–40.\n8. Бирка «New collection coming soon» взята из описания @fubu, перед отправкой проверь, что она ещё там.\n9. Музыка: «Hey Billy» (Mixkit, бесплатная лицензия).",
+  "subject": "A tackle shop owner tells a customer about the kid who bought all his fishing line to tie wool hats, and how the hats became FUBU",
+  "text": "Hi Daymond! I made a short motion reel about FUBU: a tackle shop owner remembers the kid who bought all his fishing line for hats. The shop owner is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the house as a factory, ten lent jerseys, the Smithsonian. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-sarahflint_flint",
   "date": "2027-01-01",
   "lang": "en",
