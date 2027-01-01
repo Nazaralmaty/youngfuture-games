@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-melbas_wilson",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Melba Wilson · Melba's",
+  "sub": "Founder and owner of Melba's, a comfort food restaurant at 300 W 114th Street in Harlem, New York. Personal Instagram @melbasharlem, 134,622 followers.",
+  "avatar": "",
+  "poster": "img/ms-melbas_wilson.jpg",
+  "reel": "https://www.instagram.com/reel/Dhpg7xvh-UA/",
+  "clip": "The bed is a restaurant · 42 s · motion reel",
+  "episode": "https://www.melbasrestaurant.com",
+  "wa": "",
+  "email": "",
+  "ig": "melbasharlem",
+  "src": [
+    "https://www.audacy.com/1010wins/news/local/black-history-month-2025-chef-melba-wilson-works-for-harlem : savings under the mattress for years, 114th Street and Frederick Douglass Blvd in 2005, no sit-down restaurants between 110th and 120th, «born, bred and buttered», fried chicken and waffles",
+    "https://www.cbsnews.com/amp/news/new-york-city-restaurant-owner-melba-wilson-this-is-life-changing-we-are-grieving-60-minutes-2020-04-05 : «I saved up under my mattress.»",
+    "https://www.melbasrestaurant.com : «There's always room at our table.», since 2005; /about/ : she worked in other restaurants before",
+    "https://www.instagram.com/p/DhOOsjGhneh/ : address and wordmark",
+    "Contact: https://www.instagram.com/melbasharlem/",
+    "Music: Groovy Jazz, Mixkit Stock Music Free License (https://assets.mixkit.co/music/646/646.mp3)"
+  ],
+  "check": "Придумано: оба грузчика и весь их разговор, высота кровати, лестница, фартуки, вид спальни, улицы, зала и стола, вид карточки. Их слова на экране только два: вывеска с их постера и строка с их сайта «There's always room at our table.»\n«Not one table» и «Nowhere?» пересказывают источник: между 110-й и 120-й не было ресторанов с посадкой. «Hundred and tenth, hundred and twentieth» и год 2005 тоже оттуда.\nРецепт и подачу курицы с вафлей я делал по фото из их Instagram, рисунок блюда свой.\nРесторан однажды ставил хештег #tipsytuesday, в зале могут подавать алкоголь. В фильме его нет.\nПисьмо идёт в личный @melbasharlem, WhatsApp не нашёл.\nЗвук проверен замерами, на слух его никто не слушал.\n\nПервая реплика склеена из двух дублей одного голоса: в первом «restaurant» слышалось как «restroom». Послушайте стык на 0,7 с.\nНа 31,5 с фраза «pull that sheet»: одно распознавание из шести услышало вместо «sheet» ругательство, пять услышали верно. Послушайте перед отправкой.",
+  "subject": "Two movers can't sit on a bed: it is a restaurant. Melba saved the money for it under her mattress for years, because between 110th and 120th there was nowhere to sit down and eat. They pull the sheet, it lands as her tablecloth, and the tip goes under the plate.",
+  "text": "Hi Melba! I made a short motion reel about Melba's: two movers can't sit on a bed, because it's a restaurant. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: Pie vs Pie, holiday catering, the turkey giveaway. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-matthewwilliamson_williamson",
   "date": "2027-01-01",
   "lang": "en",
