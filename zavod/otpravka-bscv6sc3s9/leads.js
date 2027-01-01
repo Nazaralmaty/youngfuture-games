@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-abigailahern_ahern",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Abigail Ahern · Abigail Ahern",
+  "sub": "Дизайнер интерьеров и основательница своего магазина и линейки красок (Лондон); в личном Instagram 469 270 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-abigailahern_ahern.jpg",
+  "reel": "https://www.instagram.com/reel/Dho6ktWvdrC/",
+  "clip": "Two Litres of Mouldy Leaf · 46 с · моушн-ролик на английском",
+  "episode": "https://abigailahern.com",
+  "wa": "",
+  "email": "",
+  "ig": "abigailahern",
+  "src": [
+    "https://www.instagram.com/abigailahern/ (её страница, 469 270 подписчиков)",
+    "https://audreywhelan.squarespace.com/blog-collection/in-conversation-with-abigail-ahern-podcast-show-notes-s3-e5 (листья с плесенью отправляет на фабрику, первая тёмная стена в магазине, лужи на прогулках, названия оттенков)",
+    "https://www.yourhomestyle.uk/designer-interviews/abigail-ahern-lamps-side-lights-and-how-to-use-artificial-flowers («at least eight light sources in any room»)",
+    "музыка: Swing is the Answer, Mixkit Stock Music Free License, https://assets.mixkit.co/music/1005/1005.mp3"
+  ],
+  "check": "Послушайте звук: сведение на слух никто не проверял.\nПридумано: магазин красок, оба голоса и все реплики, заказ на два литра, лампа продавца и её одиннадцать лет, семь ламп из подсобки, банка с лужей, конверт.\nПравда из её интервью: она собирает листья с плесенью и отправляет их на фабрику как образец цвета; в своём магазине сначала покрасила одну стену в тёмный, потом остальные, покупателям понравилось; считает, что в комнате нужно не меньше восьми источников света.\nСлабые места: реплика «Abigail Ahern does» отвечает на вырезанный вопрос и звучит чуть оборванно; лист нарисован кодом, лампы тоже нарисованы и не повторяют её модели; оттенок стены не взят из её палитры; «eleven years» и «eight» в субтитрах цифрами.",
+  "subject": "A short film about your mouldy leaf",
+  "text": "Hi Abigail! I made a short motion film about your mouldy leaf: a shopkeeper gets one as a paint order and ends up covering his own white wall. The scene is made up. No shoot, only public materials, nobody commissioned it.\nHere it is: {reel}\nThree more ideas: fake flowers, a puddle, Hogweed Lime. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-dietlein-hct",
   "date": "2027-01-01",
   "lang": "en",
