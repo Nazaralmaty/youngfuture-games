@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Проверка без сети</title><body style="margin:0;background:#555;color:#fff;font:16px sans-serif"><p id="s">готовлю…</p><script>
+navigator.serviceWorker.getRegistration('../').then((r)=>{const s=document.getElementById('s');if(!r||!r.active){s.textContent='нет сервис-воркера';return;}
+navigator.serviceWorker.addEventListener('message',async(e)=>{s.textContent='ответ: '+e.data;if(e.data!=='dead')return;const f=document.createElement('iframe');f.width=390;f.height=640;f.style.border=0;f.src='../?test=';document.body.append(f);});
+r.active.postMessage('offline');});</script>

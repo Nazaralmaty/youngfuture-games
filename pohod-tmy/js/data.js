@@ -119,7 +119,7 @@ export function unitStats(id, up = {}) {
   return {
     hp: Math.round(u.hp * k('hp')), arm: Math.round(u.arm * k('arm')), atk: Math.round(u.atk * k('atk')),
     agi: Math.round(u.agi * k('agi')), def: Math.round(u.def * k('def')),
-    spd: u.spd / (1 + 0.22 * (up.spd || 0)), range: u.range ? u.range + 0.5 * (up.range || 0) : 0,
+    spd: u.spd / (1 + 0.22 * (up.spd || 0)), range: u.range ? u.range + (up.range || 0) : 0,
     count: u.start + (up.count || 0), skill: up.skill || 0,
   };
 }

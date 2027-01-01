@@ -14,7 +14,7 @@ export class Renderer {
   }
   layout() {
     const fh = Math.max(200, this.H - this.inset);
-    this.z = Math.max(0.78, Math.min(1.7, Math.min(this.W / 350, fh / 320)));
+    this.z = Math.max(0.78, Math.min(1.7, Math.min(this.W / 322, fh / 300)));
     this.hz = Math.round(fh * (fh > 430 ? 0.46 : 0.42));
     this.rowTop = this.hz + 42 * this.z;
     this.rowPx = Math.min(47 * this.z, (fh - this.rowTop - 16) / 4);

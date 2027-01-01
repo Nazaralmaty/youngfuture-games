@@ -23,7 +23,7 @@ function show(name) {
   screen = name;
   for (const s of ['title', 'camp', 'battle']) $(s).classList.toggle('on', s === name);
   snd.setMood(name === 'battle' ? 'war' : 'camp');
-  if (name !== 'battle') { view.setInset(0); startDemo(); }
+  if (name !== 'battle') { view.setInset(name === 'title' ? Math.min(150, innerHeight * 0.2) : 0); startDemo(); }
 }
 function sheet(html, mid) { $('sheetBody').innerHTML = html; $('sheet').className = 'over on' + (mid ? ' mid' : ''); $('sheetBody').scrollTop = 0; }
 function closeSheet() { $('sheet').className = 'over'; pick = null; }
@@ -61,7 +61,7 @@ function renderCamp() {
 }
 function statLine(id, st) {
   const up = S.owned[id], l = up[st] || 0, now = unitStats(id, up), nx = unitStats(id, { ...up, [st]: l + 1 }), max = l >= upgradeMax(id, st);
-  const f = { spd: (s) => (1 / s.spd).toFixed(2) + ' в сек', range: (s) => s.range + ' ряда', skill: (s) => 'уровень ' + (s.skill + 1), count: (s) => s.count + ' в отряде' }[st] || ((s) => s[st]);
+  const f = { spd: (s) => (1 / s.spd).toFixed(2) + ' в сек', range: (s) => s.range + (s.range < 5 ? ' ряда' : ' рядов'), skill: (s) => 'уровень ' + (s.skill + 1), count: (s) => s.count + ' в отряде' }[st] || ((s) => s[st]);
   const name = st === 'skill' ? UNITS[id].skill.name : STAT_NAMES[st];
   const c = max ? 0 : upgradeCost(id, st, l);
   return `<div class="uprow"><div>${name}<small>${f(now)}${max ? '' : ` → <b>${f(nx)}</b>`}</small></div>${max ? '<div class="buy max">макс</div>' : `<button class="buy" data-act="up" data-id="${id}" data-st="${st}" ${S.gold < c ? 'disabled' : ''}><span class="coin">${fmt(c)}</span></button>`}</div>`;
@@ -160,7 +160,7 @@ function landDone(i) {
   const first = !S.got[i]; B.gold += Math.round(LANDS[i].bonus * (first ? 1 : 0.25) * (1 + S.circle * 0.5)); S.got[i] = 1; S.clear = Math.max(S.clear, i + 1); save(); snd.play('win');
   const no = new Set(); if (!B.men.some((m) => m.dead)) no.add('raise'); if (!B.men.some((m) => !m.dead && m.hp < m.max * 0.8)) no.add('feast'); if (i > 4) no.add('greed');
   const all = Object.keys(GIFTS).filter((g) => !no.has(g)).sort(() => Math.random() - 0.5).slice(0, 3);
-  setTimeout(() => sheet(`<h2>${LANDS[i].name} пала</h2><p class="note">${first ? `Добыча: ${fmt(LANDS[i].bonus)} золота. Теперь можно начинать поход отсюда. ` : ''}Выбери дар тьмы до конца похода.</p>${all.map((g) => `<button class="gift" data-act="gift" data-g="${g}"><em>${GIFTS[g].icon}</em><span><b>${GIFTS[g].name}</b><small>${GIFTS[g].text}</small></span></button>`).join('')}`, true), 700);
+  setTimeout(() => sheet(`<h2>${LANDS[i].name} пала</h2><p class="note">${first ? `Добыча: ${fmt(LANDS[i].bonus)} золота. Теперь поход можно начать с земли «${LANDS[i + 1].name}». ` : ''}Выбери дар тьмы до конца похода.</p>${all.map((g) => `<button class="gift" data-act="gift" data-g="${g}"><em>${GIFTS[g].icon}</em><span><b>${GIFTS[g].name}</b><small>${GIFTS[g].text}</small></span></button>`).join('')}`, true), 700);
 }
 const DEEDS = {
   first: ['Первая кровь', 'Убить 10 людей', 50, () => S.kills >= 10], village: ['Деревня наша', 'Взять первую землю', 80, () => S.clear >= 1],
