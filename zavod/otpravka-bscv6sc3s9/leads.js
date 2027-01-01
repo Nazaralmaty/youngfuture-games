@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-anniesloan_sloan",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Annie Sloan · Annie Sloan Interiors",
+  "sub": "Основательница Annie Sloan Interiors, Оксфорд: краска Chalk Paint для мебели и стен, больше 1200 магазинов-партнёров. Личный Instagram @anniesloanstagram, 56 000 подписчиков; у бренда @anniesloanhome 319 000.",
+  "avatar": "",
+  "poster": "img/ms-anniesloan_sloan.jpg",
+  "reel": "https://www.instagram.com/reel/Dhq4soTBV0r/",
+  "clip": "Who put his hand on my wet chair? · 53 s · motion reel",
+  "episode": "https://www.anniesloan.com",
+  "wa": "",
+  "email": "",
+  "ig": "anniesloanstagram",
+  "src": [
+    "https://www.irishtimes.com/life-and-style/homes-and-property/interiors/annie-sloan-the-queen-of-paint-1.1838261 : трое сыновей, краска должна сохнуть быстро и не собирать липкие ладошки; матовая, без шкурки; смешивала краску для художников с обычной; фабрика в Бельгии; состав держат в секрете",
+    "https://www.anniesloan.com/about : 1990 год",
+    "https://www.instagram.com/reel/Df2cPaIRljG/ : Aubusson Blue был её цветом номер 4 в 1990 году",
+    "https://www.anniesloan.com/stockists/ : больше 1200 магазинов, «Find your nearest Stockist»",
+    "Банка: этикетка повторена по фото 1-литровых банок с сайта компании",
+    "Контакт: https://www.instagram.com/anniesloanstagram/",
+    "Музыка: Fun and Games, Mixkit Stock Music Free License (https://assets.mixkit.co/music/6/6.mp3)"
+  ],
+  "check": "Микс проверен замерами, на слух его никто не слушал.\nПридумано: мастерица, ученик, все реплики, вид фабрики, три испорченных стула, проверки ладонью, письмо из Англии, магазин. В фильме нет её лица, архивных кадров и ответа, из чего сделана краска.\nСлабые места: ролик длится 53 секунды, дольше привычных 30–40. В витрине стул мельче, чем на фабрике, потому что в кадре ещё вывеска.\nКрасных проверок две. Музыка молчит с 35-й по 38-ю секунду, так задумано: в это время ладонь лежит на краске. Неподвижных участков 5,1 % при норме 5 %, это пустая стена витрины в конце.",
+  "subject": "На фабрике красок ученик не может не потрогать свежевыкрашенный стул и испортил уже три. Мастерица рассказывает, кому нужна краска: художнице с тремя маленькими сыновьями, которые трогают всё. На четвёртой краске следа от ладони не остаётся, стул уезжает в витрину и продан, а на стекле появляются маленькие ладошки.",
+  "text": "Hi Annie! I made a short motion reel about the paint your three boys couldn't leave handprints on. No shoot, only public materials, nobody commissioned it. The scene is made up.\nHere it is: {reel}\nThree more ideas: William Morris through colour, household bleach on paint, cardboard instead of a brush. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-riflepaper_bond",
   "date": "2027-01-01",
   "lang": "en",
