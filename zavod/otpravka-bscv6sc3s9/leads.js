@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-ingram-roadscholars",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Cam Ingram",
+  "sub": "Owner and CEO of Road Scholars (Porsche restoration, sales and service, Durham, NC), guest of the OTSS Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-ingram-roadscholars.jpg",
+  "reel": "https://www.instagram.com/reel/DhpJ1DQs7pm/",
+  "clip": "he told the founders they would win Pebble Beach, took the 45th Porsche ever made and sold his condo to finish it · from 15:31 · 68 s",
+  "episode": "https://www.road-scholars.com",
+  "wa": "",
+  "email": "",
+  "ig": "roadscholars1",
+  "src": "Episode https://www.youtube.com/watch?v=l36qDZMW0PA (OTSS Podcast, 2026-12-10, 86:56). Owner and CEO, founded 2002, more than 100 concours victories: https://www.roadscholars.com/about-us. Instagram https://www.instagram.com/roadscholars1/ (45,827 followers, last post 31.12.2026, Graph API 01.01.2027; he names it at 70:03). Shop film: https://www.instagram.com/tv/CdPS3DTjXBE/ (2022). Pebble Beach photo: https://www.instagram.com/p/DNeDXPspcjS/ (2025)",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Instagram — компании, а не личный; личного не нашли, на сайте только почта для вакансий. Порядок в ролике другой: фраза про квартиру стоит в выпуске на 54:05, разговор с основателями на 21:40, звонок на 15:31, победа на 23:02. Съёмка в мастерской 2022 года и машина на фото 2025 года — их собственные, но не та машина из истории, год подписан. Люди, дом, телефон и пачки денег на рисунке придуманы нами. $400,000 и победа в классе — с его слов. Красные гейты: master (7 неясных мест 17.42, 23.08, 26.23, 27.36, 37.61, 39.40, 49.90 с и три «вдоха», по карте слов это концы слов Beach и First), onetext (подписи рисунка вместе с субтитром, форма 029), scenes (лист бюджета и газон возвращаются намеренно), staleframes (6 из 30 кадров вне пересобранных участков чуть отличаются от свежего рендера, пять сверены глазами, рисунок и текст те же).",
+  "subject": "A clip about chassis 45, from your OTSS episode",
+  "text": "Hi Cam, I watched your OTSS episode and cut a clip from it: the 45th Porsche ever made, the year in the shop, and the condo you sold to finish the car for Pebble Beach. 68 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-paulsmith_smith",
   "date": "2026-12-31",
   "lang": "en",
