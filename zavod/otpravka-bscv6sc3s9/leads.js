@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-kellywearstler_wearstler",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Kelly Wearstler · Kelly Wearstler",
+  "sub": "дизайнер интерьеров, основатель студии Kelly Wearstler, Лос-Анджелес; Instagram @kellywearstler, 2 334 819 подписчиков; WhatsApp не найден",
+  "avatar": "",
+  "poster": "img/ms-kellywearstler_wearstler.jpg",
+  "reel": "https://www.instagram.com/reel/DhpylOxzeO8/",
+  "clip": "Client: Me · 52 с · моушн-ролик на английском",
+  "episode": "https://www.kellywearstler.com",
+  "wa": "",
+  "email": "",
+  "ig": "kellywearstler",
+  "src": [
+    "https://www.instagram.com/kellywearstler/ (личный аккаунт)",
+    "https://en.wikipedia.org/wiki/Kelly_Wearstler (первая работа: своя квартира; сама красила стены и делала полы; фотограф; Elle Décor; две комнаты подруги, потом весь дом; ведущий дизайнер отельного бренда)",
+    "https://www.interviewmagazine.com/art/kelly-wearstler («If everything's new, it's boring»)",
+    "https://hmgroup.com/news/hm-home-debuts-at-milan-design-week-presenting-a-landmark-collaboration-with-pioneering-designer-kelly-wearstler/",
+    "Мебель и текстуры: polyhaven.com, CC0",
+    "Модель рук: @webxr-input-profiles/assets 1.0.19, MIT",
+    "Музыка: «Torey», Arulo, https://assets.mixkit.co/music/304/304.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Микс на слух никто не слушал: проверены замеры и расшифровка whisper, все слова на месте. Придуманы соседка Роза, ассистент фотографа Сэм, все реплики, банка с монетой, кресло, лампа и все комнаты; мебель из библиотеки Poly Haven, это не её изделия. «Ни одного клиента» говорит соседка: по Википедии первая дизайнерская работа Келли — своя квартира, до неё были подработки в кино. На журнальной странице нет логотипа Elle Decor, вёрстка наша. В ролике сказано «lead designer» отеля, имя бренда не названо. WhatsApp не найден, только директ. Слабое место: голос Розы из дальней комнаты тише, на телефоне без звука работают субтитры. Красные гейты, пороги не тронуты: static 6.9 % при лимите 5 % (ровные стены и потолок под медленной камерой); master — четыре промежутка по 3,1–3,7 с между событиями в кадре при лимите 3 с, самый длинный на 43-й секунде, камера в них движется.",
+  "subject": "A short motion film about Kelly Wearstler",
+  "text": "Hi Kelly! I made a short motion film about your first client: your own apartment. The neighbor and the rooms are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the H&M Home pieces, the marble knot table or the pool house gallery. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-roxanneassoulin_assoulin",
   "date": "2027-01-01",
   "lang": "en",
