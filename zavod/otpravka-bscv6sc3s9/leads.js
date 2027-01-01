@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bobbyberk_berk",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Bobby Berk · Bobby Berk Home",
+  "sub": "Дизайнер и основатель Bobby Berk Home (Нью-Йорк, теперь ещё и отели): 2 567 671 подписчик у него в @bobby",
+  "avatar": "",
+  "poster": "img/ms-bobbyberk_berk.jpg",
+  "reel": "https://www.instagram.com/reel/DhpEOBTBss1/",
+  "clip": "Scrape the boss off · 60 s · motion reel",
+  "episode": "https://bobbyberk.com",
+  "wa": "",
+  "email": "",
+  "ig": "bobby",
+  "src": [
+    "https://money.com/how-queer-eye-star-bobby-berk-climbed-out-of-600000-in-debt-in-just-6-months",
+    "https://businessofhome.com/articles/bobby-berk-has-paid-his-dues",
+    "https://bobbyberk.com",
+    "https://www.instagram.com/bobby/"
+  ],
+  "check": "Микс не слушан. Придуманы: маляр и помощница, все реплики, вывеска BOSS & CO., бирка и штамп FIRED, розовый листок (слова из его интервью, бумага наша), три двери с табличками, образцы NO, экран звонка, плакаты SALE, щит FOR SALE, пропущенная буква E. Одна работа до этого босса пропущена. «Шесть-семь месяцев» из статьи сказаны как «семь». Длина 60 с, у верхней границы. Красным остался гейт static: 8,7 % при лимите 5 % (гладкие крашеные стены и бумага; камера при этом не стоит, мёртвых пауз 0 %). На 12-й, 38–40-й и 50-й секундах тёмных участков чуть больше нормы. Распознавание слышит «And» вместо «Then» в «Then the old boss calls» и «Home» вместо «Hom» в «Bobby Berk Hom».",
+  "subject": "A sign painter and a new helper scrape a boss's name off a shop window: the shop went to the man that boss fired, who paid for it with sofas sold online",
+  "text": "Hi Bobby! I made a short motion reel about your first shop: the boss who fired you calls and asks you to buy him out. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the Casa Mallorca table for seventy, its pool before and after, ten lamps under $100. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-mernagh-nectar",
   "date": "2027-01-01",
   "lang": "en",
