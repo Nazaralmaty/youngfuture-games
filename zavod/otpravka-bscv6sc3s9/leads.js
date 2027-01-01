@@ -7,6 +7,37 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-luluguinness_guinness",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Lulu Guinness · Lulu Guinness",
+  "sub": "основательница и дизайнер марки сумок Lulu Guinness, Лондон; Instagram @lulu_guinness, 129 224 подписчика; WhatsApp не найден",
+  "avatar": "",
+  "poster": "img/ms-luluguinness_guinness.jpg",
+  "reel": "https://www.instagram.com/reel/Dhq6ZJYRcdj/",
+  "clip": "Nineteen Plants · 49 с · моушн-ролик на английском",
+  "episode": "https://www.luluguinness.com",
+  "wa": "",
+  "email": "",
+  "ig": "lulu_guinness",
+  "src": [
+    "https://www.instagram.com/lulu_guinness/ (личный аккаунт, последний пост 31.12.2026)",
+    "https://www.thenationalnews.com/lifestyle/british-designer-lulu-guinness-to-open-dubai-shops-1.248016 (живые розы дома, портфель из чёрной кожи, подвал, слова байеров, красная помада)",
+    "https://sheerluxe.com/fashion/designer/my-life-in-fashion-lulu-guinness (платья сороковых; сумка с розами сделала её и марку известными)",
+    "https://collections.vam.ac.uk/item/O84226 (чёрный шёлковый атлас, форма вазы, розы из красного бархата)",
+    "https://collections.vam.ac.uk/item/O84227 (фиолетовая сумка с фиалками)",
+    "https://collections.vam.ac.uk/item/O1514115 (клубничная корзинка, 2003)",
+    "https://www.luluguinness.com/products/natural-strawberry-basket-bag",
+    "Растения и текстуры: polyhaven.com, CC0",
+    "Модель рук: @webxr-input-profiles/assets 1.0.19, MIT",
+    "Музыка: «Romantic Vacation», Ahjay Stelino, https://assets.mixkit.co/music/89/89.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "RED: static 6,3 % при пороге 5 %. Стоят в основном сами субтитры: белая строка держится, пока звучит фраза; на кирпичной стене и деревянном столе тоже есть неподвижные клетки. Камера всё время движется. Порог и вход гейта не менял. Остальные гейты зелёные.\nМикс ушами никто не слушал. Распознавание по финальному звуку: все слова на месте. В общем прогоне пропало начало фразы про «make bags», на отдельном куске первого мастера оно слышно; сама реплика с тех пор не менялась.\nВыдумано: Dennis, смотрительница, все их реплики, полив, 18 и 19 растений, ложка, комната музея и ящики, прихожая, бирка «MUSEUM / KEEP DRY». Платье и помада сделаны как реквизит витрины, это не её вещи.\nФакты из двух её интервью и карточек музея, ссылки в src: живые розы дома, портфель из чёрной кожи, подвал, слова байеров, красная помада, платья сороковых, сумка из чёрного атласа с бархатными розами. Фраза байеров сокращена: в источнике «We wish you did more bags like you dress».\nСумка лежит в хранении музея, на витрине её сейчас нет. В фильме музей не назван. Имя марки стоит один раз, на последней бирке. О семье и титуле ничего нет.\nСлабые места: у сумок и платья обобщённая форма, это не точные копии. На 8-й секунде субтитр стоит вплотную под мелкой строкой таблички HANDBAG.",
+  "subject": "A short motion film about Lulu Guinness",
+  "text": "Hi Lulu! I made a short motion film about your rose bag: a new man in a museum waters it by mistake. He and the keeper are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Deck of Cards clutch, the Cloud Clutch or the present clutch. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-anniesloan_sloan",
   "date": "2027-01-01",
   "lang": "en",
