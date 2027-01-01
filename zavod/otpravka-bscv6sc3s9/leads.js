@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sandyliang_liang",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Sandy Liang · Sandy Liang",
+  "sub": "Дизайнер и основательница бренда Sandy Liang (28 Orchard St, Нью-Йорк): флисы, платья, обувь, сумки. 583 262 подписчика",
+  "avatar": "",
+  "poster": "img/ms-sandyliang_liang.jpg",
+  "reel": "https://www.instagram.com/reel/Dhpbqojxnzc/",
+  "clip": "Her brother's old fleece · 50 с · моушн-ролик",
+  "episode": "https://sandyliang.info",
+  "wa": "",
+  "email": "",
+  "ig": "sandyliang",
+  "src": [
+    "https://www.wmagazine.com/story/sandy-liang-designer-interview-vans-collaboration-fleece",
+    "https://interviewmagazine.com/fashion/sandy-liang-is-turning-the-lower-east-side-into-a-fleece-lined-utopia-of-her-own-making",
+    "https://www.nylon.com/fashion/sandy-liang-dog-fleece",
+    "https://www.blackbirdspyplane.com/p/sandy-liang-bbsp-interview",
+    "https://www.garmentory.com/sale/sandy-liang/womens-jackets/921284-sandy-liang-pawn-fleece-in-checkerboard",
+    "https://www.sandyliang.info/",
+    "https://www.instagram.com/sandyliang"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. На 17-й секунде «I'd have lost it on purpose» программа слышит как «I kinda lost it on purpose», в субтитре верно. Послушать это место первым.\n2) Проверки мастера зелёные. Близко к пределу статика: 4,7 % при 5 %. Слабые места: 50 секунд вместо желаемых 30–40; событий 70 в минуту при ориентире 120–150; с 7-й по 10-ю секунду движение тише остального; первое возражение звучит на 4,1 с вместо 4,0.\n3) Придуманы: химчистка, Роза и Дэнни со всеми репликами, девять курток за день, брат у двери, ярлыки и бирки. Что брат пришёл за курткой, тоже выдумка.\n4) Из источников: она донашивала флиски за братом и терпеть их не могла; одежду покупали раз в год на школьных распродажах; в её флисках леопардовые карманы и ярко-лаймовый кант; первую свою куртку на незнакомом человеке увидела на улице, и это была не подаренная другу.\n5) Кремовая куртка собрана по фото её модели Checkers, лаймовый кант добавлен по описанию W Magazine: точно такой модели может не быть. Надпись SANDY LIANG на ленте и ярлыке набрана нашим шрифтом, это не её логотип. Лиц в кадре нет, брат показан силуэтом за стеклом.\n6) WhatsApp не нашли, писать в её Instagram @sandyliang.",
+  "subject": "Nine strangers bring her brother's old fleece to a dry cleaner's; the new guy finds out why, and why the brother now has to wait his turn",
+  "text": "Hi Sandy! I made a short motion reel about Sandy Liang: nine strangers bring your brother's old fleece to the dry cleaner's. No shoot, only public materials, nobody commissioned it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the basement with two vases, a uniform after graduation, a veil next to a fleece. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-templestclair_stclair",
   "date": "2027-01-01",
   "lang": "en",
