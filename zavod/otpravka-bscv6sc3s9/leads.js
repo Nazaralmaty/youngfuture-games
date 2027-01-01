@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lewis-kiln",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Arian Lewis",
+  "sub": "Co-founder and CEO of Kiln (coworking, Utah, 24 locations), guest of Startup Ignition Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-lewis-kiln.jpg",
+  "reel": "https://www.instagram.com/reel/Dhoh-UUhWNN/",
+  "clip": "The pandemic hits, Kiln cuts prices, a few companies refuse the discount and pay the full rate · from 40:35 · 53 s",
+  "episode": "https://kiln.com",
+  "wa": "",
+  "email": "hello@kiln.com",
+  "ig": "kiln.co",
+  "src": "Episode https://www.youtube.com/watch?v=GlVmS3B32v4 («Arian Lewis: Kiln Coworking, Follow Your Gifts Not Passion, Real Estate, WeWork, Barclays, Oxford», 2026-09-17, 69:55). Email hello@kiln.com: https://kiln.com/privacy-policy/. Company Instagram: https://www.instagram.com/kiln.co/ (23,062 followers, last post 23.12.2026, Graph API 31.12.2026). Footage of the rooms in the clip: https://www.instagram.com/reel/DSX1soKifYh/ (Kiln's own reel, Kiln Holladay).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО. Почта и Instagram общие, компании: личных контактов Ариана не нашёл. Фраза про отказ от скидки звучит дважды: в начале как тизер (из 42:38) и ещё раз на своём месте. Порядок изменён в одном месте: «And then the pandemic hit» он говорит до «So we were kind of at a really great place», в ролике эта фраза стоит после «two early locations were full». Перед «Those folks are still members» вырезано начатое и брошенное «some of those are»: по смыслу речь о тех, кто отказался от скидки, точно ли обо всех, он не говорит. Рисунок условный: двенадцать офисов, трое отказавшихся («a few») и высота ценников придуманы, подписи Lehi и Salt Lake взяты из его слов в выпуске. Настоящие комнаты сняты позже, это другая локация (Kiln Holladay), в кадре подписано. Последняя фраза «8 years on» заканчивается интонацией вверх (+1,2 полутона): отрезать её нельзя, перед «8» нет тишины. Красные проверки: closeclose 1.47 и 34.53 с (склейка лица на лицо), master (швы по меткам whisper, неясные места 7.80 и 46.00 с), onetext, p1check, subcontrast.",
+  "subject": "A clip from your Startup Ignition episode",
+  "text": "Hi Arian, I watched your Startup Ignition episode and cut a clip from it: the pandemic hits, you offer Kiln members a discount, and a few companies turn it down and pay the full rate. From 40:35, 53 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-grant-b51",
   "date": "2027-01-01",
   "lang": "en",
