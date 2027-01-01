@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-toryburch_burch",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Tory Burch · Tory Burch",
+  "sub": "основатель и дизайнер бренда Tory Burch, Нью-Йорк; личный Instagram @toryburch, 3 969 377 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-toryburch_burch.jpg",
+  "reel": "https://www.instagram.com/reel/DhqEONTh2xY/",
+  "clip": "No Doors · 46 с · моушн-ролик на английском",
+  "episode": "https://www.toryburch.com",
+  "wa": "",
+  "email": "",
+  "ig": "toryburch",
+  "src": [
+    "https://www.instagram.com/toryburch/ (личный аккаунт, био «Founder & Designer», последний пост 31.12.2026; WhatsApp не найден)",
+    "https://wtop.com/news/2014/07/exclusive-tory-burch-on-life-perpetually-out-of (двери не приехали, брат едет домой за подушками для диванов, ночь, душ, открытие в 10 утра; около 75 % продано в первый день; срочно обратно на фабрики)",
+    "https://patch.com/new-york/soho-little-italy/first-ever-tory-burch-store-closes-nolita (257 Elizabeth St., февраль 2004, первый магазин)",
+    "https://en.wikipedia.org/wiki/Tory_Burch_LLC (400 магазинов, 2026)",
+    "https://therobinreport.com/?p=7583 (оранжевые лакированные двери и латунь в магазинах)",
+    "https://www.toryburch.com (адрес сайта в финале)",
+    "Музыка: «Too Hot», https://assets.mixkit.co/music/858/858.mp3, Mixkit Stock Music Free License",
+    "Модель руки в перчатке: @webxr-input-profiles/assets 1.0.19, MIT",
+    "Все вещи нарисованы кодом, чужих фото и логотипа в кадре нет"
+  ],
+  "check": "Микс на слух никто не проверял, только замеры: −14 LUFS, эффекты на 11,6 дБ тише голоса. Послушай стык перед «I knew it!» (21,7–22,2 с): там музыка обрывается и возвращается. Слабые места: с 19,6 до 22,2 с нет слов, это день открытия, и похож он на ограбление, пока в 28 с не прозвучит «They paid!». В эти секунды у двух-трёх покупателей нога на мгновение видна сквозь платье. Красные проверки: статика 5,4 % при пороге 5 %, это удержанные титры, картинка под ними движется; контраст титра на кадре 20,9 с, где титра нет. Придумано: слесарь, помощница и все их реплики, замок, двери вечером после открытия, снег, фасад и его цвета, одежда и подушки (рисовали сами, на её вещи не похоже). Оранжевые двери есть в описании магазинов бренда, но про самый первый магазин это не подтверждено. По источникам: двери не приехали, брат поехал домой за подушками, открытие в 10 утра, около 75 % продано в первый день, 257 Elizabeth St., февраль 2004, 400 магазинов.",
+  "subject": "A short motion film about Tory Burch",
+  "text": "Hi Tory! I made a short motion film about your first shop, the one that opened before its doors arrived. The locksmith in it is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be your father's corduroys, the Year of the Sheep or the dog accessories. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-savour_tibballs",
   "date": "2027-01-01",
   "lang": "en",
