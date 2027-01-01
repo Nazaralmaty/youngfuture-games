@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-dietlein-hct",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Mark Dietlein",
+  "sub": "Co-founder and CEO of Hale Centre Theatre (Sandy, Utah), guest of Small Lake City Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-dietlein-hct.jpg",
+  "reel": "https://www.instagram.com/reel/Dho400BtdQW/",
+  "clip": "he starts an $82 million theatre with $3 million, bills of $5–10 million come due in two weeks, and the bond is paid off 17 years early · from 43:18 · 53 s",
+  "episode": "https://www.hct.org",
+  "wa": "",
+  "email": "",
+  "ig": "halecentretheatre",
+  "src": "Episode https://www.youtube.com/watch?v=idpLvThQnrc (Small Lake City Podcast, 2026-12-01, 81 min; $42M budget at 54:20, about 600,000 visitors and 850 performances at 24:55). Instagram https://www.instagram.com/halecentretheatre/ (77,672 followers, last post 29.12.2026, Graph API 01.01.2027). The payoff: https://www.ksl.com/article/51420818 ; https://www.deseret.com/business/2025/12/19/sandys-hale-centre-theatre-celebrates-bond-payoff-takes-sole-ownership-of-building/ ; https://sandyjournal.com/2026/02/24/564509/hale-centre-theatre-pays-off-municipal-bond-17-years-early . Stage photo: https://www.instagram.com/p/Dbla75-iwEY/ . Building photo: the episode's thumbnail",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Instagram — страница театра, её ведёт команда, а не сам Марк; личной страницы и почты не нашёл. Одна фраза переставлена: «And so we were 17 years early» в выпуске стоит после «The building structure…». «Sandy City» подписан на рисунке, в клипе он города не называет. Пресса даёт другие суммы (облигация около $42.7M, остаток $33.5M), в кадре только его числа. С фото здания (обложка выпуска) в небе закрашен остаток надписи. Гейты 34 из 37 зелёные. КРАСНЫЕ: master (швы 18.00, 19.48, 33.68 по карте слов, тишина на каждом шве 0.17–0.36 с; неясные места 14.41, 35.44, 36.12, 41.52), tailmouth (50.09 с, фото на концовке), onetext (7 отрезков, 38 с, форма 029). Ревью PASS.",
+  "subject": "A clip about the $82 million theatre, from your podcast episode",
+  "text": "Hi Mark, I watched your Small Lake City episode and cut a clip from it: you start an $82 million theatre with $3 million, and the bond is paid off 17 years early. From 43:18, 53 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-sneex_blakely",
   "date": "2026-12-31",
   "lang": "en",
