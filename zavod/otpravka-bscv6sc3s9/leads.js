@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-drsturm_sturm",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Barbara Sturm · Dr. Barbara Sturm",
+  "sub": "врач, основательница бренда косметики Dr. Barbara Sturm, Дюссельдорф; Instagram @drbarbarasturm, 714 064 подписчика",
+  "avatar": "",
+  "poster": "img/ms-drsturm_sturm.jpg",
+  "reel": "https://www.instagram.com/reel/DhqAZK3uAAv/",
+  "clip": "Number Two · 48 s · motion reel",
+  "episode": "https://www.drsturm.com",
+  "wa": "",
+  "email": "",
+  "ig": "drbarbarasturm",
+  "src": [
+    "https://www.instagram.com/drbarbarasturm/ (личный аккаунт; WhatsApp не найден)",
+    "https://www.maisonette.com/blogs/le_scoop/dr-barbara-sturm (линейка сделана для новорождённой дочери, первый год она была единственной, попросили друзья, пять средств)",
+    "https://hauteliving.com/hautebeauty/630849/dr-barbara-sturm/ («its only customer for the first year»; бальзам для губ, 43 версии)",
+    "https://thedieline.com/blog/2018/6/25/dr-barbara-sturm (упаковка со зверями)",
+    "Модель рук: @webxr-input-profiles/assets 1.0.19, MIT",
+    "Музыка: «A Baby Story», Diego Nava, https://assets.mixkit.co/music/530/530.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Микс на слух никто не проверял, только замеры и распознавание речи: послушай звук целиком.\nВыдумано: стойка, клерк, подруга, очередь, табло с номером, лаборатория из стекла, коляска и все реплики. По интервью правда: первый год единственной пользовательницей была новорождённая дочь, потом попросили друзья, в первой линейке пять средств. Про «первый год был только один крем, а не пять» источники не говорят.\nСлабые места: на экране нет ни одного лица, только руки, варежка и голоса. Адрес drsturm.com стоит на билетах, голосом не назван.\nФирменного заказа не было, упаковки нарисованы нами по фото из интервью.\nОдин красный гейт: между 7,0 и 10,0 секунды 3,03 с без нового предмета при норме 3,0. В это время камера подъезжает к коляске, варежка машет билетом. Три мастера израсходованы, дальше не переделывали.",
+  "subject": "A short motion film about Dr. Barbara Sturm",
+  "text": "Hi Barbara! I made a short motion film about your baby line: for a whole year the counter served one customer, a baby. The counter is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the lip balm in 43 versions, the ski cream or the mother and daughter duo. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-mariatash_tash",
   "date": "2027-01-01",
   "lang": "en",
