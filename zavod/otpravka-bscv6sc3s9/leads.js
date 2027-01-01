@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-alexisbittar_bittar",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Alexis Bittar · Alexis Bittar",
+  "sub": "основатель, дизайнер и единственный владелец бренда украшений Alexis Bittar, Нью-Йорк; личный Instagram @alexisbittar, 395 470 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-alexisbittar_bittar.jpg",
+  "reel": "https://www.instagram.com/reel/DhqUE_qv_v7/",
+  "clip": "Do Not Clean · 54 с · моушн-ролик на английском",
+  "episode": "https://alexisbittar.com",
+  "wa": "",
+  "email": "",
+  "ig": "alexisbittar",
+  "src": [
+    "https://www.instagram.com/alexisbittar/ (личный аккаунт; WhatsApp не найден)",
+    "https://nationaljeweler.com/articles/6795-alexis-bittar-street-merchant-turned-global-giant (15 лет торговли украшениями с антикварного одеяла на улице в SoHo, угол Prince и Greene)",
+    "https://alexisbittar.com/pages/about (1990: Lucite в квартире с одной спальней; 1992: Bergdorf Goodman; 2004: первый магазин в двух кварталах; 2015: бренд продан; 2020: выкуплен после банкротства покупателя; 2021: пять магазинов)",
+    "https://en.wikipedia.org/wiki/Alexis_Bittar (первый блок Lucite в 1990, ручная резьба, снова единственный владелец)",
+    "Фото товаров в витринах: alexisbittar.com, пять снимков",
+    "Музыка: «BRIDGE N° 98», Eugenio Mininni, https://assets.mixkit.co/music/621/621.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Выдуманы химчистка, работник, женщина и все реплики; что одеяло сохранилось и попало в чистку; его узор, следы, пыль и складка; квитанция, карандаш и ручка; форма браслета, бусы, кольца, фасады магазинов и витрина Bergdorf Goodman; «never charged him rent» — шутка героини. Покупатель компании по имени не назван. Факты взяты по ссылкам в src. В витринах пять настоящих фото товаров с их сайта. Ухом микс никто не слушал, музыка выбрана по замерам. Слабое: узор одеяла пёстрый, дальние следы местами сливаются с ним; нижняя треть кадра часто занята плиткой под субтитрами.\n Гейты мастера 3 зелёные, 15 из 15; статичных участков 5,0 % при пороге 5 %. Повтор «a store» на 4.68 с объявлен в reel.json намеренным: она говорит, он переспрашивает. Копия для Instagram сжата до 6,9 МБ без зерна, на резких пролётах она мягче мастера.",
+  "subject": "A short motion film about Alexis Bittar",
+  "text": "Hi Alexis! I made a short motion film about your SoHo quilt: a dry cleaner wants to boil it, and every stain turns out to be your story. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be your flower cart, the pile of antiques or the gold Lioness bag. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-nickfouquet_fouquet",
   "date": "2027-01-01",
   "lang": "en",
