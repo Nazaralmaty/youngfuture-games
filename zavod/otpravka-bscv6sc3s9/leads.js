@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sneex_blakely",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Sara Blakely · Sneex",
+  "sub": "Основательница марки Sneex, туфли на каблуке с посадкой кроссовка, США. Личный Instagram @sarablakely, 1 063 842 подписчика; марка @sneex, 116 866.",
+  "avatar": "",
+  "poster": "img/ms-sneex_blakely.jpg",
+  "reel": "https://www.instagram.com/reel/Dho3EfezFEu/",
+  "clip": "Which half? · 46 s · motion reel",
+  "episode": "https://sneex.com",
+  "wa": "",
+  "email": "",
+  "ig": "sarablakely",
+  "src": [
+    "https://www.instagram.com/reel/DhO0HnngQZa/ : разрезала кроссовок пополам, приклеила к половине шпильки и пару дней ковыляла по дому",
+    "https://www.fox5ny.com/news/sneex-shoes-sarah-blakley-new-product-spanx-high-heel-sneaker : девять фабрик отказали, восемь лет работы",
+    "https://cbsnews.com/news/sneex-stiletto-heel-sneakers-hybrid-spanx-sara-blakely : около 80 % веса на носке в обычном каблуке, около 50/50 у Sneex, каблук три дюйма",
+    "https://sneex.com/products/the-icon : вид туфли, размеры 5–12, фото товара",
+    "https://sneex.com/pages/about : женщины, которые снимают туфли на празднике; логотип сайта",
+    "Контакт: https://www.instagram.com/sarablakely/ , в шапке профиля указан SNEEX",
+    "Музыка: Papa, Michael Ramir C., Mixkit Stock Music Free License (https://assets.mixkit.co/music/879/879.mp3)"
+  ],
+  "check": "Звук никто не слушал ушами: ни голоса, ни музыку, ни общий микс, проверены только приборами. Выдуманы мастерская, мастер, клиентка, их разговор, жена и её золотая пара, орех. Кожа туфли The Icon взята с фото товара на sneex.com. Слабые места: на 19-й секунде орех на миг пролетает перед туфлёй, на 44-й секунде субтитр коротко задевает цифры на весах.",
+  "subject": "Мастерская обуви. Клиентка приносит половину кроссовка, приклеенную к половине шпильки: так первую пару собрала сама Сара. Мастер отказывает десятым после девяти фабрик. Грецкий орех под носком туфли показывает, куда уходят 80 % веса, а золотая пара, которую он сделал жене, стоит с чистой подошвой: домой она идёт босиком.",
+  "text": "Sara, hello! I made a short film about Sneex: half a sneaker glued to half a stiletto, and the cobbler who says no. The scene is made up. No shoot, from your public materials, nobody commissioned it.\nWatch: {reel}\nI have three more topics for you: the Tepper, the Charlie straps, the Lincoln Boot factory. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-levitt-inospace",
   "date": "2027-01-01",
   "lang": "en",
