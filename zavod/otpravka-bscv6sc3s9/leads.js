@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-callies_morey",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Carrie Morey · Callie's Hot Little Biscuit",
+  "sub": "Основательница Callie's Hot Little Biscuit, бисквиты ручной работы почтой и в магазинах (Чарльстон): 32 597 подписчиков у неё, 97 615 у @callieshotlittlebiscuit",
+  "avatar": "",
+  "poster": "img/ms-callies_morey.jpg",
+  "reel": "https://www.instagram.com/reel/DhpLojoPnO2/",
+  "clip": "Callie quit · 53 s · motion reel",
+  "episode": "https://calliesbiscuits.com",
+  "wa": "",
+  "email": "",
+  "ig": "carriebaileymorey",
+  "src": [
+    "https://www.sc.edu/uofsc/posts/2021/12/carrie_morey_hot_little_biscuit.php",
+    "https://girlscouts.org/en/our-stories/alumnae/biscuits_business_balance.html",
+    "https://calliesbiscuits.com/",
+    "https://calliesbiscuits.com/pages/faq-shipping-information",
+    "https://www.instagram.com/callieshotlittlebiscuit/",
+    "https://www.instagram.com/carriebaileymorey/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. Программа слышит верно все реплики, кроме «Huh» на 43-й секунде: в миксе она его не ловит, слышит сразу «Fine. It goes.». Послушать.\n2) Проверки мастера зелёные, но статика на самом пределе: 4,9 % при 5 %. Слабые места: движение с 15-й по 23-ю секунду 8,2 при планке 8,4, событий около 55 в минуту при ориентире 120–150, возражение в споре звучит на 4,5 с, нужно до 4,0.\n3) Придуманы приёмщик посылок и грузчик со всеми репликами, правило про отправителя, бирки и штампы, розовый фартук и оба крючка, игрушечные домики с табличками, стена полок, карточка рецепта с её словами, исправление карандашом, вторая коробка и сообщение от мамы грузчика.\n4) Из источников взяты: мать Callie пекла, ей не понравилось, и она считала идею безумной; заём по 10 000 долларов под дома у каждой, вернули меньше чем за два года; младенец дома на старте; около 2 000 магазинов; всё лепят руками.\n5) Цифра «около 2 000 магазинов» из статьи 2021 года, свежее не нашли.\n6) Бисквит с их фотографии, логотип с их сайта.\n7) WhatsApp не нашли, писать в личный Instagram.",
+  "subject": "A parcel clerk won't ship a box of biscuits because the sender, Callie, quit; the loader finds out why her name is still right",
+  "text": "Hi Carrie! I made a short motion reel about Callie's: a parcel clerk won't ship a box because the sender, Callie, quit. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the monthly biscuit box, pimento cheese vs. biscuit, the office gift. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-ingram-roadscholars",
   "date": "2027-01-01",
   "lang": "en",
