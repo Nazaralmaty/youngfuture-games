@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-arora-aroragroup",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Surinder Arora",
+  "sub": "Founder and chairman of Arora Group (hotels and property, Heathrow and Gatwick), guest of People Property Place Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-arora-aroragroup.jpg",
+  "reel": "https://www.instagram.com/reel/DhquAvWRUI7/",
+  "clip": "the Penta Hotel cannot pronounce Surinder and hires him as Simon, he works two jobs by bicycle, buys that hotel, and the old concierge asks to keep his job · from 26:00 · 53 s",
+  "episode": "https://thearoragroup.com",
+  "wa": "",
+  "email": "arora@thearoragroup.com",
+  "ig": "arora_group",
+  "src": "Episode https://www.youtube.com/watch?v=BCvyQRnfqsQ (People Property Place Podcast, 2026-12-07, 60:19). Email arora@thearoragroup.com and phone +44 20 8757 7696: https://www.thearoragroup.com/contact-us (read 01.01.2027). Instagram https://www.instagram.com/arora_group/ (3,131 followers, last post 23.12.2026, Graph API). Hotel photo and history: https://thearoragroup.com/about/our-history",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта и Instagram — компании, а не личные. Фразы переставлены: сначала 26:00 (имя и «вдвое больше работать»), потом 12:40 (часы работы), потом 47:58 (покупка отеля). Реплика ведущего «You also bought the hotel…» оставлена, его лица в кадре нет. Люди, бейдж и табличка «Owner» нарисованы нами; фото отеля — с сайта Arora Group. Про кризис 2008 года и спор с Хитроу не писать. Красные проверки: master (4 шва, которые карта слов считает внутри слова — 2,22, 9,10, 35,22, 43,78 с, по уровню там 0,16–0,32 с тишины; 5 неясных мест без доказательства — 11,68, 27,62, 31,66, 35,48, 38,82 с), onetext (подписи рисунка вместе с субтитром, форма ролика 029), p1check (в исходнике камера уходит на ведущего, эти кадры закрыты рисунком), zoomsmooth (8,97 с: склейка двух фраз, камера стоит).",
+  "subject": "A clip about Simon and the Penta Hotel, from your podcast episode",
+  "text": "Hi Surinder, I watched your People Property Place episode and cut a clip from it: the Penta Hotel hires you as Simon because they can't pronounce Surinder, and later you buy the hotel. From 26:00, 53 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-em-dayako",
   "date": "2027-01-02",
   "lang": "ru",
