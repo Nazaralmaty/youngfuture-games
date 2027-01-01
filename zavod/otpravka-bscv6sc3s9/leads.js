@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-contaldo-gennaro",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Gennaro Contaldo",
+  "sub": "Chef from Minori, author of «Hidden Italy», guest of HUNGRY.",
+  "avatar": "",
+  "poster": "img/zs-gs-contaldo-gennaro.jpg",
+  "reel": "https://www.instagram.com/reel/Dhq1R7YR1yn/",
+  "clip": "his father left him at a friend's restaurant until the afternoon and came back three years later; he is still in the kitchen at 78 · from 31:25/33:06 · 45 s",
+  "episode": "https://lnk.to/GennarosHiddenItaly",
+  "wa": "",
+  "email": "",
+  "ig": "gennarocontaldo",
+  "src": "Episode https://www.youtube.com/watch?v=BJBvn_Krdkk («HUNGRY.», 2026-10-26, 99:04; his name is in the title). Instagram https://www.instagram.com/gennarocontaldo/ (1,011,779 followers, last post 31.12.2026, Graph API 02.01.2027). Book and restaurant: https://www.instagram.com/reel/DdQ7rhioWfY/ . His photo in chef whites is a frame of his own reel (ig/37 in _src). Photo of Minori: Wikimedia Commons, «Minori desde el mar.JPG», Miguel Hermoso Cuesta, CC BY-SA 4.0, cropped.",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: первая фраза стоит в выпуске на 33:06, последняя («most of the time in the kitchen, which I still do now») на 31:25, «because I loved it so much» переставлена после «to help him». Слово «it» в ней спорное: распознавание слышит и «him». У него миллион подписчиков, скорее всего есть своя видеокоманда; почты не нашёл, только Instagram. Гейты красные: master (первый звук 0,12 с при норме 0,1; повторы «in the afternoon» и «a friend of» — его собственные фразы), onetext (4 места, 8,7 с: плашка рядом с субтитром), frame (линии рисунка уходят за край кадра). Шов на «cart.» (14,02 с) отмечен при обрезке, тишины 0,20 с.",
+  "subject": "Your father and the three-year afternoon, as a clip",
+  "text": "Hi Gennaro, I watched your HUNGRY. episode and cut a clip from the story about Alfonso's restaurant: your father says he'll pick you up in the afternoon, and comes back three years later. It starts at 33:06, 45 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-endo-rotunda",
   "date": "2027-01-02",
   "lang": "en",
