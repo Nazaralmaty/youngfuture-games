@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mello-a1garage",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Tommy Mello",
+  "sub": "Founder of A1 Garage Door Service, guest of The Carlos Reyes Show",
+  "avatar": "",
+  "poster": "img/zs-gs-mello-a1garage.jpg",
+  "reel": "https://www.instagram.com/reel/Dhqv59xMUMr/",
+  "clip": "the best week in Milwaukee was $8,900, he sends the top guy, they give him the worst jobs, he brings $23,500 · from 29:06 · 44 s",
+  "episode": "https://www.homeservicefreedom.com/",
+  "wa": "",
+  "email": "",
+  "ig": "officialtommymello",
+  "src": "Episode https://www.youtube.com/watch?v=bi3vXFffutQ («Tommy Mello: From $50K in Debt to a $2 Billion Exit», 2026-10-06, 73:45). Instagram https://www.instagram.com/officialtommymello/ (209,658 followers, last post 2026-12-31), linked in the episode description. Company https://www.instagram.com/a1garagedoorservice/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО. Фраза «You go to the overgrown landscaping, the worst parts of town» сказана на 28:55, до истории, и переставлена после «Give him bad jobs». Вырезано «So he did 3X» (по его же цифрам 2,64) и строка про район города. Вопрос «In a month or a week?» задаёт ведущий. Почты и WhatsApp нет, только его Инстаграм. Гейты мастера №2: красные master (3 неясных участка звука: 4,54, 28,42, 37,56 с) и onetext (подписи рисунка вместе с субтитром, 25,6 с).",
+  "subject": "A clip from your Carlos Reyes Show episode",
+  "text": "Hi Tommy, I watched your episode on The Carlos Reyes Show and cut a clip from it: you send your top guy to Milwaukee, he gets the worst jobs and comes back with $23,500. From 29:06, 44 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-arora-aroragroup",
   "date": "2027-01-01",
   "lang": "en",
