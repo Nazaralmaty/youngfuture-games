@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-leebroom_broom",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Lee Broom · Lee Broom",
+  "sub": "Founder of the lighting and furniture brand Lee Broom, London and New York. Instagram @leebroom, 129 905 followers.",
+  "avatar": "",
+  "poster": "img/ms-leebroom_broom.jpg",
+  "reel": "https://www.instagram.com/reel/DhpvPS-PCYF/",
+  "clip": "Ten Digits · 52 s · motion reel",
+  "episode": "https://leebroom.com",
+  "wa": "",
+  "email": "",
+  "ig": "leebroom",
+  "src": [
+    "https://www.sightunseen.com/?p=10728 : театральная школа, конкурс модельеров, автограф, номер телефона, два дня в студии, поезд, около 100 рисунков, стажировка",
+    "https://leebroom.com/pages/about : 17 лет на конкурсе, British Design Award 2012",
+    "https://leebroom.com/product/crystal-bulb/ : лампа Crystal Bulb, хрусталь, латунь",
+    "https://leebroom.com/pages/contact : шоурум 95 Rivington Street, London",
+    "Контакт: https://www.instagram.com/leebroom/",
+    "Музыка: Little Bells, Diego Nava, Mixkit Stock Music Free License (https://assets.mixkit.co/music/506/506.mp3)"
+  ],
+  "check": "Придумано: мастер, заказчица, их разговор, клочок в раме, сами цифры (071 946 0183, британский диапазон номеров для кино), обратный билет под ножницами, молоток, карточка INTERN, лампа над верстаком. Имя судьи в ролике не названо, в интервью оно есть. Реплика 17 на слух может звучать «And she wasted», реплика 4 — «The judge's». Музыку и сведение ушами никто не проверял. Красные проверки: реплика 20 («He did.») не связана с описанием кадра, потому что в ней нет длинных слов; на движениях камеры предметы на доли секунды режутся краем кадра и заходят под субтитры.",
+  "subject": "Багетная мастерская в Лондоне. Мастер отказывается вставлять в золото клочок с десятью цифрами. Это номер судьи, у которой Ли Брум в семнадцать лет попросил автограф. Отказ держится, пока мастер не поднимает голову: над его верстаком висит Crystal Bulb, лампа Ли Брума.",
+  "text": "Hi Lee! I made a short motion reel about Lee Broom: a framer won't put ten digits in gold, until he looks up at his lamp. No shoot, only your public materials, nobody commissioned it. The scene is invented.\nWatch: {reel}\nThree more topics: Chant, the Aurora Christmas tree, the Lladró lanterns. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-bibhumohapatra_mohapatra",
   "date": "2027-01-01",
   "lang": "en",
