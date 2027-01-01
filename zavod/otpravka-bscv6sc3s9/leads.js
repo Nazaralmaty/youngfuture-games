@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-philiptreacy_treacy",
+  "date": "2026-12-30",
+  "lang": "en",
+  "name": "Philip Treacy · Philip Treacy London",
+  "sub": "шляпный мастер, основатель Philip Treacy London; Instagram @philiptreacy, 414 583 подписчика, магазин на 69 Elizabeth Street, Лондон",
+  "avatar": "",
+  "poster": "img/ms-philiptreacy_treacy.jpg",
+  "reel": "https://www.instagram.com/reel/DhpPG-cs6ON/",
+  "clip": "Five Minutes · 49 с · моушн-ролик на английском",
+  "episode": "https://www.philiptreacy.co.uk",
+  "wa": "",
+  "email": "",
+  "ig": "philiptreacy",
+  "src": [
+    "https://www.instagram.com/philiptreacy/ (личный аккаунт, последний пост 29.12.2026, адрес магазина в шапке профиля; WhatsApp не найден)",
+    "https://www.philiptreacy.co.uk/en/press/careers",
+    "https://www.shift.jp.org/en/archives/2007/08/philip_treacy.html (мамина машинка под запретом, пять минут, пока она кормит кур; шляпы для кукол сестры; сосед и слова отца «Whatever makes him happy»)",
+    "https://www.wmagazine.com/fashion/philip-treacy-hats-milliner-interview (головной убор из чёрных петушиных перьев, закрывший модель целиком)",
+    "Музыка: Mixkit 4 «Delightful» (Ahjay Stelino), https://assets.mixkit.co/music/4/4.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: курица, петух и все их реплики, хвост петуха, ведро вместо часов, две кепки над оградой, кукла и её шляпка, вид дома и магазина. Слова отца «Whatever makes him happy» и соседа взяты из его интервью, их пересказывает петух. Фамилия звучит как «Трейси», источника с произношением не нашёл. Звук проверен распознаванием и измерениями, ушами никто не слушал. Показ и дом моды с шляпой из перьев в ролике не названы. Гейт master красный: по списку событий 3.98 с без новой вещи с 9.1 с; в кадре там камера уходит от окна к маме с ведром (около 10.9 с).",
+  "subject": "A short motion film about your first hats",
+  "text": "Hi Philip! I made a short motion film about your first hats: a hen and a rooster eat slowly so a boy gets five minutes at his mother's sewing machine. The birds are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the glass teardrop, the cream blade or the magenta swirl. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-sammcknight_mcknight",
   "date": "2026-12-31",
   "lang": "en",
