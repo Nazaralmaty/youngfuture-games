@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-frangias-spiros",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Vasilios Frangias",
+  "sub": "Owner of Spiro's Auto (Peabody, MA), guest of Found Local Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-frangias-spiros.jpg",
+  "reel": "https://www.instagram.com/reel/DhoeZgNx6YS/",
+  "clip": "a kid's Jeep loses its transmission, Vasili pays $6,000 in his first year, 15 referred customers bring $60,000 · opens on a line from 26:27, then from 25:00 · 53 s",
+  "episode": "https://spirosauto.com",
+  "wa": "",
+  "email": "",
+  "ig": "spirosauto",
+  "src": "Episode https://www.youtube.com/watch?v=D-fw9J6V-EE (Found Local Podcast, host Rock Sfeir, 2026-12-30, 72:14). Instagram https://www.instagram.com/spirosauto/ : named by him in the episode at 53:09, 1,911 followers, 474 posts, last post 2026-12-31 (checked 2026-12-31). Site https://spirosauto.com (403 to scripts)",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Instagram компании, не личный; почты и WhatsApp не нашёл, сайт не открылся (403). В био телефон 978-817-2949. Филлеры НЕ ПРОВЕРЕНО: вырезаны по карте слов, на слух никто не проверял. Джип на фото с его стоянки, не тот самый. RED 4 из 36: master (3 шва по карте слов, на волне тишина 0.23 / 0.32 / 0.35 с; 2 «вдоха» 16.68 и 30.49 с внутри слов transmission и six, не заглушены), zoomsmooth (0.87 с, наш наезд 24% за 1.17 с, пик 4.9%/кадр; 2.07, 3.07, 3.13, 3.77 с, у жёстких склеек 2.00 и 3.07), onetext (8 участков, 30.6 с: подписи рисунка + субтитр), p1check (склейка камер исходника у края куска, 25:54 выпуска; тон конца не измерен). «over the years» в конце сказано шёпотом и поднято на 7-13 дБ.",
+  "subject": "A clip from your Found Local episode",
+  "text": "Hi Vasili, I watched your Found Local episode and cut a clip from it: a kid's Jeep loses its transmission, you pay the six grand in your first year, and 12 years later he has sent you 15 customers. From 25:00, 53 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-bradley-blkbox",
   "date": "2027-01-01",
   "lang": "en",
