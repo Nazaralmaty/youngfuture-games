@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-davidyurman_yurman",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "David Yurman · David Yurman",
+  "sub": "Скульптор и сооснователь ювелирного дома David Yurman (Нью-Йорк), вместе с женой Sybil: 1 011 536 подписчиков у @davidyurman",
+  "avatar": "",
+  "poster": "img/ms-davidyurman_yurman.jpg",
+  "reel": "https://www.instagram.com/reel/DhrBL_SPpoG/",
+  "clip": "Not for sale · 46 s · motion reel",
+  "episode": "https://www.davidyurman.com",
+  "wa": "",
+  "email": "",
+  "ig": "davidyurman",
+  "src": [
+    "https://www.1stdibs.com/introspective-magazine/?p=779943",
+    "https://www.davidyurman.com/world-of-yurman/timeline.html",
+    "https://www.davidyurman.com/stores",
+    "https://www.instagram.com/p/DgxsP4KRZnr/",
+    "https://www.instagram.com/davidyurman/"
+  ],
+  "check": "Придумано: ночная галерея, охранник и ассистентка и все их реплики, табличка NOT FOR SALE, красные кружки SOLD, таблички NO и YES, синий бюст, гости галереи, силуэт женщины и город за окном (сгенерированы), горелка, катушка, скручивание проволоки в кадре. Четыре проданных ожерелья нарисованы по фото единственного: как они выглядели, в источниках нет. Браслет Cable нарисован по описанию «золотая проволока, розовый турмалин и изумруд на концах», остальной вид наш. По источникам: Дэвид сделал ожерелье для Sybil, она пришла в нём в галерею, женщина там попросила ещё, он сказал «нет», она «да», к их возвращению домой продано четыре (слова Sybil, 1stdibs); 1971 ожерелье, 1982 первый Cable из 50 футов золотой проволоки (таймлайн бренда), отсюда «eleven years later». Последняя реплика «Sybil said no» опирается на её слова, что своё ожерелье она продавать не собиралась. Фото настоящие: ожерелье 1971 года, Дэвид в 1964 (вырезан из общего снимка), Sybil из поста бренда в Instagram; права на фото не запрашивали. Проверки мастера зелёные; сравнение концовки к этой папке неприменимо. По спору 3 из 4: возражение на 4,1 с вместо 4,0. Микс никто не слушал ушами: распознавание на полном миксе один раз приняло «What's it for?» за «What's at four?», отдельно и с соседними фразами слышит верно. Автор музыки взят из имени файла Mixkit (714). Контакт: страница бренда с 1 011 536 подписчиками, читать может команда, а не сам Дэвид.",
+  "subject": "A necklace marked Not for sale was sold four times in one evening, and the four still had to be made",
+  "text": "Hi David! I made a short motion reel about the necklace you welded for Sybil: nobody was selling it, and it was sold four times. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: jewelry for bread, the 1979 rings, the discarded pearls. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-margarethowell_howell",
   "date": "2027-01-01",
   "lang": "en",
