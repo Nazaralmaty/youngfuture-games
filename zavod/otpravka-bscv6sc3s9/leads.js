@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bibhumohapatra_mohapatra",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Bibhu Mohapatra · Bibhu Mohapatra",
+  "sub": "Основатель и дизайнер модного дома Bibhu Mohapatra, Нью-Йорк, ателье по записи. Личный Instagram @bibhumohapatra, 179 659 подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-bibhumohapatra_mohapatra.jpg",
+  "reel": "https://www.instagram.com/reel/Dhps3upuPw-/",
+  "clip": "Question one · 46 s · motion reel",
+  "episode": "https://bibhu.com",
+  "wa": "19178330271",
+  "email": "",
+  "ig": "bibhumohapatra",
+  "src": [
+    "https://cfda.com/news/bibhu-mohapatra-on-his-roots-his-american-dream/ : родом из Одиши, магистратура по экономике в Юте, мама научила шить, платья для сестры, тестовое задание FIT, первая леди в Дели",
+    "https://utahstatemagazine.usu.edu/?p=9047 : профессор увидел эскизы и на следующий день принёс две брошюры школ моды",
+    "https://www.orissapost.com/i-was-in-seventh-heaven-bibhu : платье в Дели",
+    "https://www.thenationalnews.com/michelle-obama-wears-bibhu-mohapatra-outfit-on-india-trip-1.118638 и https://obama.artifacts.archives.gov/objects/39630/blue-poppy-dress : как выглядит платье",
+    "https://bibhu.com : ателье по записи, контакты; WhatsApp +1 917 833 0271 — линия компании",
+    "Контакт: https://www.instagram.com/bibhumohapatra/",
+    "Музыка: Sicilian Coffee, Eugenio Mininni, Mixkit Stock Music Free License (https://assets.mixkit.co/music/613/613.mp3)"
+  ],
+  "check": "Микс на слух не проверен: голоса, музыка и звуки собраны кодом, послушать целиком. Совпадение склеек с тактами музыки не измерено.\nПридуманы оба преподавателя, все реплики, график с рукавом, оценка, чемодан и телефоны. По источникам настоящие: магистратура по экономике в Юте, профессор, который заметил эскизы и принёс брошюры, мама и платья для сестры, домашнее задание FIT «одеть первую леди», платье в Дели.\nПлатье в Дели не было тем тестовым заданием, ролик этого и не говорит: сначала «He got in», потом «Years later».\nПервая леди не названа и не показана, видно только платье. Рисунок маков сделан по пресс-фото и отличается от настоящей ткани.\nWhatsApp +1 917 833 0271 — линия компании, не личный номер. Основной путь — директ @bibhumohapatra.",
+  "subject": "Ночью в Юте два преподавателя проверяют домашнюю работу по экономике, а у неё рукав: спрос и предложение сходятся на талии платья. Оценку поставить нельзя, пока нет спроса. По дороге выясняется, кто научил автора шить, куда его отправили учиться и чьё платье сошло с самолёта в Дели. Потом звонят телефоны.",
+  "text": "Hi Bibhu! I made a short motion reel about your economics homework in Utah: it has a sleeve, and two teachers can't grade it. No shoot, only public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: the marigold gown, the Ritz in Paris, your Aida costumes. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-prabalgurung_gurung",
   "date": "2027-01-01",
   "lang": "en",
