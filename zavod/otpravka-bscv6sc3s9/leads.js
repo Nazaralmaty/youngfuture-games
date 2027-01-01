@@ -7,6 +7,44 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-billyreid_reid",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Billy Reid · Billy Reid",
+  "sub": "основатель и дизайнер бренда Billy Reid, Флоренс, Алабама · 134 217 подписчиков · страница бренда под его именем",
+  "avatar": "",
+  "poster": "img/ms-billyreid_reid.jpg",
+  "reel": "https://www.instagram.com/reel/DhqjgI-Mdym/",
+  "clip": "Thirty Coats · 53 s · motion reel",
+  "episode": "https://www.billyreid.com",
+  "wa": "",
+  "email": "",
+  "ig": "billy_reid",
+  "src": [
+    "https://www.instagram.com/billy_reid/ (страница бренда под его именем)",
+    "https://www.al.com/entertainment/2018/06/billy_reid_fashion_designer.html («We need 30 coats», снято с производства, восстановили выкройку, имя не из кино)",
+    "https://billyreid.com/products/bond-peacoat-navy (назван по магазину на Bond Street в Нью-Йорке; фото изделия)",
+    "https://en.wikipedia.org/wiki/Billy_Reid_(fashion_designer) (заказы из 25 стран, студия над магазином в старом книжном)",
+    "music: Hey Billy, Mixkit 803, https://assets.mixkit.co/music/803/803.mp3, Mixkit Stock Music Free License",
+    "wood textures: Poly Haven, CC0"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "контакт: @billy_reid — страница бренда под его именем, читает её, скорее всего, команда; WhatsApp не найден",
+    "в декабре 2026 у Билли Рида умер отец (пост от 13.12): в фильме и письме этого нет, но, может быть, с отправкой стоит подождать",
+    "выдумано: оба голоса, весь диалог, «он падает с крыш», секретность, коробка и этикетка, одно оставшееся пальто, вид студии; из источников: 30 пальто, снято с производства, найденная выкройка, имя по Bond Street, 25 стран",
+    "название фильма и имя героя в ролике не звучат: намёк держится на слове Bond",
+    "гейт noir красный: он не узнаёт в описании кадра строки 11, 12, 14 и считает телефон в первом кадре «звонком вместо вещи» — на экране пальто, правку не делал",
+    "слабое место: адрес billyreid.com на коробке закрыт субтитром, чисто виден последние полторы секунды",
+    "«Don't you dare! Start cutting!»: пауза между фразами 0,17 с, на слух может слиться в «не смей резать»; смысл держат субтитр и ножницы",
+    "в ig.mp4 на взмахе пальто около 43 с пара кадров с лёгкими квадратами сжатия",
+    "страны на бирках не названы: источник даёт только число 25"
+  ],
+  "subject": "Thirty peacoats for one man who can't be named",
+  "text": "Billy, hello! I made a short film about your Bond Peacoat: a film crew phones Florence for thirty of them, and the pattern is long retired. The scene is made up from public facts, nobody commissioned it.\nWatch: {reel}\nThree more topics: the yellowhammer on your ribbon, your 7-acre cotton field, a knot in a plank. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-trishmcevoy_mcevoy",
   "date": "2027-01-01",
   "lang": "en",
