@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-menghini-sixstories",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Ross Menghini",
+  "sub": "guest of The Naked Founder (BusinessCloud) · co-founder and CEO of Six Stories, Manchester (bridal and occasionwear, £15M, 20 staff, 463K on Instagram)",
+  "avatar": "",
+  "poster": "img/zs-gs-menghini-sixstories.jpg",
+  "reel": "https://www.instagram.com/reel/DholhUwhH0r/",
+  "clip": "15,000 free T-shirts for brides whose weddings COVID cancelled · from 21:39 · 62 s",
+  "episode": "https://www.sixstories.com",
+  "wa": "",
+  "email": "heythere@sixstories.co.uk",
+  "ig": "rossmenghini",
+  "src": "Episode https://www.youtube.com/watch?v=k0SPS__pE1Q (uploaded 2026-10-27, 49:35, BusinessCloud @BCloudUK, 123 subscribers; £15M in the title and description). Email heythere@sixstories.co.uk — company contact page https://www.sixstories.com/policies/contact-information (general address, not personal). Instagram https://www.instagram.com/rossmenghini/ (personal, bio «Co-owner & CEO @sixstories», 792 followers per the pool row, not re-read on this Mac); company https://www.instagram.com/sixstories/ (linked from https://www.sixstories.com/). 20 staff — 25:20 in the episode; 463,000 Instagram and 64K TikTok followers — 31:00.",
+  "check": "П1 Елжан не слушал (mp3 в B/П1/). Рынок en: письмо на общий email компании, личного не нашёл; Instagram личный. Порядок переставлен: его строка «We ended up giving away in those two lockdowns, 15,000 T-shirts» стоит тизером в начале. Вторым ухом не проверено: сколько раз «ping» (whisper 5, субтитры YouTube 6) и «put that live» (whisper слышит «like»). Кадры ведущего (Chris Maguire) и вшитые субтитры выпуска закрыты листом. Фото платьев бренда не использованы (скромность). Филлеры машиной не проверены (нет venv-f5 на M1).",
+  "subject": "A clip from your episode «From 15,000 FREE T-Shirts»",
+  "text": "Hi Ross, I watched «From 15,000 FREE T-Shirts to a £15M Fashion Brand» and cut a clip from it: the free T-shirts for brides whose weddings COVID cancelled. From 21:39, 62 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-rouleau-unscented",
   "date": "2026-12-31",
   "lang": "en",
