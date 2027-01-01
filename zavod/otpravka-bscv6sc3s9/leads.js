@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-matthewwilliamson_williamson",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Matthew Williamson · Matthew Williamson",
+  "sub": "Дизайнер интерьеров, обоев и товаров для дома (Лондон и Дейя, Майорка), основатель магазина Caserra 71: 286 949 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-matthewwilliamson_williamson.jpg",
+  "reel": "https://www.instagram.com/reel/DhpfInutDue/",
+  "clip": "Same Tin · 50 s · motion reel",
+  "episode": "https://www.matthewwilliamson.com",
+  "wa": "",
+  "email": "",
+  "ig": "matthewwilliamson",
+  "src": [
+    "https://www.instagram.com/matthewwilliamson/",
+    "https://www.hellomagazine.com/profiles/20091008570/matthew-williamson/",
+    "https://www.instagram.com/p/DhC7GkPGpdo/",
+    "https://www.pickleson.co.uk/journal/shutterly-fabulous-k7p84",
+    "https://www.pickleson.co.uk/shop-paint-colours/p/perfect-plaster-paint",
+    "https://odalisquemagazine.com/2026/07/24/just-like-a-dream-an-interview-with-matthew-williamson/",
+    "https://doi.org/10.1068/p080413",
+    "https://doi.org/10.1038/nn1099"
+  ],
+  "check": "1. На слух микс и голоса не проверены: слова сверил whisper, громкость измерена. Послушать целиком. Первое «Oh, are they?» звучит быстро: в полном миксе whisper его пропустил, отдельно слышит верно.\n2. Тест честный: обе птицы в мастере одного цвета (RGB 176,102,124 и 178,103,124), разницу дают только полосы. В последней паре краски правда разные: Paloma Peach и Poolside Pink. На телефоне проверь, что в первом кадре одна птица читается розовой (она уходит в персик), другая фиолетовой.\n3. Красный гейт один: static, 28,9 % при лимите 5 %. Для этого жанра он не показателен, у самого референса 25 %. Гейт flashes не запускался: ему нужен spec.js, здесь его нет. Мастер 2 из 3.\n4. Отчётом, не красным: 69 событий в минуту при ориентире 120–150, возражение звучит на 4,1 с при ориентире до 4,0. Длина 50 с, больше желаемых 30–40.\n5. Придумано нами: павлин, оформительница, обои с птицами, заказ и все реплики. Павлин взят от «глазков» павлиньего пера, его частого мотива.\n6. Шестнадцать красок сделаны вместе с Pickleson Paint Co. В голосе звучит «Matthew Williamson made sixteen paints», Pickleson виден только адресом на карточке образцов. Соседей для каждого цвета называют описания на сайте Pickleson.\n7. Цвета банок сняты с фото на сайте, на экране они близкие, не точные. Банки нарисованы, это не их этикетка.\n8. WhatsApp не нашёл, писать в его личный Instagram @matthewwilliamson. На его странице указана почта studio@matthewwilliamson.co.uk.\n9. Музыка Owies Ukulele (Mixkit, бесплатная лицензия).",
+  "subject": "A vain peacock swears one wallpaper bird is pink and the other purple. Both came from one tin of Pedro Pink. Then he meets a pair that really is two tins",
+  "text": "Hi Matthew! I made a short motion reel about your Pickleson paints: a peacock swears one bird is pink and one is purple, but both came from one tin. The scene is made up, from public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the till cabinet that became a rug, the Luna lamp, 16 shades on one wall. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-tomdixon_dixon",
   "date": "2027-01-01",
   "lang": "en",
