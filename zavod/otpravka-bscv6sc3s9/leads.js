@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ireneneuwirth_neuwirth",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Irene Neuwirth · Irene Neuwirth",
+  "sub": "основательница и дизайнер Irene Neuwirth (ювелирные украшения, Лос-Анджелес и Нью-Йорк); Instagram @ireneneuwirth, 135 361 подписчик",
+  "avatar": "",
+  "poster": "img/ms-ireneneuwirth_neuwirth.jpg",
+  "reel": "https://www.instagram.com/reel/DhpircxOBQg/",
+  "clip": "Has It Got Stairs? · 52 с · моушн-ролик на английском",
+  "episode": "https://ireneneuwirth.com",
+  "wa": "",
+  "email": "",
+  "ig": "ireneneuwirth",
+  "src": [
+    "https://www.instagram.com/ireneneuwirth/ (прочитан 31.12.2026: 135 361 подписчик, последний пост 16.12.2026; WhatsApp не найден)",
+    "https://www.jckonline.com/magazine-article/theres-something-about-irene-the-fantastic-origin-story-of-irene-neuwirths-colorful-jewels",
+    "https://quintessenceblog.com/?p=13427",
+    "https://ireneneuwirth.com/pages/about",
+    "https://ireneneuwirth.com/collections/gumball",
+    "Музыка: «Holiday Fun», https://assets.mixkit.co/music/87/87.mp3, Mixkit Stock Music Free License",
+    "Модель руки: WebXR generic-hand, @webxr-input-profiles/assets 1.0.19, MIT"
+  ],
+  "check": "Придумано: уборщик, продавщица, лестница, катящиеся бусины, ножницы, стопка записок и все реплики, кроме трёх цитат Айрин из JCK. В письме сказано, что уборщик и лестница придуманы. Первые десять украшений я придумал по виду: их фото не нашёл. В статье «10 pieces of jewelry», в ролике это ожерелья. Факты: преподавала верховую езду, сделала десять вещей для удовольствия, отправила с запиской маркером, жала повтор набора, купила билет после звонка, закупщики взяли всё, всё порвалось, потом она училась и три года делала всё сама. Название магазина не звучит. Бирюзовое ожерелье построено по фото с их сайта, застёжка проще настоящей. Витрина на 937 Madison условная, не их фасад. Красный гейт один: static 6,2 % при пороге 5 %, это стоящие субтитры: те же кадры без них дают 3,1 %. В кадре 47 событий в минуту при ориентире 120, спор по отчёту 2 из 4. На 47-й секунде табличка с адресом около полусекунды стоит вплотную к субтитру. WhatsApp нет, писать в директ. Сведение на слух никто не проверял, только замеры.",
+  "subject": "A short motion film about Irene Neuwirth",
+  "text": "Hi Irene! I made a short motion film about your first ten pieces: the redial button, the plane ticket and the day every piece broke. The janitor and the stairs are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be a pet portrait, a Golden Blossom or Fruit Leather. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-melbas_wilson",
   "date": "2027-01-01",
   "lang": "en",
