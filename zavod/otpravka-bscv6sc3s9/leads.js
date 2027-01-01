@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-stephenjones_jones",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Stephen Jones · Stephen Jones Millinery",
+  "sub": "Шляпник и основатель Stephen Jones Millinery (Ковент-Гарден, Лондон): авторские и свадебные шляпы, линии Miss Jones и Jones Boy. 188 325 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-stephenjones_jones.jpg",
+  "reel": "https://www.instagram.com/reel/DhppY4sBk_L/",
+  "clip": "A hat from breakfast · 51 с · моушн-ролик",
+  "episode": "https://www.stephenjonesmillinery.com",
+  "wa": "",
+  "email": "",
+  "ig": "stephenjonesmillinery",
+  "src": [
+    "https://en.wikipedia.org/wiki/Stephen_Jones_(milliner)",
+    "https://uk.finance.yahoo.com/news/princess-diana-wearing-hat-got-060000731.html",
+    "https://www.stephenjonesmillinery.com",
+    "https://www.tatlerasia.com/style/fashion/sg-stephen-jones-milliner-hat-making-christian-dior",
+    "https://www.instagram.com/stephenjonesmillinery"
+  ],
+  "check": "Сведение ушами не слушал никто: голоса, музыка и звуки проверены только приборами. Выдумано: мастер Мод, помощник Тед и все их слова, корзина для обрезков, латунная табличка, сестра, пришедшая за блузкой. Факты: шляпа из картона, обтянутого голубым крепом, пластиковый цветок с заправки, приняли из-за «современности» цветка (Википедия); блузка сестры и пачка от хлопьев (Yahoo). Источники расходятся, ирис это или розы, поэтому в ролике просто «цветок». Фраза про похороны пересказана по его интервью, дословно там грубее. Слабые места: шёлковые цветы в ящиках видны мелко, слово CEREAL на экране без марки; зал шляп открыт около секунды. Instagram @stephenjonesmillinery — аккаунт компании, личного не нашёл.",
+  "subject": "The hat made from a cereal box and his sister's blouse, and the free petrol-station flower that got him into the hat room",
+  "text": "Hi Stephen! I made a short motion reel about Stephen Jones Millinery: the hat you made from a cereal box and your sister's blouse. The scene is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: one pink hat in a black suitcase, the 1980 salon, hats at an art show. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-firmdale_kemp",
   "date": "2027-01-01",
   "lang": "en",
