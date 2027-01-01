@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-rouleau-unscented",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Anie Rouleau",
+  "sub": "guest of Smart Women Big Deals (host Liza Kaufman) · founder & president of The Unscented Company, Montreal; nearly 500 Canadian Tire stores, Costco, Whole Foods (episode description); Instagram @unscentedco 33K",
+  "avatar": "",
+  "poster": "img/zs-gs-rouleau-unscented.jpg",
+  "reel": "https://www.instagram.com/reel/DhojyUQgflD/",
+  "clip": "went blank on Dragons' Den, cried the whole drive home, and the next morning Canadian Tire's Greg Hicks was waiting in a limousine · from 41:13 · 81 s",
+  "episode": "https://unscentedco.com",
+  "wa": "",
+  "email": "hello@unscentedco.com",
+  "ig": "anierouleau",
+  "src": "Episode: https://www.youtube.com/watch?v=g08dZA8CRlE («The Woman Who Took the Scent Out of Clean: How Anie Rouleau Built The Unscented Company», Smart Women Big Deals, 2026-12-09, 58:29). Email hello@unscentedco.com — footer of https://unscentedco.com and https://unscentedco.com/pages/contact (the same page lists marketing@unscentedco.com). Instagram @anierouleau (bio «Founder & President @unscentedco», 95 followers) and @unscentedco (33 164 followers) — lead picker's Graph check 31.12; instagram.com/unscentedco linked on unscentedco.com. Revenue and ownership — her own words in the episode (47:33–48:04).",
+  "check": "П1 не слушали (mp3 в партия_2026-12-16_zavod/П1/). Транскрипция — локальный whisper (ключа AssemblyAI нет), голос чищен только фильтрами (demucs на M1 нет). Субтитры сверены с YouTube: Higgs→Hicks, Annie→Anie, overflows→overflowed; «beginning» (36.5 с) в субтитрах YouTube пропущено — послушать. Шов «said, | Show» на 10.08 с — cut.py считает его резом внутри слова (−40 дБ, хвост дыхания по огибающей), оставлен ради убранного «why, why» — послушать. p1check montage красный на живом переключении камеры на ведущую (42.73 источника), этот кусок закрыт картой. Филлеры машиной не проверены (нет venv-f5). Губы на синхрон глазами не проверены. «CEO of Canadian Tire» — её слова; ведущая в 44:00 поправляет, что он был президентом, на рисунке только «Greg Hicks · Canadian Tire». Точки на карте — крупные города, не адреса магазинов. Почта — общий ящик компании, не её личный; WhatsApp не найден.",
+  "subject": "A clip from your episode «The Woman Who Took the Scent Out of Clean»",
+  "text": "Hi Anie, I watched «The Woman Who Took the Scent Out of Clean» and cut a clip from it: you go blank on Dragons' Den, and the next morning Greg Hicks of Canadian Tire is waiting in a limousine. From 41:13, 81 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-lewis-kiln",
   "date": "2027-01-01",
   "lang": "en",
