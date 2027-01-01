@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ormondejayne_pilkington",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Linda Pilkington · Ormonde Jayne",
+  "sub": "Основательница и глава лондонского парфюмерного дома Ormonde Jayne: 69 563 подписчика у страницы дома",
+  "avatar": "",
+  "poster": "img/ms-ormondejayne_pilkington.jpg",
+  "reel": "https://www.instagram.com/reel/Dhqm-9ahh3N/",
+  "clip": "He Can't Read · 56 s · motion reel",
+  "episode": "https://www.ormondejayne.com",
+  "wa": "",
+  "email": "",
+  "ig": "ormondejayne",
+  "src": [
+    "https://www.instagram.com/ormondejayne/",
+    "https://www.meettheleader.com/interviews/linda-pilkington-ormonde-jayne",
+    "https://theindustry.beauty/the-interview-linda-jane-pilkington-founder-and-ceo-ormonde-jayne/",
+    "https://www.ormondejayne.com",
+    "https://learninglink.oup.com/public/files/cdn/wolfe4e/essay14.02.html"
+  ],
+  "check": "1. На слух микс и голоса никто не слушал: слова сверил whisper, громкость измерена. Послушать целиком. «After lunch» на 29-й секунде и «A lab called one smell» на 20-й машина слышит нечётко.\n2. Тест честный: обе бутылки нарисованы одним спрайтом, отличается только наклейка. Замер жидкости на мастере: 211,203,81 и 211,203,80 сверху, 198,190,79 и 202,195,80 снизу (разницу даёт бумажная фактура).\n3. Последняя пара снова из одной банки. В ролике ответа нет, его надо закрепить комментарием: «Same jar again. Only the labels changed.»\n4. Красный гейт: static 27 % при пределе 5 %. У образца этого жанра 35 %: бумажный фон стоит, двигаются герои. Гейт flashes не запускался, ему нужен spec.js; простой подсчёт дал 0 вспышек. Остальные гейты зелёные, мастер 2 из 3.\n5. Длина 56 с, это близко к потолку жанра. Сцена с факсом (32–38 с) самая спокойная.\n6. Придумано нами: школа собак-нюхачей, тренер, стажёрка, пёс, обе учебные наклейки, все реплики. Факс с маслом болиголова, «никто больше не делает» и почти 300 точек взяты из интервью Meet the Leader.\n7. Стажёрка называет болиголов ядом. Так о нём говорит сама Линда в интервью, но на сайте нота называется black hemlock. Реши, не заденет ли её шутка.\n8. Второе имя запаха из опыта Херц (рвота) вслух не сказано, на наклейке видны только буквы VO.\n9. Флакон нарисован по их фотографиям, шрифт на нём похожий, не фирменный.\n10. WhatsApp не нашёл. Instagram ведёт дом (@ormondejayne), личной страницы Линды не нашёл, письмо может прочитать сотрудник.\n11. Музыка: Happy Spring, Diego Nava (Mixkit, бесплатная лицензия).",
+  "subject": "A sniffer-dog recruit picks a perfume by its label, the dog picks by smell. Both bottles came from one jar, and the hemlock she feared is Ormonde Woman",
+  "text": "Hi Linda! I made a short motion reel about Ormonde Woman: a dog sniffs out your hemlock, and a recruit who trusts labels falls for it with her eyes shut. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the 50 candles, the basmati note, Ormonde Terrace. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-gigiburris_burris",
   "date": "2027-01-01",
   "lang": "en",
