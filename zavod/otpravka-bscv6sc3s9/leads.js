@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-batsheva_hay",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Batsheva Hay · Batsheva",
+  "sub": "Основательница и дизайнер марки платьев Batsheva (Нью-Йорк), бывший юрист: 144 318 подписчиков у @batshevadress",
+  "avatar": "",
+  "poster": "img/ms-batsheva_hay.jpg",
+  "reel": "https://www.instagram.com/reel/DhpkWPTTROp/",
+  "clip": "My curtains walked past · 49 s · motion reel",
+  "episode": "https://www.batsheva.com",
+  "wa": "",
+  "email": "",
+  "ig": "batshevadress",
+  "src": [
+    "https://interviewmagazine.com/fashion/batsheva-is-the-womenswears-line-taking-cues-from-laura-ashley-bedsheets-the-amish-and-orthodox-jewish-families",
+    "https://www.sothebys.com/en/articles/the-understated-confidence-of-batsheva-hay",
+    "https://www.instagram.com/p/Dhd_MN5l4q_/",
+    "https://www.batsheva.com/shop",
+    "https://www.instagram.com/batshevadress/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. Имя «Batsheva Hay» на 6-й секунде программа без подсказки слышит как «That Shiva hay», с подсказкой верно. Переозвучивали один раз, имя есть в субтитре и на посылке. Послушать это место первым.\n2) Проверки мастера зелёные. На пределе эффекты: 20 в минуту при норме до 20, статика 4,4 % при 5 %. Слабые места: 49 секунд вместо желаемых 30–40, событий 78 в минуту при ориентире 120–150, с 5-й по 12-ю секунду движение тише остального.\n3) Придуманы: Уолт и Рита со всеми репликами, что куплены именно его шторы и диван, объявление о продаже, надпись на посылке, ценник с $$$, книги по праву, таз со стиркой, нашивка в конце, красный карман-сердце и рисунки тканей. Это не её настоящие модели.\n4) Из источников: любимое платье износилось, и она понесла его копировать; фраза «I may as well get creative with it» после того, как назвали цену; бывший юрист; покупала старые шторы в интернете; карманы (сердечком тоже), оборки, высокие воротники; плотная ткань выдерживает стирку; на улице её останавливали и спрашивали о наряде; десять лет марке.\n5) В кадре только юбки и ботинки: ни лица, ни сходства с ней нет. Слово BATSHEVA на нашивке набрано нашим шрифтом, это не её логотип.\n6) WhatsApp не нашли, писать в Instagram марки, она ведёт его сама.",
+  "subject": "A man sees the curtains he sold walk past his basement window on legs; the neighbour on the phone explains who made them a dress",
+  "text": "Hi Batsheva! I made a short motion reel about Batsheva: a man sees his old curtains walk past on legs. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: ten years of one dress, the scented bow, the bridal dress after the wedding. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-ireneneuwirth_neuwirth",
   "date": "2026-12-31",
   "lang": "en",
