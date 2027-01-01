@@ -7,6 +7,39 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-annasui_sui",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Anna Sui · Anna Sui",
+  "sub": "основатель и дизайнер бренда Anna Sui, Нью-Йорк · 357 499 подписчиков · страница бренда под её именем",
+  "avatar": "",
+  "poster": "img/ms-annasui_sui.jpg",
+  "reel": "https://www.instagram.com/reel/Dhp30yQMohO/",
+  "clip": "Third Desk · 42 s · motion reel",
+  "episode": "https://annasui.com",
+  "wa": "",
+  "email": "",
+  "ig": "annasui",
+  "src": [
+    "https://www.instagram.com/annasui/ (страница бренда под её именем)",
+    "https://annasui.com/pages/anna-sui-about-page (реклама на полосу, увольнение, последняя зарплата → первая коллекция, 1992 Greene Street)",
+    "https://en.wikipedia.org/wiki/Anna_Sui (пять вещей, угол гостиной, фиолетовые стены красила сама)",
+    "music: My Mind Goes Wah Wah, Michael Ramir C., Mixkit 1109, https://assets.mixkit.co/music/1109/1109.mp3, Mixkit Stock Music Free License",
+    "William Morris & Co. prints, Brooklyn Museum, public domain, Wikimedia Commons"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "контакт: @annasui — страница бренда под её именем, читает её, скорее всего, команда, а не сама Анна; WhatsApp не найден",
+    "выдумано: начальник и секретарь, весь диалог, лестница, обеды, «найти её!», вид полосы, эскизов и комнат; из источников: пять вещей, реклама на полосу, увольнение, последняя зарплата, 1992 Greene Street, фиолетовые стены красила сама",
+    "годы рекламы в источниках расходятся (1979 и 1981), поэтому в фильме назван только 1992; листки 1984–1991 на календаре только показывают ход лет",
+    "белая кружка в магазине 4 секунды стоит пустой, надпись FRONT DESK появляется на «You go there?»",
+    "в копии для Instagram на чёрной резьбе прилавка (35 с) при увеличении видно лёгкое сжатие, в мастере его нет"
+  ],
+  "subject": "A newspaper page that ends up over a sewing machine",
+  "text": "Anna, hello! I made a short film about you: a boss hunts for the designer on a newspaper page, and she sits at his third desk. The scene is made up from public facts, nobody commissioned it.\nWatch: {reel}\nThree more topics: three babydoll dresses at the Met, a dress sewn in the Garment District, the Sundae perfume. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-hillhouse_diamond",
   "date": "2027-01-01",
   "lang": "en",
