@@ -7,6 +7,38 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-alighieri_mahtani",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Rosh Mahtani · Alighieri",
+  "sub": "основатель ювелирного бренда Alighieri, Лондон · 12 547 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-alighieri_mahtani.jpg",
+  "reel": "https://www.instagram.com/reel/Dhqos4kMyb7/",
+  "clip": "Missing Two Legs · 49 s · motion reel",
+  "episode": "https://www.alighieri.com",
+  "wa": "",
+  "email": "",
+  "ig": "roshmahtani",
+  "src": [
+    "https://www.instagram.com/roshmahtani/ (12 547)",
+    "https://anothermag.com/fashion-beauty/13660/myths-magic-and-medievalism-the-bewitching-rise-of-alighieri (kitchen table, candle, mother's cutlery, half of a one-day class, six-legged crab and the hospital line, cheapest bronze, unpolished, 48 pieces sold out within a month, then 200, more than 900,000 pieces by 2021)",
+    "https://www.alighieri.com/pages/our-craftsmanship (wax, flask, bronze pour, 24 karat gold plating)",
+    "https://www.alighieri.com/pages/about-us (founder Rosh Mahtani, Hatton Garden)",
+    "music: Sicilian Cafe, Eugenio Mininni, Mixkit 600, https://assets.mixkit.co/music/600/600.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "выдумано: оба голоса и весь разговор, кровать из спичечного коробка, бирки, вид кухни и мастерской, гладкий краб с восемью ногами",
+    "в источнике краб с клешнёй и мастер говорит «it's missing two legs», у нас это сцена со вторым голосом",
+    "900 000 изделий — цифра на 2021 год, в фильме год не назван",
+    "WhatsApp не найден, есть только личный Instagram"
+  ],
+  "subject": "Your crab is missing two legs",
+  "text": "Rosh, hello! I made a short film about Alighieri: an old caster sends your six-legged crab to hospital. The scene is made up from public facts, nobody commissioned it.\nWatch: {reel}\nI have three more topics for you: the cutlery set and your mother's spoons, the Leone medallion, a collection named after stopped time. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-ormondejayne_pilkington",
   "date": "2027-01-01",
   "lang": "en",
