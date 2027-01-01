@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-tomdixon_dixon",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Tom Dixon · Tom Dixon",
+  "sub": "Британский дизайнер мебели и света, основатель бренда Tom Dixon (Лондон): 740 142 подписчика у страницы студии",
+  "avatar": "",
+  "poster": "img/ms-tomdixon_dixon.jpg",
+  "reel": "https://www.instagram.com/reel/Dhpdd48O4KM/",
+  "clip": "Scrub the Black Tile · 49 s · motion reel",
+  "episode": "https://www.tomdixon.net",
+  "wa": "",
+  "email": "",
+  "ig": "tomdixonstudio",
+  "src": [
+    "https://www.instagram.com/tomdixonstudio/",
+    "https://www.thenationalnews.com/lifestyle/2025/12/31/how-two-motorcycle-accidents-shaped-tom-dixons-design-career",
+    "https://www.wallpaper.com/design-interiors/how-tom-dixon-turned-punk-ethos-into-a-product-empire",
+    "https://www.tomdixon.net/lighting/ceiling/beat-fat-pendant-matt-black-brass-bls02-peum5",
+    "https://persci.mit.edu/gallery/checkershadow",
+    "https://www.tomdixon.net/"
+  ],
+  "check": "1. На слух микс и голоса никто не слушал: слова сверил whisper, громкость измерена. Послушать целиком. «Where did the edges go» (9,9 с) слышится как «do the edges», перезаписал один раз, не помогло. «Ha!» на 14,6 с очень короткое.\n2. Тест честный: плитки A, B и полоска в мастере одного цвета (RGB 112,109,103). Проверь на телефоне, что B в первом кадре кажется белой.\n3. Последняя пара сделана с подвохом: плитка 2 темнее первой (95,94,88 против 112,109,103), а кажется светлее. В ролике ответа нет, его надо закрепить комментарием: «Not the same: number 2 is the darker one. Cover everything around them and look again.»\n4. Красный гейт один: static, 36,8 % при лимите 5 %. У примера этого жанра 35 %. Гейт flashes не запускался: ему нужен spec.js; по картинке вспышек 0. Мастер 2 из 3.\n5. Отчётом, не красным: 67 событий в минуту при ориентире 120–150, спор 2 из 4. Длина 49 с, больше желаемых 30–40.\n6. Придумано нами: зал, хозяин, уборщица, все реплики, гипс в кадре. Две аварии, сварка и стул из сковородок взяты из The National и Wallpaper. Перелом ноги и руки упомянут с шуткой: реши, не заденет ли его.\n7. Лампа нарисована по мотивам Beat Fat. На сайте сказано про всю коллекцию Beat: она выросла из сосудов для воды и латунных кастрюль. У нас кастрюля медная.\n8. WhatsApp не нашёл. Instagram ведёт студия (@tomdixonstudio), Том может сам не прочитать.\n9. Музыка: Secret Garden, Eugenio Mininni (Mixkit, бесплатная лицензия).",
+  "subject": "A hall owner orders a black tile scrubbed white. The cleaner lowers a lamp that began as a cooking pot, and the tile turns white untouched",
+  "text": "Hi Tom! I made a short motion reel about your Beat lamp: a man wants a black tile scrubbed white, and the cleaner does it with the lamp. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the chair grown underwater, the Melt lamp and the glacier, the S Chair. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-sandyliang_liang",
   "date": "2027-01-01",
   "lang": "en",
