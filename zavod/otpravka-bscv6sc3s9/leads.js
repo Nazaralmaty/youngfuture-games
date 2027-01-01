@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-swan-swanselectrical",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Sean Swan",
+  "sub": "Founder of Swans Electrical (electrical shop, Carlow, Ireland), guest of Carlow Connects",
+  "avatar": "",
+  "poster": "img/zs-gs-swan-swanselectrical.jpg",
+  "reel": "https://www.instagram.com/reel/Dhopbm8P20o/",
+  "clip": "a man on £34 a week of dole puts £20 into the Lions Club basket and refuses the change: the club once took his mammy on holiday · from 52:33 · 43 s",
+  "episode": "https://swanselectrical.ie",
+  "wa": "",
+  "email": "info@swanselectrical.ie",
+  "ig": "swanselectricalexpert",
+  "src": "Episode https://www.youtube.com/watch?v=Zq57_irVDoY (Carlow Connects Podcast, 2026-09-10, 65:04). Email info@swanselectrical.ie and phone 059 913 1530: https://swanselectrical.ie/contact-us/ (read 2027-01-01); https://swanselectrical.ie/about-us/. Instagram https://www.instagram.com/swanselectricalexpert/: 1,899 followers, last post 2026-12-31 (checked 2027-01-01). Cathedral photo https://commons.wikimedia.org/wiki/File:Carlow_Cathedral_2009_09_03.jpg (Andreas F. Borchert, CC BY-SA 4.0)",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Первая фраза переставлена вперёд с 53:07, дальше его порядок. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Почта и Instagram общие, магазина; личных не нашёл, WhatsApp не нашёл. Мастер 3 из 3, правки ревью внесены, повторного ревью не было. Красные гейты: master (повтор «on a holiday» 27.29 и 32.45 с, это его слова; неясное место 19.52 с; призвук 38.85 с), onetext (подписи рисунка вместе с субтитром, 27.4 с).",
+  "subject": "A clip from your Carlow Connects episode",
+  "text": "Hi Sean, I watched your Carlow Connects episode and cut a clip from it: the man who put £20 of his £34 dole into the Lions Club basket, and why he would not take the change. From 52:33, 43 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-butler-whitemeadow",
   "date": "2027-01-01",
   "lang": "en",
