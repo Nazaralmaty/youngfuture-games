@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-pierreherme_herme",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Pierre Hermé · Pierre Hermé Paris",
+  "sub": "кондитер, основатель Pierre Hermé Paris (торты и макарон, Париж); Instagram @pierrehermeofficial, 1 039 513 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-pierreherme_herme.jpg",
+  "reel": "https://www.instagram.com/reel/Dhp8-q4AkDv/",
+  "clip": "There's a Flower in My Cake · 55 с · моушн-ролик на английском",
+  "episode": "https://www.pierreherme.com",
+  "wa": "",
+  "email": "",
+  "ig": "pierrehermeofficial",
+  "src": [
+    "https://www.instagram.com/pierrehermeofficial/ (страница дома с его именем, прочитана 01.01.2027: 1 039 513 подписчиков, последний пост 31.12.2026; WhatsApp не найден)",
+    "https://en.paperjam.lu/article/pierre-herme-creativity-belongs-to-those-who-create (1985, Люксембург, болгарская кухня, вкус розы; торт с малиной; личи; не было большого успеха; свой магазин; имя из книги о розах)",
+    "https://www.pierreherme.com/en/pastries.html (Ispahan: rose, raspberry & litchi; La Cerise sur le Gâteau)",
+    "https://www.wikiwand.com/en/articles/Cis_rose_oxide (общая нота розы и личи)",
+    "Музыка: «Summer Romance», https://assets.mixkit.co/music/42/42.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: гость, официант и все их реплики, кафе, угадывание с закрытыми глазами, вилки вместо публики, обе витрины, карточка с названием, страница книги, коробка. Из источников: Люксембург 1985 и болгарская кухня, первый торт с розой и малиной, личи добавлены позже, в чужом магазине торт почти не заметили, в своём он стал главным, имя взято из книги о розах (paperjam.lu). Название дома набрано шрифтом Playfair, это не файл их логотипа. Другой дом, где торт вышел сначала, в фильме не назван. WhatsApp не найден, писать в Instagram. Аккаунт большой, 1 млн подписчиков: письмо могут не увидеть. Сведение никто не слушал ушами. Красный гейт: статика 8.0 % при норме 5 % (ровный мрамор и бархат, субтитры держатся целой фразой). Слабое место: 40–43 с, карточка Rose Cake, кадр спокойнее остальных.",
+  "subject": "A short motion film about Ispahan",
+  "text": "Hi Pierre! I made a short motion film about Ispahan: Bulgarian cooking in 1985, no great success, then the speciality of your house. The waiter and the guest are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the caviar macaron, the circus box or the cherry cake. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-matildagoad_goad",
   "date": "2027-01-01",
   "lang": "en",
