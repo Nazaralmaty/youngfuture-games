@@ -6,7 +6,7 @@ import { LANDS } from './data.js';
 const AURA = { gold: '255,206,74', fire: '255,130,40', blood: '255,50,80', rain: '120,90,255', rise: '120,255,170', ward: '120,170,255', howl: '255,90,60', meteor: '255,120,40', smash: '255,80,40' };
 export class Renderer {
   constructor(cv) { this.cv = cv; this.c = cv.getContext('2d', { alpha: false }); this.reset(); this.inset = 0; this.top = 0; }
-  reset() { this.cam = null; this.parts = []; this.texts = []; this.rings = []; this.corpses = []; this.shake = 0; this.flash = 0; this.dark = 0; this.t = 0; this.scene = null; this.fade = 0; }
+  reset() { this.cam = null; this.anchor = 0.55; this.parts = []; this.texts = []; this.rings = []; this.corpses = []; this.shake = 0; this.flash = 0; this.dark = 0; this.t = 0; this.scene = null; this.fade = 0; }
   resize(w, h) {
     this.dpr = Math.min(window.devicePixelRatio || 1, 2.5); this.W = w; this.H = h;
     this.cv.width = Math.round(w * this.dpr); this.cv.height = Math.round(h * this.dpr);
@@ -21,7 +21,7 @@ export class Renderer {
     setResolution(Math.min(3, this.z * this.dpr));
   }
   setInset(px) { if (Math.abs(px - this.inset) > 1) { this.inset = px; if (this.W) this.layout(); } }
-  x(w) { return (w - this.cam) * this.z + this.W * (this.W > this.H ? 0.47 : 0.53); }
+  x(w) { return (w - this.cam) * this.z + this.W * this.anchor; }
   y(r) { return this.rowTop + r * this.rowPx; }
   k(r) { return (1.02 + r * 0.05) * this.z; }
   spark(x, y, n, col, sp, life = 0.45, g = 260, size = 2.2) {
@@ -59,6 +59,9 @@ export class Renderer {
     this.t += dt;
     const goal = b.front + (W > H ? 30 : 18);
     if (this.cam === null) this.cam = goal; else this.cam += (goal - this.cam) * Math.min(1, dt * 4);
+    // чем длиннее строй, тем правее передний ряд, чтобы тыл не уходил за край
+    const rows = b.lines.filter((l) => b.men.some((m) => m.line === l && !m.dead)).length, want = W > H ? 0.47 : 0.47 + 0.04 * rows;
+    this.anchor += (want - this.anchor) * Math.min(1, dt * 2);
     const theme = LANDS[b.land].theme, sc = this.scene = getScene(theme, W, H, this.hz, this.dpr);
     c.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
     c.drawImage(sc.sky, 0, 0, W, this.hz + 10);

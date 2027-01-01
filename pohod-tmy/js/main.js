@@ -28,7 +28,7 @@ function show(name) {
 function sheet(html, mid) { $('sheetBody').innerHTML = html; $('sheet').className = 'over on' + (mid ? ' mid' : ''); $('sheetBody').scrollTop = 0; }
 function closeSheet() { $('sheet').className = 'over'; pick = null; }
 function startDemo() {
-  const ids = UNIT_ORDER.filter(owned).slice(-4).reverse();
+  const ids = S.army;
   const full = (id) => ({ id, up: { count: UNITS[id].size - UNITS[id].start } });
   const army = screen === 'title' && S.best < 8 ? ['knight', 'skeleton', 'shaman', 'archer'] : ids;
   demo = new Battle(army.map(full), { land: Math.min(S.clear, 5) }); demo.nextX = demo.squadX = 1e9; demo.foes = []; demo.peace = true; view.reset();
