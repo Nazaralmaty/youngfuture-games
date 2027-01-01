@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-leanneford_ford",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Leanne Ford · Leanne Ford Interiors",
+  "sub": "основатель и дизайнер Leanne Ford Interiors (интерьеры и товары для дома), Питтсбург, США; личный Instagram @leannefordinteriors, 583 177 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-leanneford_ford.jpg",
+  "reel": "https://www.instagram.com/reel/DhozR5Gt6Z8/",
+  "clip": "Told You · 52 с · моушн-ролик на английском",
+  "episode": "https://leannefordinteriors.com",
+  "wa": "",
+  "email": "",
+  "ig": "leannefordinteriors",
+  "src": [
+    "https://www.instagram.com/leannefordinteriors/ (личный аккаунт, последний пост 29.12.2026; WhatsApp и почта не найдены)",
+    "https://leannefordinteriors.com",
+    "https://www.domino.com/content/leanne-ford-work-in-progress-book/ (три подрядчика, их фраза, ванна под скатом, ответ Leanne, брат Steve, пролом стены, окно в душе, ставни внутри, белая плитка)",
+    "https://www.thelist.com/189330/how-a-bathroom-led-to-leanne-fords-hgtv-career (старая школа, ванная комната)",
+    "Музыка: Mixkit 270 «Shark Thank» (Arulo), https://assets.mixkit.co/music/270/270.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: доставщица с тележкой, говорящие стремянки, их манера речи, вес 300 фунтов, школьная доска, последняя проба ванны и слова «Told you». Факты по Domino: три подрядчика отказали фразой «You can't do that. I've never seen that», довод «встать не сможешь» и ответ Leanne, согласие брата с подрядчиками, пролом в соседнее пустое помещение, окно в душе и уличные ставни внутри. Лица, цен, соцсетей и телепередач в кадре нет.\nСлабые места: звук ухом не слушали, только измерили; на 28-й секунде короткое «No.» звучит тише остальной речи (в субтитре оно есть); на 24–31-й секундах за плашкой STEVE проглядывает меловая надпись; на 46–49-й секундах надпись на доске слева обрезана краем кадра. Две проверки красные: static 7,3 % при лимите 5 % (почти всё дают неподвижные субтитры) и subcontrast на двух кадрах, 39,62 и 44,12 с (глазами титры читаются, рядом светлый пол).",
+  "subject": "A short motion film about Leanne Ford Interiors",
+  "text": "Hi Leanne! I made a short motion film about your schoolhouse bathtub and the three contractors who had never seen that. The driver and the talking ladders are made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the holiday cards, the tabletop or snail mail. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-hall-hmconstruction",
   "date": "2027-01-01",
   "lang": "en",
