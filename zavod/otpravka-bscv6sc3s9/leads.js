@@ -7,6 +7,40 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sarahflint_flint",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Sarah Flint · Sarah Flint",
+  "sub": "основательница и дизайнер обувного бренда Sarah Flint, Нью-Йорк · 15 847 подписчиков в личном аккаунте",
+  "avatar": "",
+  "poster": "img/ms-sarahflint_flint.jpg",
+  "reel": "https://www.instagram.com/reel/DhqV9knN7yo/",
+  "clip": "Spring's Cancelled · 50 s · motion reel",
+  "episode": "https://sarahflint.com",
+  "wa": "",
+  "email": "",
+  "ig": "xosarahflint",
+  "src": [
+    "https://www.instagram.com/xosarahflint/ (15 847)",
+    "https://hue.fitnyc.edu/head-over-heels/ (turned down again and again by department stores; top of the escalator one season, a dim corner the next; «something crazy»; spring and summer orders cancelled, site offline for a week, November 2017; about $750, then a typical pair about $365, same quality)",
+    "https://sg.finance.yahoo.com/news/ceo-explains-became-shoemaker-stars-172403778.html (padding)",
+    "https://sarahflint.com/pages/about-the-brand",
+    "https://sarahflint.com (Natalie flat, product photo and logo)",
+    "music: Just Walk, Diego Nava, Mixkit 497, https://assets.mixkit.co/music/497/497.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "выдумано: оформительница витрины, носильщик и весь их разговор, 200 тюльпанов, угол за зонтами, туфля стучит в дверь, покупка пары, старые туфли на витрине и дама, которая их хочет",
+    "цены — из статьи о 2017 годе: около $750 до и около $365 за типичную пару после; сейчас цены на сайте другие",
+    "страница сайта на телефоне нарисована, это не её реальный вид",
+    "RED noir plan.see, строки 9, 17, 24: в них только «them», «those», назвать в описании кадра нечего; сами туфли и ценник в кадре есть",
+    "универмаг в фильме не назван; людей в кадре нет намеренно: луч фонарика, ноги в носках и тень шляпы"
+  ],
+  "subject": "Spring's cancelled",
+  "text": "Sarah, hello! I made a short film about the season you cancelled spring. The two people in the shop window are made up. No shoot, from public materials, nobody commissioned it.\nWatch: {reel}\nI have three more topics for you: baby powder in new shoes, the Irish ruin in a shoe pattern, a fitting at 93 degrees. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "ms-alexisbittar_bittar",
   "date": "2027-01-01",
   "lang": "en",
