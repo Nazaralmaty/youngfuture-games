@@ -7,6 +7,36 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-paulsmith_smith",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Paul Smith · Paul Smith",
+  "sub": "основатель и дизайнер бренда Paul Smith, Лондон; Instagram @paulsmith, 402 298 подписчиков; бренд @paulsmithdesign, 848 724",
+  "avatar": "",
+  "poster": "img/ms-paulsmith_smith.jpg",
+  "reel": "https://www.instagram.com/reel/DhpIDDZtom1/",
+  "clip": "The Manager · 48 с · моушн-ролик на английском",
+  "episode": "https://www.paulsmith.com",
+  "wa": "",
+  "email": "",
+  "ig": "paulsmith",
+  "src": [
+    "https://www.instagram.com/paulsmith/ (личный аккаунт; WhatsApp не найден)",
+    "https://theweek.com/76366/talking-shop-with-menswear-master-paul-smith (первый магазин 9 октября 1970, 6 Byard Lane, 3 × 3 м без окон, пятница и суббота, пёс Гомер «was actually in charge», запах и спрей)",
+    "https://artsandculture.google.com/story/HgXRYCD8C3pHIg («Homer was the first shop manager», контрастная подкладка)",
+    "https://moneyweek.com/people/how-english-designer-paul-smith-built-his-luxury-fashion-brand («about 120 shops around the world»)",
+    "https://www.instagram.com/p/DeR6F-cN3Su/ (9 октября 1970, его пост)",
+    "https://www.instagram.com/p/DhQOxOEJbl7/ (Гомер на рождественской открытке 2026)",
+    "Логотип-подпись: https://en.wikipedia.org/wiki/File:Paul_Smith_logo.png",
+    "Модель рук: @webxr-input-profiles/assets 1.0.19, MIT",
+    "Музыка: «Cat Walk», Arulo, https://assets.mixkit.co/music/371/371.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Придумано: почтальон, продавщица, посылка, бланк, отпечаток лапы, все реплики, улица магазинов и рисунок на открытке. Пиджак с полосатой подкладкой в комнате 1970 года показывает то, что пришло позже; в источниках не сказано, что его продавали там в 1970-м. Факты по ссылкам: первый магазин 9 октября 1970, Ноттингем, 6 Byard Lane, 3 × 3 м без окон, открыт по пятницам и субботам; афган Гомер «был главным», запах и спрей; около 120 магазинов; Гомер на рождественской открытке 2026. Гейты мастера: все зелёные. Отчёт гейта сценария: спор 2 из 4. Ухом микс никто не слушал. Слабое: в кадре 50 событий в минуту при ориентире 120–150, фильм держится на персонаже; подпись на бланке взята из логотипа бренда.",
+  "subject": "A short motion film about Paul Smith",
+  "text": "Hi Paul! I made a short motion film about Homer, your first shop manager: a parcel only he may sign for. The postman and the parcel are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the striped stocking fillers, the Sotheby's tree or your office in Selfridges. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-lornajane_clarkson",
   "date": "2026-12-31",
   "lang": "en",
