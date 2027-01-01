@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-mernagh-nectar",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Ian Mernagh",
+  "sub": "Founder of All About Nectar, CEO of GreenTech HQ (Wexford, Ireland), guest of Carlow Connects Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-mernagh-nectar.jpg",
+  "reel": "https://www.instagram.com/reel/DhpCPu_tyjQ/",
+  "clip": "his mum tells him to leave the farm, he spends 26 years in a bank and comes back to about 150 bee colonies: «a farm in a box» · from 5:50 and 19:10 · 54 s",
+  "episode": "http://www.allaboutnectar.com",
+  "wa": "",
+  "email": "hello@allaboutnectar.com",
+  "ig": "ianmernagh",
+  "src": "Episode https://www.youtube.com/watch?v=i29Txm35zt4 (Carlow Connects Podcast, 2026-11-12, 79 min; about 150 colonies at 20:08, about 2 tons of honey a year at 28:26). Email: https://allaboutnectar.com/pages/contact . Instagram https://www.instagram.com/ianmernagh/ (322 followers, last post 2026-11-22) and the company https://www.instagram.com/all_about_nectar/ (3,295 followers, last post 2026-12-31), Graph API 01.01.2027. The family farm: https://allaboutnectar.com/pages/our-story . Photos in the clip: https://allaboutnectar.com",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Проверка голоса: филлеров 0, вдохи заглушены, шесть тянущихся гласных внутри слов машина назвать не смогла, послушайте 0:04.9, 0:05.5, 0:22, 0:23, 0:26, 0:31. Почта общая, с сайта компании, не личная; Instagram личный. Клип собран из двух мест выпуска (5:50–7:20 и 19:10–20:38). Между «four months» и «Bank of Ireland» вырезано про два года в агроконсалтинге, поэтому «Bank of Ireland, on the agri team» звучит без глагола. Порядок в конце изменён: «a farm in a box, isn't it?» (20:36) стоит перед «I got two hives» (19:15) и «about 150» (20:08), чтобы клип кончался утверждением, а не вопросом; слова его. Магазин на сайте закрыт на праздники до 15 января. ",
+  "subject": "A clip about your mum, the bank and the bees",
+  "text": "Hi Ian, I watched «Carlow Connects, Episode 19» and cut a clip from it: your mum tells you to leave the farm, and 26 years in the bank later you have about 150 bee colonies. From 5:50 and 19:10, 54 seconds, only your words and one question from Paddy.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-darjeelingexpress_khan",
   "date": "2026-12-30",
   "lang": "en",
