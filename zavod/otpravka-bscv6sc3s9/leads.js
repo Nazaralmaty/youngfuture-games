@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-gigiburris_burris",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Gigi Burris · Gigi Burris Millinery",
+  "sub": "Основательница и шляпный мастер Gigi Burris Millinery, Нью-Йорк. Instagram @gigiburris, 48 483 подписчика, страница бренда под её именем.",
+  "avatar": "",
+  "poster": "img/ms-gigiburris_burris.jpg",
+  "reel": "https://www.instagram.com/reel/DhqlQL0PSpa/",
+  "clip": "It got on first · 53 s · motion reel",
+  "episode": "https://gigiburris.com",
+  "wa": "",
+  "email": "",
+  "ig": "gigiburris",
+  "src": [
+    "https://www.marieclaire.com/fashion/gigi-burris-hats-interview/ : через две недели после выпуска из Parsons в 2009 году её шляпы взяли на съёмку обложки; шляпы формуют руками на деревянных болванках",
+    "https://www.whowhatwear.com/fashion/luxury/gigi-burris-hat-designer-interview : работала в рознице, чтобы делать шляпы; стилисты просили сшить на заказ; с 2012 года занимается только брендом",
+    "https://gardenandgun.com/the-derby-hat-according-to-gigi-burris : перья чирка из Флориды в ранних шляпах",
+    "https://gigiburris.com/pages/contact : 23 Pell Street, Floor 2, New York",
+    "https://gigiburris.com/pages/conscious-craftsmanship : ручная работа в Нью-Йорке",
+    "Контакт: https://www.instagram.com/gigiburris/",
+    "Музыка: Easy Monday, Michael Ramir C., Mixkit Stock Music Free License (https://assets.mixkit.co/music/1025/1025.mp3)"
+  ],
+  "check": "Сведение звука на слух не проверено, голоса синтетические. Вагон метро, пассажир, кондуктор и все реплики выдуманы; число шесть (сшила за три года) тоже выдумано. Какие именно шляпы взяли на обложку в 2009 году, неизвестно: в ролике канотье по фото https://www.instagram.com/p/Df7yuEAIXgQ/, перо к нему добавлено. Год ухода из магазина в источниках разный: Marie Claire и Who What Wear дают 2012, Garden & Gun пишет 2010; взят 2012. Имя певицы и журнала в ролике не называем. Адрес 23 Pell Street взят с её сайта, перед отправкой стоит сверить. Слабые места: на 28,9–31,5 с субтитр с годами стоит в три строки вместо двух (лимит в три мастера исчерпан, переделывать не стал); на 47-й секунде субтитр задевает бирку CUSTOM ORDER; гейт хука 4 из 5, потому что зонт качается уже в первом кадре.",
+  "subject": "Вагон метро, одно сиденье, и на нём шляпа. Пассажир хочет сесть, кондуктор не даёт: шляпа вошла первой. На остановках двери открываются на историю хозяйки: шляпы взяли на обложку через две недели после учёбы, потом три года работы в магазине одежды, заказы от стилистов, своё имя и мастерская на Pell Street. Место освобождается, а пассажир бежит за шляпой.",
+  "text": "Hi Gigi! I made a short motion reel about Gigi Burris Millinery: a hat has the last seat on the subway, and a tired rider wants it. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree ideas for the next one: the wooden hat block, the Rosamund lace cap, the Lauren pillbox. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-billyreid_reid",
   "date": "2027-01-01",
   "lang": "en",
