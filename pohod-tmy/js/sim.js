@@ -60,11 +60,12 @@ export class Battle {
     this.fightT = 0;
     this.foes = this.foes.filter((f) => !f.dead);
     this.squadX = this.nextX;
-    this.foeLines = def.map(([id, n], i) => {
+    this.foeLines = def.map(([id, n, power = 1], i) => {
       const e = ENEMIES[id], k = this.scale;
       const st = { ...e, hp: Math.round(e.hp * k), atk: Math.round(e.atk * (1 + (k - 1) * 0.7)) };
+      if (id === 'captain') { st.hp = Math.round(st.hp * power); st.atk = Math.round(st.atk * (0.6 + power * 0.4)); st.gold = Math.round(e.gold * power * power); st.arm += power * 4; }
       if (e.runner) { st.hp = Math.round(e.hp * k * (1 + this.land * 0.55)); st.gold = LOOT.gold[this.land]; }
-      const line = { id, def: e.runner ? { ...e, gold: st.gold } : e, st, total: n, foe: true };
+      const line = { id, def: st.gold !== e.gold ? { ...e, gold: st.gold } : e, st, total: n, foe: true };
       for (let s = 0; s < n; s++) {
         const h = this.home(i, s, n, e.big);
         this.foes.push(this.soldier(1, id, line.def, st, this.squadX - h.x, h.y, line));
@@ -202,6 +203,9 @@ export class Battle {
       const g = this.lines.find((l) => this.has(l, 'gold'));
       if (g) gold *= 1.5 + 0.35 * g.skill.lvl;
       gold = Math.round(gold); this.gold += gold;
+      // резня: много убитых подряд дают премию
+      this.streak = this.time - (this.lastKill ?? -9) < 1.6 ? this.streak + 1 : 1; this.lastKill = this.time;
+      if (this.streak % 5 === 0) { const bonus = Math.round(this.streak * (2 + this.land * 3) * this.mod.gold); this.gold += bonus; this.emit('streak', { n: this.streak, gold: bonus, x: d.x, y: d.y }); }
     }
     this.emit('die', { m: d, x: d.x, y: d.y, side: d.side, id: d.id, gold, big: d.big });
   }

@@ -77,18 +77,20 @@ export const ENEMIES = {
   madman:    { name: 'Безумцы',   hp: 345, arm: 32, atk: 50, agi: 52, def: 52, spd: 0.8, move: 88, gold: 52 },
   guard:     { name: 'Стража',    hp: 340, arm: 52, atk: 46, agi: 50, def: 56, spd: 1.1, move: 54, gold: 58 },
   paladin:   { name: 'Паладины',  hp: 430, arm: 54, atk: 60, agi: 56, def: 60, spd: 1.0, move: 62, gold: 80 },
+  captain:   { name: 'Капитан', hp: 620, arm: 30, atk: 40, agi: 44, def: 26, spd: 1.35, move: 58, gold: 90, big: true, splash: 34 },
   treasurer: { name: 'Казначей', hp: 170, arm: 10, atk: 8, agi: 20, def: 24, spd: 1.6, move: 84, gold: 0, runner: true },
   titan:     { name: 'Титан',     hp: 11500, arm: 60, atk: 210, agi: 70, def: 34, spd: 1.7, move: 40, gold: 3000, big: true, splash: 52 },
 };
 
-// Земли: 4 заставы в каждой, последняя земля — трон Титана. Запись: [враг, сколько] по рядам от переднего.
+// Земли: 4 заставы в каждой, последняя земля — трон Титана. Запись: [враг, сколько, сила] по рядам от переднего.
+// Последнюю заставу земли держит капитан.
 export const LANDS = [
   { name: 'Деревня', theme: 'village', bonus: 60, squads: [[['peasant', 4]], [['peasant', 6]], [['peasant', 9]], [['militia', 3], ['peasant', 5]]] },
-  { name: 'Застава', theme: 'outpost', bonus: 180, squads: [[['militia', 5]], [['militia', 5], ['bowman', 3]], [['militia', 9]], [['militia', 9], ['bowman', 4]]] },
-  { name: 'Графство', theme: 'fields', bonus: 400, squads: [[['swordsman', 5]], [['swordsman', 6], ['bowman', 4]], [['swordsman', 9]], [['swordsman', 9], ['bowman', 5]]] },
-  { name: 'Лес безумцев', theme: 'forest', bonus: 900, squads: [[['madman', 3]], [['madman', 5]], [['swordsman', 7], ['madman', 4]], [['madman', 8], ['bowman', 5]]] },
-  { name: 'Столица', theme: 'city', bonus: 1600, squads: [[['guard', 6]], [['guard', 8], ['bowman', 5]], [['madman', 5], ['guard', 7]], [['guard', 10], ['bowman', 5]]] },
-  { name: 'Белый город', theme: 'holy', bonus: 2600, squads: [[['paladin', 5]], [['paladin', 7], ['bowman', 5]], [['guard', 8], ['paladin', 6]], [['paladin', 9], ['bowman', 5]]] },
+  { name: 'Застава', theme: 'outpost', bonus: 180, squads: [[['militia', 5]], [['militia', 5], ['bowman', 3]], [['militia', 9]], [['captain', 1, 1], ['militia', 7], ['bowman', 3]]] },
+  { name: 'Графство', theme: 'fields', bonus: 400, squads: [[['swordsman', 5]], [['swordsman', 6], ['bowman', 4]], [['swordsman', 9]], [['captain', 1, 1.7], ['swordsman', 7], ['bowman', 4]]] },
+  { name: 'Лес безумцев', theme: 'forest', bonus: 900, squads: [[['madman', 3]], [['madman', 5]], [['swordsman', 7], ['madman', 4]], [['captain', 1, 2.5], ['madman', 6], ['bowman', 4]]] },
+  { name: 'Столица', theme: 'city', bonus: 1600, squads: [[['guard', 6]], [['guard', 8], ['bowman', 5]], [['madman', 5], ['guard', 7]], [['captain', 1, 3.4], ['guard', 8], ['bowman', 4]]] },
+  { name: 'Белый город', theme: 'holy', bonus: 2600, squads: [[['paladin', 5]], [['paladin', 7], ['bowman', 5]], [['guard', 8], ['paladin', 6]], [['captain', 1, 4.4], ['paladin', 7], ['bowman', 4]]] },
   { name: 'Трон Титана', theme: 'throne', bonus: 0, squads: [[['guard', 8], ['paladin', 5]], [['titan', 1], ['paladin', 5]]] },
 ];
 

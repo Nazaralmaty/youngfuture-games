@@ -144,12 +144,14 @@ function drain() {
     if (e.t === 'hit') snd.play(e.crit ? 'crit' : 'hit');
     else if (e.t === 'shoot') snd.play(e.kind === 'arrow' ? 'shoot' : 'magic');
     else if (SND[e.t]) snd.play(SND[e.t]);
-    if (e.t === 'die') { snd.play('die'); if (e.gold) snd.play('coin'); if (e.big) slow = 1.1; }
+    if (e.t === 'die') { snd.play('die'); if (e.gold) snd.play('coin'); if (e.big) slow = e.id === 'titan' ? 1.1 : 0.45; }
     if (e.t === 'skill') call(e.name);
     if (e.t === 'boom' && e.r > 60) slow = Math.max(slow, 0.12);
     if (e.t === 'land') { call(LANDS[e.land].name); snd.play('horn'); }
     if (e.t === 'engage' && B.foeLines.some((l) => l.id === 'treasurer')) { call('Казначей с золотом!'); snd.play('coin'); }
     if (e.t === 'engage' && B.foeLines.some((l) => l.id === 'titan')) { call('Титан'); snd.setMood('boss'); snd.play('judge'); }
+    if (e.t === 'streak') call(e.n >= 15 ? `Бойня! ${e.n}` : `Резня! ${e.n}`);
+    if (e.t === 'engage' && B.foeLines.some((l) => l.id === 'captain')) { call('Капитан'); snd.play('horn'); }
     if (e.t === 'flee') call('Казначей бежит!');
     if (e.t === 'landDone') landDone(e.land);
     if (e.t === 'won') setTimeout(() => finish('won'), 1500);
@@ -178,7 +180,7 @@ function finish(how) {
   const got = deeds(); save(); snd.setMood('camp'); snd.play(how === 'won' ? 'win' : 'lose');
   const foe = B.foeLines.find((l) => B.foes.some((f) => f.line === l && !f.dead)), goodU = foe ? UNIT_ORDER.filter((u) => UNITS[u].strong.includes(foe.id)) : [], nextU = UNIT_ORDER.find((u) => !owned(u));
   const tip = how === 'won' ? `Королевство пало за ${day} ${day % 10 === 1 && day % 100 !== 11 ? 'день' : day % 10 > 1 && day % 10 < 5 && (day % 100 < 10 || day % 100 > 20) ? 'дня' : 'дней'}. Можно начать новый круг: отряды останутся, враги станут сильнее, а золота больше.`
-    : `${foe ? `${foe.id === 'titan' ? 'Вас остановил <b>Титан</b>.' : `Вас остановили: <b>${foe.def.name.toLowerCase()}</b>.`}${goodU.length ? ` Против них хороши ${goodU.slice(-3).map((u) => UNITS[u].name.toLowerCase()).join(', ')}.` : ' Светлый круг на земле показывает, куда ударит луч: включай Твердыню заранее.'}` : ''}${nextU ? (S.gold >= UNITS[nextU].price ? ` Хватает золота на новый отряд: ${UNITS[nextU].name.toLowerCase()}.` : ` До отряда «${UNITS[nextU].name}» осталось ${fmt(UNITS[nextU].price - S.gold)}.`) : ''}`;
+    : `${foe ? `${foe.id === 'titan' || foe.id === 'captain' ? `Вас остановил <b>${foe.def.name}</b>.` : `Вас остановили: <b>${foe.def.name.toLowerCase()}</b>.`}${goodU.length ? ` Против них хороши ${goodU.slice(0, 3).map((u) => UNITS[u].name.toLowerCase()).join(', ')}.` : foe.id === 'captain' ? ' Он бьёт по площади: встреть его свежим передним рядом или бомбой.' : ' Светлый круг на земле показывает, куда ударит луч: включай Твердыню заранее.'}` : ''}${nextU ? (S.gold >= UNITS[nextU].price ? ` Хватает золота на новый отряд: ${UNITS[nextU].name.toLowerCase()}.` : ` До отряда «${UNITS[nextU].name}» осталось ${fmt(UNITS[nextU].price - S.gold)}.`) : ''}`;
   sheet(`<h2>${how === 'won' ? 'Титан повержен' : how === 'flee' ? 'Отступление' : 'Орда пала'}</h2>
     <div class="stats"><div class="g"><b>+${fmt(B.gold)}</b>золота</div><div><b>${fmt(B.kills)}</b>убито</div><div><b>${at}/${TOTAL}</b>${rec ? 'новый рекорд' : 'застав'}</div></div>
     ${got.map((d) => `<div class="deed ok" style="margin-bottom:7px"><span>🏆</span><span>${d[0]}<small>${d[1]}</small></span><span>+${d[2]}</span></div>`).join('')}

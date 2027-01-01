@@ -1,5 +1,5 @@
 // Сначала сеть, при её отсутствии кэш. При каждом выпуске менять VERSION.
-const VERSION = 'pohod-tmy-5';
+const VERSION = 'pohod-tmy-6';
 const FILES = ['./', 'index.html', 'css/style.css', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
   ...['main', 'data', 'sim', 'render', 'art', 'scene', 'audio', 'save'].map((n) => `js/${n}.js`)];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });

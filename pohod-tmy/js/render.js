@@ -42,7 +42,7 @@ export class Renderer {
         this.corpses.push({ m: e.m, t: 0 }); if (this.corpses.length > 70) this.corpses.shift();
         this.spark(x, this.y(wy) - 14 * z, 8, e.side ? '#b3262f' : '#8a7a98', 80, 0.5);
         if (e.gold) { this.text(x, this.y(wy) - 46 * z, '+' + e.gold, '#ffce4a', 14, 1); this.spark(x, this.y(wy) - 20 * z, 3, '#ffce4a', 130, 0.6, 420, 3); }
-        if (e.big) { this.shake = 16; this.flash = 0.5; this.spark(x, this.y(wy) - 60 * z, 60, '#ffd98a', 260, 1.2); }
+        if (e.big) { this.shake = 16; this.flash = 0.4; this.spark(x, this.y(wy) - 60 * z, 60, '#ffd98a', 260, 1.2); }
       } else if (e.t === 'boom') {
         const big = e.r > 60; this.rings.push({ x, y: wy, r: e.r, t: 0, kind: e.kind });
         const col = e.kind === 'holy' ? '#fff0b0' : e.kind === 'stomp' ? '#b9a888' : '#ff9440';
@@ -50,6 +50,7 @@ export class Renderer {
         this.shake = Math.max(this.shake, big ? 12 : e.kind === 'fire' ? 1 : 4); if (big) this.flash = 0.3;
       } else if (e.t === 'rise') { this.rings.push({ x, y: wy, r: 20, t: 0, kind: 'rise' }); this.spark(x, this.y(wy), 9, '#8dffb4', 90, 0.6, -120); }
       else if (e.t === 'skill') { this.flash = 0.16; for (const m of b.men) if (m.line === e.line && !m.dead) this.spark(m.x, this.y(m.y) - 10 * z, 5, `rgb(${AURA[e.id]})`, 90, 0.6, -90); }
+      else if (e.t === 'streak') this.text(x, this.y(wy) - 84 * z, '+' + e.gold, '#9be870', 19, 1.3);
       else if (e.t === 'land') { this.fade = 1; }
     }
   }
