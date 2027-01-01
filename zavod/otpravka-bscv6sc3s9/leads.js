@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-firmdale_kemp",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Kit Kemp · Firmdale Hotels",
+  "sub": "основательница и креативный директор Firmdale Hotels (одиннадцать отелей в Лондоне и Нью-Йорке), дизайнер интерьеров; пишем на страницу её студии @kitkempdesignthread, 177 901 подписчик",
+  "avatar": "",
+  "poster": "img/ms-firmdale_kemp.jpg",
+  "reel": "https://www.instagram.com/reel/Dhpnpnth1ht/",
+  "clip": "Vacuum-Packed · 49 с · моушн-ролик на английском",
+  "episode": "https://kitkemp.com",
+  "wa": "",
+  "email": "",
+  "ig": "kitkempdesignthread",
+  "src": [
+    "https://sheerluxe.com/my-business-journey-with-kit-kemp («I never actually liked hotels – lots of them felt vacuum-packed»; Dorset Square Hotel; банк и все вокруг: «you can't do it»; известный повар сказал, что на этой кухне готовить не выйдет; «we went ahead and did it anyway»)",
+    "https://www.thecaterer.com/news/hotel/the-caterer-and-hotelkeeper-interview-kit-kemp (шитьё и вышивка, собаки из варёной шерсти на спинках стульев, многие вырезала сама; большие изголовья)",
+    "https://www.firmdalehotels.com/ (одиннадцать отелей)",
+    "https://www.instagram.com/kitkempdesignthread/ (страница студии, контакт; вид изголовий и аппликаций)",
+    "Music: Mixkit 871 «Keep Smiling», Ahjay Stelino, https://assets.mixkit.co/music/871/871.mp3 (Mixkit Stock Music Free License)"
+  ],
+  "check": "Придумано нами: упаковщик с вакуумным аппаратом, гостья, номер 12, разрезанная плёнка, чемодан, весь диалог, вид двери и кухни.\nПравда из источников: Кит Кемп сказала, что не любила отели и многие казались ей вакуумной упаковкой; первым был Dorset Square Hotel; управляющий банком и все вокруг говорили, что не получится; известный повар сказал, что на их кухне готовить нельзя; она пришла из шитья и вышивки; многих шерстяных собак для спинок стульев вырезала сама; отелей одиннадцать.\nСобаки на стульях стояли в ресторане отеля Haymarket, у нас такое кресло в придуманном номере. Рисунки тканей наши, её тканей в кадре нет.\nНа странице студии пишет, возможно, команда, а не сама Кит. WhatsApp не нашли.\nСведение никто не слушал ушами.\nКрасные проверки, не закрыты: noir plan.see по репликам 9 и 19 (описание кадра не повторяет слова реплики; управляющего банком в кадре нет, есть штамп CAN'T) и noir colour.red_accent, 17,9 % красного на 37-й секунде при пороге 15 % (красный ковёр).\nПослушать 8,7–10 с: в «Not Kit Kemp» имя сказано слитно, распознавалка слышит «Nokia Kemp»; имя в этот момент есть в субтитре и на табличке.",
+  "subject": "Kit Kemp: a hotel room in plastic, with the guest still in it",
+  "text": "Hi Kit! You once said hotels felt vacuum-packed. I made a short motion reel where a man really vacuum-packs one, with the guest still inside. The scene is invented. No shoot, only public materials.\nHere it is: {reel}\nThree more ideas: Onion Headboard, chair legs, Tudor Rose. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-marlaaaron_aaron",
   "date": "2027-01-01",
   "lang": "en",
