@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-patlafrieda_lafrieda",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Pat LaFrieda · Pat LaFrieda Meat Purveyors",
+  "sub": "CEO и мясник Pat LaFrieda Meat Purveyors (Норт-Берген, Нью-Джерси): четвёртое поколение, мясо для ресторанов и отелей США, больше 100 смесей для бургеров. 126 641 подписчик в личном Instagram",
+  "avatar": "",
+  "poster": "img/ms-patlafrieda_lafrieda.jpg",
+  "reel": "https://www.instagram.com/reel/Dhq8Eb6Mqbr/",
+  "clip": "The Lean One · 59 s · motion reel",
+  "episode": "https://www.lafrieda.com",
+  "wa": "",
+  "email": "",
+  "ig": "patlafrieda",
+  "src": [
+    "https://www.instagram.com/patlafrieda/",
+    "https://www.lafrieda.com/pages/about-us",
+    "https://www.cbsnews.com/news/pat-lafrieda-the-man-behind-americas-burger-boom",
+    "https://njmonthly.com/?p=85282",
+    "https://doi.org/10.1086/209174"
+  ],
+  "check": "1. Микс и голоса на слух никто не слушал: слова сверил whisper, громкость измерена (мастер −14,2 LUFS, файл для Instagram −14,4). Возглас «Ha!» в конце whisper не распознал ни разу. Речь ускорена в 1,2–1,45 раза, сильнее всего волк: послушай, не частит ли.\n2. Длина 59 с и ещё 2,5 с карточки. Это больше желаемых 30–40.\n3. Красные гейты: static 33,7 % при лимите 5 % (у примера этого жанра 35 %) и shotlen. Shotlen считает склейкой взлёт ярлыка на стену (31,6 с) и подъём рук (33,2 с), монтажных резов там нет, кроме перехода в кладовую на 33,2 с. Гейт flashes не запускался: ему нужен spec.js, по картинке вспышек 0. Мастер 2 из 3.\n4. Отчётом, не красным: 54 события в минуту при ориентире 120–150.\n5. Тест в начале честный: обе кучки нарисованы одной картинкой, жира 25,2 % площади. В конце кучки разные: 20,2 % и 25,2 %, на глаз почти не отличить, так и задумано.\n6. Закрепить комментарием: «Not the same: 80% lean is 20% fat. The other one has 25.»\n7. «Sixty butchers, last he counted»: цифра из интервью CBS 2014 года, свежей не нашёл. Фартуков в кадре ровно 60.\n8. Опыт 1988 года: Levin и Gaeth, все ели с одной сковороды. Кому сказали «25 % жира», те назвали мясо жирнее (3,43 против 4,13 из 7).\n9. Придумано нами: лавка, волк, Красная Шапочка, бабушка и их реплики. Пэта и его отца в кадре нет, только руки, монеты и фартуки. Длинный ярлык набран нами: логотип с их сайта, состав взят из статьи NJ Monthly, это не копия ярлыка 1996 года.\n10. Халяль: в ролике только говядина. Сама компания продаёт и свинину, на его странице она есть. Реши, писать ли ему.\n11. WhatsApp не нашёл. Instagram личный, 126 тысяч подписчиков: письмо может уйти в запросы.\n12. Музыка: Curiosity, Diego Nava (Mixkit, бесплатная лицензия).",
+  "subject": "A wolf on a diet orders the lean beef. Both piles are the same beef, the butcher tore one label in half, and then she tells him about the man who put every cut on his label",
+  "text": "Hi Pat! I made a short motion reel about Pat LaFrieda Meat Purveyors: a wolf on a diet and one label torn in half. The scene is made up. Built from public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the cookie-cutter patties, your dry-age library, how your grandfather became Pat. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-luluguinness_guinness",
   "date": "2027-01-01",
   "lang": "en",
