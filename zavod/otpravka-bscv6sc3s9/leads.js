@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-jonopandolfi_pandolfi",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Jono Pandolfi · Jono Pandolfi Designs",
+  "sub": "Основатель мастерской ручной керамической посуды Jono Pandolfi Designs (Юнион-Сити, Нью-Джерси): 178 122 подписчика у @jonopandolfi",
+  "avatar": "",
+  "poster": "img/ms-jonopandolfi_pandolfi.jpg",
+  "reel": "https://www.instagram.com/reel/DhqMWqSBDhn/",
+  "clip": "Mama's over two thousand · 52 s · motion reel",
+  "episode": "https://www.jonopandolfi.com",
+  "wa": "",
+  "email": "",
+  "ig": "jonopandolfi",
+  "src": [
+    "https://www.jonopandolfi.com/pages/timeline",
+    "https://www.tastingtable.com/691868/jono-pandolfi-nyc-pottery-studio-eleven-madison-park",
+    "https://www.skidmore.edu/news/2024/jono-pandolfi.php",
+    "https://www.instagram.com/reel/DhYBoaVPpTI/",
+    "https://www.jonopandolfi.com/pages/faq"
+  ],
+  "check": "Придумано: пожарные, ночной приезд и все реплики, тележка и вещи на ней, вид и расстановка печей, температура на табло, телефон, вывеска SKA BAND, табличка 6,000 PIECES, паллета OHIO, плакат распродажи, номер 1 в очереди и то, что капитан приехала ради распродажи. Имена печей Hank Hill, Papa, Baby и Fat Boy настоящие, остальные подписаны номерами. По источникам: Mama — его самая первая печь, один круг и одна печь в начале, заказы по 40–50 ваз, звонок бывшего товарища по ска-группе, больше 6 000 предметов, часть производства на заводе в Огайо, десять печей, Hank Hill на 110 кубических футов, обжиг выше 2 000 °F, клеймо на обороте, открытая студия с уценкой раз в месяц с 10 утра. Имена печей, кроме Hank Hill, из статьи 2016 года: стоят ли они сейчас, не проверено. Компания пишет, что студия открыта в первую пятницу месяца; в январе 2027 это 8-е число, поэтому в ролике сказано «раз в месяц». Проверки мастера зелёные. Микс никто не слушал ушами: распознавание поняло все реплики, но «Then who called us?» слышит как «And who called us?», а имя Jono Pandolfi как «John O'Pandolfi». Слабое место: между 41 и 44 с субтитр задевает край клейма на тарелке. WhatsApp не найден: писать в @jonopandolfi, это страница бренда под его именем, читать может команда.",
+  "subject": "Two firefighters burst into a pottery at night to save a kiln called Mama, and the captain knows far too much about it",
+  "text": "Hi Jono! I made a short motion reel about Jono Pandolfi Designs: two firefighters rush in to save a kiln called Mama. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the 1 pm team lunch, the Missy Robbins pasta bowl, the square bowl. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-nicolemiller_miller",
   "date": "2027-01-01",
   "lang": "en",
