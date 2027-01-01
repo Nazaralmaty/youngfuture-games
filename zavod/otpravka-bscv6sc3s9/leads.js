@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-lornajane_clarkson",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Lorna Jane Clarkson · Lorna Jane",
+  "sub": "Основатель и креативный директор Lorna Jane (женская одежда для спорта, Брисбен): 220 687 подписчиков у неё, 995 102 у @lornajaneactive",
+  "avatar": "",
+  "poster": "img/ms-lornajane_clarkson.jpg",
+  "reel": "https://www.instagram.com/reel/DhpGURsthZG/",
+  "clip": "The hook · 53 s · motion reel",
+  "episode": "https://www.lornajane.com.au",
+  "wa": "",
+  "email": "",
+  "ig": "ljclarkson",
+  "src": [
+    "https://nzherald.co.nz/lifestyle/lorna-jane-clarkson-on-35-years-in-business-turning-60-and-why-getting-older-feels-great/X4JN2X2WHBCDVB5WE7ANQCJM4E",
+    "https://apparelmagazine.co.nz/blog/lorna-jane/",
+    "https://en.wikipedia.org/wiki/Lorna_Jane",
+    "https://www.lornajane.com.au",
+    "https://www.instagram.com/ljclarkson/"
+  ],
+  "check": "1. На слух микс и голоса не проверены: слова сверил whisper, громкость измерена. Послушать целиком, особенно строку 9 «One? It goes down to the floor!» (перезаписана: whisper слышал «What?»).\n2. Придумано нами: молодой стоматолог, секретарь Carol и все реплики, забытое пальто с карманами, бирка DO NOT MOVE, список заказов и имена в нём, «третий ряд», розовый цвет вещей, плакат с зубами, магнитофон. Старого пальто Lorna Jane в клинике в источниках нет.\n3. Факты: работала дентальным терапевтом и вела аэробику после работы, не нашла одежды по вкусу (Apparel Magazine); шила для себя на обеденном столе, из купальников, ножницами; однажды увидела весь зал в своих вещах и на следующий день уволилась (NZ Herald). В ролике она режет сами купальники: так мы прочли её слова.\n4. «A hundred and sixteen shops» — Wikipedia, 116 магазинов в Австралии и Новой Зеландии на 2025 год. На карте ровно 116 булавок, места приблизительные.\n5. Ролик не трогает штрафы за рекламу про вирус и судебное дело. Людей и тел в кадре нет, танцует одежда. Купальник лежит на столе как вещь.\n6. WhatsApp и почту не нашёл, писать в её личный Instagram @ljclarkson.\n7. Музыка «Aerobic Fashion» (Mixkit 327, бесплатная лицензия).\n8. Красных гейтов нет (мастер 2 из 3). Близко к порогу: статика 4,8 % при лимите 5 %, эффекты 19 в минуту при лимите 20. Отчётом, не красным: 74 события в минуту при ориентире 120–150; в строке 2 секретарь не возражает (спор 3 из 4).\n9. Гейты «музыка не повторяется» и «концовка» в этой папке соседей не видят, их зелёный ничего не значит. Повтор трека по партии проверен вручную, по номерам Mixkit.\n10. На проездах камеры адрес сайта на карте ненадолго режется краем (37,5 и 47,8 с); в финале он виден целиком. У пальто сбоку от карманов мелкие зеленоватые пятна от вырезки, видны на крупном просмотре.",
+  "subject": "A young dentist wants the only hook in the surgery, but Lorna Jane's old coat still hangs there; its pockets tell how one top for her own aerobics class became 116 shops, and the last name on the order list is the receptionist's",
+  "text": "Hi Lorna Jane! I made a short motion reel about your start: an old coat on a hook, scissors in the pocket, and one top that turned into 116 shops. The clinic scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: the first leotards, the first Brisbane shop, the logo. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-bobbyberk_berk",
   "date": "2026-12-31",
   "lang": "en",
