@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-marlaaaron_aaron",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Marla Aaron · Marla Aaron Jewelry",
+  "sub": "Основательница и глава ювелирной марки Marla Aaron (Нью-Йорк), замки-карабины из драгоценных металлов: 269 407 подписчиков у @marlaaaron",
+  "avatar": "",
+  "poster": "img/ms-marlaaaron_aaron.jpg",
+  "reel": "https://www.instagram.com/reel/Dhpl_6ZNCu2/",
+  "clip": "Not one key · 50 s · motion reel",
+  "episode": "https://marlaaaron.com",
+  "wa": "",
+  "email": "",
+  "ig": "marlaaaron",
+  "src": [
+    "https://www.jckonline.com/magazine-article/marla-aaron-carabiner-queen",
+    "https://www.jckonline.com/editorial-article/get-to-know-marla-aaron-of-marla-aaron-jewelry/",
+    "https://marlaaaron.com/pages/lock-your-mom-unhinged",
+    "https://marlaaaron.com/pages/lockyourmom",
+    "https://www.instagram.com/marlaaaron/"
+  ],
+  "check": "Придумано: пункт досмотра, оба сотрудника и все их реплики, чемодан и его содержимое, лотки, полка FLAGGED с флажком, замок-сердце самой сотрудницы, пропуск, письма, карточка REPLIES 0, экран телефона с заказами, посылки, машинка, вид первого медальона (в источнике только «открывается сверху, с куполом») и фото в нём (сгенерировано). «Ни одного ключа» сказано про выдуманный чемодан; что у её замков вообще нет ключей, по источникам не проверено. По источникам: 500 разных замков, медальон для фото сына, в продаже ничего не нашла, карабин из ящика отлит в драгоценном металле, магазины не ответили на письма, уход с работы, Instagram показали сыновья, заказы из Японии и Австралии, 1 500 серебряных сердец мамам-одиночкам каждый год, гравировка «!», сама была мамой-одиночкой. Проверки мастера зелёные. Отчёт по спору 3 из 4: возражение звучит на 4,5 с вместо 4,0. Микс никто не слушал ушами: распознавание поняло почти всё, но «her boys» слышит как «her boy», а «And? Orders» как «And no orders». Автор музыки взят из названия файла Mixkit, на странице не сверен. WhatsApp не найден: писать в @marlaaaron, страница бренда под её именем, 269 тысяч подписчиков, читать может команда.",
+  "subject": "Airport security opens a suitcase of five hundred locks without a key, and one more lock waits on the flagged shelf",
+  "text": "Hi Marla! I made a short motion reel about Marla Aaron: airport security finds five hundred locks and not one key. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the gold chair vending machine, a lunch hour on 47th Street, a letter about a mom. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-batsheva_hay",
   "date": "2027-01-01",
   "lang": "en",
