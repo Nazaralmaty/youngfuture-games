@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-laxton-inkeylist",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Colette Laxton",
+  "sub": "Co-founder of The INKEY List, guest of Ladies Who Launch",
+  "avatar": "",
+  "poster": "img/zs-gs-laxton-inkeylist.jpg",
+  "reel": "https://www.instagram.com/reel/DhqxvfghS64/",
+  "clip": "Cult Beauty buys all the stock on launch day, she says yes to Sephora in America with no capital · from 22:02 · 53 s",
+  "episode": "https://theinkeylist.com",
+  "wa": "",
+  "email": "help@theinkeylist.com",
+  "ig": "colette.theinkeylist",
+  "src": "Episode https://www.youtube.com/watch?v=QmrtRmxAu1E (Ladies Who Launch, 2026-09-16, 72:46). Instagram colette.theinkeylist: 9,036 followers, last post 2026-12-27, bio «@theinkeylist co-founder»; theinkeylist: 637,900 followers, bio names her as founder (checked 2027-01-01). Email help@theinkeylist.com: https://www.theinkeylist.com/ . Photo of the boxes: theinkeylist.com. Photo at Sephora: her Instagram https://www.instagram.com/p/DcwJgfMjfxs/ . Artemis Patrick, spelling: https://nrfbigshow.nrf.com/speaker/artemis-patrick",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Главный канал: её личный Instagram. Почта help@ это поддержка магазина, письмо может прочитать не она. 22.09 она выложила свой рилс об этом подкасте (DdmOKbCi2lY), что в нём, не проверено. Фото у Sephora снято в Техасе в 2026, так и подписано. Филлеры НЕ ПРОВЕРЕНО: на слух никто не проверял. RED: master, zoomsmooth 21.77, onetext, blocks (см. gates.txt).",
+  "subject": "A clip from your Ladies Who Launch episode",
+  "text": "Hi Colette, I watched your Ladies Who Launch episode and cut a clip from it: Cult Beauty buys all your stock on launch day, and then The INKEY List gets to a Sephora shelf in New York. From 22:02, 53 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-mello-a1garage",
   "date": "2027-01-02",
   "lang": "en",
