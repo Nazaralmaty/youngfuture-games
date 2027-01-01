@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-matildagoad_goad",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Matilda Goad · MG&Co.",
+  "sub": "Основательница и креативный директор MG&Co. (Matilda Goad & Co), Лондон: абажуры и вещи для дома. Личный Instagram @matildagoad, 21 000 подписчиков; у бренда @mgandco 370 000.",
+  "avatar": "",
+  "poster": "img/ms-matildagoad_goad.jpg",
+  "reel": "https://www.instagram.com/reel/Dhp7LDCNifO/",
+  "clip": "Who's behind the lampshades? · 51 s · motion reel",
+  "episode": "https://matildagoad.com",
+  "wa": "",
+  "email": "",
+  "ig": "matildagoad",
+  "src": [
+    "https://mgco.com/pages/5-year-anniversary : почта на Golborne Road каждый день, иногда дважды; забитая машина; башни посылок; рисунок абажура в чёрном кэбе; первый купила подруга",
+    "https://mgco.com/pages/the-story-of-the-scallop : искала абажур, а в продаже были только прямые края",
+    "https://www.blueskyfriday.com/journals/journalDetail/a3d4fd35-ca25-4781-918a-56b2ceb2c59f/Feature-Matilda-Goad : бизнес-плана не было, после первых продаж удвоила заказ",
+    "https://mgco.com/products/raffia-scallop-lampshade-red-trim-medium : сам абажур, плетение взято с этого фото",
+    "https://matildagoad.com : магазин, 194 Ebury Street, London",
+    "Контакт: https://www.instagram.com/matildagoad/",
+    "Музыка: Kidding Around, Mixkit Stock Music Free License (https://assets.mixkit.co/music/867/867.mp3)"
+  ],
+  "check": "Звук я не слышал ушами, только по замерам: послушай микс целиком, особенно падение башни на 44–46 с.\nВыдуманы служащий, покупательница, все реплики, вид почты, то, что абажуры стоят без упаковки (у неё они были в посылках), что служащий купил один себе, и само падение.\nПравда с её страниц: почта каждый день, иногда дважды, забитая машина, рисунок в чёрном кэбе, первый покупатель подруга, удвоенный заказ, жизнь без бизнес-плана.\nЛица Матильды в ролике нет, WhatsApp не нашёлся, писать только в Instagram.\nСлабые места: 20–22 с, чёрный кэб, около пятой части кадра почти чёрная; на 18-й секунде кэб на треть секунды закрывает почти весь кадр.\nСтатика 5,0 % впритык к лимиту. Мерцание 2,15 при пороге 2,0: порог сделан для живой съёмки, здесь это движение камеры, мигающих пятен нет.",
+  "subject": "Покупательница просит на почте одну марку, но окошко завалено абажурами: их каждый день приносит одна и та же женщина. Служащий рассказывает, как она начинала, и просит не трогать нижний. Марки лежат как раз под ним, башня падает, и покупательница спрашивает цену уже из-под абажура.",
+  "text": "Hi Matilda! I made a short motion reel about your post office days: the clerk is hidden behind scalloped lampshades. No shoot, only public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: the oak salt and pepper mills, the matchbox sleeves, your 100,000 orders. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-bakedbymelissa_benishay",
   "date": "2027-01-01",
   "lang": "en",
