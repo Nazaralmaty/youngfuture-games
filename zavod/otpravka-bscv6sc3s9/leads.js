@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sammcknight_mcknight",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Sam McKnight · Hair by Sam McKnight",
+  "sub": "Парикмахер, основатель Hair by Sam McKnight (уход и укладка, Лондон): 252 928 подписчиков у него, 193 857 у @hairbysammcknight",
+  "avatar": "",
+  "poster": "img/ms-sammcknight_mcknight.jpg",
+  "reel": "https://www.instagram.com/reel/DhpNWkVBPIf/",
+  "clip": "Short hair came down · 58 s · motion reel",
+  "episode": "https://sammcknight.com",
+  "wa": "",
+  "email": "",
+  "ig": "sammcknight1",
+  "src": [
+    "https://www.nowtolove.com.au/royals/sam-mcknight-on-princess-dianas-iconic-hairstyle-20269/",
+    "https://www.yahoo.com/lifestyle/princess-dianas-hairstylist-shared-story-201957014.html",
+    "https://cosmeticsbusiness.com/hair-by-sam-mcknight-lands-investment-from-manzanita-capital-204634",
+    "https://theindustry.beauty/hair-by-sam-mcknight-joins-ms-beauty-line-up-in-major-retail-expansion/",
+    "https://sammcknight.com/shop/",
+    "https://www.instagram.com/p/DhEClmJCPln/",
+    "https://www.instagram.com/sammcknight1/",
+    "https://www.instagram.com/hairbysammcknight/"
+  ],
+  "check": "1. На слух микс и голоса не проверены: слова сверил whisper, громкость измерена. Послушать целиком; whisper слышит «Only pinned?» как «Only pink», «want it» как «wanted».\n2. Дама в ролике — принцесса Диана, стрижка 1990 года. Её имя, титул, лицо и журнал мы не называем и не показываем: только тень, «a lady», «tiara», «front page». В письме написано «your 1990 haircut». Решить, спокойно ли тебе отправлять такую тему.\n3. Факты из его рассказа (Now To Love, Yahoo): для съёмки спрятал длину шпильками под тиарой, она спросила, что бы он сделал, если дать ему волю, он ответил «I would cut it all off», она — «Let's do it», постриг сразу, причёска вышла на первые полосы, её стали повторять. В нашей реплике «I'd cut it all off» сокращение от «I would».\n4. Придумано нами: портье, уборщица и все их реплики, здание с лестницей, книга NIGHT BOOK, газета THE MORNING PAPER и слово «SHORT!», очередь женщин на лестнице, «half an inch», вид тиары.\n5. «Now he comes in a can» — шутка про его спреи. Чёрный баллон с золотой надписью нарисован по фото из их Instagram, это не точная модель. Бренд основан в 2017 году, в ролике год не назван.\n6. Людей в кадре нет, только тени на стене.\n7. В его личной ленте есть упоминания алкоголя, в ролике этого нет.\n8. WhatsApp не нашёл, писать в его личный Instagram @sammcknight1.\n9. Музыка «Dark Shadows» (Mixkit, бесплатная лицензия): пауза трека стоит на «When?».\n10. Красных гейтов нет (мастер 2 из 3). Близко к порогу: статика 4,7 % при лимите 5 %. Отчётом, не красным: 59 событий в минуту при ориентире 120–150, возражение звучит на 5,5 с при ориентире до 4,0. Слабее всего держится кусок 28–34 с: один и тот же силуэт у стены.\n11. Старые рилсы о стрижке Дианы у него в ленте не искал: если он уже рассказывал это сам, письмо звучит слабее.",
+  "subject": "A night porter has lost a lady: long hair went up, short hair came down. The cleaner is sweeping up the answer: she asked her hairdresser what he would do with free rein",
+  "text": "Hi Sam! I made a short motion reel about your 1990 haircut: a porter loses a lady, a cleaner sweeps up her hair. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: why hair holds scent, the gold hood dryer, the M&S halls. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-callies_morey",
   "date": "2026-12-31",
   "lang": "en",
