@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-mariatash_tash",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Maria Tash · Maria Tash",
+  "sub": "Основательница и дизайнер украшений для пирсинга Maria Tash, Нью-Йорк. Instagram @mariatash, 857 521 подписчик: страница носит её имя, но это страница компании, отвечать может команда.",
+  "avatar": "",
+  "poster": "img/ms-mariatash_tash.jpg",
+  "reel": "https://www.instagram.com/reel/Dhp-rc-uKUE/",
+  "clip": "Five words · 42 s · motion reel",
+  "episode": "https://www.mariatash.com",
+  "wa": "",
+  "email": "",
+  "ig": "mariatash",
+  "src": [
+    "https://www.marieclaire.com/fashion/maria-tash-earrings-piercings-interview : объявления для незнакомых с приглашением в гостиную, отец-инженер и кольца из лишней проволоки, магазин в Ист-Виллидже, имя на двери в 2004",
+    "https://en.wikipedia.org/wiki/Maria_Tash : 1993, Venus Modern Body Arts, 2004",
+    "https://www.mariatash.com/pages/store-locations : Лондон, Дубай, Сидней",
+    "https://www.mariatash.com/pages/store-locations/maria-tash-new-york : 653 Broadway, «Walk-ins are always welcome»",
+    "Фото украшений: https://www.mariatash.com",
+    "Контакт: https://www.instagram.com/mariatash/",
+    "Музыка: Swing is the Answer, Diego Nava, Mixkit Stock Music Free License (https://assets.mixkit.co/music/526/526.mp3)"
+  ],
+  "check": "Микс на слух не проверен, только замерами. Музыка Swing is the Answer уже стоит ещё в двух фильмах этой партии (gepur_sadovska, tamler_argimbaeva). Придуманы: оба сотрудника газеты, их разговор, текст объявления, очередь из обуви, соседние объявления, вид первого магазина. Газета в кадре не названа. @mariatash ведёт компания, сама Мария Таш может не ответить. Украшения на большом ухе вырезаны с фото компании. Слабое место: быстрый проезд по трём городам, на каждый меньше секунды.",
+  "subject": "Ночь в отделе объявлений газеты. Верстальщик хочет снять объявление из пяти слов как опечатку: женщина зовёт незнакомых к себе в гостиную. Хозяйка отдела оставляет его, и объявление растёт: гостиная, очередь из обуви, магазин под чужим именем, её имя из золотой проволоки, вся полоса.",
+  "text": "Hi Maria! I made a short motion reel about the ad that invited strangers into your living room, and how it grew into your name on a door. No shoot, only public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: the TASH Green eye, the Spike Mohawk, the hidden settings. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-pierreherme_herme",
   "date": "2027-01-01",
   "lang": "en",
