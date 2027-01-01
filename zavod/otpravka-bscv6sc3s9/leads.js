@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-rachelcomey_comey",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Rachel Comey · Rachel Comey",
+  "sub": "основатель и дизайнер бренда Rachel Comey, Нью-Йорк; Instagram @rachelcomey, 439 397 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-rachelcomey_comey.jpg",
+  "reel": "https://www.instagram.com/reel/DhqfO-Ttczl/",
+  "clip": "One Tiny Man · 44 с · моушн-ролик на английском",
+  "episode": "https://rachelcomey.com",
+  "wa": "",
+  "email": "",
+  "ig": "rachelcomey",
+  "src": [
+    "https://www.instagram.com/rachelcomey/ (аккаунт бренда, четыре магазина в био, последний пост 31.12.2026; WhatsApp не найден)",
+    "https://www.uvm.edu/uvmnews/news/accidental-designer (мужские рубашки как подработка, фото в журнале, увольнение, пособие по безработице, женщины покупали мужской XS, так появилась женская линия)",
+    "https://en.wikipedia.org/wiki/Rachel_Comey (мужская линия 2001, женская 2004)",
+    "https://www.rachelcomey.com (адрес сайта в финале)",
+    "Музыка: «Keep the Funk ON», https://assets.mixkit.co/music/1155/1155.mp3, Mixkit Stock Music Free License",
+    "Модель руки: @webxr-input-profiles/assets 1.0.19, MIT",
+    "Все вещи и принты нарисованы кодом, чужих фото и логотипа в кадре нет"
+  ],
+  "check": "Сведённый звук никто не слушал ушами, проверены только замеры. Придуманы продавец и швея со всеми репликами, «крошечный покупатель», плакат, примерочные, девочка, принты и ярлык рубашек. По источнику: рубашки были подработкой, после большого фото в журнале начальник её уволил, пособие дало время на свою линию, женщины покупали мужской XS, поэтому появилась женская линия.",
+  "subject": "A short motion film about Rachel Comey",
+  "text": "Hi Rachel! I made a short motion film about your men's shirts and the women who kept buying the extra-small ones. The shop clerk in it is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Firework Earrings, the Kira Jacket or the Richie Slipper. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-karenwalker_walker",
   "date": "2027-01-01",
   "lang": "en",
