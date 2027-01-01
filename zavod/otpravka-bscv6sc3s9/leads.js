@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-bakedbymelissa_benishay",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Melissa Ben-Ishay · Baked by Melissa",
+  "sub": "Сооснователь и CEO Baked by Melissa (Нью-Йорк): мини-кексы на один укус, 14 магазинов и доставка по США (NBC, май 2024). 83 179 подписчиков в личном Instagram",
+  "avatar": "",
+  "poster": "img/ms-bakedbymelissa_benishay.jpg",
+  "reel": "https://www.instagram.com/reel/Dhp5fxeh-ar/",
+  "clip": "Who Does the Dishes · 46 s · motion reel",
+  "episode": "https://www.bakedbymelissa.com",
+  "wa": "",
+  "email": "",
+  "ig": "melissabenishay",
+  "src": [
+    "https://www.instagram.com/melissabenishay/",
+    "https://www.bakedbymelissa.com/pages/faq",
+    "https://www.bakedbymelissa.com/pages/our-story",
+    "https://www.nbcnewyork.com/news/business/money-report/how-baked-by-melissas-founder-turned-a-tiny-new-york-city-apartment-kitchen-business-into-a-cupcake-empire/5436724/",
+    "https://pubmed.ncbi.nlm.nih.gov/24005858/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3865074"
+  ],
+  "check": "1. На слух микс и голоса никто не слушал: слова сверил whisper (19 из 19), громкость измерена (−14,1 LUFS). Послушать целиком, особенно паузу в музыке на рывке тарелок (17,7–18,6 с).\n2. Тест честный: в первом кадре оба кекса в мастере одного радиуса, 99 px. Проверь на телефоне, что левый на маленькой тарелке кажется больше: эффект у людей разный, у кого-то он слабый.\n3. Закрепить комментарием: «Same size, both of them. Cover the plates with your fingers and look again.»\n4. Красный гейт один: static, 35,0 % при лимите 5 %. У примера этого жанра 35 %. Гейт flashes не запускался: ему нужен spec.js, по картинке вспышек 0. Мастер 2 из 3.\n5. Отчётом, не красным: 87 событий в минуту при ориентире 120–150; в хуке пауза 0,24 с. Длина 46 с, больше желаемых 30–40.\n6. Придумано нами: кухня, бабушка Nana, внук Leo, правило про посуду, все реплики. Это не Мелисса и не её семья, её лица в ролике нет.\n7. Из их истории взяты увольнение в 2008, выпечка дома и коробки из deli. Увольнение названо прямо, «Got fired in 2008»: она сама рассказывает это на сайте.\n8. Про шимпанзе: в исследовании Parrish и Beran (2014) меньшая порция на маленькой тарелке казалась им больше. Реплика «They'll take less food» это упрощает.\n9. Логотип на крышке их, кексы нарисованы по фото с сайта. Размер «чуть больше четвертака» взят из их FAQ.\n10. WhatsApp не нашёл. Instagram личный, 83 тысячи подписчиков: письмо может уйти в запросы.\n11. Музыка: Latino 01, Francisco Alvear (Mixkit, бесплатная лицензия).",
+  "subject": "Whoever gets the bigger cupcake does the dishes. Two identical mini cupcakes, a small plate and a big one fool a grandson, and then Nana tells him who bakes them this tiny",
+  "text": "Hi Melissa! I made a short motion reel about Baked by Melissa: two cupcakes, two plates, and the bigger one does the dishes. Built from public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: the deli box on the subway, your dad moving the kitchen, the SoHo pickup window. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-annasui_sui",
   "date": "2027-01-01",
   "lang": "en",
