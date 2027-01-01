@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-vieve_genevieve",
+  "date": "2026-12-31",
+  "lang": "en",
+  "name": "Jamie Genevieve · VIEVE",
+  "sub": "Основательница косметической марки VIEVE, Глазго. Личный Instagram @jamiegenevieve, больше миллиона подписчиков.",
+  "avatar": "",
+  "poster": "img/ms-vieve_genevieve.jpg",
+  "reel": "https://www.instagram.com/reel/DhpQ1zGh9Bt/",
+  "clip": "The hand stays · 44 s · motion reel",
+  "episode": "https://vieve.co.uk",
+  "wa": "",
+  "email": "",
+  "ig": "jamiegenevieve",
+  "src": [
+    "https://nzherald.co.nz/lifestyle/a-first-look-at-youtube-star-jamie-genevieves-new-make-up-line-vieve/JPT5S5AHEPNDYTCNFKTCXR3EZM : в 18 лет работа у прилавка с косметикой, селфи в спальне, 1,4 млн подписчиков, «I want people who don't know me to shop Vieve», на снимках кампании только её рука, «I'm the creator, not the face»",
+    "https://www.beautymatter.com/articles/scottish-creator-color-brand-vieve-secured-9-million-funding : марка основана в 2020 году",
+    "https://www.instagram.com/p/DgqLoPqCnXP/ : магазин в Глазго",
+    "Контакт: https://www.instagram.com/jamiegenevieve/",
+    "Музыка: Never Going Broke, Arulo, Mixkit Stock Music Free License (https://assets.mixkit.co/music/301/301.mp3)"
+  ],
+  "check": "Придумано: печатный стол, жёлтый нож и чёрная кисть, их разговор, жена печатника и ящик для обеда. Факты в репликах из NZ Herald: 18 лет и прилавок с косметикой, селфи в спальне, больше миллиона подписчиков, рука вместо лица на плакате, половина имени в названии. Женщина и рука на плакате не Джейми, похожесть на неё не нужна. Музыку и сведение ушами никто не проверял. Слабые места: мерцание света 2,24 при норме до 2,0, замер сделан по всему ролику с движущейся камерой, а не по отдельным планам. Старт спокойный: первые 0,3 секунды почти без движения. Помада на 33-й секунде стоит на краю ящика и чуть похожа на приклеенную.",
+  "subject": "Стол печатника. Нож собирается отрезать от плаката VIEVE руку, а кисть кричит, что эта рука и есть основательница. Джейми убрала с плаката своё лицо и половину своего имени, чтобы марку покупали люди, которые о ней не слышали. Жена печатника как раз такая.",
+  "text": "Hi Jamie! I made a short motion reel about VIEVE: a printer is about to cut a hand off your poster, and the hand is you. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the Eye Wand, your first counter, the Buchanan Street shop. Which one should I make next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-philiptreacy_treacy",
   "date": "2026-12-30",
   "lang": "en",
