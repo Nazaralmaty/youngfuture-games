@@ -7,6 +7,34 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-jonathanadler_adler",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Jonathan Adler · Jonathan Adler",
+  "sub": "керамист и дизайнер, основатель марки Jonathan Adler, Нью-Йорк; Instagram @jonathanadler, 945 253 подписчика; WhatsApp не найден",
+  "avatar": "",
+  "poster": "img/ms-jonathanadler_adler.jpg",
+  "reel": "https://www.instagram.com/reel/DhqbOOSuqX1/",
+  "clip": "1 Brass Plate · 51 с · моушн-ролик на английском",
+  "episode": "https://jonathanadler.com",
+  "wa": "",
+  "email": "",
+  "ig": "jonathanadler",
+  "src": [
+    "https://www.instagram.com/jonathanadler/ (личный аккаунт, последний пост 31.12.2026)",
+    "https://en.wikipedia.org/wiki/Jonathan_Adler (совет идти в юристы; 1990, занятия в обмен на место в студии; звонок в большой магазин и заказ; первый магазин 1998; 9 магазинов)",
+    "https://www.chairish.com/blog/jonathan-adler-on-pottery-persistence-and-purple-people («had no talent», «I'm a purple person»)",
+    "Фото изделий в рамках: jonathanadler.com",
+    "Мебель и текстуры: polyhaven.com, CC0",
+    "Модель рук: @webxr-input-profiles/assets 1.0.19, MIT",
+    "Музыка: https://assets.mixkit.co/music/1027/1027.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "RED: master, «дыра 4.23 с на 20.7 с». В списке событий между стуком по доске «STUDIO TIME» (20,7 с) и локтем у вазы (24,95 с) ничего не записано. В кадре в это время камера переходит от доски к полке с горшками, неподвижных участков нет. Пороги и список событий под гейт не менял. Остальные гейты зелёные.\nПовтор «to New York» (11,1 и 14,3 с) намеренный: реплика и ответ на неё, отмечен в reel.json как restart_ok.\nМикс ушами никто не слушал. Реплику «Now you're the box guy!» переозвучивал один раз.\nВыдумано: курьер, студентка, латунная табличка, все реплики, сцена со звонком, комнаты, такси, разбитая ваза. До первого заказа он ещё три года работал ассистентом в индустрии развлечений, в фильме этого нет.\nФакты из Википедии и интервью Chairish: совет учителя, Нью-Йорк, занятия в обмен на место в студии, звонок в большой магазин, первый магазин 1998, девять магазинов. Число магазинов на его сайте не сверял.\nСлабые места: лампа, диван и кресло в гостиной обобщённые, не его модели; его настоящие вещи только на фото в рамках. Черепки на 46-й секунде немного похожи на бумагу. Название и автор музыки не установлены, ссылка и лицензия в src.\nig.mp4 сжат без плёночного зерна: с зерном на быстрых поворотах были квадраты.",
+  "subject": "A short motion film about Jonathan Adler",
+  "text": "Hi Jonathan! I made a short motion film about the teacher who told you to become a lawyer. The courier and the brass plate are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the op-art mahjong set, the giant dachshund or the gourd lamp. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-jonesroad_brown",
   "date": "2027-01-01",
   "lang": "en",
