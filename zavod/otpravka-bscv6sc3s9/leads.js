@@ -7,6 +7,41 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-nickfouquet_fouquet",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Nick Fouquet · Nick Fouquet",
+  "sub": "основатель и шляпник бренда Nick Fouquet, Лос-Анджелес (Venice) · шляпы и одежда ручной работы · 253 159 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-nickfouquet_fouquet.jpg",
+  "reel": "https://www.instagram.com/reel/DhqSNoLPPTT/",
+  "clip": "At a Fire · 49 s · motion reel",
+  "episode": "https://www.nickfouquet.com",
+  "wa": "",
+  "email": "",
+  "ig": "nickfouquet",
+  "src": [
+    "https://wallpaper.com/fashion/hat-trick-we-lift-the-lid-on-nick-fouquet-las-milliner-to-the-stars (ковбой на Venice Beach сам сделал свою шляпу; три года искал станки, которым сто лет)",
+    "https://messynessychic.com/2014/02/07/the-mad-hatter-is-real-and-hes-living-in-venice-beach (осталось 25 шляпников; поджигает шляпы; спичка в ленте)",
+    "https://cfda.com/news/la-stories-nick-fouquet (спичка — его подпись)",
+    "https://www.nickfouquet.com/pages/craft (шаг V, BURN)",
+    "https://www.nickfouquet.com/pages/custom (2300 Abbot Kinney Blvd, Venice)",
+    "https://www.instagram.com/reel/DgbItr4skwP/ («Steam, stitch, flame…»)",
+    "music: The Monk and the Cowboy, Mixkit 976, https://assets.mixkit.co/music/976/976.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "последняя реплика «At a fire»: распознавание слышит «out of fire» / «hat of fire», второй дубль вышел рваным и не взят; субтитр и карта слов поставлены по сценарию — послушать 45,7–46,7 с",
+    "выдумано: вызов пожарных, капитан и диспетчер, протокол, весь диалог, «двадцать шестой», пожарная часть, шляпа у капитана, места шляп на карте США",
+    "25 шляпников — слова ковбоя в пересказе статьи 2014 года, не статистика; в фильме это тоже слова ковбоя",
+    "контакт: @nickfouquet — страница бренда под его именем, её может читать команда; WhatsApp не найден",
+    "дым закрывает шляпу примерно с 30,5 до 33,3 с — пауза перед «It looks better» задумана, но держится почти 3 секунды"
+  ],
+  "subject": "A fire captain reports a hatter who burns his own hat",
+  "text": "Hi Nick! I made a short motion reel about your burned hats: a fire captain reports a hatter who set his own hat on fire, and it comes out better. No shoot, only public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: the matchstick, a letter from the road, the tourist cap. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-jennifermeyer_meyer",
   "date": "2027-01-01",
   "lang": "en",
