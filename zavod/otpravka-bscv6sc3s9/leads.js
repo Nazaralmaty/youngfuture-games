@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-prabalgurung_gurung",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Prabal Gurung · Prabal Gurung",
+  "sub": "Основатель и дизайнер марки одежды Prabal Gurung (Нью-Йорк): 1 100 447 подписчиков у @prabalgurung",
+  "avatar": "",
+  "poster": "img/ms-prabalgurung_gurung.jpg",
+  "reel": "https://www.instagram.com/reel/DhprDgNtiSi/",
+  "clip": "My ceiling is sewing · 48 s · motion reel",
+  "episode": "https://prabalgurung.com",
+  "wa": "",
+  "email": "",
+  "ig": "prabalgurung",
+  "src": [
+    "https://ca.news.yahoo.com/hes-dressed-lady-gaga-oprah-151104007.html",
+    "https://news.yahoo.com/why-prabal-gurung-enjoyed-dressing-190700759.html",
+    "https://prabalgurung.com/pages/about",
+    "https://www.instagram.com/prabalgurung/"
+  ],
+  "check": "1) Сведение и голоса ухом никто не слушал, только замеры и распознавание речи. Имя на 7-й секунде программа слышит как «Prabowo Gurung» или «Prabhu Gurung», а «The seamstresses are sewing» на 19-й секунде во втором прогоне разобрала неверно, под музыкой. Оба места есть в субтитрах. Послушать их первыми.\n2) Проверки мастера зелёные. На пределе статика: 4,9 % при норме до 5 %. Слабые места: 48 секунд вместо желаемых 30–40, событий около 80 в минуту при ориентире 120–150, красный шёлк на 17–21-й секунде толстый и похож на ленту, в кадре с пустыми вешалками (25–27 с) мало что происходит.\n3) Придуманы: соседка и управляющий домом со всеми репликами, игла из потолка, дом и кухни, вывеска DESIGN STUDIO, табличка с именем, ставни как отказы, одежда на верёвке, бирка TRASH, фасон красного платья и бант, вёрстка газетной полосы. Это не его настоящие модели и не настоящая обложка.\n4) Из источников: марка, где он был дизайн-директором, закрылась, и он остался без работы; рулоны ткани собирались выбросить, он забрал большую часть на первую коллекцию; швеи шили дома; все отговаривали; модели вышли бесплатно, помещение дал друг; красное шёлковое платье с бантом из той ткани попало на обложку Women's Wear Daily, февраль 2009.\n5) Название закрывшейся марки в ролике не звучит. Лица и сходства с ним нет. Имя в конце вышито нашими буквами, это не логотип.\n6) WhatsApp не нашли. Писать в Instagram @prabalgurung, там 1,1 млн подписчиков, сообщение может потеряться в запросах.",
+  "subject": "At two in the morning a needle comes through a tenant's ceiling; the super explains whose first collection the house across the street is sewing",
+  "text": "Hi Prabal! I made a short motion reel about your first collection: a neighbour wakes at 2 am because her ceiling is sewing. No shoot, only public materials, nobody ordered it. The scene is invented.\nHere it is: {reel}\nThree more ideas: the crimson shirt on stage, the lilac dress at Bergdorf, the white lace. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-stephenjones_jones",
   "date": "2027-01-01",
   "lang": "en",
