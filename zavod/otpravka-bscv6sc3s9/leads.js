@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-coinu-cuda",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Jed Coinu",
+  "sub": "Founder of CUDA Group (building maintenance and construction, Melbourne), guest of Jimmy Talks Construction",
+  "avatar": "",
+  "poster": "img/zs-gs-coinu-cuda.jpg",
+  "reel": "https://www.instagram.com/reel/Dhos5vCPEuw/",
+  "clip": "door knocks one shopping center, bolts the B back on the Botanic Ridge sign on his first job, now has 20 centers · from 18:07 · 61 s",
+  "episode": "https://cudagroup.au",
+  "wa": "61455666359",
+  "email": "admin@cudagroup.com.au",
+  "ig": "cuda_group",
+  "src": "Episode https://www.youtube.com/watch?v=U1bGSSE-RHw (Jimmy Talks Construction, 2026-09-29, 68:11). Email admin@cudagroup.com.au and phone +61 455 666 359: https://www.cudagroup.au/ (read 2027-01-01). Instagram https://www.instagram.com/cuda_group/: 445 followers, last post 2026-12-22 (checked 2027-01-01). Photos of the car park and the truck: https://www.instagram.com/p/DcmSauYk3DH/",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Собран из трёх мест выпуска: 18:07–18:44, 23:00–24:01, в конец перенесена фраза про 20 центров (18:44). Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Почта, номер и Instagram общие, компании; личных не нашёл. Есть ли WhatsApp на номере, не проверено. Гейты: красные onetext (надписи рисунка вместе с субтитром, форма лида), master (4 шва по карте whisper, по замеру тишина есть; 7 неясных мест), p1check («yeah, yeah»), subcontrast (тёмный субтитр на бумаге).",
+  "subject": "A clip from your Jimmy Talks Construction episode",
+  "text": "Hi Jed, I watched your Jimmy Talks Construction episode and cut a clip from it: you door knock one shopping center, bolt the B back on the Botanic Ridge sign, and now you've got 20. From 18:07, 61 seconds, no words added.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-fischer-fischerfarms",
   "date": "2027-01-01",
   "lang": "en",
