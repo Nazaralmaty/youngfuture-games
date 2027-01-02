@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-goncalves-kanopi",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Anthony Gonçalves",
+  "sub": "Chef of Kanopi (White Plains, New York), guest of The Heart & Hustle of Portugal",
+  "avatar": "",
+  "poster": "img/zs-gs-goncalves-kanopi.jpg",
+  "reel": "https://www.instagram.com/reel/DhrlCOjhN72/",
+  "clip": "a critic lists him among five chefs to watch while he is just starting to cook, the place fills up, the critic sends both his sons to work · from 30:51 · 54 s",
+  "episode": "https://www.instagram.com//",
+  "wa": "",
+  "email": "",
+  "ig": "anthony_goncalves_ag",
+  "src": "Episode https://www.youtube.com/watch?v=TQEEiB7llWk (The Heart & Hustle of Portugal, 2026-12-27, 54:46; restaurant and an event space for 20 to 200 people at 6:30, a director of sales 10 years in the role at 7:12, 20 years in the location at 2:39). Instagram https://www.instagram.com/anthony_goncalves_ag/ (public embed page: «Anthony Gonçalves», 2,447 followers, read 02.01.2027; last post 30.12.2026 «Ring in 2027 at Kanopi», from the scout's note)",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Первая фраза «John, you shouldn’t have done that» вынесена из середины рассказа (32:05), после неё выброшено одно слово «put» перед «wrote». Три спорных места сверены тремя распознаваниями, ушами не слушаны: 16.1–16.5 с «and I went home» («I» почти проглочено), 27.0–27.7 с одно долгое «No», 38.9 с «because». На 24.6–25.0 с ведущий говорит поверх его слов «to work», в субтитре там многоточие. Ведущий — его тёзка Tony Gonçalves, письмо уходит гостю. Контакт только Instagram: Graph API аккаунт не видит (не бизнес), почты и телефона не нашли. Кухня, гости, две пустые фигуры и внешность Джона на рисунке придуманы нами. О ночном клубе, смерти матери, партнёре и фамилии критика не писать. Мастер №2, 53,9 с, гейты 35 из 37. RED: master (три шва 36.56, 42.06 и 43.64 с карта слов считает резом внутри слова, по огибающей там 0.18–0.22 с тишины, послушать), onetext (подписи рисунка вместе с субтитром, форма besbay). Ревью: FIX из трёх правок применён.",
+  "subject": "A clip about John, Esquire and his two sons, from your episode",
+  "text": "Hi Anthony, I watched your episode of The Heart & Hustle of Portugal and cut a clip from it: John names you a top five chef in Esquire while you are just starting to cook, then sends you both of his sons. From 30:51, 54 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-hughes-gardemanger",
   "date": "2027-01-02",
   "lang": "en",
