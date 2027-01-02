@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-oscar-sierracafe",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Kim Oscar",
+  "sub": "Owner of Sierra Cafe (Lakeview, Calgary), guest of The Calgary Sessions",
+  "avatar": "",
+  "poster": "img/zs-gs-oscar-sierracafe.jpg",
+  "reel": "https://www.instagram.com/reel/Dhr7B49hgCp/",
+  "clip": "Kim sells her truck, trailer and horses for a cafe, the world shuts, and a neighbour at the closed door asks for $1,000 worth of gift cards · from 37:16 · 47 s",
+  "episode": "https://sierracafe.ca",
+  "wa": "",
+  "email": "info@sierracafe.ca",
+  "ig": "sierracafeyyc",
+  "src": "Episode https://www.youtube.com/watch?v=RgVdwB-S3TQ (The Calgary Sessions, host Jeff Humphreys, 2026-12-09, 78:00). Email and phone: https://sierracafe.ca/pages/contact-us . Instagram sierracafeyyc: linked in the episode description, 1,904 followers, 715 posts, last post 2026-12-25 (checked 2027-01-02). Older address kim@sierracafe.ca: https://www.instagram.com/p/CCM-iAXJQYQ/ (2020-07-04). Photos in the clip: https://www.instagram.com/p/B915HKmJ6AG/ , https://www.instagram.com/p/CGKuVi9hOrA/ and the cafe exterior, all from sierracafeyyc",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта info@ общая, не личная; kim@sierracafe.ca из поста 2020 года, не проверена. Instagram кафе, не личный. WhatsApp не нашёл. Филлеры НЕ ПРОВЕРЕНО: вырезаны по карте слов, на слух никто не проверял. В клипе три фото из Instagram кафе. Красные: master (3 шва внутри слова по карте whisper, тишина по замеру 0,10–0,27 с; 3 протяжных гласных 5,50, 6,30, 8,86 с без доказательства), onetext (подписи рисунка рядом с субтитром), p1check (склейка источника под листом, тон конца не измерен).",
+  "subject": "A clip from your Calgary Sessions episode",
+  "text": "Hi Kim, I watched your Calgary Sessions episode and cut a clip from it: the man who knocked before Sierra Cafe was open and asked for $1,000 worth of gift cards. From 37:16, 47 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-bettinardi-golf",
   "date": "2027-01-02",
   "lang": "en",
