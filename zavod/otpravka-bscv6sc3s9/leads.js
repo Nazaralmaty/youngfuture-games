@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-palefsky-kindred",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Justine Palefsky",
+  "sub": "Co-founder and CEO of Kindred (home swapping, San Francisco), guest of What It Takes with Olly Fawcett",
+  "avatar": "",
+  "poster": "img/zs-gs-palefsky-kindred.jpg",
+  "reel": "https://www.instagram.com/reel/DhrIRp9hedQ/",
+  "clip": "first day at Opendoor: flown to Phoenix without a laptop, the CEO and the manager sleep at their moms' houses, she and Megan on an air mattress in an empty house · from 27:27 · 50 s",
+  "episode": "https://livekindred.com",
+  "wa": "",
+  "email": "hello@livekindred.com",
+  "ig": "livekindred",
+  "src": "Episode https://www.youtube.com/watch?v=Vzi7WIDadKM (What It Takes with Olly Fawcett, 2026-09-29, 99:03). Emails hello@livekindred.com and press@livekindred.com: https://livekindred.com (read 2027-01-02). Instagram https://www.instagram.com/livekindred/: company account, 793,905 followers, last post 2026-12-31 (checked 2027-01-02). LinkedIn https://www.linkedin.com/in/justine-palefsky/: episode description",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Почта общая (hello@, поддержка), Instagram livekindred это аккаунт компании, не личный; @justinepalefsky (359 подписчиков, 0 постов) не подтверждён. Личная линия: LinkedIn. WhatsApp не нашёл. «an Opendoor home» в субтитре: в звуке «a open door home». Гейты 34 из 37 зелёные; красные: onetext (подписи рисунка вместе с субтитром), frame (43.0–43.8 с, книга въезжает через правый край); wordtime не проверен.",
+  "subject": "A clip from your What It Takes episode",
+  "text": "Hi Justine, I watched your episode on What It Takes with Olly Fawcett and cut a clip from it: your first day at Opendoor, the flight to Phoenix with no laptop, and the air mattress you shared with Megan. From 27:27, 50 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-ronarad_arad",
   "date": "2027-01-01",
   "lang": "en",
