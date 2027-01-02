@@ -7,6 +7,43 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-linguafranca_hruska",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Rachelle Hruska MacPherson · Lingua Franca",
+  "sub": "основатель бренда вышитого кашемира Lingua Franca, Нью-Йорк · 50 219 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-linguafranca_hruska.jpg",
+  "reel": "https://www.instagram.com/reel/DhrC6SLhC0x/",
+  "clip": "Not a Stain · 46 с · моушн-ролик на английском",
+  "episode": "https://linguafranca.nyc",
+  "wa": "",
+  "email": "",
+  "ig": "rachellehruska",
+  "src": [
+    "https://www.instagram.com/rachellehruska/ (50 219)",
+    "https://www.instagram.com/linguafrancanyc/ (288 329; bio: Hand-stitched in NYC. Founded by @rachellehruska)",
+    "https://fortune.com/2020/07/25/lingua-franca-sweaters-boutique-new-york-city (booyah, хобби руками, друзья просили, магазины просили)",
+    "https://linguafranca.nyc/pages/about-us (свекровь сёрфила в кашемире в Малибу, бабушка Рита, Небраска, вышито вручную в Нью-Йорке)",
+    "https://nuvomagazine.com/magazine/autumn-2019/lingua-franca-custom-sweaters (выложила фото)",
+    "https://www.instagram.com/p/DhnKQQGDWwE/ (10 лет бренду в 2026)",
+    "https://www.instagram.com/p/DhVTvw3oOKF/ (95 Jane Street)",
+    "https://linguafranca.nyc/products/custom-crewneck (слова выбирает покупатель)",
+    "music: Are U Ready For This?, Michael Ramir C., Mixkit 1127, https://assets.mixkit.co/music/1127/1127.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": [
+    "сведение не прослушано ухом: громкость проверена замерами, слова распознаны на дублях до сведения",
+    "выдумано: химчистка и её хозяин, клиентка-подруга, их разговор, песок в рукаве, стойка вышитых свитеров, его заказ «not a stain», горчица",
+    "вышитые на свитерах слова booyah, «kind, but not nice», «warning: salty language» взяты с настоящих изделий; «not a stain» придумано",
+    "о причине хобби (в статье названа тревожность) в ролике не говорится",
+    "вход на 95 Jane Street и витрина нарисованы, настоящие могут выглядеть иначе; на фото в телефоне голубой свитер сероватый",
+    "WhatsApp не найден, только Instagram"
+  ],
+  "subject": "The stain with 6 letters",
+  "text": "Hi Rachelle! I made a motion reel about Lingua Franca: a dry cleaner tries to scrub out a word you stitched. The scene is invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: your employee of the month with paws, the Bowery lobby clock, a needle lost in the Garment District. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-davidyurman_yurman",
   "date": "2027-01-01",
   "lang": "en",
