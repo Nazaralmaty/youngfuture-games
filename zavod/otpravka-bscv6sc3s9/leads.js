@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-bannon-cannonball",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Alan Bannon",
+  "sub": "Founder, Cannonball Ireland (supercar road trip, since 2009); AB Signs, Naas; guest of That Great Business Show",
+  "avatar": "",
+  "poster": "img/zs-gs-bannon-cannonball.jpg",
+  "reel": "https://www.instagram.com/reel/DhrRyfGBbom/",
+  "clip": "a supercar event started in a recession: he hoped for 30 cars, 137 came, and a third SLR McLaren calling from a private number was turned away · from 03:48 · 43 s",
+  "episode": "https://www.cannonball.ie",
+  "wa": "",
+  "email": "alan@cannonball.ie",
+  "ig": "cannonballireland",
+  "src": "Episode https://www.youtube.com/watch?v=qW_Q4dZEDWM (That Great Business Show Podcast, 2027-01-01, 35 min). Email alan@cannonball.ie: captions of https://www.instagram.com/cannonballireland/ of 2026-12-18 and 2026-06-16 («please contact Alan Bannon at alan@cannonball.ie»), phone 045 409099 in the same account. Instagram @cannonballireland: 33,512 followers, last post 2026-12-31 (checked 2027-01-02). LinkedIn https://www.linkedin.com/in/alanbannon/ (episode description). Footage in the clip: their own posts",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/, файл с пометкой v2). Порядок частей не его: первой стоит фраза про кризис (03:48), за ней 03:07, потом звонок (31:25), а его начало истории про 2009 год (31:15) стоит в конце. Одно место (около 21,0–21,8 с) расслышать не удалось, слова там звучат, но в субтитр не поставлены. Писать на личную почту alan@cannonball.ie или в Instagram компании; личного Instagram не нашёл. Гейты: 34 зелёных из 37, wordtime не проверен; красные master (2 неясных места речи: 2,35 и 32,45 с) и onetext (подписи рисунка стоят вместе с субтитром). Рецензент дал FIX, правка внесена, повторно он ролик не видел.",
+  "subject": "A clip from your episode on That Great Business Show",
+  "text": "Hi Alan, I watched your episode on That Great Business Show and cut a clip from it: starting a supercar event in a recession, the private number that kept ringing, and the black SLR McLaren you turned away. 43 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-kingery-currenthome",
   "date": "2027-01-02",
   "lang": "en",
