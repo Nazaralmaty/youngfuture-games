@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-gloftis-hellenika",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Simon Gloftis",
+  "sub": "Restaurateur, founder of St Albans Hospitality (Hellenika, SK Steak & Oyster, Sushi Room, Sunshine), Brisbane; guest of Rebuilt & Unfiltered",
+  "avatar": "",
+  "poster": "img/zs-gs-gloftis-hellenika.jpg",
+  "reel": "https://www.instagram.com/reel/DhrXh96h34L/",
+  "clip": "why he stopped reading reviews: hours at night over them, then his dad asks «Do you have a lineup at your restaurant for the next 20 years?» and answers «Get over it» · from 02:06 · 61 s",
+  "episode": "http://st-albans.com.au",
+  "wa": "",
+  "email": "reservations@st-albans.com.au",
+  "ig": "simongloftis",
+  "src": "Episode https://www.youtube.com/watch?v=urFc9TK_IaI (Rebuilt & Unfiltered | By Spyros Lambas, 2026-12-22, 20:06). Emails reservations@st-albans.com.au (head office), brisbane@hellenika.com.au: https://www.st-albans.com.au/ and https://www.st-albans.com.au/contact (read 2027-01-02). Instagram https://www.instagram.com/simongloftis/: 17,450 followers, last post 2026-12-08, bio St Albans Hospitality (checked 2027-01-02). Photos in the reel: https://www.st-albans.com.au/",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Слова-паразиты и вдохи на слух: НЕ ПРОВЕРЕНО. Почта общая (reservations@, головной офис), личный канал: Instagram @simongloftis. Телефон офиса +61 7 3252 2060 городской, WhatsApp не нашёл. Клип собран из 01:38–02:56, первая фраза переставлена в начало. Гейты: 33/36 зелёные, красные: master (три неясных места 1.82, 5.00, 12.43 с), onetext (подписи рисунка вместе с субтитром); wordtime не проверен.",
+  "subject": "A clip from your Rebuilt & Unfiltered episode",
+  "text": "Hi Simon, I watched your Rebuilt & Unfiltered episode and cut a clip from it: the nights you spent reading reviews of your restaurant, and your dad asking about a lineup for the next 20 years. From 02:06, 61 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-carrera-miramatcha",
   "date": "2027-01-02",
   "lang": "en",
