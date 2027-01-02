@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-symon-chefsymon",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Michael Symon",
+  "sub": "Chef and restaurateur (Cleveland); guest of Hello Randy Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-symon-chefsymon.jpg",
+  "reel": "https://www.instagram.com/reel/Dhrgw7TBaGa/",
+  "clip": "Aspen, 1998: Drew Nieporent's free advice on reviews, and he sits in the judge's chair himself · from 10:19 · 55 s",
+  "episode": "https://www.goldbelly.com/michael-symon/",
+  "wa": "",
+  "email": "SarahJane.Coolahan@two12.com",
+  "ig": "chefsymon",
+  "src": "Episode https://www.youtube.com/watch?v=MDSxzHB29yg (Hello Randy Pod, 2026-12-08, 49 min). Instagram https://www.instagram.com/chefsymon/: 1,031,153 followers, last post 2027-01-01, links to goldbelly.com/michael-symon. Email: his management for TV, partnerships and appearances (Two12), https://www.michaelsymon.com/contact. Photos: Wikimedia Commons, credits in CLAUDE.md",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Фраза про Nobu и Tribeca Grill переставлена: в выпуске она чуть раньше. Звезда с миллионом подписчиков, шанс ответа низкий; почта не личная, а менеджмента Two12 (письмо начинается «Hi Michael»: для менеджера поменять имя). В профиле Instagram есть его бренд бурбона, рестораны — барбекю: решить, писать ли. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. WhatsApp не нашёл. Ворота 33/37, красные: master (21,39 с, звук внутри «Grill»), zoomsmooth (7,67 с), onetext (подписи рисунка).",
+  "subject": "A clip from your Hello Randy episode: Aspen, 1998",
+  "text": "Hi Michael, I watched your Hello Randy episode and cut a clip from it: Aspen in 1998, lunch with Drew Nieporent and what he told you to do with reviews. From 10:19, 55 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-shankey-clipstone",
   "date": "2027-01-02",
   "lang": "en",
