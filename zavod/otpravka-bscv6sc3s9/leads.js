@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-carrera-miramatcha",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Marissa Gámez Carriera",
+  "sub": "Founder and CEO of Míra Matcha (San Antonio); guest of Sogo Coverage Files",
+  "avatar": "",
+  "poster": "img/zs-gs-carrera-miramatcha.jpg",
+  "reel": "https://www.instagram.com/reel/DhrVrK7x1I3/",
+  "clip": "she misses a zero and buys a small car's worth of matcha; the trailer opens and needs all of it · from 21:20 · 57 s",
+  "episode": "https://miramatcha.com",
+  "wa": "",
+  "email": "info@miramatcha.com",
+  "ig": "sipmiramatcha",
+  "src": "Episode https://www.youtube.com/watch?v=lZaV4kAqYu4 (SOGO Insurance, 2026-12-10, 45 min). Instagram https://www.instagram.com/marissasatx/: 1,738 followers, last post 2027-01-01, linked from the bio of https://www.instagram.com/sipmiramatcha/ (12,529 followers). Email info@miramatcha.com: footer of https://miramatcha.com. Role: https://www.miramatcha.com/about-mira-matcha. Photos: https://www.instagram.com/p/DUb8j25DZ-N/ and https://www.miramatcha.com",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Первая фраза взята из конца того же ответа, дальше её порядок. Послушать 30.7–31.7 с: «I just got matcha» (одна машина слышит «my job»). Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Писать в личный Instagram; почта общая, компании; WhatsApp не нашёл. 31 из 36 зелёные; RED: master (8 неясных звуков), staleframes, tailmouth, onetext; не проверено: wordtime",
+  "subject": "A clip from your episode «Matcha, Motherhood & New Storefront»",
+  "text": "Hi Marissa, I watched your SOGO episode and cut a clip from it: the zero you missed, the boxes on your porch, and the trailer opening that needed all of that matcha. From 21:20, 57 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-wickstead_wickstead",
   "date": "2027-01-01",
   "lang": "en",
