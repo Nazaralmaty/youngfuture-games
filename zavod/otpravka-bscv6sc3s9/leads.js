@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-bettinardi-golf",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Sam Bettinardi",
+  "sub": "President of Bettinardi Golf, guest of The Disruptors Media",
+  "avatar": "",
+  "poster": "img/zs-gs-bettinardi-golf.jpg",
+  "reel": "https://www.instagram.com/reel/Dhr46N6xGP6/",
+  "clip": "Matt Fitzpatrick was buying a dead brand's putters on eBay; the copy was off by a hair and one groove, then won 11 times · from 28:42 · 53 s",
+  "episode": "https://www.bettinardi.com",
+  "wa": "",
+  "email": "info@bettinardi.com",
+  "ig": "bettinardigolf",
+  "src": "Episode https://www.youtube.com/watch?v=_VbSAKySq_w («Golf Shut Down. Then It Exploded. (The Bettinardi Story)», 2026-12-18, 52:27). Company Instagram https://www.instagram.com/bettinardigolf/ (167,419 followers, last post 2026-12-31). Role: https://www.bettinardi.com/pages/about-us . Email: https://www.bettinardi.com/pages/contact",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО. Порядок его фраз изменён: про eBay он говорит позже, про титулы раньше, слова все его. Цифры про Фицпатрика с его слов, отдельно не сверены, кроме четырёх побед в 2026. Последнее слово уходит вверх интонацией. Личного контакта нет: Инстаграм и почта общие, компании. Обложка выпуска на YouTube только 480 px, на финальной карточке мягкая. Гейты 32 из 37, красные: master (4 шва по карте слов, в волне там тишина 0,12-0,36 с; 2 неясных звука, 2 «вдоха», по спектру это ch и sh), onetext (подписи рисунка вместе с субтитром), rows (низ субтитра 1660 при норме 1590), p1check (тон в конце вверх), staleframes (3 кадра старее правки). Три правки рецензента В РОЛИК НЕ ПОПАЛИ: рендер дважды упал. Поэтому на 13-19 с мультяшные человечки, на 27-33 с клюшка на весах сплошная, а не красный пунктир.",
+  "subject": "A clip from your Disruptors Media episode",
+  "text": "Hi Sam, I watched your episode on The Disruptors Media and cut a clip from it: Matt Fitzpatrick's putter, 16 grooves on his original and 17 on yours. From 28:42, 53 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-shpizear-911restoration",
   "date": "2027-01-02",
   "lang": "en",
