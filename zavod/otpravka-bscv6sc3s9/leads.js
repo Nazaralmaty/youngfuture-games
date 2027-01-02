@@ -7,6 +7,31 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-aninebing_bing",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Anine Bing · Anine Bing",
+  "sub": "Основательница бренда одежды Anine Bing, больше 30 магазинов. Личный Instagram @aninebing, 1 254 829 подписчиков; у бренда @aninebingofficial 701 321.",
+  "avatar": "",
+  "poster": "img/ms-aninebing_bing.jpg",
+  "reel": "https://www.instagram.com/reel/DhrKRLKxAFM/",
+  "clip": "Freeze that wardrobe! · 52 s · motion reel",
+  "episode": "https://www.aninebing.com",
+  "wa": "",
+  "email": "",
+  "ig": "aninebing",
+  "src": [
+    "https://www.indexventures.com/perspectives/power-couple-how-anine-and-nico-bing-created-a-global-fashion-phenomenon/ : весна 2012, Копенгаген, годовалый ребёнок, вещи из шкафа в блоге; проданы все 118 меньше чем за час, без витрины и онлайн-оплаты; покупатели боялись вводить карту и переводили деньги, «like a cousin they had never met»; потом своя линия, джинсы и футболки; банк в США заблокировал счёт и снял блокировку; 30-plus retail locations",
+    "https://www.instagram.com/aninebingofficial/ : вид вещей, чёрный двубортный блейзер с золотыми пуговицами",
+    "Контакт: https://www.instagram.com/aninebing/",
+    "Музыка: Romantic 01, Lily J, Mixkit Stock Music Free License (https://assets.mixkit.co/music/752/752.mp3)"
+  ],
+  "check": "Микс на слух не проверен, только замерами. Имя Anine Bing в озвучке человеком не слушано.\nПридумано: банковское хранилище, шкаф в стене, трубы, рычаг, сотрудник и служащая, все реплики, квитанции, детский кардиган. Вид вещей сделан по фото бренда, точной копии нет.\nВ описании профиля стоит почта менеджмента: сообщение может прочитать менеджер.\nСайт aninebing.com ответил ошибкой 429 и не прочитан, вещи взяты из постов @aninebingofficial.\nМужа в ролике нет: источник рассказывает об обоих, но в её постах декабря 2026 речь о разводе.",
+  "subject": "Сотрудник банка хочет заморозить счёт, который принадлежит шкафу: незнакомые люди шлют ему деньги. Служащая объясняет, что это Анин Бинг распродаёт 118 своих вещей через блог. Шкаф пустеет за час, в нём появляются новые вещи, и рычаг опущен. Банк видит, что деньги слали покупатели, ячейки хранилища открываются магазинами, а последний платёж приходит из отдела по борьбе с мошенничеством.",
+  "text": "Hi Anine! I made a short motion reel about the 118 pieces from your closet and the bank that froze the account. No shoot, only public materials, nobody commissioned it. The scene is made up.\nHere it is: {reel}\nThree more ideas: Elly and the handbags, your first new boots at twelve, labels cut out on the garage floor. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-palefsky-kindred",
   "date": "2027-01-02",
   "lang": "en",
