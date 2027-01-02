@@ -24,7 +24,7 @@ h1,h2,.land{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif}
 #title{background:linear-gradient(180deg,rgba(11,7,16,.15) 0%,rgba(11,7,16,.1) 40%,rgba(11,7,16,.86) 74%);justify-content:flex-start;text-align:center}
 .title-in{flex:1;display:flex;flex-direction:column;align-items:center;padding:calc(var(--st) + 7vh) 24px calc(var(--sb) + 22px)}
 #title h1{font-size:clamp(50px,17vw,86px);line-height:.92;font-weight:900;letter-spacing:-1.5px;text-shadow:0 4px 0 #2a0f3d,0 12px 40px rgba(109,75,255,.75);margin-bottom:12px}
-#title p{font-size:16px;line-height:1.4;color:#e4daf5;max-width:300px;text-shadow:0 2px 8px #000}
+#title p{font-size:16px;line-height:1.4;color:#fff3dc;font-weight:600;max-width:300px;text-shadow:0 1px 2px #000,0 2px 10px #000,0 0 18px #000}
 #title .btn{margin-top:auto;min-width:220px}
 .install{margin-top:14px;font-size:13px;line-height:1.45;color:var(--dim);max-width:310px;min-height:38px}
 
@@ -162,5 +162,5 @@ h1,h2,.land{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif}
 }
 @media (max-width:359px){.chip{width:32px}.chip img{width:31px;height:31px}.cards.war .card .nm{font-size:10.5px}}
 .foe{display:flex;gap:11px;align-items:center;background:rgba(40,60,96,.38);border:1px solid rgba(140,180,240,.16);border-radius:14px;padding:7px 11px 7px 7px}.foe img{width:58px;height:58px;flex:none;border-radius:12px;background:radial-gradient(circle at 50% 30%,#5f86bb,#27406a)}.foe b{font-size:15px}.foe small{display:block;font-size:13px;line-height:1.35;color:#c9bbe0;margin-top:1px}.foe small.good{color:var(--lime)}
-#battle.wr .bomb{bottom:auto;top:calc(var(--st) + 84px)}#battle.wr .hint{bottom:auto;top:calc(var(--st) + 84px);left:calc(12px + var(--sl));transform:none;max-width:calc(100% - 96px)}
+#battle.wr .bomb{bottom:auto;top:calc(var(--st) + 84px)}#battle.wr .hint{bottom:auto;top:calc(var(--st) + 80px);left:calc(12px + var(--sl));transform:none;max-width:calc(100% - 96px)}
 @media (orientation:landscape) and (max-height:520px){#battle.wr .bomb{top:calc(var(--st) + 80px)}#battle.wr .hint{left:50%;transform:translateX(-50%);top:calc(var(--st) + 12px);max-width:46%}}

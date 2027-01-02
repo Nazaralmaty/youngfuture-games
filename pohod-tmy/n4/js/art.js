@@ -214,11 +214,11 @@ function rider(c, anim, p) {
 }
 function engine(c, anim, p) {
   const sh = anim === 'shoot' || anim === 'attack', pull = sh ? (p < 0.42 ? p / 0.42 : Math.max(0, 1 - (p - 0.42) / 0.06)) : 0.25, rec = sh ? kf(p, 0, 0, 0.42, 0, 0.5, -4, 0.8, -1, 1, 0) : 0, w = anim === 'walk' ? p * TAU : 0;
-  if (anim === 'die') { const q = Math.min(1, p * 1.2); c.translate(0, q * 3); c.rotate(-0.24 * q); c.globalAlpha = 1; }
+  const wr = anim === 'die' ? Math.min(1, p * 1.2) : 0; if (wr) { c.translate(0, wr * 2); c.rotate(0.16 * wr); }
   c.translate(rec, 0); const wheel = (x, y, r) => { E(c, x, y, r, r, '#5b3a22'); E(c, x, y, r * 0.72, r * 0.72, '#a5733f', { lw: 0.8 }); for (let i = 0; i < 4; i++) { const a = w + i * 0.785; L(c, '#5b3a22', 1.5, x - Math.cos(a) * r * 0.7, y - Math.sin(a) * r * 0.7, x + Math.cos(a) * r * 0.7, y + Math.sin(a) * r * 0.7); } E(c, x, y, r * 0.24, r * 0.24, IRON, { lw: 0.7 }); };
-  wheel(11, -7, 6.4); S(c, 'M-17 -12 L15 -12 L16 -8 L-18 -8 Z', '#8a5a34'); S(c, 'M-3 -11 L3 -11 L2 -22 L-2 -22 Z', '#7a4e2c'); c.save(); c.translate(0, -21); c.rotate(-0.08);
-  S(c, 'M-17 -2.4 L19 -2.6 L19 1.6 L-17 2 Z', '#a5733f'); L(c, '#5b3a22', 0.9, -16, 0.2, 18, 0); const tip = pull * 4; for (const s of [-1, 1]) { c.strokeStyle = dk(WOOD, 0.7); c.lineWidth = 4.6; c.beginPath(); c.moveTo(14, 0); c.quadraticCurveTo(15, s * 9, 7 - tip, s * 15); c.stroke(); c.strokeStyle = '#c08a50'; c.lineWidth = 2.8; c.stroke(); } const sx = 8 - pull * 18; L(c, '#f4ecd8', 1, 7 - tip, -15, sx, -2.4, 7 - tip, 15);
-  if (!sh || p < 0.43) { L(c, INK, 3, sx, -2.6, sx + 27, -3); L(c, '#d9c090', 1.6, sx, -2.6, sx + 27, -3); S(c, `M${sx + 25} -6 L${sx + 34} -3 L${sx + 25} 0 Z`, '#dfe6f2'); } S(c, 'M11 -4 L16 -4.4 L16 3 L11 3 Z', IRON); c.restore(); wheel(-9, -7, 7);
+  wheel(11, -7, 6.4); S(c, 'M-17 -12 L15 -12 L16 -8 L-18 -8 Z', '#8a5a34'); S(c, 'M-3 -11 L3 -11 L2 -22 L-2 -22 Z', '#7a4e2c'); c.save(); c.translate(0, -21 + wr * 9); c.rotate(-0.08 + wr * 0.5);
+  S(c, 'M-17 -2.4 L19 -2.6 L19 1.6 L-17 2 Z', '#a5733f'); L(c, '#5b3a22', 0.9, -16, 0.2, 18, 0); const tip = pull * 4; for (const s of wr > 0.5 ? [1] : [-1, 1]) { c.strokeStyle = dk(WOOD, 0.7); c.lineWidth = 4.6; c.beginPath(); c.moveTo(14, 0); c.quadraticCurveTo(15, s * 9, 7 - tip, s * 15); c.stroke(); c.strokeStyle = '#c08a50'; c.lineWidth = 2.8; c.stroke(); } const sx = 8 - pull * 18; if (!wr) L(c, '#f4ecd8', 1, 7 - tip, -15, sx, -2.4, 7 - tip, 15);
+  if (!wr && (!sh || p < 0.43)) { L(c, INK, 3, sx, -2.6, sx + 27, -3); L(c, '#d9c090', 1.6, sx, -2.6, sx + 27, -3); S(c, `M${sx + 25} -6 L${sx + 34} -3 L${sx + 25} 0 Z`, '#dfe6f2'); } S(c, 'M11 -4 L16 -4.4 L16 3 L11 3 Z', IRON); c.restore(); if (wr > 0.5) { c.save(); c.translate(-21, -2); c.scale(1, 0.35); wheel(0, 0, 7); c.restore(); } else wheel(-9, -7, 7);
   if (anim !== 'die') { c.save(); c.translate(-20, 0); c.scale(0.66, 0.66); human(c, F.militiaCrew, pose('thrust', anim === 'walk' ? 'walk' : 'idle', p)); c.restore(); }
 }
 F.militiaCrew = { ...F.militia, weapon: null, shield: null };
@@ -261,7 +261,7 @@ export function sprite(c, id, anim, p, x, y, face, k = 1, flash = 0) {
   c.drawImage(cv, -w / 2, -h + 8 * s * k, w, h); if (flash) { c.globalCompositeOperation = 'lighter'; c.globalAlpha *= flash; c.drawImage(cv, -w / 2, -h + 8 * s * k, w, h); c.drawImage(cv, -w / 2, -h + 8 * s * k, w, h); } c.restore();
 }
 // Портрет для карточек
-const PORT = { rider: [0.72, -6, 50], ballista: [0.78, 2, 34], wolf: [1, -7, 35], titan: [1, -3, 38], demon: [1, -3, 38], troll: [1, -4, 36], banshee: [1, 0, 42], mage: [1, -2, 39], shaman: [0.9, -3, 40], guard: [1, 1, 39], captain: [1, 1, 39] };
+const PORT = { rider: [0.6, -10, 47], ballista: [0.78, 2, 34], wolf: [1, -7, 35], titan: [1, -3, 38], demon: [1, -3, 38], troll: [1, -4, 36], banshee: [1, 0, 42], mage: [1, -2, 39], shaman: [0.9, -3, 40], guard: [1, 1, 39], captain: [1, 1, 39] };
 export function portrait(id, size = 78, dpr = 2) {
   const w = size * dpr, a = make(w, w), c = a.getContext('2d'), s = F[id].s, [z, ox, oy] = PORT[id] || [1, -2, 38], k = w / 42 * z;
   c.scale(k, k); c.translate(21 / z + ox, 21 / z + oy - 2); c.scale(1 / s, 1 / s); const g = later(() => drawFigure(c, id, 'idle', 0.1)); return light(a, w, w, k / 1.2, 1, HUMAN.has(id), g);
