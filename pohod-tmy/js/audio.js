@@ -48,9 +48,14 @@ const S = {
   win: () => [0, 4, 7, 12, 16, 19].forEach((n, i) => tone(196 * 2 ** (n / 12), 196 * 2 ** (n / 12), 0.55, 'triangle', 0.18, null, i * 0.13)),
   lose: () => [7, 3, 0, -5].forEach((n, i) => { tone(147 * 2 ** (n / 12), 145 * 2 ** (n / 12), 0.7, 'sawtooth', 0.08, null, i * 0.24); }),
   rise: () => tone(120, 520, 0.35, 'triangle', 0.14),
+  mend: () => { tone(660, 990, 0.3, 'sine', 0.07); tone(990, 1320, 0.3, 'sine', 0.05, null, 0.08); },
+  leap: () => { noise(500, 0.8, 0.35, 0.25); tone(200, 90, 0.4, 'sawtooth', 0.08); },
+  bolt: () => { noise(1400, 0.8, 0.16, 0.4); tone(190, 60, 0.2, 'triangle', 0.3); },
+  hoof: () => { for (let i = 0; i < 6; i++) { tone(120, 60, 0.07, 'triangle', 0.3, null, i * 0.11); noise(400, 1, 0.05, 0.2, 'bandpass', null, i * 0.11); } },
+  scream: () => { tone(900, 1700, 0.7, 'sawtooth', 0.05); tone(930, 1560, 0.7, 'sine', 0.09); noise(2600, 2, 0.6, 0.08); },
   judge: () => { tone(880, 1320, 0.9, 'sine', 0.12); tone(1108, 1660, 0.9, 'sine', 0.08); },
 };
-const GAP = { hit: 0.045, block: 0.06, shoot: 0.05, magic: 0.06, die: 0.06, coin: 0.07, boom: 0.08 };
+const GAP = { hit: 0.045, block: 0.06, shoot: 0.05, magic: 0.06, die: 0.06, coin: 0.07, boom: 0.08, mend: 0.2, bolt: 0.1, leap: 0.3 };
 export function play(n) {
   if (!on || !ctx || ctx.state !== 'running') return;
   const t = ctx.currentTime; if (last[n] && t - last[n] < (GAP[n] || 0.02)) return; last[n] = t; S[n]();

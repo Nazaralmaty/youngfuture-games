@@ -1,7 +1,7 @@
 // Сначала сеть, при её отсутствии кэш. При каждом выпуске менять VERSION.
-const VERSION = 'pohod-tmy-7';
+const VERSION = 'pohod-tmy-8';
 const FILES = ['./', 'index.html', 'css/style.css', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
-  ...['main', 'data', 'sim', 'render', 'art', 'scene', 'audio', 'save'].map((n) => `js/${n}.js`)];
+  ...['main', 'data', 'war', 'sim', 'sim2', 'render', 'rig', 'art', 'scene', 'icons', 'audio', 'save'].map((n) => `js/${n}.js`)];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('pohod-tmy-') && k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 // Проверка без сети: dev/offline.html просит отвечать только из кэша

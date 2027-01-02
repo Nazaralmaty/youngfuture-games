@@ -4,11 +4,13 @@ import { UNITS, ENEMIES, LANDS, BOMB, LOOT, unitStats } from './data.js';
 export const LINE_GAP = 50, COL_GAP = 25, ROWS = 5, ROW_GAP = 15;
 const SQUAD_GAP = 300, ENGAGE = 235, LAND_GAP = 150;
 const MID = (ROWS - 1) / 2;
-const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
+export const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
 
 export class Battle {
   // army: [{id, up}] от переднего ряда к заднему; opts: {land, circle, bombs, rng}
-  constructor(army, opts = {}) {
+  constructor(army, opts = {}) { this.init(army, opts); }
+  init(army, opts) {
+    this.lands = opts.lands || LANDS; this.foesBook = opts.enemies || ENEMIES; this.rest = 0.12; this.yMax = ROWS - 1;
     this.rng = opts.rng || Math.random;
     this.land = opts.land || 0;
     this.squad = -1;
@@ -51,7 +53,7 @@ export class Battle {
       anim: 'idle', at: this.rng() * 2, jx: (this.rng() - 0.5) * 9, jy: (this.rng() - 0.5) * 0.24, face: side ? -1 : 1, flash: 0, dead: false, vx: 0, big: !!def.big, rise: 0,
     };
   }
-  squadDef(land = this.land, squad = this.squad) { return LANDS[land].squads[squad]; }
+  squadDef(land = this.land, squad = this.squad) { return this.lands[land].squads[squad]; }
   spawnSquad() {
     this.squad++;
     let def = this.squadDef();
@@ -200,7 +202,7 @@ export class Battle {
       this.kills++;
       this.killsBy[d.id] = (this.killsBy[d.id] || 0) + 1;
       gold = d.def.gold * this.mod.gold * (1 + this.circle * 0.5);
-      const g = this.lines.find((l) => this.has(l, 'gold'));
+      const g = this.lines.find((l) => l && this.has(l, 'gold'));
       if (g) gold *= 1.5 + 0.35 * g.skill.lvl;
       gold = Math.round(gold); this.gold += gold;
       // резня: много убитых подряд дают премию
@@ -420,19 +422,19 @@ export class Battle {
     }
   }
   squadDone() {
-    const L = LANDS[this.land];
+    const L = this.lands[this.land];
     this.shots = this.shots.filter((s) => s.kind !== 'bomber');
     this.emit('squad', { land: this.land, squad: this.squad });
     // короткий привал: живые немного восстанавливаются
-    for (const m of this.men) if (!m.dead) m.hp = Math.min(m.max, m.hp + m.max * 0.12);
+    for (const m of this.men) if (!m.dead) m.hp = Math.min(m.max, m.hp + m.max * this.rest);
     if (this.squad + 1 < L.squads.length) {
       this.nextX = this.front + SQUAD_GAP;
       this.spawnSquad();
-    } else if (this.land + 1 < LANDS.length) {
+    } else if (this.land + 1 < this.lands.length) {
       this.state = 'gift'; this.emit('landDone', { land: this.land });
     } else { this.state = 'won'; this.emit('won', {}); }
   }
-  get boss() { return LANDS[this.land].theme === 'throne'; }
+  get boss() { return this.lands[this.land].theme === 'throne'; }
   // Какой отряд впереди: для подсказки игроку
   ahead() { return this.squadDef(); }
 }
