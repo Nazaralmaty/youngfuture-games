@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-jasonwu_wu",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Jason Wu · Jason Wu",
+  "sub": "Дизайнер и основатель бренда Jason Wu, Нью-Йорк. Instagram @jasonwu, 656 240 подписчиков, страница бренда под его именем.",
+  "avatar": "",
+  "poster": "img/ms-jasonwu_wu.jpg",
+  "reel": "https://www.instagram.com/reel/DhrMBqSNC7E/",
+  "clip": "There were eight slices · 46 s · motion reel",
+  "episode": "https://jasonwustudio.com",
+  "wa": "",
+  "email": "",
+  "ig": "jasonwu",
+  "src": [
+    "https://obamawhitehouse.archives.gov/the-press-office/remarks-first-lady-inaugural-gown-smithsonian-unveiling : в пять лет на Тайване рисовал платья с витрин свадебных салонов, в шестнадцать шил для кукол, открыл своё дело на накопленные деньги",
+    "https://www.yahoo.com/style/michelle-obama-wears-jason-wu-for-her-final-appearance-as-first-lady-211647961.html : три сотрудника, был дома и ел пиццу с другом, когда увидел платье по телевизору; больше всех удивился сам Wu; платье подарено Смитсоновскому институту в 2010",
+    "https://dashboard.si.edu/es/newsdesk/releases/smithsonian-accepts-michelle-obama-s-inaugural-ball-gown : одно плечо, белый шёлковый шифон, цветы из органзы с кристаллами (страница прочитана через поисковую выдачу)",
+    "Контакт: https://www.instagram.com/jasonwu/ и https://jasonwustudio.com",
+    "Музыка: Nostalgic Night, Mixkit Stock Music Free License (https://assets.mixkit.co/music/1112/1112.mp3)"
+  ],
+  "check": "Микс на слух никто не слушал, есть только замеры. Оба голоса синтезированы (Fenrir, Gacrux).\nВся сцена придумана: охранник, кураторша, реплики, список и сами вещи в витрине, пицца в музее, восемь кусков, вид телевизора. По источникам: рисунки с витрин в пять лет, одежда для кукол в шестнадцать, своё дело на накопленные деньги, три сотрудника, пицца дома с другом, удивление самого Wu.\nПлатье смоделировано по описанию музея, это не скан и не съёмка.\nВ репликах звучит «The First Lady» без имени и без портрета. Музей не назван.\nПервая леди говорила «четыре года назад» в марте 2010; число «три сотрудника» взято у Yahoo.\nГейт musicgap красный: музыка молчит 33,5–36,5 с. Это задуманная пауза на включении телевизора. Прогноз hookscore слабый: 3 пункта из 5, движение в первые 0,3 с и 9,7 % кадра под текстом.",
+  "subject": "Ночной музей. В витрине рядом с белым платьем стоит пицца, и охранник требует объяснений. Кураторша идёт по списку: карандаш пятилетнего мальчика, платье для куклы, три швейные машинки, бальное платье первой леди, пицца, телевизор. Дома за пиццей Jason Wu и увидел своё платье в эфире. Кусков было восемь, остался один, а ключи охранника торчат в витрине.",
+  "text": "Hi Jason! I made a short motion reel about Jason Wu: a night guard finds a pizza in a museum case next to a white gown. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the nautilus print, the Collage gown, the black pleated gown. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-aninebing_bing",
   "date": "2027-01-01",
   "lang": "en",
