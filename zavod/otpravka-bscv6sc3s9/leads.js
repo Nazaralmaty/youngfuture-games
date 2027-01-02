@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-khazin-befitnow",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Daniel Khazin",
+  "sub": "Founder and CEO of BeFitNow and Club Pharos, guest of The Profit or Pivot Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-khazin-befitnow.jpg",
+  "reel": "https://www.instagram.com/reel/DhrbRo0vWc3/",
+  "clip": "four pairs of dumbbells sold in an hour at 16, boxes fill his mom's garage and the neighbor's, the neighbors call the city · from 03:13 · 54 s",
+  "episode": "https://befitnow.ca",
+  "wa": "",
+  "email": "sales@befitnow.ca",
+  "ig": "clubpharos",
+  "src": "Episode https://www.youtube.com/watch?v=G4COuaOqcv0 (Matan Hazanov, The Profit or Pivot Podcast, 2026-12-24, 63:24). Email sales@befitnow.ca read on https://befitnow.ca/ and https://befitnow.ca/pages/contact ; contact@clubpharos.com read on https://clubpharos.ca/ . Founder and CEO: https://befitnow.ca/pages/about-us . Instagram befitnowhq 10,706 followers, last post 2026-11-13; clubpharos 2,306 followers, last post 2026-12-18 (checked 2027-01-02)",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, sales@; оба Instagram — страницы компаний, личной не нашёл. Телефон с сайта +1 705-710-3502, WhatsApp не проверен. Порядок фраз изменён: первая фраза взята с 03:30, «living life» (11:57) стоит перед финалом (11:48). В ролике две реплики ведущего. Филлеры и вдохи НЕ ПРОВЕРЕНО на слух. Гейты 32 из 35; RED: onetext (подписи рисунка вместе с субтитром), frame (проезд 38.0–38.8 с), master (неясное место 9.74 с).",
+  "subject": "A clip from your episode with Matan Hazanov",
+  "text": "Hi Daniel, I watched your episode with Matan Hazanov and cut a clip from it: you sell four pairs of dumbbells in an hour at 16, and get a warehouse only after the neighbors call the city. From 03:13, 54 seconds, no word changed.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-saifulin-banitelmana",
   "date": "2027-01-02",
   "lang": "ru",
