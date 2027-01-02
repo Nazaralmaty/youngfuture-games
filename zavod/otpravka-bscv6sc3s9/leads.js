@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-sullivan-anthony",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Anthony Sullivan",
+  "sub": "OxiClean pitchman, founder of Sullivan Productions and sugar•AI; guest of Americans By Choice",
+  "avatar": "",
+  "poster": "img/zs-gs-sullivan-anthony.jpg",
+  "reel": "https://www.instagram.com/reel/DhrwPRXh2Tv/",
+  "clip": "Tampa home show: he tells a woman who only watches to move along, she is a buyer from HSN and gives him his break · from 25:25 · 45 s",
+  "episode": "https://www.anthonysullivan.com",
+  "wa": "",
+  "email": "info@sugarai.baby",
+  "ig": "sullyontv",
+  "src": "Episode https://www.youtube.com/watch?v=QS1auI7I2R8 (Americans By Choice, 2026-12-02, 71 min). Email https://www.sugarai.baby/contact. Site https://www.anthonysullivan.com/. Instagram https://www.instagram.com/sullyontv/: 26,530 followers, last post 2026-12-30",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, info@ его агентства sugar•AI, личной нет; Instagram @sullyontv личный, WhatsApp не нашёл. У канала 83 подписчика. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Гейты: 32 из 37 зелёные; красные: master (2 неясных места, 23.66 и 25.68 с), onetext (подписи рисунка вместе с субтитром, 29.1 с), zoomsmooth (24.50 с), staleframes (дрожание пера в непересчитанных кадрах), p1check (повтор «you. You», 1.20 с). Ревью PASS было на мастере №2.",
+  "subject": "A clip from your interview: the buyer from HSN",
+  "text": "Hi Anthony, I watched your Americans By Choice interview and cut a clip from it: you tell a woman at the Tampa home show to move along, and she turns out to be a buyer from HSN. From 25:25, 45 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-starck_starck",
   "date": "2027-01-01",
   "lang": "en",
