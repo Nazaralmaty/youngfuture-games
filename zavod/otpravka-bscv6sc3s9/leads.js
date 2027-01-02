@@ -7,6 +7,27 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-vasilkova-choupette",
+  "date": "2027-01-02",
+  "lang": "ru",
+  "name": "Анастасия Василькова",
+  "sub": "Сооснователь Choupette, детская одежда, Россия; ведёт канал «Бизнес по существу»",
+  "avatar": "",
+  "poster": "img/zs-gs-vasilkova-choupette.jpg",
+  "reel": "https://www.instagram.com/reel/DhsSXFbhITr/",
+  "clip": "Программа удвоила заказ на целый сезон, продали за полтора, спасли запасы · с 30:54 · 50 с",
+  "episode": "https://my-choupette.ru",
+  "wa": "",
+  "email": "corp@my-choupette.ru",
+  "ig": "choupette_ru",
+  "src": "Выпуск https://www.youtube.com/watch?v=s3c8ciOiHZU (16.12.2026, 41:57, её канал, 783 подписчика). Почта и телефон франчайзинга +7 903 289-20-13: https://choupettefr.ru/ (в подвале ИП Василькова Анастасия Валентиновна). Ещё контакты: https://my-choupette.ru/contacts/ . Telegram: https://t.me/anastasiya_po_sushestvu , вопросы через https://t.me/anastasiya_po_sushestvu_bot . Instagram бренда https://www.instagram.com/choupette_ru/ . Фото магазина: https://www.instagram.com/p/DeHCgedjWkK/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, отдела франчайзинга; WhatsApp на номере не проверен. @anastasia.vasilkova в Instagram — однофамилица, туда не писать. Спорные слова: «классно» звучит коротко, «Слушай» слышит только YouTube. Фраза про банкротство сказана без «бы», в рисунке сцена подписана «Сейчас». Гейты: 30 зелёных из 34, красные названы в gates.txt (master, source, zoomsmooth, onetext); правки ревью применены.",
+  "subject": "Клип из вашего выпуска: программа удвоила заказ",
+  "text": "Анастасия, здравствуйте. Посмотрел ваш выпуск про бизнес с нуля и сделал клип из истории, где программа удвоила заказ на целый сезон. С 30:54, 50 секунд, слова только ваши.\n\nКлип: {reel}\n\nЯ монтажёр. Прислать ещё один из этого выпуска? Бесплатно.",
+  "market": "cis",
+  "tg": "anastasiya_po_sushestvu"
+},
+{
   "id": "zs-gs-phillips-4cgroup",
   "date": "2027-01-02",
   "lang": "en",
