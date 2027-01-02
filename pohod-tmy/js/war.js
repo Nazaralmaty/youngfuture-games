@@ -48,7 +48,7 @@ export const WAR_ENEMIES = {
   pikeman: { name: 'Копейщики', hp: 200, arm: 18, atk: 31, agi: 44, def: 18, spd: 1.35, move: 56, gold: 27, reach: 1, note: 'Достают из второго ряда, опасны для троллей, демона и оборотней' },
   priest: { name: 'Жрецы', hp: 150, arm: 6, atk: 14, agi: 40, def: 14, spd: 1.9, move: 54, gold: 48, ranged: 'holy', range: 3, heals: 34, note: 'Лечат свой фланг. Убейте их первыми: лучниками или прыжком оборотней' },
   rider: { name: 'Всадники', hp: 560, arm: 32, atk: 54, agi: 48, def: 26, spd: 1.3, move: 100, gold: 80, big: true, charge: 1, note: 'Проламывают первый ряд с разгона. Держат удар скелеты, рыцари и тролли' },
-  ballista: { name: 'Баллиста', hp: 460, arm: 16, atk: 84, agi: 90, def: 0, spd: 3.8, move: 34, gold: 95, big: true, ranged: 'bolt', range: 7, pierce: 1, note: 'Болт прошивает все ряды насквозь. До неё надо добраться' },
+  ballista: { name: 'Баллиста', hp: 460, arm: 16, atk: 84, agi: 90, def: 0, spd: 3.8, move: 34, gold: 95, big: true, ranged: 'spike', range: 7, pierce: 1, note: 'Болт прошивает все ряды насквозь. До неё надо добраться' },
 };
 const SQ = [
   [[[['peasant', 5]], []], [[['peasant', 5]], [['peasant', 3]]], [[['peasant', 5], ['bowman', 2]], []], [[['militia', 3], ['peasant', 3]], [['peasant', 4]]]],

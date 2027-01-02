@@ -78,7 +78,7 @@ export class War extends Battle {
   // стрелы вязнут в щитах: и у своих скелетов, и у вражеских щитоносцев
   cover(d) { if (d.line.trait === 'wall') return d.side ? 0.28 : 0.5; for (const l of d.side ? this.foeLines : this.lines) if (l && l.trait === 'wall' && l.lane === d.line.lane && l.depth < d.line.depth && this.cnt.get(l)) return 0.5; return 1; }
   damage(a, d) {
-    let atk = a.st.atk, arm = d.st.arm, k = 1; const arrow = a.shoot && (a.def.ranged === 'arrow' || a.def.ranged === 'bolt'), fl = a.line.lane >= 0 && d.line.lane >= 0 && a.line.lane !== d.line.lane;
+    let atk = a.st.atk, arm = d.st.arm, k = 1; const arrow = a.shoot && (a.def.ranged === 'arrow' || a.def.ranged === 'spike'), fl = a.line.lane >= 0 && d.line.lane >= 0 && a.line.lane !== d.line.lane;
     if (!a.side) {
       atk *= this.mod.atk; if (this.has(a.line, 'howl')) k *= 1.8 + 0.15 * a.line.skill.lvl; if (this.has(a.line, 'fire')) k *= 1.3 + 0.2 * a.line.skill.lvl; if (a.def.strong.includes(d.id)) k *= 1.45; if (a.def.weak.includes(d.id)) k *= 0.68;
       if (a.line.trait === 'pack' && d.mark > 1) k *= 1.3; if (d.curse) arm *= 1 - 0.13 * d.curse; if (fl || a.behind) k *= this.mod.flank; if (this.rain > 0) k *= 1.25;
@@ -139,7 +139,7 @@ export class War extends Battle {
           if (!m.tgt || m.tgt.dead || m.tgt.air || this.rng() < dt * 1.1) m.tgt = this.pick(m, m.behind && m.tgt && !m.tgt.dead ? [m.tgt] : foesHere); const t = m.tgt;
           if (t) {
             const dx = Math.abs(t.x - m.x), dy = Math.abs(t.y - m.y), reach = 30 + (m.big ? 18 : 0) + (t.big ? 18 : 0), long = d.reach && li === 1 ? 62 : d.reach ? 14 : 0, close = dx < reach + long && dy < (m.big || t.big ? 1.7 : 0.85) + (long > 20 ? 0.3 : 0);
-            const spd = m.st.spd / ((m.side ? 1 : this.mod.spd) * (!m.side && this.has(line, 'gold') ? 1.3 : 1)); if (close && d.ranged !== 'bolt') { m.face = t.x >= m.x ? 1 : -1; if (m.cd <= 0) this.begin(m, spd, false); else if (m.anim === 'walk') this.setAnim(m, 'idle'); continue; }
+            const spd = m.st.spd / ((m.side ? 1 : this.mod.spd) * (!m.side && this.has(line, 'gold') ? 1.3 : 1)); if (close && d.ranged !== 'spike') { m.face = t.x >= m.x ? 1 : -1; if (m.cd <= 0) this.begin(m, spd, false); else if (m.anim === 'walk') this.setAnim(m, 'idle'); continue; }
             if (d.ranged && dx < 96 + m.st.range * 50) { m.face = t.x >= m.x ? 1 : -1; if (m.cd <= 0) { this.begin(m, spd, true); continue; } if (li === 0 || dx < 60) { if (m.anim === 'walk') this.setAnim(m, 'idle'); continue; } }
             // первый ряд идёт в схватку, при пустом фланге помогает соседям весь ближний бой
             if (!d.ranged && ((li === 0 && dx < 190) || free || m.behind)) { this.walk(m, t.x - Math.sign(t.x - m.x || dir) * (reach - 6), t.y, dt); continue; }
@@ -161,7 +161,7 @@ export class War extends Battle {
   release(m) {
     if (m.heal) { const w = m.heal; m.heal = null; if (!w.dead) { const v = m.def.heals * FOE * this.L.hp * (1 + this.land * 0.16); w.hp = Math.min(w.max, w.hp + v); this.emit('mend', { x: w.x, y: w.y, x0: m.x, y0: m.y, big: w.big }); } return; }
     const t = m.tgt; if (!t || t.dead) return;
-    if (m.shoot && m.def.pierce) { const row = this.men.filter((q) => !q.dead && !q.air && Math.abs(q.y - t.y) < 0.75 && q.x < m.x).sort((a, b) => b.x - a.x); let k = 1; for (const q of row) { this.strike(m, q, k); k *= q.line.trait === 'wall' ? 0.35 : 0.78; } this.shots.push({ kind: 'bolt', a: null, d: null, x0: m.x - 34, y0: m.y, tx: this.front - 200, ty: t.y, x: m.x, y: m.y, t: 0, T: 0.32, side: 1 }); this.emit('shoot', { kind: 'bolt', x: m.x }); return; }
+    if (m.shoot && m.def.pierce) { const row = this.men.filter((q) => !q.dead && !q.air && Math.abs(q.y - t.y) < 0.75 && q.x < m.x).sort((a, b) => b.x - a.x); let k = 1; for (const q of row) { this.strike(m, q, k); k *= q.line.trait === 'wall' ? 0.35 : 0.78; } this.shots.push({ kind: 'spike', a: null, d: null, x0: m.x - 34, y0: m.y, tx: this.front - 200, ty: t.y, x: m.x, y: m.y, t: 0, T: 0.32, side: 1 }); this.emit('shoot', { kind: 'spike', x: m.x }); return; }
     super.release(m);
   }
   separate(list, dt) {
@@ -171,7 +171,7 @@ export class War extends Battle {
     }
   }
   moveShots(dt, foes, men) {
-    const mine = this.shots.filter((s) => s.kind === 'bomber' || s.kind === 'rock' || s.kind === 'bolt'); this.shots = this.shots.filter((s) => !mine.includes(s));
+    const mine = this.shots.filter((s) => s.kind === 'bomber' || s.kind === 'rock' || s.kind === 'spike'); this.shots = this.shots.filter((s) => !mine.includes(s));
     for (const s of this.shots) if (s.d && s.k > 0.9 && s.a && s.a.line.trait === 'fireball' && !s.burst) { s.burst = 1; this.blast(s.d.x, s.d.y, 30, s.a.st.atk * 0.45 * this.mod.atk, 0, false); this.emit('boom', { x: s.d.x, y: s.d.y, r: 22, kind: 'magic' }); }
     super.moveShots(dt, foes, men);
     for (const s of mine) { s.t += dt;

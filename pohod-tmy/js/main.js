@@ -124,7 +124,7 @@ const SND = { block: 'block', boom: 'boom', skill: 'skill', swap: 'swap', rise: 
 function drain() {
   const list = B.events; B.events = []; view.events(B, list);
   for (const e of list) {
-    if (e.t === 'hit') snd.play(e.crit ? 'crit' : 'hit'); else if (e.t === 'shoot') snd.play(e.kind === 'arrow' ? 'shoot' : e.kind === 'bolt' ? 'bolt' : 'magic'); else if (SND[e.t]) snd.play(SND[e.t]);
+    if (e.t === 'hit') snd.play(e.crit ? 'crit' : 'hit'); else if (e.t === 'shoot') snd.play(e.kind === 'arrow' ? 'shoot' : e.kind === 'spike' ? 'bolt' : 'magic'); else if (SND[e.t]) snd.play(SND[e.t]);
     if (e.t === 'die') { snd.play('die'); if (e.gold) snd.play('coin'); if (e.big) slow = e.id === 'titan' ? 1.1 : e.id === 'captain' ? 0.45 : slow; } if (e.t === 'skill') { call(e.name); if (e.id === 'scream') snd.play('scream'); } if (e.t === 'boom' && e.r > 60) slow = Math.max(slow, 0.12); if (e.t === 'land') { call(LANDS[e.land].name); snd.play('horn'); need(e.land); }
     if (e.t === 'engage') { const has = (id) => B.foeLines.some((l) => l.id === id); if (has('treasurer')) { call('Казначей с золотом!'); snd.play('coin'); } if (has('titan')) { call('Титан'); snd.setMood('boss'); snd.play('judge'); } if (has('captain')) { call('Капитан'); snd.play('horn'); } else if (has('rider')) { call('Всадники!'); snd.play('hoof'); } }
     if (e.t === 'streak') call(e.n >= 15 ? `Бойня! ${e.n}` : `Резня! ${e.n}`); if (e.t === 'flee') call('Казначей бежит!'); if (e.t === 'landDone') landDone(e.land); if (e.t === 'won') setTimeout(() => finish('won'), 1500); if (e.t === 'lost') setTimeout(() => finish('lost'), 1100);
