@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-sabyasachi_mukherjee",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Sabyasachi Mukherjee · Sabyasachi",
+  "sub": "Основатель и дизайнер дома Sabyasachi (Калькутта, Индия): одежда, украшения, сумки, около 1 000 мастеров. 10 544 944 подписчика на странице бренда",
+  "avatar": "",
+  "poster": "img/ms-sabyasachi_mukherjee.jpg",
+  "reel": "https://www.instagram.com/reel/DhsIQ9MpmoZ/",
+  "clip": "I Only Eat Handmade · 54 s · motion reel",
+  "episode": "https://sabyasachi.com",
+  "wa": "",
+  "email": "",
+  "ig": "sabyasachiofficial",
+  "src": [
+    "https://www.instagram.com/sabyasachiofficial/",
+    "https://sabyasachi.com/pages/craft-preservation",
+    "https://sabyasachi.com/pages/history",
+    "https://www.markhub24.com/post/he-borrowed-20-000-and-built-india-s-greatest-luxury-house-the-story-of-sabyasachi",
+    "https://doi.org/10.1509/jm.14.0018"
+  ],
+  "check": "1. Адресат: личного Instagram не нашёл. @sabyasachiofficial это страница бренда (10,5 млн подписчиков), её читает служба поддержки, письмо может до него не дойти. WhatsApp не подтверждён: на сайте два телефона (+91-76708-00003, +91-8170858934), про WhatsApp там ни слова.\n2. Микс и голоса на слух никто не слушал: слова сверил whisper, громкость измерена (мастер −14,1 LUFS, файл для Instagram −14,2). Послушай 32,8–36,0 с: «fashion school form» whisper каждый раз слышит как «for him». Субтитр и бланк в кадре говорят «form». Возгласы «Mmm» и «Ugh» он не записал. Речь ускорена в 1,35–1,68 раза.\n3. Музыка смолкает на 44,7 с и возвращается на 51,4 с: так задумано, под прилипание и ответ паучихи.\n4. Красные гейты: static 20,3 % при лимите 5 % (бумажные фигуры, у примера жанра около 35 %) и shotlen. Shotlen считает склейками 47,40–47,67 с, покадрово там взмах крыльев и дрожь паутины, резов нет. Мастер 1 из 3.\n5. Отчётом, не красным: 62 события в минуту при ориентире 120–150.\n6. «Sold his books» взято из статьи MarkHub24, на сайте бренда этого нет. Заём 20 000 рупий и трое работников есть на их сайте, там же «about 1,000» мастеров.\n7. Опыт: Fuchs, Schreier, van Osselaer, Journal of Marketing, 2015. 147 студентов в Нидерландах, картинки открыток, украшений, шарфа и ножей. С пометкой handmade средняя оценка 3,65 из 7, без неё 3,38. Про индийских покупателей и про цену в ролике ничего не сказано.\n8. Тест честный: оба шарфа нарисованы одной картинкой. Машинный шарф принадлежит паучихе, изделий Sabyasachi в кадре нет.\n9. Придумано нами: лавка, моль, паучиха и все реплики. Его самого, семьи и сотрудников в кадре нет, только руки и вещи.\n10. Музыка: Sicilian Cafe, Eugenio Mininni (Mixkit, бесплатная лицензия). С последними восемью роликами вне этой партии не сверял.",
+  "subject": "A moth who only eats handmade tastes two scarves. One machine made both, the spider wrote the tags. Then she tells him whose hands are real, and with no tags he picks her web",
+  "text": "Hi Sabyasachi! I made a motion reel about your house: a moth who only eats handmade, two identical scarves and a spider who wrote the tags. The scene is made up. Public materials, nobody ordered it.\nHere it is: {reel}\nThree more ideas: clay moulds from the Sundarbans, stores as living museums, two suitcases in 2002. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-corvese-purpletongue",
   "date": "2027-01-02",
   "lang": "en",
