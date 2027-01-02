@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-graves-capoandco",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Jordan Capo Graves",
+  "sub": "Owner of Capo & Co. Fine Diamonds and Jewelry, Dallas Fort Worth; guest of What A Gem",
+  "avatar": "",
+  "poster": "img/zs-gs-graves-capoandco.jpg",
+  "reel": "https://www.instagram.com/reel/DhsAm0ZhFaH/",
+  "clip": "Brad buys a small gift for a lady who is «not that serious», then the earrings, the rings and his daughter’s engagement ring · from 17:59 · 40 s",
+  "episode": "https://www.capoandcojewelry.com",
+  "wa": "",
+  "email": "info@capoandcojewelry.com",
+  "ig": "capoandcojewelry",
+  "src": "Episode https://www.youtube.com/watch?v=ZwAAnxZ7fpo (What A Gem, 2026-12-30, 39 min). Email and phone https://www.capoandcojewelry.com. Instagram https://www.instagram.com/capoandcojewelry/: 1,702 followers, last post 2026-12-28",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, info@ её компании, телефон с того же сайта; Instagram @capoandcojewelry ведёт она сама, WhatsApp не нашёл. У канала 19 подписчиков. Гейты: 33 из 36 зелёные; красные: master (2 стыка по карте whisper, 3.06 и 32.08 с; повторы «not that serious» и «back for the» её собственные), onetext (подписи рисунка вместе с субтитром, 27.9 с), p1check (повтор «ever, ever», её акцент). Ревью: FIX, правки внесены в мастер №2, второго ревью не было. Ролик открывает её фраза из конца истории (≈19:18), дальше рассказ с 17:59.",
+  "subject": "A clip from your interview: Brad and the butterfly necklace",
+  "text": "Hi Jordan, I watched your What A Gem interview and cut a clip from it: Brad buys a butterfly necklace for a lady who is “not that serious”, and 10 years later you sell him his daughter’s engagement ring. From 17:59, 40 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-costello-timberline",
   "date": "2027-01-02",
   "lang": "en",
