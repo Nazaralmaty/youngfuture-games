@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-nuno-sousa",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Nuno Sousa",
+  "sub": "Chef and owner of Galo, New York, guest of The Heart & Hustle of Portugal",
+  "avatar": "",
+  "poster": "img/zs-gs-nuno-sousa.jpg",
+  "reel": "https://www.instagram.com/reel/Dhroma8syDv/",
+  "clip": "he flies to New York to be a chef without ever having cooked, ruins the asparagus at his test, a line cook throws it out and cooks it again for him · from 24:01 · 45 s",
+  "episode": "https://www.galonyc.com",
+  "wa": "",
+  "email": "info@galonyc.com",
+  "ig": "nunuricardosousa",
+  "src": "Episode https://www.youtube.com/watch?v=Sn8Go4-7-No («FROM SOCCER COACH TO CHEF», 2026-11-02, 47:35). Email: https://www.galonyc.com/contact . Instagram https://www.instagram.com/galo_nyc/ (4069 followers, last post 29.12.2026). Photo in the clip: https://www.instagram.com/p/DdT3UeoEWo8/ .",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры НЕ ПРОВЕРЕНО. Почта общая, ресторана. Инстаграм тоже ресторана: личный nunuricardosousa через API не подтверждён. Фото в конце взято из поста galo_nyc, подписано в кадре. Спорные слова в субтитрах: «throw it on» (в субтитрах YouTube «thrown on»), «for the test». В рисунке спаржа сгорела, а он говорит «completely ruined»; объявление с поварским колпаком дорисовано.",
+  "subject": "A clip from your Heart & Hustle of Portugal episode",
+  "text": "Hi Nuno, I watched your episode on The Heart & Hustle of Portugal and cut a clip from it: you fly to New York never having cooked, ruin the asparagus at your test, and a line cook makes it again for you. From 24:01, 45 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-anitadongre_dongre",
   "date": "2027-01-01",
   "lang": "en",
