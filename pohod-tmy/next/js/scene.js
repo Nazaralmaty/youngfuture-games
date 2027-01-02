@@ -77,9 +77,10 @@ const prop = {
 
 // ---------- сборка ----------
 const made = {}; let size = '';
+function drop(k) { for (const n of ['sky', 'far', 'mid', 'ground', 'fore', 'edge']) made[k][n].width = made[k][n].height = 0; delete made[k]; }
 export function getScene(name, W, H, hz, dpr, z = 1) {
-  const sz = [W, H, hz, dpr].join(); if (sz !== size) { for (const k in made) delete made[k]; size = sz; }
-  if (made[name]) return made[name]; const keys = Object.keys(made); if (keys.length > 1) delete made[keys[0]];
+  const sz = [W, H, hz, dpr].join(); if (sz !== size) { for (const k in made) drop(k); size = sz; }
+  if (made[name]) return made[name]; const keys = Object.keys(made); if (keys.length > 1) drop(keys[0]);
   const t = T[name], r = rnd(name.length * 991 + 17), d = Math.min(dpr, 2), rim = t.sky[3];
   // небо: градиент, звёзды, облака из мягких клубов, светило
   const [sky, s] = canvas(W, hz + 12, d); s.fillStyle = fillG(s, 0, 0, 0, hz + 12, ...t.sky); s.fillRect(0, 0, W, hz + 12);

@@ -21,7 +21,7 @@ export class Renderer {
     const fh = Math.max(200, this.H - this.inset), tall = fh > 430;
     if (this.war) { this.z = Math.max(0.74, Math.min(1.5, Math.min(this.W / 338, fh / 330))); this.hz = Math.round(fh * (tall ? 0.31 : 0.27)); this.rowTop = this.hz + 40 * this.z; this.rowPx = Math.min(44 * this.z, (fh - this.rowTop - 14) / 7.5); this.fig = tall ? 0.87 : 0.8; }
     else { this.z = Math.max(0.78, Math.min(1.7, Math.min(this.W / 322, fh / 300))); this.hz = Math.round(fh * (tall ? 0.42 : 0.38)); this.rowTop = this.hz + 46 * this.z; this.rowPx = Math.min(47 * this.z, (fh - this.rowTop - 16) / 4); this.fig = 1; }
-    setResolution(Math.min(2.6, this.z * this.fig * this.dpr));
+    setResolution(Math.min(2.1, this.z * this.fig * this.dpr));
   }
   setInset(px) { if (Math.abs(px - this.inset) > 1) { this.inset = px; if (this.W) this.layout(); } }
   x(w) { return (w - this.cam) * this.z + this.W * this.anchor; }
@@ -36,7 +36,7 @@ export class Renderer {
       const wy = e.y === undefined ? 0 : e.y, x = e.x, body = e.big ? 52 : 24, Y = this.y(wy);
       if (e.t === 'hit') {
         this.spark(x, Y - body * z, e.crit ? 9 : 3, e.side ? '#ff5a4a' : '#b9a2e0', 90, 0.35); if (Math.random() < 0.6 || e.crit) this.slashes.push({ x, y: Y - body * z, t: 0, a: -0.9 + Math.random() * 1.4, s: e.crit ? 1.5 : 1, d: e.side ? 1 : -1 });
-        if (e.side ? e.dmg > 11 : e.dmg > 34) this.text(x, Y - (body + 22) * z, e.dmg, e.crit ? '#ffce4a' : e.side ? '#ffffff' : '#ff8fa0', e.crit ? 20 : 12.5); if (e.crit) this.shake = Math.max(this.shake, 3);
+        if (e.crit || ((e.side ? e.dmg > 11 : e.dmg > 34) && (!this.war || Math.random() < 0.42))) this.text(x, Y - (body + 22) * z, e.dmg, e.crit ? '#ffce4a' : e.side ? '#ffffff' : '#ff8fa0', e.crit ? 20 : 12.5); if (e.crit) this.shake = Math.max(this.shake, 3);
       } else if (e.t === 'block') this.spark(x + (Math.random() - 0.5) * 8, Y - body * z, 3, '#ffe9a8', 120, 0.22, 0, 1.8);
       else if (e.t === 'heal') this.text(x, Y - 50 * z, '+', '#7dffa8', 16, 0.6);
       else if (e.t === 'mend') { this.beams.push({ x0: e.x0, y0: this.y(e.y0) - 58 * z, x1: x, y1: Y - body * z, t: 0 }); this.rings.push({ x, y: wy, r: 18, t: 0, kind: 'mend' }); this.spark(x, Y - 10 * z, 5, '#c8ffb0', 50, 0.7, -110, 2.4); }

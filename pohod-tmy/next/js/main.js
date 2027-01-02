@@ -4,7 +4,7 @@ import { LEVELS, LEVEL_ORDER, TRAITS, TOUGH, book, layout } from './war.js';
 import { Battle } from './sim.js';
 import { War } from './sim2.js';
 import { Renderer } from './render.js';
-import { portrait, forget } from './art.js';
+import { portrait, forget, warm, work } from './art.js';
 import { img } from './icons.js';
 import { load, store, wipe, peek, loadMeta, storeMeta } from './save.js';
 import * as snd from './audio.js';
@@ -33,10 +33,10 @@ function walkDemo(dt) { demo.front += 46 * dt; for (const m of demo.men) { m.at 
 
 // ---------- лагерь ----------
 function canUp(id) { return Object.keys(K.units[id].costs).some((st) => { const l = S.owned[id][st] || 0; return l < K.max(id, st) && K.cost(id, st, l) <= S.gold; }); }
-const chip = (id, n) => `<button class="chip" data-act="foe" data-id="${id}" aria-label="${K.foes[id].name}"><img src="${pic(id)}" alt="">${n > 1 ? `<b>${n}</b>` : ''}</button>`;
+const chip = (id, n) => `<span class="chip"><img src="${pic(id)}" alt="">${n > 1 ? `<b>${n}</b>` : ''}</span>`;
 function scout(land) { // разведка: кто стоит на каждой заставе и на каком фланге
   if (!K.war) { const f = enemyNames(land); return `<div class="where"><div class="pics">${f.map((e) => `<img src="${pic(e)}" alt="">`).join('')}</div><div><b>${LANDS[land].name}</b><br>${f.map((e) => K.foes[e].name).join(', ')}</div></div>`; }
-  return `<div class="scout">${K.lands[land].squads.map((_, i) => { const p = layout(land, i, S.day), lane = (a) => `<div class="lane">${a.length ? a.map((q) => chip(q[0], q[1])).join('') : '<i>пусто</i>'}</div>`; return `<div class="post"><small>${i + 1}</small>${p.mid.length ? `<div class="lane mid">${p.mid.map((q) => chip(q[0], q[1])).join('')}</div>` : ''}${lane(p.lanes[0])}${lane(p.lanes[1])}</div>`; }).join('')}</div>`;
+  return `<div class="scout">${K.lands[land].squads.map((_, i) => { const p = layout(land, i, S.day), lane = (a) => `<div class="lane">${a.length ? a.map((q) => chip(q[0], q[1])).join('') : '<i>пусто</i>'}</div>`; return `<button class="post" data-act="post" data-land="${land}" data-i="${i}" aria-label="Застава ${i + 1}"><small>${i + 1}</small>${p.mid.length ? `<div class="lane mid">${p.mid.map((q) => chip(q[0], q[1])).join('')}</div>` : ''}${lane(p.lanes[0])}${lane(p.lanes[1])}</button>`; }).join('')}</div>`;
 }
 function slotHtml(i) {
   const id = S.army[i], f = K.war ? i % 3 === 0 : i === 0, cap = K.war ? ['фронт', '2-й ряд', 'тыл'][i % 3] : i === 0 ? 'фронт' : i === S.army.length - 1 ? 'тыл' : i + 1 + '-й ряд';
@@ -67,9 +67,10 @@ function unitSheet(id) {
     : `<p class="note">${u.ranged ? 'Бьют издалека: ставь за спины бойцов.' : u.size === 1 ? 'Один, но стоит целого отряда.' : u.big ? 'Великаны ближнего боя: место в первом ряду.' : 'Бойцы ближнего боя: место в первых рядах.'} Начальный отряд: ${u.start}${u.size > u.start ? `, потом можно призвать до ${u.size}` : ''}.</p><div class="acts"><button class="btn big" data-act="hire" data-id="${id}" ${S.gold < u.price ? 'disabled' : ''}><span class="coin">${S.gold < u.price ? `не хватает ${fmt(u.price - S.gold)}` : `Призвать за ${fmt(u.price)}`}</span></button></div>`}`);
   pick = id; if (same) { $('sheetBody').scrollTop = y; $('sheetBody').style.animation = 'none'; } $('gold').textContent = fmt(S.gold);
 }
-function foeSheet(id) {
-  const e = K.foes[id], good = K.order.filter((u) => K.units[u].strong.includes(id)), bad = K.order.filter((u) => K.units[u].weak.includes(id)), li = (a) => a.map((u) => K.units[u].name.toLowerCase()).join(', ');
-  sheet(`${head(id, e.name, `<div class="vs">${good.length ? `<b>Бей их:</b> ${li(good)}<br>` : ''}${bad.length ? `<i>Береги от них:</i> ${li(bad)}` : ''}</div>`, 1)}${e.note ? `<div class="skl">${e.note}.</div>` : id === 'captain' ? '<div class="skl">Бьёт по площади. Встречай свежим первым рядом и бомбой.</div>' : id === 'titan' ? '<div class="skl">Сражается сразу с обоими флангами. Светлый круг на земле показывает, куда ударит луч.</div>' : ''}`); pick = 'foe';
+const NOTE = { captain: 'Бьёт по площади. Встречай свежим первым рядом и бомбой', titan: 'Сражается сразу с обоими флангами. Светлый круг на земле показывает, куда ударит луч', madman: 'Бьют часто и больно, но сами почти без брони', guard: 'Тяжёлая броня и алебарды', paladin: 'Самая крепкая пехота королевства', swordsman: 'Крепкая пехота в кольчуге', bowman: 'Стреляют через головы своих', militia: 'Копьё, щит и немного отваги', peasant: 'Вилы против тьмы' };
+function postSheet(land, i) {
+  const p = layout(land, i, S.day), row = ([id, n]) => { const e = K.foes[id], good = K.order.filter((u) => K.units[u].strong.includes(id)).map((u) => K.units[u].name.toLowerCase()); return `<div class="foe"><img src="${pic(id)}" alt=""><div><b>${e.name}${n > 1 ? ` × ${n}` : ''}</b><small>${e.note || NOTE[id] || ''}.</small>${good.length ? `<small class="good">Хороши: ${good.join(', ')}</small>` : ''}</div></div>`; }, part = (t, a) => (a.length ? `<div class="sec">${t}<small>от первого ряда к тылу</small></div><div class="ups">${a.map(row).join('')}</div>` : `<div class="sec">${t}<small>никого</small></div>`);
+  sheet(`<div class="uh"><div><h2>${LANDS[land].name}, застава ${i + 1}</h2><div class="vs">Завтра фланги могут поменяться</div></div><button class="ic" data-act="close" aria-label="Закрыть">✕</button></div>${p.mid.length ? part('В центре', p.mid) : ''}${part('Верхний фланг', p.lanes[0])}${part('Нижний фланг', p.lanes[1])}`); pick = 'post';
 }
 function levelSheet(first) {
   sheet(`${first ? '<h2>Выбери сложность</h2><p class="note">У каждого уровня свой поход: золото и отряды не смешиваются. Сменить можно в любой день.</p>' : `<div class="uh"><div><h2>Сложность</h2><div class="vs">У каждого уровня свой поход, прогресс не теряется</div></div><button class="ic" data-act="close" aria-label="Закрыть">✕</button></div>`}
@@ -79,13 +80,14 @@ function setLevel(k) { save(); M.level = k; M.seen.level = 1; saveM(); K = book(
 function news() { M.news = false; saveM(); sheet(`<h2>Вторая версия</h2><p class="note">Твой поход на месте: он продолжается на уровне «Лёгкая» с прежним балансом.</p><div class="list2"><p><b>Графика.</b> Бойцы, враги и земли нарисованы заново.</p><p><b>Ещё три уровня.</b> У каждого свой поход с первого дня.</p><p><b>Два фланга.</b> На новых уровнях в бой идут шесть отрядов вместо четырёх.</p><p><b>Новые враги.</b> Щитоносцы, копейщики, жрецы, всадники и баллисты.</p></div><div class="list"><button class="btn big" data-act="levels">Выбрать уровень</button><button class="btn ghost" data-act="close">Остаться на лёгком</button></div>`, true); }
 
 // ---------- бой ----------
+function need(land) { const a = [...S.army.filter(Boolean), ...enemyNames(land)]; forget(new Set([...a, ...(B ? B.foes.map((f) => f.id) : []), 'goblin', 'treasurer'])); warm(a); }
 function go() {
   const arm = S.army.map((id) => id && { id, up: S.owned[id] }); B = K.war ? new War(arm, { level: K.level, land: S.start, circle: S.circle, bombs: S.bombs, day: S.day }) : new Battle(arm, { land: S.start, circle: S.circle, bombs: S.bombs });
-  B.from = S.start; paused = false; slow = 0; view.reset(); view.setMode(K.war); forget(new Set([...S.army.filter(Boolean), ...enemyNames(S.start), 'goblin'])); show('battle'); closeSheet(); buildCards(); hud(true); snd.play('horn'); call(LANDS[S.start].name); requestAnimationFrame(fit);
+  B.from = S.start; paused = false; slow = 0; view.reset(); view.setMode(K.war); need(S.start); show('battle'); closeSheet(); buildCards(); hud(true); snd.play('horn'); call(LANDS[S.start].name); requestAnimationFrame(fit);
 }
 function fit() { const h = $('panel').offsetHeight; document.documentElement.style.setProperty('--ph', h + 'px'); if (screen === 'battle') view.setInset(h); }
 function buildCards() {
-  $('cards').innerHTML = ''; $('cards').className = 'cards' + (K.war ? ' war' : ''); $('ends').classList.toggle('war', K.war);
+  $('cards').innerHTML = ''; $('cards').className = 'cards' + (K.war ? ' war' : ''); $('battle').classList.toggle('wr', K.war);
   cards = B.lines.map((_, i) => { const d = document.createElement('div'); d.className = 'card'; d.setAttribute('role', 'button'); d.tabIndex = 0; d.dataset.card = i; d.innerHTML = '<img alt=""><div class="cd"></div><div class="m"></div><div class="n"></div><div class="nm"></div><div class="hp"><u></u></div>'; const q = (s) => d.querySelector(s); return { d, img: q('img'), cd: q('.cd'), m: q('.m'), n: q('.n'), nm: q('.nm'), hp: q('u'), id: '' }; });
   // справа стоит передний ряд, как и на поле; при двух флангах карточки повторяют поле сверху вниз
   (K.war ? [2, 1, 0, 5, 4, 3] : cards.map((_, i) => cards.length - 1 - i)).forEach((i) => $('cards').append(cards[i].d));
@@ -123,7 +125,7 @@ function drain() {
   const list = B.events; B.events = []; view.events(B, list);
   for (const e of list) {
     if (e.t === 'hit') snd.play(e.crit ? 'crit' : 'hit'); else if (e.t === 'shoot') snd.play(e.kind === 'arrow' ? 'shoot' : e.kind === 'bolt' ? 'bolt' : 'magic'); else if (SND[e.t]) snd.play(SND[e.t]);
-    if (e.t === 'die') { snd.play('die'); if (e.gold) snd.play('coin'); if (e.big) slow = e.id === 'titan' ? 1.1 : e.id === 'captain' ? 0.45 : slow; } if (e.t === 'skill') { call(e.name); if (e.id === 'scream') snd.play('scream'); } if (e.t === 'boom' && e.r > 60) slow = Math.max(slow, 0.12); if (e.t === 'land') { call(LANDS[e.land].name); snd.play('horn'); forget(new Set([...S.army.filter(Boolean), ...enemyNames(e.land), 'goblin', 'treasurer'])); }
+    if (e.t === 'die') { snd.play('die'); if (e.gold) snd.play('coin'); if (e.big) slow = e.id === 'titan' ? 1.1 : e.id === 'captain' ? 0.45 : slow; } if (e.t === 'skill') { call(e.name); if (e.id === 'scream') snd.play('scream'); } if (e.t === 'boom' && e.r > 60) slow = Math.max(slow, 0.12); if (e.t === 'land') { call(LANDS[e.land].name); snd.play('horn'); need(e.land); }
     if (e.t === 'engage') { const has = (id) => B.foeLines.some((l) => l.id === id); if (has('treasurer')) { call('Казначей с золотом!'); snd.play('coin'); } if (has('titan')) { call('Титан'); snd.setMood('boss'); snd.play('judge'); } if (has('captain')) { call('Капитан'); snd.play('horn'); } else if (has('rider')) { call('Всадники!'); snd.play('hoof'); } }
     if (e.t === 'streak') call(e.n >= 15 ? `Бойня! ${e.n}` : `Резня! ${e.n}`); if (e.t === 'flee') call('Казначей бежит!'); if (e.t === 'landDone') landDone(e.land); if (e.t === 'won') setTimeout(() => finish('won'), 1500); if (e.t === 'lost') setTimeout(() => finish('lost'), 1100);
   }
@@ -163,7 +165,7 @@ const acts = {
   enter() { if (!M.level) { show('camp'); renderCamp(); levelSheet(true); return; } enterCamp(); }, close: closeSheet, menu, levels() { levelSheet(false); },
   level(d) { const first = !M.level; if (d.k !== K.level || first) setLevel(d.k); closeSheet(); snd.play('horn'); if (first) enterCamp(); else { renderCamp(); show('camp'); $('campBody').scrollTop = 0; } },
   land(d) { const i = +d.i, ok = K.starts(S.clear)[i]; if (!ok) { snd.play('no'); if (i <= S.clear && K.war) sheet(`<h2>${LANDS[i].name}</h2><p class="note">${K.level === 'abyss' ? 'В Бездне каждый поход начинается с деревни.' : 'На тяжёлом уровне лагерь стоит через землю: начать можно с 1, 3, 5 или 7.'}</p>${scout(i)}<div class="list"><button class="btn ghost" data-act="close">Понятно</button></div>`); return; } S.start = i; save(); snd.play('tap'); renderCampKeep(); demo.land = i; },
-  unit(d) { snd.play('tap'); unitSheet(d.id); }, foe(d) { snd.play('tap'); foeSheet(d.id); },
+  unit(d) { snd.play('tap'); unitSheet(d.id); }, post(d) { snd.play('tap'); postSheet(+d.land, +d.i); },
   fill(d) { const free = K.order.filter((id) => owned(id) && !S.army.includes(id)); sheet(`<div class="uh"><div><h2>Кого поставить?</h2><div class="vs">${place(+d.i)}</div></div><button class="ic" data-act="close" aria-label="Закрыть">✕</button></div>${free.length ? `<div class="grid">${free.map((id) => `<button class="ucard" data-act="seat" data-id="${id}" data-i="${d.i}"><img src="${pic(id)}" alt="">${K.units[id].name}</button>`).join('')}</div>` : '<p class="note">Свободных отрядов нет. Призови новый в разделе «Орда».</p>'}`); pick = 'fill'; },
   seat(d) { S.army[+d.i] = d.id; snd.play('swap'); closeSheet(); done(); },
   hire(d) { const u = K.units[d.id]; if (S.gold < u.price) return; S.gold -= u.price; S.owned[d.id] = {}; join(d.id); snd.play('horn'); done(); pick = d.id; unitSheet(d.id); },
@@ -201,7 +203,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) { sav
 // ---------- цикл ----------
 let lastT = 0, acc = 0, hudT = 0; const DT = 1 / 60;
 function frame(t) {
-  requestAnimationFrame(frame); const dt = lastT ? Math.min(0.06, (t - lastT) / 1000) : DT; lastT = t;
+  requestAnimationFrame(frame); if (B) work(5); const dt = lastT ? Math.min(0.06, (t - lastT) / 1000) : DT; lastT = t;
   if (B) { const hold = paused || B.done; slow = Math.max(0, slow - dt); acc += hold ? 0 : dt * M.speed * (slow > 0 ? 0.3 : view.aim ? 0.35 : 1); while (acc >= DT) { B.step(DT); acc -= DT; if (B.events.length) drain(); if (!B) return; } view.draw(B, paused ? 0 : dt); hudT += dt; if (hudT > 0.08) { hudT = 0; hud(); } }
   else if (demo) { walkDemo(dt); view.draw(demo, dt); }
 }

@@ -1,6 +1,6 @@
 // Бойцы обеих сторон. Каждый собран из деталей поверх общего каркаса, кадры складываются в кэш.
 import { S, E, L, glow, later, defer, bones, pose, kf, lt, dk, mix, rgba, TAU, INK } from './rig.js';
-export const FRAMES = { walk: 10, idle: 6, attack: 12, shoot: 12, die: 8 };
+export const FRAMES = { walk: 8, idle: 4, attack: 10, shoot: 10, die: 6 };
 const BONE = '#e6dcc0', IRON = '#98a3b8', DIRON = '#454b66', WOOD = '#8a5a34', GOLD = '#e8b446', SKIN = '#efbd94', LEATHER = '#6e4427';
 
 // ---------- общие детали ----------
@@ -226,13 +226,15 @@ F.militiaCrew = { ...F.militia, weapon: null, shield: null };
 // ---------- кэш кадров ----------
 // Поверх готовой фигурки ложатся общий тёмный контур, тень снизу и контровой свет: у орды холодный, у людей тёплый.
 const HUMAN = new Set(['peasant', 'militia', 'bowman', 'swordsman', 'madman', 'guard', 'paladin', 'captain', 'treasurer', 'titan', 'shielder', 'pikeman', 'priest', 'rider', 'ballista']);
+// Телефон держит в памяти немного холстов, поэтому ненужные сразу освобождаем
+const free = (cv) => { cv.width = cv.height = 0; };
 const make = (w, h) => { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; return cv; };
 const BOX = (id) => { const s = F[id].s; return id === 'pikeman' || id === 'rider' ? [128 * s, 92 * s] : id === 'demon' ? [104 * s, 74 * s] : [100 * s, 74 * s]; };
 export const lookScale = (id) => F[id].s;
 function build(id, anim, f, r) {
   const s = F[id].s, [BW, BH] = BOX(id), w = Math.ceil(BW * r), h = Math.ceil(BH * r), a = make(w, h), c = a.getContext('2d');
   c.scale(r, r); c.translate(BW / 2, BH - 8 * s); const g = later(() => drawFigure(c, id, anim, anim === 'die' ? (f + 1) / FRAMES.die : f / FRAMES[anim]));
-  return light(a, w, h, r, s, HUMAN.has(id), anim === 'die' && f > 3 ? [] : g);
+  return light(a, w, h, r, s, HUMAN.has(id), anim === 'die' && f > 2 ? [] : g);
 }
 export function light(a, w, h, r, s, human, late) {
   const c = a.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0);
@@ -242,15 +244,19 @@ export function light(a, w, h, r, s, human, late) {
   // общий контур
   const out = make(w, h), o = out.getContext('2d'), t = Math.max(1, 0.9 * r * Math.sqrt(s)); for (let i = 0; i < 8; i++) o.drawImage(a, Math.cos(i * 0.785) * t, Math.sin(i * 0.785) * t); o.globalCompositeOperation = 'source-in'; o.fillStyle = INK; o.fillRect(0, 0, w, h); o.globalCompositeOperation = 'source-over'; o.drawImage(a, 0, 0);
   for (const [m, fn, under] of late) if (!under) { o.setTransform(m); fn(o); }
-  if (!late.some((q) => q[2])) return out;
-  const all = make(w, h), b = all.getContext('2d'); for (const [m, fn, under] of late) if (under) { b.setTransform(m); fn(b); } b.setTransform(1, 0, 0, 1, 0, 0); b.drawImage(out, 0, 0); return all;
+  free(rim); free(a); if (!late.some((q) => q[2])) return out;
+  const all = make(w, h), b = all.getContext('2d'); for (const [m, fn, under] of late) if (under) { b.setTransform(m); fn(b); } b.setTransform(1, 0, 0, 1, 0, 0); b.drawImage(out, 0, 0); free(out); return all;
 }
 const cache = new Map(); let res = 2;
-export function setResolution(r) { if (Math.abs(r - res) > 0.01) { res = r; cache.clear(); } }
-export function forget(keep) { for (const k of cache.keys()) if (!keep.has(k.split('/')[0])) cache.delete(k); }
+export function setResolution(r) { r = Math.min(2.1, r); if (Math.abs(r - res) > 0.01) { res = r; for (const cv of cache.values()) free(cv); cache.clear(); } }
+export function forget(keep) { for (const [k, cv] of cache) if (!keep.has(k.split('/')[0])) { free(cv); cache.delete(k); } }
+// Кадры готовятся заранее, по чуть-чуть, чтобы бой не дёргался
+let queue = [];
+export function warm(ids) { queue = []; for (const a of ['walk', 'attack', 'shoot', 'idle', 'die']) for (const id of ids) if (a !== 'shoot' || ['bow', 'cast', 'engine'].includes(F[id].kind)) for (let f = 0; f < FRAMES[a]; f++) queue.push([id, a, f]); }
+export function work(ms) { const t = performance.now(); while (queue.length && performance.now() - t < ms) { const [id, a, f] = queue.shift(); frameOf(id, a, f); } }
+function frameOf(id, anim, f) { const key = id + '/' + anim + f, s = F[id].s; let cv = cache.get(key); if (!cv) { cv = build(id, anim, f, s > 2.6 ? Math.min(res, 1.4) : s > 1.5 ? Math.min(res, 1.7) : res); cache.set(key, cv); } return cv; }
 export function sprite(c, id, anim, p, x, y, face, k = 1, flash = 0) {
-  const n = FRAMES[anim], f = Math.max(0, Math.min(n - 1, Math.floor(p * n))), key = id + '/' + anim + f, s = F[id].s; let cv = cache.get(key);
-  if (!cv) { cv = build(id, anim, f, s > 2.6 ? Math.min(res, 1.5) : s > 1.5 ? Math.min(res, 2) : res); cache.set(key, cv); }
+  const n = FRAMES[anim], f = Math.max(0, Math.min(n - 1, Math.floor(p * n))), s = F[id].s, cv = frameOf(id, anim, f);
   const [BW, BH] = BOX(id), w = BW * k, h = BH * k; c.save(); c.translate(x, y); if (face < 0) c.scale(-1, 1);
   c.drawImage(cv, -w / 2, -h + 8 * s * k, w, h); if (flash) { c.globalCompositeOperation = 'lighter'; c.globalAlpha *= flash; c.drawImage(cv, -w / 2, -h + 8 * s * k, w, h); c.drawImage(cv, -w / 2, -h + 8 * s * k, w, h); } c.restore();
 }
