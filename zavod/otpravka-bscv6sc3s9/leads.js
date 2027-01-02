@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-senac-johntheroofpro",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "John Senac",
+  "sub": "John the Roof Pro, roofing consultant, guest of From The Ground Up Show",
+  "avatar": "",
+  "poster": "img/zs-gs-senac-johntheroofpro.jpg",
+  "reel": "https://www.instagram.com/reel/Dhrx8ImP5Sq/",
+  "clip": "his crew tore the back off the wrong house: no yard sign, no pallet, a street that does not sound real, a $15,000 mistake · from 35:30 · 48 s",
+  "episode": "https://johntheroofpro.com",
+  "wa": "",
+  "email": "",
+  "ig": "johntheroofpro",
+  "src": "Episode https://www.youtube.com/watch?v=4yWWh2L5VFg («He Gave Away His Roofing Expertise and Built a Business | John Senac», 2026-12-01, 1:53:58). Instagram https://www.instagram.com/johntheroofpro/ (18,307 followers, last post 2027-01-01). Site https://johntheroofpro.com (contact form only).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи на слух НЕ ПРОВЕРЕНО. Взят полный выпуск, а не сокращённый: первая фраза ролика есть только в нём, она сказана за пару секунд до вопроса ведущего, порядок его слов не менялся. Вырезано «a little missing from the front» и описание дома. Два оборванных «I» заглушены в тишину, вдох после «you know» приглушён. Размер бизнеса не доказан. Полный выпуск прочитан частями, сокращённый целиком. Почты и WhatsApp нет, только его Инстаграм. Тихий звук «мм» на 11.9–12.1 с перед «we weren’t there» остался, в субтитрах его нет. Картинка сдвинута на 2 кадра вперёд под голос, губы сверены по кадрам. Красные гейты (34 из 37 зелёные): master — протяжное «of» на 11.25 с без доказательства и его собственные повторы «I need you to hurry up», «I was like»; onetext — подписи рисунка вместе с субтитром; rows — субтитр заканчивается на y 1660 при норме 1590.",
+  "subject": "A clip from your From The Ground Up Show episode",
+  "text": "Hi John, I watched your episode on From The Ground Up Show and cut a clip from it: no yard sign, no pallet, and the crew tore the back off the wrong roof. From 35:30, 48 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-sullivan-anthony",
   "date": "2027-01-02",
   "lang": "en",
