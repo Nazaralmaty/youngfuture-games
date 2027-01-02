@@ -7,6 +7,37 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-heidimerrick_merrick",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Heidi Merrick · Heidi Merrick",
+  "sub": "основатель и дизайнер бренда Heidi Merrick, Калифорния; личный Instagram @theheidimerrick, 8 031 подписчик",
+  "avatar": "",
+  "poster": "img/ms-heidimerrick_merrick.jpg",
+  "reel": "https://www.instagram.com/reel/DhrEorstz5Y/",
+  "clip": "One Rider, One Day · 47 с · моушн-ролик на английском",
+  "episode": "https://heidimerrick.com",
+  "wa": "",
+  "email": "",
+  "ig": "theheidimerrick",
+  "src": [
+    "https://www.instagram.com/theheidimerrick/ (личный аккаунт, последний пост 30.12.2026; WhatsApp не найден)",
+    "https://www.ladylux.com/articles/designer-spotlight-heidi-merrick (первая вещь, которую она придумала и сшила, её свадебное платье)",
+    "https://kontaktmag.com/?p=1301 (шила с мамой, мама швея, отец делает доски для сёрфинга; бренд с осени 2006; «You put one on and you're done»)",
+    "https://fashionmamas.com/blog/2017/2/24/mama-shops-heidi-merrick (после платья пошла учиться шить и кроить в Los Angeles Trade Tech)",
+    "https://heidimerrick.com/blogs/press/spotlight-heidi-merrick-on-20-years-of-independent-design-california-luxury-and-the-beauty-of-effort (почти двадцать лет, ни одного пропущенного сезона)",
+    "https://apparelnews.net/news/2019/jan/31/heidi-merrick-develops-her-own-formula-fashion-suc («You're wasting your life, you should be making dresses»; страница не открылась, цитата из поисковой выдачи)",
+    "https://www.instagram.com/p/DhjrOApJbwJ/ (первая доска на заказ, Рождество: белая, красные и розовые полосы, бирюзовый край)",
+    "Два фото пальто: сайт https://heidimerrick.com",
+    "Музыка: «Pick it Up», Michael Ramir C., https://assets.mixkit.co/music/1116/1116.mp3, Mixkit Stock Music Free License",
+    "Модель руки в перчатке: @webxr-input-profiles/assets 1.0.19, MIT"
+  ],
+  "check": "Придумано нами: двое рабочих и все их реплики, мастерская, оба билета заказа, открытки, гидрокостюм и само свадебное платье (мы его нарисовали, настоящего не видели). Мастерская придумана, но отец Хайди правда делает доски.\nПроверить: фраза «ты тратишь жизнь впустую» взята из цитаты в поиске, сама статья не открылась. Что ребёнок с доской на старом фото это Хайди, понятно по её подписи, прямо она этого не пишет.\nФраза «надела, и готово» сказана ею про её платья вообще, не про свадебное.\nЗвук собран и измерен, но ушами его никто не слушал.\nСлабые места: фасон платья простой, на её настоящие вещи похожи только два пальто на фото. Старый билет в первом кадре мелкий, его могут не заметить. Отчёт по сценарию дал спору двух голосов 2 балла из 4.",
+  "subject": "A short motion film about Heidi Merrick",
+  "text": "Hi Heidi! I made a short motion film about the wedding dress you sewed with your mom and the label it turned into. The two workers are invented. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext: velvet suits, sunglasses or the word effortless. Which one should I make? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-linguafranca_hruska",
   "date": "2027-01-01",
   "lang": "en",
