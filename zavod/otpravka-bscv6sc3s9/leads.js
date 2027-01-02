@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-olmsted-snappy",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Ian Olmsted",
+  "sub": "Owner of Snappy Dumpster Rental, Monroe, North Carolina; guest of The Charlotte Business Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-olmsted-snappy.jpg",
+  "reel": "https://www.instagram.com/reel/DhsNsBuB0AX/",
+  "clip": "He signs for a competitor's dumpster company and quits his day job by phone the same minute · from 24:45 · 57 s",
+  "episode": "https://snappydumpsterrental.com",
+  "wa": "",
+  "email": "info@snappydumpsterrental.com",
+  "ig": "snappydumpsterrental",
+  "src": "Episode https://www.youtube.com/watch?v=ms_TVtrVlks (The Charlotte Business Podcast, 2026-10-02, 73 min). Email https://www.snappydumpsterrental.com/contact-us and https://www.snappydumpsterrental.com/about-us. Trucks, dumpsters, reviews and who answers the phone https://www.snappydumpsterrental.com/about-us/ian-olmsted. Revenue $998,873.76 annualized: his reel https://www.instagram.com/reel/DgiwTxfh8ot/; 1,695 rentals in 2026: https://www.instagram.com/reel/DhJ0OwnByPt/. Instagram https://www.instagram.com/snappydumpsterrental/",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая с сайта компании, личной не нашёл; по странице about-us/ian-olmsted основную линию 704-690-4445 он берёт сам. WhatsApp не найден. Порядок фраз переставлен: звонок начальнику стоит первым. Имя прежнего работодателя он называет в выпуске, из клипа вырезано. Он почти каждый день сам выкладывает рилсы, монтажёр у него может быть. По подписям за последний месяц этой истории у него нет. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. гейты 32 из 37 зелёные, красные названы: blocks, frame, master, onetext, staleframes; обрезку никто не слушал",
+  "subject": "A clip from your podcast: the call to your boss",
+  "text": "Hi Ian, I watched your Charlotte Business Podcast episode and cut a clip from it: you sign for Paul's company, then call your boss and offer to stay until the end of the sentence. From 24:45, 57 seconds, in your own words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-fine-lesliefine",
   "date": "2027-01-02",
   "lang": "en",
