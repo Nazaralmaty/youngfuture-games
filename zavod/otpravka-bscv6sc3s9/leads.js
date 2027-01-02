@@ -7,6 +7,35 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-edwardbulmer_bulmer",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Edward Bulmer · Edward Bulmer Natural Paint",
+  "sub": "Основатель марки натуральной краски Edward Bulmer Natural Paint (Англия), дизайнер интерьеров и колорист: 122 879 подписчиков в Instagram компании",
+  "avatar": "",
+  "poster": "img/ms-edwardbulmer_bulmer.jpg",
+  "reel": "https://www.instagram.com/reel/Dhr9KBTOnHR/",
+  "clip": "Invisible Green · 47 s · motion reel",
+  "episode": "https://www.edwardbulmerpaint.co.uk",
+  "wa": "",
+  "email": "",
+  "ig": "edwardbulmerpaint",
+  "src": [
+    "https://www.instagram.com/edwardbulmerpaint/",
+    "https://www.instagram.com/p/Dg4SsHIDUpW/",
+    "https://www.edwardbulmerpaint.co.uk/colours/invisible-green",
+    "https://www.edwardbulmerpaint.co.uk/pages/about-us",
+    "https://www.gardenvisit.com/book/observations_on_the_theory_and_practice_of_landscape_gardening_1803/chapter_xi_miscellaneous/wooden_fences_and_rails",
+    "https://www.thyme.co.uk/thoughts/in-conversation-with-edward-bulmer",
+    "https://www.remodelista.com/posts/natural-not-plastic-paint-edward-bulmer",
+    "https://www.instagram.com/p/DhGWPe1DJHG/"
+  ],
+  "check": "1. Микс и голоса никто не слушал: слова сверил whisper, громкость измерена (−14,0 LUFS). Послушать целиком, особенно 29–30 с «It's real. Edward Bulmer makes it»: фраза быстрая, на полном миксе whisper один раз пропустил «It's real». Диктор говорит «for great painters» без «the», субтитр под голос.\n2. Тест честный по цвету: в кадре 0 калитка в среднем RGB 67,105,53, изгородь рядом 69,106,53, после сжатия то же самое. Выдают её доски и тонкий край, на большом экране её найдут быстрее.\n3. Зелёный подобран нами под сад и темнее фото их комнаты. Это не замер их краски.\n4. Страницу цвета Invisible Green на сайте прочитал только в выдаче поиска: сайт не отдал её напрямую (429). То, что цвет у них есть, подтверждает их пост в Instagram.\n5. Ответа про скамейку в ролике нет, его надо закрепить комментарием: «She's on a bench. Same green as the hedge, and it's been there since the first second.»\n6. Красные гейты: static (39,1 % при лимите 5 %; у примера этого жанра 35 %) и shotlen: он принял за склейку полосатый рукав с валиком на 16,7 с, по кадрам склейки там нет. flashes не запускался: ему нужен spec.js; по картинке вспышек 0. Мастер 2 из 3.\n7. Прогноз по хуку 55 % на выход из пробной раздачи: первые 0,3 с почти без движения, это поза жанра. Три секунды поиска (8,3–10,5 с) идут без голоса и музыки, только тихие щелчки пальцев. Так задумано.\n8. Придумано нами: хозяйка, маляр, гусыня, сад, все реплики, вид банки. Из источников: слова Рептона 1803 года (пересказаны короче), двенадцать пигментов, мастерская реставратора. Логотип их, с сайта.\n9. Instagram это страница компании (122 879 подписчиков), личной Эдварда не нашёл, WhatsApp тоже. Почта с сайта: info@edwardbulmerpaint.co.uk.\n10. Музыка: Keeping Fit, Ahjay Stelino (Mixkit, бесплатная лицензия).",
+  "subject": "A garden gate painted Invisible Green vanishes into the hedge, and the viewer has three seconds to find it",
+  "text": "Hi Edward! I made a short motion reel about Edward Bulmer Natural Paint: a garden gate painted Invisible Green, and three seconds to find it. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the twelve jars, the cattle shed, the sample pots. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-oscar-sierracafe",
   "date": "2027-01-02",
   "lang": "en",
