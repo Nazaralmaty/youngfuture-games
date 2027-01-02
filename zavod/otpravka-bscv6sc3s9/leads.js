@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-corvese-purpletongue",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Michael Corvese",
+  "sub": "Founder of Purple Tongue Hot Sauce, Oshawa; guest of People of Durham",
+  "avatar": "",
+  "poster": "img/zs-gs-corvese-purpletongue.jpg",
+  "reel": "https://www.instagram.com/reel/DhsEY1lhIDY/",
+  "clip": "70 of 72 cases came home, a week later his honey garlic sauce won first place and King of Sauces in Ottawa · from 11:37 · 56 s",
+  "episode": "http://purpletonguehotsauce.com",
+  "wa": "",
+  "email": "",
+  "ig": "purpletonguehotsauce",
+  "src": "Episode https://www.youtube.com/watch?v=YcP-6SpD_EQ («People of Durham», 2026-12-10, 110:23; his name is in the chapters and on the thumbnail). Instagram https://www.instagram.com/purpletonguehotsauce/ (the brand's page, 2,676 followers, last post 28.12.2026, Graph API 02.01.2027). Site http://purpletonguehotsauce.com, awards: https://purpletonguehotsauce.com/awards-%26-recognitions . Photos are his own posts: https://www.instagram.com/p/CTcR8bLrEKH/ (Ottawa booth, brother, trophy), https://www.instagram.com/p/CTaHaporpZB/ (medals), https://www.instagram.com/p/CTffoHwJqFA/ (bottle).",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Порядок фраз изменён: «72 cases» (11:44) стоит перед «a week after» (11:37). Вырезана Анджела, жена Хейко: «she» в рассказе нарисована как ведущая. Спорные слова: «did we» (он, возможно, говорит дважды) и «their honey garlic» (второе распознавание слышит «the»). Страница в Instagram принадлежит бренду; почты не нашёл. 34 из 38 гейтов зелёные; красные: master (повторы в его перечислении, 5 неясных мест), source (мягкий фокус исходника), tailmouth (неподвижное фото), onetext (подписи рядом с субтитром).",
+  "subject": "Your King of Sauces story from Ottawa, as a clip",
+  "text": "Hi Michael, I watched your People of Durham episode and cut a clip from the Ottawa awards story: you bring 70 of 72 cases home from London, and a week later Honey Garlic wins first place and King of Sauces. From 11:37, 56 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-josiemaran_maran",
   "date": "2027-01-01",
   "lang": "en",
