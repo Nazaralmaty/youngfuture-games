@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-costello-timberline",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Chris Costello",
+  "sub": "President and CEO of Timberline Enterprises, six lumber yards in Massachusetts; guest of Permit To Build",
+  "avatar": "",
+  "poster": "img/zs-gs-costello-timberline.jpg",
+  "reel": "https://www.instagram.com/reel/Dhr-2pjhP-Z/",
+  "clip": "A general manager the owner calls the one guy the place can't run without is fired in 30 days: he was the problem · from 43:12 · 56 s",
+  "episode": "https://tlumber.com",
+  "wa": "",
+  "email": "chris@tlumber.com",
+  "ig": "timberlineent",
+  "src": "Episode https://www.youtube.com/watch?v=d41lsZn2I08 (Permit To Build, 2026-12-09, 93 min). Email and role https://tlumber.com/about/. Site https://tlumber.com. Instagram https://www.instagram.com/timberlineent, https://www.instagram.com/ccostello2701 (both linked in the episode description)",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта личная рабочая, с tlumber.com/about, он же называет её в выпуске на 68:33. WhatsApp неизвестен: мобильный 978-879-8744 с сайта, в субтитрах выпуска 978-879-9744. Одна реплика в клипе, «What went wrong?», ведущего, не Криса. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Проверки: 32 из 37 зелёные. Красные: master (7 стыков по меткам whisper, тишина на стыках 0,15–0,48 с; 2 неясных места, 30,28 и 34,10 с; «повтор» на 24,47 с, это две разные фразы), onetext (28,5 с субтитр вместе с подписью листа), zoomsmooth (20,47 с, он сам поворачивает голову), tailmouth (кадры под концовкой, их не видно), staleframes (дрожание линий пера). Правки ревью внесены, второго ревью не было.",
+  "subject": "A clip from your interview: the one guy",
+  "text": "Hi Chris, I watched your Permit To Build interview and cut a clip from it: an owner tells you his place can't run without one general manager, and you fire him in 30 days. From 43:12, 56 seconds, in your own words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-edwardbulmer_bulmer",
   "date": "2027-01-01",
   "lang": "en",
