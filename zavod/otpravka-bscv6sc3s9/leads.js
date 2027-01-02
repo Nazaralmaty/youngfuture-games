@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-lago-pelobylago",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Kirby Lago",
+  "sub": "Founder of Pélo by Lago (hair salon, Cronulla, Sydney), guest of Not Just a Hairdresser",
+  "avatar": "",
+  "poster": "img/zs-gs-lago-pelobylago.jpg",
+  "reel": "https://www.instagram.com/reel/DhrzqEOB1Lf/",
+  "clip": "signing the salon lease in the maternity ward while she and the newborn were both ill; the salon is as old as the baby · from 06:04 · 52 s",
+  "episode": "https://www.pelobylago.com",
+  "wa": "",
+  "email": "bookings@pelobylago.com",
+  "ig": "kirbylagohair",
+  "src": "Episode https://www.youtube.com/watch?v=Rw20JGIbSJQ (Not Just a Hairdresser, channel thebeautygrail, 2026-12-02, 59:49). Emails bookings@pelobylago.com and info@pelobylago.com: https://www.pelobylago.com (read 2027-01-02). Instagram https://www.instagram.com/kirbylagohair/: 55,309 followers, last post 2027-01-01, bio «Founder @pelobylago»; https://www.instagram.com/pelobylago/: 26,261 followers, last post 2026-12-28 (Graph API, 2027-01-02)",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Почта салона (запись клиентов), не личная; личная линия: Instagram kirbylagohair. WhatsApp не нашёл. «the salon’s as old as she is» подтверждён: whisper без подсказки на куске с контекстом слышит «Salon’s». История про роды и болезнь, она сама рассказала её в выпуске; инфекцию, бывшего мужа и имя ребёнка я вырезал. Мастер #2, гейты 34/37. Красные: master (17,60 с: гласная в «back», гейт принял за вдох; неясные места 5,76 и 29,77 с), onetext (подписи рисунка рядом с субтитром), blocks (один блок 1,09 с, у коляски на 18 с нет метки события). Губы сверены только по кадрам.",
+  "subject": "A clip from your Not Just a Hairdresser episode",
+  "text": "Hi Kirby, I watched your episode on Not Just a Hairdresser and cut a clip from it: the lease you signed in the maternity ward, and the salon that is as old as your daughter. From 06:04, 52 seconds, your own words and one question from Ally.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-senac-johntheroofpro",
   "date": "2027-01-02",
   "lang": "en",
