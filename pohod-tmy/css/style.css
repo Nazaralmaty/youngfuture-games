@@ -162,5 +162,6 @@ h1,h2,.land{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif}
 }
 @media (max-width:359px){.chip{width:32px}.chip img{width:31px;height:31px}.cards.war .card .nm{font-size:10.5px}}
 .foe{display:flex;gap:11px;align-items:center;background:rgba(40,60,96,.38);border:1px solid rgba(140,180,240,.16);border-radius:14px;padding:7px 11px 7px 7px}.foe img{width:58px;height:58px;flex:none;border-radius:12px;background:radial-gradient(circle at 50% 30%,#5f86bb,#27406a)}.foe b{font-size:15px}.foe small{display:block;font-size:13px;line-height:1.35;color:#c9bbe0;margin-top:1px}.foe small.good{color:var(--lime)}
+#battle.wr .boss{margin-left:calc(12px + var(--sl));width:min(calc(100% - 100px),420px)}
 #battle.wr .bomb{bottom:auto;top:calc(var(--st) + 84px)}#battle.wr .hint{bottom:auto;top:calc(var(--st) + 80px);left:calc(12px + var(--sl));transform:none;max-width:calc(100% - 96px)}
 @media (orientation:landscape) and (max-height:520px){#battle.wr .bomb{top:calc(var(--st) + 80px)}#battle.wr .hint{left:50%;transform:translateX(-50%);top:calc(var(--st) + 12px);max-width:46%}}
