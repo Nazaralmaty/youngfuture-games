@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-shpizear-911restoration",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Idan Shpizear",
+  "sub": "Founder of 911 Restoration (restoration franchise, Los Angeles); guest of The 13th Round Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-shpizear-911restoration.jpg",
+  "reel": "https://www.instagram.com/reel/Dhr3MWaPeBm/",
+  "clip": "everything falls within days, and what feels like his last $10 goes to a homeless man · from 17:36 · 45 s",
+  "episode": "https://911restoration.com",
+  "wa": "",
+  "email": "info@911restoration.com",
+  "ig": "911restoration",
+  "src": "Episode https://www.youtube.com/watch?v=vSezd1RXDTk (The 13th Round Podcast, 2026-12-28, 91 min). Email info@911restoration.com, the company's general line: https://www.911restoration.com/privacy-policy and https://911restorationfranchise.com/. Founder: https://www.911restoration.com/about-us. Instagram https://www.instagram.com/911restoration/ is the company page: 1,885 followers, last post 2027-01-01. Idan@911Restoration.com: seen only in a search summary of https://www.randrmagonline.com/articles/88815-restoration-ceo-shares-rags-to-riches-secrets-in-new-real-talk-guide-for-business-owners (the page returns 403). Size: https://cleanfax.com/the-2025-restoration-industry-leaders-review-911-restoration/. Photo of US 101: Wikimedia Commons, Downtowngal, CC BY 3.0, https://commons.wikimedia.org/wiki/File:US_101_entering_Downtown_Los_Angeles.jpg",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта общая, info@ компании. Личный адрес Idan@911Restoration.com нашёлся только в выдаче поиска по статье R&R, сама страница отвечает 403, адрес не подтверждён. Instagram @911restoration — страница компании, личный @idanshpizear через API не открывается. Компанией управляет CEO Miri Offir, он основатель. Ведущий сам франчайзи 911 Restoration. У канала 6 подписчиков. Фраза про $10 из 18:20 поставлена в начало. Запинка «I'm driving, I'm, I'm getting» оставлена: тишины для реза нет. Слова-паразиты и вдохи на слух: НЕ ПРОВЕРЕНО, Scribe закрыт. Гейты: 31 из 36 зелёные, красные blocks, master, onetext, p1check, tailmouth (цифры в gates.txt); ревью PASS.",
+  "subject": "A clip from your podcast episode: the last $10",
+  "text": "Hi Idan, I watched your 13th Round Podcast episode and cut a clip from it: rent offers fall to 10 cents, the bank calls, and you hand what felt like your last $10 to a homeless man. From 17:36, 45 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-kazroof_kazlov",
   "date": "2027-01-01",
   "lang": "ru",
