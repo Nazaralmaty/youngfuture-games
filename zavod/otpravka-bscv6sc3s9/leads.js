@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-phillips-4cgroup",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Josh Phillips",
+  "sub": "Co-founder and CEO of The 4C Group, luxury custom homes, Park City, Utah; speaks in the company's own podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-phillips-4cgroup.jpg",
+  "reel": "https://www.instagram.com/reel/DhsPpfgtFUE/",
+  "clip": "Cost plus makes you a manager, not a professional: his first fixed-price client lands within $15,000 of a $1.8M budget · from 12:38 · 59 s",
+  "episode": "https://the4cgroup.com",
+  "wa": "",
+  "email": "info@the4cgroup.com",
+  "ig": "the4cgroup",
+  "src": "Episode https://www.youtube.com/watch?v=k4IFwqJSI2M (The 4C Group, 2026-12-31, 82 min). Email and phone https://the4cgroup.com/get-in-touch/. Photo and colours https://the4cgroup.com. Instagram https://www.instagram.com/the4cgroup",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта и телефон компании, не личные: info@the4cgroup.com и 435-200-9049 с the4cgroup.com/get-in-touch; личный Instagram Джоша не найден, WhatsApp неизвестен. Одна фраза (So whatever the house costs to build…) взята с 5:30 и стоит после 12:43. Фото дома в The Colony с их сайта, это не дом из истории, подписано. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. мастер №2, 34 из 37 зелёных; красные: master (3 неясных места 26.52, 31.20, 52.06 с), onetext (форма партии), tailmouth (карточка в конце); ревью FIX внесён; обрезку человек не слушал",
+  "subject": "A clip from your episode: cost plus vs fixed price",
+  "text": "Hi Josh, I watched «Why We Build at a Fixed Price» and cut a clip from it: your first fixed-price client wanted a $1.8M build, and you landed within $15,000. From 12:38, 59 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-olmsted-snappy",
   "date": "2027-01-02",
   "lang": "en",
