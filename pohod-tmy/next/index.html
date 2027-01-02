@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Поход Тьмы</title>
+<meta name="description" content="Веди орду тьмы на королевство людей. Тактика про ряды, умения и улучшения.">
+<meta name="theme-color" content="#0b0710">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Поход Тьмы">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<section id="title" class="screen on">
+  <div class="title-in">
+    <h1>Поход <br>Тьмы</h1>
+    <p>Собери орду. Сломай королевство. Свергни Титана.</p>
+    <button class="btn big" data-act="enter" id="enterBtn">Играть</button>
+    <div class="title-lvl" id="titleLvl"></div>
+    <div class="install" id="installTip"></div>
+  </div>
+</section>
+
+<section id="camp" class="screen">
+  <header class="bar"><div class="day" id="day"></div><button class="lvl" id="lvl" data-act="levels" aria-label="Сложность"></button><div class="gold" id="gold"></div><button class="ic" data-act="menu" aria-label="Меню">☰</button></header>
+  <div class="scroll" id="campBody"></div>
+  <footer class="foot"><button class="btn alt" data-act="bomb" id="bombBtn"></button><button class="btn big" data-act="go" id="goBtn">В поход</button></footer>
+</section>
+
+<section id="battle" class="screen clear">
+  <div class="hud">
+    <div class="hud-l"><div class="land" id="land"></div><div class="pips" id="pips"></div><div class="gold" id="bgold"></div></div>
+    <div class="hud-r"><div class="ahead" id="ahead"></div><button class="ic" data-act="speed" id="speed" aria-label="Скорость"></button><button class="ic" data-act="pause" aria-label="Пауза">❚❚</button></div>
+  </div>
+  <div class="boss" id="boss"><b>Титан</b><i><u id="bossHp"></u></i></div>
+  <div class="call" id="call"></div>
+  <div class="hint" id="hint"></div>
+  <div class="panel" id="panel"><div class="ends" id="ends"><span>тыл</span><span>фронт</span></div><div class="cards" id="cards"></div></div>
+  <button class="bomb" data-act="throw" id="throw" aria-label="Подрывник"></button>
+</section>
+
+<section id="sheet" class="over"><div class="sheet" id="sheetBody"></div></section>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
