@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-shankey-clipstone",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Denis Shankey",
+  "sub": "Chef at Clipstone (London), guest of You've Been Served",
+  "avatar": "",
+  "poster": "img/zs-gs-shankey-clipstone.jpg",
+  "reel": "https://www.instagram.com/reel/Dhre7l0RIH_/",
+  "clip": "his father asks three sons to stay out of hospitality, Denis sends the Michelin plaque home for dad's kitchen · from 5:54 · 51 s",
+  "episode": "https://www.clipstonerestaurant.co.uk",
+  "wa": "",
+  "email": "info@clipstonerestaurant.co.uk",
+  "ig": "clipstonerestaurant",
+  "src": "Episode https://www.youtube.com/watch?v=DGG6uSLGgtg (Good Food Tasted, show You've Been Served, host Patrick Spicer, 2026-12-02, 34:02). Email: mailto on https://www.clipstonerestaurant.co.uk . Instagram clipstonerestaurant: linked on the same site, 17,858 followers, last post 2026-12-28 (checked 2027-01-02).",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Порядок двух фраз в клипе наш: слова с 7:10 стоят раньше слов с 6:13. Почта и Instagram ресторана, не личные. Что он был шефом в Portland, известно только с его слов; «owner» стоит только в описании выпуска, пишем «chef». Филлеры НЕ ПРОВЕРЕНО: вырезаны по карте слов, на слух никто не проверял. Гейты мастера №3: 31 из 36 зелёные; красные: master (протянутый звук после «people» 13.78 с и конец «kitchen» 45.16 с, 6 неясных участков, 2 шва по карте слов), zoomsmooth 16.83 с (он сам отклоняется), onetext, staleframes, p1check montage. В мастере №3 исправлен субтитр на 44.7 с: «It's up in the kitchen».",
+  "subject": "A clip from your You've Been Served episode",
+  "text": "Hi Denis, I watched your You've Been Served episode and cut a clip from it: your dad asks his three sons to stay out of hospitality, and you send the Michelin plaque home for his kitchen. From 5:54, 51 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-novak-chocolatepizza",
   "date": "2027-01-02",
   "lang": "en",
