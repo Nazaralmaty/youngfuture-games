@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-anitadongre_dongre",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Anita Dongre · Anita Dongre",
+  "sub": "основательница и дизайнер модного дома Anita Dongre, Мумбаи; Instagram @anitadongre, 1 856 411 подписчиков",
+  "avatar": "",
+  "poster": "img/ms-anitadongre_dongre.jpg",
+  "reel": "https://www.instagram.com/reel/DhrmyucPhqo/",
+  "clip": "Price Tags on the Laundry · 45 с · моушн-ролик на английском",
+  "episode": "https://www.anitadongre.com",
+  "wa": "",
+  "email": "",
+  "ig": "anitadongre",
+  "src": [
+    "https://www.instagram.com/anitadongre/ (аккаунт Аниты Донгре, в шапке India, New York, Los Angeles, Dubai; WhatsApp не найден)",
+    "https://elle.in/fashion/anita-dongres-enduring-legacy-11882460 (две швейные машинки, магазины отказали, свой магазин в 1999 в одном из первых моллов Индии, Нью-Йорк, Дубай, Беверли-Хиллз)",
+    "https://community.thriveglobal.com/anita-dongre-fashion-icon-passion-journey/ (две машинки на балконе, потом гараж)",
+    "https://www.egonzehnder.com/functions/diversity-equity-inclusion/insights/blazing-a-trail-women-in-leadership-anita-dongre (первая женщина в семье, которая пошла работать; сопротивление семьи)",
+    "Юбка и ткани: фото из Instagram @anitadongre; виды городов и молла: Mixkit 16339, 30424, 20116, 25516 (Mixkit Free License); 3D-модели и фактуры: Poly Haven CC0",
+    "Музыка: «Percussions 04», Lily J, https://assets.mixkit.co/music/736/736.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": "Елжан, перед отправкой: звук ушами никто не слышал, только приборы (−14 LUFS, пик ≤ −1.3). Слабое место: молл 1999 года и города сняты чужим стоком, это не её магазины. Придумано: оба соседа и все их слова, бельевая верёвка через все места, вид балкона, гаража и магазинов, надпись NO на ставнях, табличка 1999, рубашка за ₹200. По источникам: две швейные машинки, балкон и гараж, первая работающая женщина в семье, отказ магазинов, свой магазин в 1999 году в одном из первых моллов Индии, Нью-Йорк, Лос-Анджелес, Дубай. WhatsApp не найден, писать в директ.",
+  "subject": "A short motion film about Anita Dongre",
+  "text": "Hi Anita! I made a short motion film about your first two sewing machines: a neighbour wonders why the laundry has price tags. The scene is made up. No shoot, only public materials, nobody ordered it.\nHere it is: {reel}\nNext could be the Charoti tailoring centre, the Ellie bag or the SEWA embroidery. Which one? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-goncalves-kanopi",
   "date": "2027-01-02",
   "lang": "en",
