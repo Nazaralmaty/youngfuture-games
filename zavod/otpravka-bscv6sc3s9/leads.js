@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-starck_starck",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Philippe Starck · Starck",
+  "sub": "основатель и дизайнер студии Starck (Париж): автор соковыжималки Juicy Salif для Alessi и стула Louis Ghost для Kartell. 383 978 подписчиков в Instagram @starck, аккаунт студии и его самого, подписи «Ph.S»",
+  "avatar": "",
+  "poster": "img/ms-starck_starck.jpg",
+  "reel": "https://www.instagram.com/reel/DhruijxhRJz/",
+  "clip": "Ten Arms · 59 s · motion reel",
+  "episode": "https://www.starck.com",
+  "wa": "",
+  "email": "",
+  "ig": "starck",
+  "src": [
+    "https://www.instagram.com/starck/",
+    "https://mainehomedesign.com/?p=27256",
+    "https://en.wikipedia.org/wiki/Juicy_Salif",
+    "https://ca.style.yahoo.com/why-every-home-alessi-lemon-103000097.html",
+    "https://doi.org/10.1016/s0953-5438(00)00031-x"
+  ],
+  "check": "1. Микс и голоса на слух никто не слушал: слова сверил whisper, громкость измерена (мастер −14,1 LUFS, файл для Instagram −14,2, пик −1,9). Речь ускорена примерно в 1,3–1,5 раза: послушай, не частит ли.\n2. Длина 59 с и ещё 2,5 с карточки. Это больше желаемых 30–40.\n3. Красный гейт: static 28,4 % при лимите 5 % (у примера этого жанра 35 %). Спокойнее всего последние секунды. Остальные гейты зелёные. Мастер 3 из 3, пересборок больше нет.\n4. Отчётом, не красным: 60 событий в минуту при ориентире 120–150; голоса меняются 2,7 раза за 10 с при норме 2,8; перед ответом «That one» пауза 0,8 с, она сделана нарочно, чтобы зритель успел выбрать.\n5. Тест в начале честный: под обеими панелями один и тот же рисунок клавиш, экрана и щели. В конце пара неравная: у розового банкомата нет щели для денег.\n6. Закрепить комментарием: «Look again at the last pair: the pretty one has nowhere for the money to come out.»\n7. Опыт 2000 года: Tractinsky, Katz, Ikar. Прочитана только аннотация, полный текст закрыт. Там была программа, изображавшая банкомат, а не сами банкоматы. Положение стрелок на шкалах EASY/HARD условное, это не цифры из статьи.\n8. «Over half a million by 2003»: цифра из Википедии, свежей не нашёл.\n9. История салфетки: рассказ самого Старка и Alessi в прессе. Город в источниках разный (Капрая или Амальфи), поэтому в ролике его нет. Имя Alessi не звучит, в кадре «the client».\n10. Придумано нами: набережная, кальмар, чайка-ремонтник, оба банкомата и все реплики. Старк и клиент показаны без лиц: руки, ноги, салфетка вместо лица. Марка ITALIA и штемпель на конверте тоже наши.\n11. Силуэт на трёх ногах похож на Juicy Salif, но это не точная копия. О том, хорошо ли она выжимает, в ролике ни слова.\n12. Instagram @starck общий у студии и у него самого, 384 тысячи подписчиков: письмо может уйти в запросы. WhatsApp не нашёл.\n13. Музыка: Keep Smiling, Ahjay Stelino (Mixkit, бесплатная лицензия). Она уже звучала в ролике axenoff этой же партии.",
+  "subject": "A vain squid picks the prettier of two identical cash machines, then learns that a famous lemon squeezer was drawn from her on a stained napkin",
+  "text": "Hi Philippe! I made a short motion reel about Starck: a vain squid finds out which lemon squeezer she posed for. Built from public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the Louis Ghost, the A.I. chair, the Broom made of factory sweepings. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-batista",
   "date": "2027-01-02",
   "lang": "en",
