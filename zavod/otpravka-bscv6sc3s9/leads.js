@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-rich-jessicarich",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Jessica Rich",
+  "sub": "Designer and founder of the JESSICA RICH shoe brand; guest of Cementing Success with Barbara Isabel",
+  "avatar": "",
+  "poster": "img/zs-gs-rich-jessicarich.jpg",
+  "reel": "https://www.instagram.com/reel/DhsKCPvh5fq/",
+  "clip": "Sent away from a brand she built, then her own: Nordstrom, $300,000 and $1.5 million orders · from 5:03 · 51 s",
+  "episode": "https://linktr.ee/JESSICARICHOFFICIAL",
+  "wa": "",
+  "email": "press@jessicarich.com",
+  "ig": "jessicarich",
+  "src": "Episode https://www.youtube.com/watch?v=W874g-yVQas (Barbara Isabel | Cementing Success, 2026-12-29, 26 min). Instagram https://www.instagram.com/jessicarich/: 960,877 followers, last post 2027-01-01. Email: PR line in the bio of https://www.instagram.com/jessicarichofficial/ (299,508 followers). Photos: credits in CLAUDE.md",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Первая фраза переставлена в начало: в выпуске она звучит после рассказа про офисы. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Почта — линия для прессы бренда, не личная: письмо начинается «Hi Jessica». Аккаунт почти на миллион подписчиков, шанс ответа низкий. WhatsApp не нашёл. В ролике её фото туфель и коробок из Instagram и фото магазина Nordstrom (CC BY 2.0). Гейты 32 из 37. Красные: master (3 неясных места внутри слов: 29.14, 36.69, 45.04), source (мягкий фокус камеры выпуска), tailmouth (47.03, лица на обложке), onetext (подписи рисунка вместе с субтитром). wordtime: НЕ ПРОВЕРЕНО. Правки ревью в ролик НЕ вошли (человечек и магазины похожи на клипарт, заголовок бита с увольнением): рендер мастера №3 дважды упал.",
+  "subject": "A clip from your Barbara Isabel episode: the $1.5M order",
+  "text": "Hi Jessica, I watched your episode with Barbara Isabel and cut a clip from it: you build someone else's brand, they let you go, and then Nordstrom sends the $1.5 million order. From 5:03, 51 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-sabyasachi_mukherjee",
   "date": "2027-01-01",
   "lang": "en",
