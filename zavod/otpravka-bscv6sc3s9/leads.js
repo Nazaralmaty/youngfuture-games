@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-kingery-currenthome",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Skip Kingery",
+  "sub": "Co-founder and president, Current Home (St. Petersburg, Florida) · guest of Talkin' St Pete",
+  "avatar": "",
+  "poster": "img/zs-gs-kingery-currenthome.jpg",
+  "reel": "https://www.instagram.com/reel/DhrQEhut1xs/",
+  "clip": "His only financing company goes bankrupt and Current Home loses about 12 million overnight; now they work with five · from 35:13 · 45 s",
+  "episode": "https://currenthome.com",
+  "wa": "",
+  "email": "info@currenthome.com",
+  "ig": "skipkingery",
+  "src": "Episode https://www.youtube.com/watch?v=qFiPGILxZtM, 30.12.2026, 1:07:50. Email: https://energysage.com/supplier/26177/current-home, read 02.01.2027. Instagram https://www.instagram.com/skipkingery/ is linked in the episode description. Company Instagram https://www.instagram.com/current_home_solar/. Site https://www.currenthome.com/.",
+  "check": "Обрезку никто не слушал, филлеры и вдохи НЕ ПРОВЕРЕНО («like» и «you know» остались: вокруг них нет тишины). Почта общая, компании, взята с карточки EnergySage: сайт currenthome.com нам не открылся (Cloudflare), читает ли Скип её сам, не проверено. Instagram личный, 1703 подписчика, последний пост 13.11.2026. Порядок фраз как в выпуске, слова не менялись, реплик ведущего нет; последняя фраза отвечает на вопрос ведущего про нового финансового партнёра. Сумма 12 млн, дальше 5–6 млн в банке: его слова, не проверялись. Фото с самолётом из его Instagram (https://www.instagram.com/p/CfWrabCFzZM/), тот ли это самолёт, о котором он говорит, не проверено. Заголовки и подписи на листах написаны мной.",
+  "subject": "A clip from your Talkin' St Pete episode",
+  "text": "Hi Skip, I watched your episode of Talkin' St Pete and cut a clip from it: your financing company goes bankrupt, 12 million is gone overnight, and now you work with five instead of one. It starts around 35:13 and runs 45 seconds.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "ms-jasonwu_wu",
   "date": "2027-01-01",
   "lang": "en",
