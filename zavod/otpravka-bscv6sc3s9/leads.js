@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-perrier-kahwa",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Raphael Perrier",
+  "sub": "Co-founder of Kahwa Coffee (St. Petersburg, Florida); guest of Americans By Choice",
+  "avatar": "",
+  "poster": "img/zs-gs-perrier-kahwa.jpg",
+  "reel": "https://www.instagram.com/reel/DhrqcmszVaO/",
+  "clip": "Philadelphia, 1998: he tells her to find another coffee shop, she knocks that night · from 28:33 · 41 s",
+  "episode": "https://kahwacoffee.com",
+  "wa": "",
+  "email": "info@kahwacoffee.com",
+  "ig": "kahwacoffee",
+  "src": "Episode https://www.youtube.com/watch?v=bb_PaSRJiAo (Americans By Choice, 2026-11-13, 53 min). Email https://kahwacoffee.com/. About https://kahwacoffee.com/pages/about. Instagram https://www.instagram.com/kahwacoffee/: 19,527 followers, last post 2026-12-31. LinkedIn https://www.linkedin.com/in/raphael-perrier-a718863/. Photo of Walnut Street: Wikimedia Commons, Ii2nmd, CC0",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Последняя фраза «We are still married to this day» взята из 8:21 того же выпуска. Почта общая, info@ компании, личной нет; личного Instagram и WhatsApp не нашёл, LinkedIn есть. У канала 83 подписчика. История личная, про жену: решить, удобно ли писать с неё. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Ворота 30/35, красные: master (19,56 с, протянутое «and»), staleframes (дрожание линии рисунка), tailmouth (лицо на обложке в конце), onetext (подписи рисунка), frame (линия пола уходит за край).",
+  "subject": "A clip from your interview: the knock at the coffee shop door",
+  "text": "Hi Raphael, I watched your Americans By Choice interview and cut a clip from it: how you told Sarah to find another coffee shop, and she knocked at the door that night. From 28:33, 41 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-nuno-sousa",
   "date": "2027-01-02",
   "lang": "en",
