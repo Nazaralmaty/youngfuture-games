@@ -7,6 +7,33 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-ronarad_arad",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Ron Arad · Ron Arad Associates",
+  "sub": "Дизайнер и архитектор, основатель студии Ron Arad Associates (Лондон): 52 820 подписчиков у @ronaradstudio",
+  "avatar": "",
+  "poster": "img/ms-ronarad_arad.jpg",
+  "reel": "https://www.instagram.com/reel/DhrGjlMOvfU/",
+  "clip": "He left the car · 53 s · motion reel",
+  "episode": "http://www.ronarad.com",
+  "wa": "",
+  "email": "",
+  "ig": "ronaradstudio",
+  "src": [
+    "https://old.designcurial.com/news/blueprint-2020-ron-arads-rover-chair-4927310/",
+    "https://en.wikipedia.org/wiki/Rover_chair",
+    "https://www.ronarad.com/projects/no-discipline-centre-pompidou",
+    "https://collection.nationalmuseum.se/en/collection/item/151064/",
+    "https://api.artic.edu/api/v1/artworks/193864",
+    "http://www.ronarad.com/info"
+  ],
+  "check": "Сведение и голоса на слух не проверены, только замером и распознаванием речи. Придумано: начальник свалки и напарница, все их реплики, обед на сиденье и яйцо, рабочие перчатки, гостиная, колокольчик и тень коровы, вид чека (594 фунта = 6 × 99), и то, что в Париж попало сиденье именно с этой свалки. Из интервью Рона: сиденье со свалки, каркас из доильного стойла, стук в Рождество, шесть штук по 99 фунтов, «кто такой Жан-Поль Готье», фургон по свалкам, в Помпиду на него накричали за то, что трогал кресло без белых перчаток. Что кресло принадлежит Помпиду, не подтверждено, только что его там показывали. @ronaradstudio ведёт студия, письмо может прочитать сотрудник. WhatsApp нет, есть info@ronarad.com и городской +44 20 7284 4963. Проверки пройдены, кроме одной: «неподвижность» 7,3 % при пороге 5 %, дольше всего стоят гладкий стол и музейная стена. Сама камера не останавливается. Событий в кадре 52 в минуту при ориентире 120–150. Слабое место: голова водителя в фургоне простая, без лица.",
+  "subject": "Two people at a London scrapyard find out that the car seat they had lunch on is now a chair in a Paris museum",
+  "text": "Hi Ron! I made a short motion reel about Ron Arad Associates: a scrapyard finds out where its car seat went. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: the hubcap clock, Van Gogh's Chair, the eye-test chair. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "ms-heidimerrick_merrick",
   "date": "2027-01-01",
   "lang": "en",
