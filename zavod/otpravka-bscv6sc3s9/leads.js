@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-novak-chocolatepizza",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Ryan Novak",
+  "sub": "Owner and CEO of Chocolate Pizza Company (Marcellus, New York), guest of the Upstate Impact Podcast",
+  "avatar": "",
+  "poster": "img/zs-gs-novak-chocolatepizza.jpg",
+  "reel": "https://www.instagram.com/reel/DhrdFOKto39/",
+  "clip": "banks laugh at him at 21, he has $1,200 and pays the owner out over three years, then one customer buys 31,000 pizzas · from 9:08 · 52 s",
+  "episode": "https://www.chocolatepizza.com",
+  "wa": "",
+  "email": "",
+  "ig": "chocolatepizzacompany",
+  "src": "Episode https://www.youtube.com/watch?v=ZereF6sPUMY (Upstate Impact Podcast, 2026-10-08, 47:35; about 20 permanent staff and 10,000 packages a week in the holidays at 32:06, 31,000 pizzas at 44:23). Instagram https://www.instagram.com/chocolatepizzacompany/ (21,296 followers, last post 29.12.2026, Graph API)",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Контакт только Instagram компании, личного аккаунта не нашли; почта info@chocolatepizza.com видна лишь в выдаче поиска, на сайте не проверена (403), поэтому поле пустое. Порядок изменён: фраза про банки (9:08) вынесена в начало, основной рассказ идёт с 6:10, последняя фраза взята с 44:23. Лавка, дом, банки и люди на рисунке придуманы нами; съёмка пиццы и склада — из постов компании. О смерти матери, болезни мужа Бонни и винодельне не писать. Гейты 34 из 37, красные: master (3 шва по карте слов 23.72, 25.68, 29.62, по карте уровней там тишина 0.36–0.43 с; 2 неясных места 12.76, 30.78; вдох 36.88–36.95), zoomsmooth (21.03, 32.80), onetext.",
+  "subject": "A clip about the banks that laughed, from your podcast episode",
+  "text": "Hi Ryan, I watched your Upstate Impact episode and cut a clip from it: the banks laugh at you at 21, you have $1,200, and you pay Bonnie out over three years. 52 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-khazin-befitnow",
   "date": "2027-01-02",
   "lang": "en",
