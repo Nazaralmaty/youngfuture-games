@@ -7,6 +7,42 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-wickstead_wickstead",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Emilia Wickstead · Emilia Wickstead",
+  "sub": "основатель, креативный директор и CEO бренда Emilia Wickstead (женская одежда, свадебные платья, дом), Лондон · 310 643 подписчика",
+  "avatar": "",
+  "poster": "img/ms-wickstead_wickstead.jpg",
+  "reel": "https://www.instagram.com/reel/DhrT591Ou53/",
+  "clip": "Say You're the Uncle · 54 s · motion reel",
+  "episode": "https://emiliawickstead.com",
+  "wa": "447457405010",
+  "email": "",
+  "ig": "emiliawickstead",
+  "src": [
+    "https://www.instagram.com/emiliawickstead/ (310 643)",
+    "https://law.yale.edu/yls-today/news/designer-emilia-wickstead-discusses-business-and-fashion-yale-creative-society-talk (fittings in the living room until the landlords caught on; the bank manager's spouse wore her clothing and advocated for her)",
+    "https://emiliawickstead.com/pages/152-153-sloane-street (address, pink and white marble floor, mahogany doors, hours, Sunday closed)",
+    "https://www.instagram.com/p/DhdNIycntwa/ (Capucine print)",
+    "https://emiliawickstead.com/pages/contact-us (WhatsApp of the company)",
+    "music: Simon Says, Michael Ramir C., Mixkit 1042, https://assets.mixkit.co/music/1042/1042.mp3, Mixkit Stock Music Free License"
+  ],
+  "check": [
+    "сведение не прослушано ухом, проверено только замерами и распознаванием речи",
+    "выдумано: сам хозяин квартиры и его разговор с дамой, сумка, булавка, «тётя», его жена, прихожая и шкаф банкира, вид квартиры",
+    "«his wife» в фильме говорит хозяин квартиры как догадку: в источнике «spouse»",
+    "WhatsApp +44 7457 405010 — общая линия компании со страницы контактов, не личный номер; страницу @emiliawickstead может вести команда",
+    "два красных пункта гейта noir: plan.see (реплика 7 «I sat on a pin»: в ней нет слов от 4 букв, гейту не за что зацепиться, булавка в кадре есть) и colour.red_accent (красное до 25.6 % кадра: коралловое кресло, красное дерево; цвет камня подогнан под фото их магазина)",
+    "распознавание слышит Emilia как Amelia, а «Ha!» в 28-й секунде пропускает: послушать ухом",
+    "копия ig.mp4 на быстрых проездах чуть мягче мастера, на тёмном шкафу (33 с) видны слабые квадраты: потолок 7.2 МБ",
+    "людей в кадре нет намеренно: зонт, саквояж, тени и платья на манекенах"
+  ],
+  "subject": "Your old landlord wants a dress",
+  "text": "Emilia, hello! I made a short film about Emilia Wickstead: your old landlord rings at the shop on a Sunday. No shoot, from your public materials, nobody commissioned it. The scene is made up.\nWatch: {reel}\nI have three more topics for you: one dress and three fittings, a claret crepe column, monograms on table linen. Which one next? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-bannon-cannonball",
   "date": "2027-01-02",
   "lang": "en",
