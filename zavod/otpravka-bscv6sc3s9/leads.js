@@ -7,6 +7,32 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "ms-josiemaran_maran",
+  "date": "2027-01-01",
+  "lang": "en",
+  "name": "Josie Maran · Josie Maran Cosmetics",
+  "sub": "Основательница и CEO Josie Maran Cosmetics, уход с аргановым маслом, Лос-Анджелес. Instagram @josiemaran, 330 393 подписчика, страница бренда под её именем.",
+  "avatar": "",
+  "poster": "img/ms-josiemaran_maran.jpg",
+  "reel": "https://www.instagram.com/reel/DhsCqc_B100/",
+  "clip": "Nuts on her bank statement · 46 s · motion reel",
+  "episode": "https://www.josiemarancosmetics.com",
+  "wa": "",
+  "email": "",
+  "ig": "josiemaran",
+  "src": [
+    "https://femfounded.org/case-studies/josie-maran : разработка на её заработок модели; женщина во Франции рассказала про аргановое масло; менеджер сказал, что денег примерно на три месяца; запуск в июне 2007; в 2008 сама вышла в прямой эфир, в первый раз всё распродано",
+    "https://graziamagazine.com/us/?p=89527 : три года исследований и работы над формулой до запуска 2007 года",
+    "https://www.josiemarancosmetics.com/pages/pure-organic-argan-oil : 300 ядер на флакон в одну унцию, каждый орех колют вручную, один ингредиент; фото флакона",
+    "Контакт: https://www.instagram.com/josiemaran/",
+    "Музыка: Banjo Man in Africa, Michael Ramir C., Mixkit Stock Music Free License (https://assets.mixkit.co/music/822/822.mp3)"
+  ],
+  "check": "Микс на слух не проверен, только замерами. Голоса синтетические.\nПридуманы: помощница, все реплики, вечер за столом, орехи на банковской выписке, чашка, счёт орехами и то, что менеджер сам раскалывает орех.\nПо источникам: три года разработки на её заработок модели, около трёх месяцев денег к запуску (слова её менеджера), запуск в июне 2007, первый прямой эфир в 2008 и всё распродано, 300 ядер на флакон в одну унцию.\nФлакон сделан по их сегодняшнему фото с сайта; упаковка 2007 года в кадре не показана и не заявлена.\nИюнь 2007 и эфир 2008 в ролике идут подряд, разницу в год ролик не называет.\nИсточники femfounded.org и graziamagazine.com это пересказ, не её прямая речь.\nСлабые места: статика 5.0 % на самой границе, проверка красная (стоят строки субтитров). Оценка хука 3 из 5: движение с первого кадра и много печатного текста на выписке. Картинка светлая, глубоких теней мало.",
+  "subject": "Вечер, рабочий стол. Помощница колет аргановые орехи прямо на банковской выписке: другой ровной поверхности нет. Менеджер считает этими же орехами месяцы, на которые хватит денег, и выходит три. Июнь уже ушёл во флакон, август он прячет под чашку. Потом включают телевизор: она сама продаёт масло в прямом эфире, и всё распродано. Нужно ещё по триста ядер на флакон, и менеджер раскалывает последний орех сам.",
+  "text": "Hi Josie! I made a short motion reel about Josie Maran Cosmetics: someone is cracking argan nuts on your bank statement. No shoot, only public materials, nobody ordered it. The scene is made up.\nHere it is: {reel}\nThree more ideas: 300 kernels shelled by hand, your question to the glam team, the amber jar refill. Which one next? It's free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-graves-capoandco",
   "date": "2027-01-02",
   "lang": "en",
