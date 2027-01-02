@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-fine-lesliefine",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Leslie Fine",
+  "sub": "Founder of Leslie Fine Interiors, Boston; guest of Permit To Build",
+  "avatar": "",
+  "poster": "img/zs-gs-fine-lesliefine.jpg",
+  "reel": "https://www.instagram.com/reel/DhsL15Vh6dm/",
+  "clip": "A Back Bay client likes her portfolio but doubts she can hire a designer who's not a Boston designer; she buys an office on Newbury Street, the next client gives her a whole penthouse · from 15:27 · 58 s",
+  "episode": "https://lesliefineinteriors.com",
+  "wa": "",
+  "email": "lesliefine@lesliefineinteriors.com",
+  "ig": "lesliefineinteriors",
+  "src": "Episode https://www.youtube.com/watch?v=q4kUIrvd-vM (Permit To Build, 2026-12-30, 60 min). Email: episode description and her own words at 59:50. Site https://lesliefineinteriors.com/. Instagram https://www.instagram.com/lesliefineinteriors/: 4,966 followers, last post 2026-12-31",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Почта личная, она называет её сама в конце выпуска (59:50); WhatsApp не нашёл. Отказ клиентки звучит дважды нарочно: в начале и на своём месте. Слова-паразиты на слух: НЕ ПРОВЕРЕНО. Красные гейты: master (2 неясных места на слух, 19.98 и 43.30 с), tailmouth (фото на финальной карточке), onetext (подписи рисунка рядом с субтитром), p1check (смена камеры выпуска у двух швов, закрыта рисунком).",
+  "subject": "A clip from your interview: not a Boston designer",
+  "text": "Hi Leslie, I watched your Permit To Build interview and cut a clip from it: a Back Bay client likes your portfolio but doubts she can hire a designer from outside Boston, and soon you buy an office on Newbury Street. From 15:27, 58 seconds, your words only.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-rich-jessicarich",
   "date": "2027-01-02",
   "lang": "en",
