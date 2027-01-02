@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-hughes-gardemanger",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Chuck Hughes",
+  "sub": "Chef and co-owner of Garde Manger (Montréal), guest of The 1st Half with Paul Desbaillets",
+  "avatar": "",
+  "poster": "img/zs-gs-hughes-gardemanger.jpg",
+  "reel": "https://www.instagram.com/reel/Dhri2eXTp_6/",
+  "clip": "takes the best-selling fried Mars bar off the menu against his accountant, makes his own bar for $18, guests just order something else · from 22:04 · 65 s",
+  "episode": "http://chuckhughes.ca",
+  "wa": "",
+  "email": "dirtydishes@chuckhughes.ca",
+  "ig": "chefchuckhughes",
+  "src": "Episode https://www.youtube.com/watch?v=yQKPj57DMpk (The 1st Half, 2026-12-30, 61:53). Email dirtydishes@chuckhughes.ca «For media inquiries or booking»: https://www.chuckhughes.ca/contact (read 2027-01-02). Instagram https://www.instagram.com/chefchuckhughes: linked from https://www.chuckhughes.ca, 102,000 followers (checked 2027-01-02). Photos in the clip: https://www.gardemanger.ca and the Garde Manger cookbook cover",
+  "check": "Рез не слушан (mp3 в партия_2026-12-16_zavod/П1/). Слова-паразиты на слух: НЕ ПРОВЕРЕНО. WhatsApp не нашёл. Почта для прессы и букинга, не личная. Фразу «What else, homie?» говорит ведущий, слова взяты из субтитров YouTube, whisper слышит иначе. Конец ролика взят из 26:49–27:02, порядок фраз переставлен. Гейты: 31 из 36 зелёных, мастер №4 (по FIX.md: субтитр «Okay» исправлен на «Perfect», 55.6–57.7 с перерендерены), 65.4 с. RED: zoomsmooth (1.03 с, 37 % за 0.80 с: он поворачивает голову, камера по кадру идёт ровно), master (3 шва по карте слов 29.12, 35.50, 57.36 и 6 неясных мест 10.74, 23.96, 25.86, 27.52, 28.38, 42.69), onetext (подписи рисунка вместе с субтитром, 8 мест), p1check (у края куска 332.24 в исходнике смена плана, кадры заменены его же), staleframes (8 контрольных кадров вне участка, 0.33–0.65 % пикселей при пороге 0.3 %: линия пера дрожит по-разному от рендера к рендеру, содержание то же). Рецензент: PASS на мастере №4.",
+  "subject": "A clip from your episode of The 1st Half",
+  "text": "Hi Chuck, I watched your episode of The 1st Half with Paul Desbaillets and cut a clip from it: you take the fried Mars bar off the menu, and your accountant asks why. From 22:04, 65 seconds, all of it from the episode.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-symon-chefsymon",
   "date": "2027-01-02",
   "lang": "en",
