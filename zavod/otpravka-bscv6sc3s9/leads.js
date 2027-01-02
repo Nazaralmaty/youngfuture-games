@@ -7,6 +7,26 @@
 // wa: цифры номера (текст подставится сам) или ссылка wa.me/message/… (текст копируется).
 window.LEADS = [
 {
+  "id": "zs-gs-batista",
+  "date": "2027-01-02",
+  "lang": "en",
+  "name": "Joey Batista",
+  "sub": "Founder of Joey Bats Café / Joey Bats Natas (New York), guest of The Heart & Hustle of Portugal",
+  "avatar": "",
+  "poster": "img/zs-gs-batista.jpg",
+  "reel": "https://www.instagram.com/reel/DhrseMzhBoB/",
+  "clip": "nobody takes his free natas at the street fair, he renames them a crème brûlée wrapped in a croissant, 50 a day becomes 500 · from 8:30 · 50 s",
+  "episode": "https://www.joeybatscafe.com",
+  "wa": "",
+  "email": "info@joeybatscafe.com",
+  "ig": "joeybatsnyc",
+  "src": "Episode https://www.youtube.com/watch?v=blmmgIaGNBg (The Heart & Hustle of Portugal, 2026-11-10, 52:09; 15-20 thousand natas in a weekend at 19:57, $10,000 in one Sunday at 16:05, Boston shop at 21:40). Email on https://www.joeybatscafe.com/pages/contact-us. Instagram https://www.instagram.com/joeybatsnyc/ (11,620 followers, last post 07.12.2026, Graph API) and https://www.instagram.com/joeybatsnatas/ (50,195 followers, last post 01.01.2027, Graph API)",
+  "check": "Рез не слушан (П1 пропущен, mp3 в партия_2026-12-16_zavod/П1/). Филлеры и вдохи НЕ ПРОВЕРЕНО, Scribe закрыт. Почта общая, компании, взята с их страницы контактов. Порядок изменён: фраза «I was struggling at first to give away samples» (8:30) вынесена перед «It’s not an attractive pastry» (8:19). Выкинута фраза 8:55 «it’s basically a crème brûlée and a croissant»: она выдавала ответ на 10 с раньше. Ещё выкинуто: мат, оговорки и обрывки между фразами. «50» в записи звучит как fifty/fifteen, субтитры YouTube и общий смысл («500», «a thousand») дают 50. Фото наты, круассана и палатки — из постов компании (2019–2022), сам рассказ про более раннее время. Лоток, вывеска, дом с морозильником и люди нарисованы нами. О коктейлях, пиве и баре не писать. Гейты 32/36, RED: master (шов 14.46 с по карте слов, 3 неясных места, вдох 4.15), zoomsmooth (15.50 с, он сам отклоняется), onetext (форма besbay), p1check (Bow. Bow., склейка камеры).",
+  "subject": "A clip about your crème brûlée line, from your podcast episode",
+  "text": "Hi Joey, I watched your Heart & Hustle of Portugal episode and cut a clip from it: nobody takes a free nata until you call it a crème brûlée wrapped in a croissant, then 50 a day turns into 500. 50 seconds, only your words.\n\nClip: {reel}\n\nWant one more from this episode? Free.",
+  "market": "en"
+},
+{
   "id": "zs-gs-perrier-kahwa",
   "date": "2027-01-02",
   "lang": "en",
